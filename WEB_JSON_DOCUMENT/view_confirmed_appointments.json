@@ -1,0 +1,120 @@
+{
+    "application": "WEB_APP",
+    "code": "appointments.view_confirmed",
+    "module": "Appointments and Appointments Desk",
+    "feature": "Dashboard View",
+    "action": "View Confirmed Appointments",
+    "summary": "See a list of approved and ready meetings.",
+    "purpose": "To let you see all meetings that are confirmed to happen.",
+    "who_can_use": [
+        "Teacher",
+        "Class Teacher",
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have access to the Appointments dashboard."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Dashboard",
+            "description": "Go to the Appointments dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Find Appointments",
+            "description": "Look at the main 'Appointments' section."
+        },
+        {
+            "step": 3,
+            "title": "Check Details",
+            "description": "See the names, date, and time for your confirmed meetings."
+        }
+    ],
+    "validation": [
+        "Only approved meetings show up here."
+    ],
+    "warnings": [
+        "Once a meeting is over, it moves to the History section."
+    ],
+    "notes": [
+        "This shows the same details as the Requests section."
+    ],
+    "faq": [
+        {
+            "question": "What is the Appointments section?",
+            "answer": "It shows a list of meetings that are approved and ready."
+        },
+        {
+            "question": "What details can I see?",
+            "answer": "You can see who the meeting is with, the date, and the time."
+        },
+        {
+            "question": "Can a student use this?",
+            "answer": "No, students do not use this to book meetings."
+        },
+        {
+            "question": "Can a parent use this?",
+            "answer": "Yes, parents can book and manage meetings."
+        },
+        {
+            "question": "Can a teacher use this?",
+            "answer": "Yes, teachers can view and manage their meetings."
+        },
+        {
+            "question": "Can an admin use this?",
+            "answer": "Yes, admins can manage all meetings."
+        },
+        {
+            "question": "What do I do after the meeting?",
+            "answer": "You can mark it as Completed, and it moves to History."
+        },
+        {
+            "question": "Can I cancel a meeting?",
+            "answer": "Yes, you can cancel it if you need to."
+        },
+        {
+            "question": "Can I change the time?",
+            "answer": "Yes, you can reschedule it."
+        },
+        {
+            "question": "Can two meetings happen at once?",
+            "answer": "No, the system stops you from booking over another meeting."
+        },
+        {
+            "question": "I am a Student. Can I view confirmed appointments?",
+            "answer": "No, Students do not have access to view confirmed appointments."
+        },
+        {
+            "question": "I am a Parent. Can I view confirmed appointments?",
+            "answer": "No, Parents do not have access to view confirmed appointments."
+        },
+        {
+            "question": "I am a Teacher. Can I view confirmed appointments?",
+            "answer": "Yes, Teachers have access to view confirmed appointments."
+        },
+        {
+            "question": "I am a Class teacher. Can I view confirmed appointments?",
+            "answer": "Yes, Class teachers have access to view confirmed appointments."
+        },
+        {
+            "question": "I am a School master Admin. Can I view confirmed appointments?",
+            "answer": "Yes, School master Admins have access to view confirmed appointments."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view confirmed appointments?",
+            "answer": "Yes, Authorized Admin Staffs have access to view confirmed appointments."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't find a confirmed meeting.",
+            "solution": "Check the History section to see if it already finished."
+        }
+    ],
+    "related_actions": [
+        "View Appointment Requests",
+        "View Appointments History"
+    ]
+}

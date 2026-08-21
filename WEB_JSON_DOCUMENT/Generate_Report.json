@@ -1,0 +1,190 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.generate",
+  "module": "Generate Reports",
+  "feature": "Generate Reports",
+  "action": "Generate Report",
+  "summary": "Generate a customized report by selecting the report type, applying filters, choosing report columns, and exporting the generated report.",
+  "purpose": "Allows authorized users to generate customized Student, Teacher, or School reports using selected filters, report parameters, and columns, then export the generated report for download.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "A Report Type must be selected.",
+    "If School Reports are selected, a School Report Type must be selected.",
+    "If applicable, the required Start Date and End Date must be provided.",
+    "At least one report column must be selected.",
+    "Required report filters must be available."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select Report Type",
+      "description": "Choose the required Report Type such as Student Reports, Teacher Reports, or School Reports."
+    },
+    {
+      "step": 3,
+      "title": "Configure Report",
+      "description": "Apply the required filters, select Standards and Divisions, Teacher, Date Range, and School Report Type where applicable."
+    },
+    {
+      "step": 4,
+      "title": "Select Report Columns",
+      "description": "Choose the columns to include in the generated report."
+    },
+    {
+      "step": 5,
+      "title": "Generate Report",
+      "description": "Click the Generate Report button to prepare the report using the selected configuration."
+    },
+    {
+      "step": 6,
+      "title": "Download Report",
+      "description": "The generated report is exported and opened for download."
+    }
+  ],
+  "validation": [
+    "Report Type is required.",
+    "School Report Type is required for School Reports.",
+    "Start Date is required for applicable reports.",
+    "End Date is required for applicable reports.",
+    "At least one report column must be selected.",
+    "Required fields must be completed before the Generate Report button is enabled."
+  ],
+  "warnings": [
+    "The generated report contains only the selected data.",
+    "Verify the selected filters before generating the report.",
+    "Only the selected report columns are included in the exported report.",
+    "Changing the report configuration requires generating the report again."
+  ],
+  "notes": [
+    "Reports can be generated for Students, Teachers, and School-related data.",
+    "The generated report uses the selected Report Type, filters, Standards and Divisions, Teacher, Date Range, and selected columns.",
+    "Only selected report columns are included in the exported report.",
+    "The generated report is exported and made available for download."
+  ],
+  "faq": [
+    {
+      "question": "What is Generate Report?",
+      "answer": "It allows users to generate customized Student, Teacher, or School reports using selected report parameters."
+    },
+    {
+      "question": "Who can generate reports?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can generate reports."
+    },
+    {
+      "question": "Which report types are available?",
+      "answer": "Student Reports, Teacher Reports, and School Reports."
+    },
+    {
+      "question": "Can I apply filters before generating the report?",
+      "answer": "Yes. Filters can be applied based on the selected Report Type."
+    },
+    {
+      "question": "Can I choose which columns appear in the report?",
+      "answer": "Yes. Only the selected columns are included in the generated report."
+    },
+    {
+      "question": "Is selecting a Report Type mandatory?",
+      "answer": "Yes. A Report Type must be selected before generating a report."
+    },
+    {
+      "question": "When is School Report Type required?",
+      "answer": "School Report Type is required only when School Reports are selected."
+    },
+    {
+      "question": "Do I need to select a date range?",
+      "answer": "Start Date and End Date are required only for applicable reports."
+    },
+    {
+      "question": "What happens after clicking Generate Report?",
+      "answer": "The system prepares the report using the selected configuration and exports it for download."
+    },
+    {
+      "question": "Can I generate another report with different filters?",
+      "answer": "Yes. Modify the required configuration and generate the report again."
+    },
+    {
+      "question": "Can School Master Admin generate reports?",
+      "answer": "Yes. School Master Admin can generate Student, Teacher, and School Reports."
+    },
+    {
+      "question": "Can Authorized Admin Staff generate reports?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can generate reports."
+    },
+    {
+      "question": "Can Teacher generate reports?",
+      "answer": "No. Teachers cannot generate reports."
+    },
+    {
+      "question": "Can Class Teacher generate reports?",
+      "answer": "No. Class Teachers cannot generate reports."
+    },
+    {
+      "question": "Can Student generate reports?",
+      "answer": "No. Students cannot generate reports."
+    },
+    {
+      "question": "Can Parent generate reports?",
+      "answer": "No. Parents cannot generate reports."
+    },
+    {
+      "question": "Can I generate Student, Teacher, and School Reports?",
+      "answer": "Yes. The Generate Reports module supports Student Reports, Teacher Reports, and School Reports."
+    },
+    {
+      "question": "Can I apply filters before generating a report?",
+      "answer": "Yes. You can apply the available filters based on the selected Report Type before generating the report."
+    },
+    {
+      "question": "Can I select the report columns before generating the report?",
+      "answer": "Yes. You can select the required report columns before generating the report."
+    },
+    {
+      "question": "Can I generate another report with different filters?",
+      "answer": "Yes. You can modify the report configuration and generate another report at any time."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Generate Report button is disabled.",
+      "solution": "Complete all mandatory fields including Report Type and at least one report column."
+    },
+    {
+      "issue": "Unable to generate the report.",
+      "solution": "Verify that all required report configuration fields have been completed."
+    },
+    {
+      "issue": "Downloaded report contains incorrect data.",
+      "solution": "Review the selected filters, report type, and columns before generating the report again."
+    },
+    {
+      "issue": "School Report Type is not available.",
+      "solution": "Select School Reports as the Report Type."
+    },
+    {
+      "issue": "Report download does not start.",
+      "solution": "Generate the report successfully and try downloading it again."
+    }
+  ],
+  "related_actions": [
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

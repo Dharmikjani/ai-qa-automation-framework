@@ -1,0 +1,148 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.timetable.delete_subject_schedule",
+    "module": "Exam Management",
+    "feature": "Exam Timetable",
+    "action": "Delete Scheduled Exam",
+    "summary": "Remove a scheduled subject examination from the exam timetable.",
+    "purpose": "Allows authorized users to delete a scheduled subject examination when it is no longer required or when the timetable needs to be updated.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage the exam timetable.",
+        "The examination must already exist.",
+        "The subject must be scheduled in the exam timetable.",
+        "The scheduled examination must be eligible for deletion according to the system rules.",
+        "A Teacher can delete scheduled exams only for the standards assigned to them.",
+        "A Class teacher cal delete scheduled exam only for the division/batches assigned to them"
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Timetable",
+            "description": "Navigate to the Exam Management module and open the Exam Timetable screen."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Choose the examination that contains the scheduled subject."
+        },
+        {
+            "step": 3,
+            "title": "Locate the Scheduled Subject",
+            "description": "Find the subject examination that you want to remove from the timetable."
+        },
+        {
+            "step": 4,
+            "title": "Click Delete",
+            "description": "Click the Delete icon corresponding to the scheduled subject."
+        },
+        {
+            "step": 5,
+            "title": "Confirm Deletion",
+            "description": "Review the confirmation message and confirm the deletion of the scheduled examination."
+        },
+        {
+            "step": 6,
+            "title": "Delete the Schedule",
+            "description": "The system permanently removes the scheduled subject examination from the timetable."
+        }
+    ],
+    "validation": [
+        "The scheduled examination must exist before it can be deleted.",
+        "The user must have permission to delete scheduled examinations.",
+        "User confirmation is required before deletion.",
+        "The scheduled examination must satisfy the system's deletion rules.",
+        "Deletion is allowed only for eligible examination schedules."
+    ],
+    "warnings": [
+        "Deleting a scheduled examination permanently removes it from the timetable.",
+        "Students and teachers will no longer see the deleted examination schedule.",
+        "Deleting a scheduled subject may affect the overall examination timetable.",
+        "Ensure the correct subject is selected before confirming deletion.",
+        "Review any dependent activities before removing the examination schedule."
+    ],
+    "notes": [
+        "Only authorized users can delete scheduled examinations.",
+        "The deleted subject is removed only from the timetable and may need to be scheduled again if required.",
+        "Preparatory leave associated with the deleted examination should be reviewed if applicable.",
+        "Deletion cannot be undone through the application.",
+        "Related examination activities should be verified after deletion."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Scheduled Exam?",
+            "answer": "It allows authorized users to remove a scheduled subject examination from the exam timetable."
+        },
+        {
+            "question": "Who can delete a scheduled examination?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can delete scheduled examinations."
+        },
+        {
+            "question": "Will I receive a confirmation before deletion?",
+            "answer": "Yes. The system asks for confirmation before permanently deleting the scheduled examination."
+        },
+        {
+            "question": "Is deleting a scheduled examination permanent?",
+            "answer": "Yes. Once deleted, the examination schedule is removed from the timetable and cannot be restored."
+        },
+        {
+            "question": "Can I schedule the subject again after deletion?",
+            "answer": "Yes. You can create a new schedule for the subject if required."
+        },
+        {
+            "question": "Will deleting the schedule remove the subject from the exam?",
+            "answer": "No. It removes only the scheduled examination from the timetable. Subject management is handled separately."
+        },
+        {
+            "question": "Does deleting a scheduled examination affect students?",
+            "answer": "Yes. Students will no longer see that examination in their timetable."
+        },
+        {
+            "question": "Can I delete multiple scheduled examinations?",
+            "answer": "Yes. Each scheduled examination can be deleted individually if it satisfies the system rules."
+        },
+        {
+            "question": "Why can't I delete a scheduled examination?",
+            "answer": "The examination may be restricted by system rules or your account may not have sufficient permissions."
+        },
+        {
+            "question": "What should I verify before deleting a scheduled examination?",
+            "answer": "Confirm that the correct subject has been selected and that removing it will not impact the examination plan."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Delete button is not visible.",
+            "solution": "Verify that your account has permission to delete scheduled examinations."
+        },
+        {
+            "issue": "Unable to delete the scheduled examination.",
+            "solution": "Ensure the examination is eligible for deletion and is not restricted by the system."
+        },
+        {
+            "issue": "The deleted examination still appears in the timetable.",
+            "solution": "Refresh the page or reopen the Exam Timetable to load the latest data."
+        },
+        {
+            "issue": "An access denied message is displayed.",
+            "solution": "Contact the system administrator to verify your user permissions."
+        },
+        {
+            "issue": "The wrong scheduled examination was deleted.",
+            "solution": "Create a new schedule for the subject, as deleted schedules cannot be restored."
+        }
+    ],
+    "related_actions": [
+        "View Exam Timetable",
+        "Schedule Subject Exam",
+        "Edit Scheduled Exam",
+        "Add Subject to Exam",
+        "Add Standard Preparatory Leave",
+        "Add All Standards Preparatory Leave"
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "application": "WEB_APP",
+    "code": "subject.group.dependencies",
+    "module": "Manage Subject Groups",
+    "feature": "Dependencies",
+    "action": "Assign Subject Module Dependency",
+    "summary": "Rules explaining how subject group configurations impact the Assign Subject module.",
+    "purpose": "Ensures administrators understand that they must verify any changes made to groups in the Assign Subject module.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "A change (create, edit, delete) was made to a subject group."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Assign Subject",
+            "description": "Open the Assign Subject module after making changes in Manage Subject Groups."
+        },
+        {
+            "step": 2,
+            "title": "Verify Changes",
+            "description": "Ensure newly created groups are available, edited groups reflect new names/subjects, and deleted groups are gone."
+        },
+        {
+            "step": 3,
+            "title": "Complete Assignment",
+            "description": "Use the updated configuration to successfully assign subjects to students."
+        }
+    ],
+    "validation": [
+        "Subject groups displayed in Assign Subject must exactly match the configuration in Manage Subject Groups."
+    ],
+    "warnings": [
+        "Inconsistencies may prevent correct subject assignment for students."
+    ],
+    "notes": [
+        "Verification ensures academic setup accuracy across the system."
+    ],
+    "faq": [
+        {
+            "question": "Why do I need to check the Assign Subject module?",
+            "answer": "Because the Assign Subject module relies entirely on the groups you configure here."
+        },
+        {
+            "question": "If I delete a group, does it disappear from assignments?",
+            "answer": "Yes, deleted subject groups are no longer available for assignment."
+        },
+        {
+            "question": "Are changes updated automatically?",
+            "answer": "Yes, the data is linked dynamically, but you should verify to ensure smooth operations."
+        },
+        {
+            "question": "Who is responsible for verifying this?",
+            "answer": "The administrator or staff member who made the changes in the group configuration."
+        },
+        {
+            "question": "What happens if I forget to verify?",
+            "answer": "Students might be presented with incorrect or obsolete subject choices during allocation."
+        },
+        {
+            "question": "Does this dependency affect student report cards?",
+            "answer": "Eventually yes, if the wrong subjects are assigned due to incorrect groups."
+        },
+        {
+            "question": "Can I fix assignment errors later?",
+            "answer": "Yes, by returning to Manage Subject Groups and correcting the structure."
+        },
+        {
+            "question": "How soon should I verify changes?",
+            "answer": "Immediately after making the structural changes."
+        },
+        {
+            "question": "Do teachers need to verify this?",
+            "answer": "If they have permission to assign subjects to students, they should verify the groups."
+        },
+        {
+            "question": "Is the dependency bidirectional?",
+            "answer": "No, Assign Subject depends on Manage Groups, but Manage Groups does not depend on Assign Subject."
+        },
+        {
+            "question": "I am a Student. Can I assign subject module dependency?",
+            "answer": "No, Students do not have access to assign subject module dependency."
+        },
+        {
+            "question": "I am a Parent. Can I assign subject module dependency?",
+            "answer": "No, Parents do not have access to assign subject module dependency."
+        },
+        {
+            "question": "I am a Teacher. Can I assign subject module dependency?",
+            "answer": "Yes, Teachers have access to assign subject module dependency."
+        },
+        {
+            "question": "I am a Class teacher. Can I assign subject module dependency?",
+            "answer": "Yes, Class teachers have access to assign subject module dependency."
+        },
+        {
+            "question": "I am a School master Admin. Can I assign subject module dependency?",
+            "answer": "Yes, School master Admins have access to assign subject module dependency."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I assign subject module dependency?",
+            "answer": "Yes, Authorized Admin Staffs have access to assign subject module dependency."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "New group not showing in Assign Subject.",
+            "solution": "Ensure the group was saved correctly for the correct Standard."
+        }
+    ],
+    "related_actions": [
+        "Create Optional Subject Group",
+        "Delete Optional Subject Group"
+    ]
+}

@@ -1,0 +1,134 @@
+{
+    "application": "WEB_APP",
+    "code": "past_year_records.edit",
+    "module": "Past Year Records",
+    "feature": "Academic Year Records",
+    "action": "Edit Past Year Records",
+    "summary": "Edit and update saved academic performance records, board result information, and board rankers for a past academic year.",
+    "purpose": "Allows authorized users to unlock read-only saved academic records and modify details for Standard 10, Standard 12 Science, or Standard 12 General.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The past year records must have been previously saved and marked as read-only.",
+        "The user must have the required edit permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Academic Year to Edit",
+            "description": "Navigate to Past Year Records and expand the target academic year accordion."
+        },
+        {
+            "step": 2,
+            "title": "Enable Edit Mode",
+            "description": "Click the Edit button to unlock the fields for editing. Note that editing is restricted to one academic year at a time."
+        },
+        {
+            "step": 3,
+            "title": "Update Information",
+            "description": "Modify Academic Performance Records, Board Result Information, or Board Rankers as required."
+        },
+        {
+            "step": 4,
+            "title": "Save Changes",
+            "description": "Click Save to apply the updates and set the academic year status back to read-only."
+        }
+    ],
+    "validation": [
+        "Modified Total Number of Students must be greater than or equal to Students Appeared.",
+        "Modified Students Appeared must equal the sum of Passed Students and Failed Students.",
+        "Modified School Result Percentage must be calculated as (Passed Students / Students Appeared) * 100.",
+        "Board Result Percentage must be between 0.00% and 100.00%."
+    ],
+    "warnings": [
+        "Only one academic year can be in edit mode at any given time. Saving or canceling the current edit is required before editing another year."
+    ],
+    "notes": [
+        "Updating performance records will immediately reflect throughout all related dashboard statistics and reports."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin edit past year records?",
+            "answer": "Yes, School master Admin can edit past year records."
+        },
+        {
+            "question": "Can Teacher edit past year records?",
+            "answer": "Yes, Teacher can edit past year records."
+        },
+        {
+            "question": "Can Class Teacher edit past year records?",
+            "answer": "Yes, Class Teacher can edit past year records."
+        },
+        {
+            "question": "Can Authorized Staff edit past year records?",
+            "answer": "Yes, Authorized Staff can edit past year records."
+        },
+        {
+            "question": "Can Students edit past year records?",
+            "answer": "No, Students cannot edit past year records."
+        },
+        {
+            "question": "Can Parents edit past year records?",
+            "answer": "No, Parents cannot edit past year records."
+        },
+        {
+            "question": "Why is the academic year accordion disabled or read-only?",
+            "answer": "After the records are saved, the academic year becomes read-only to prevent accidental changes. Click the Edit button to modify details."
+        },
+        {
+            "question": "Can I edit multiple academic years at the same time?",
+            "answer": "No, the system enforces that only one academic year can be edited at a time."
+        },
+        {
+            "question": "What information can be modified during edit mode?",
+            "answer": "You can update the Academic Performance Records, Board Result Information, and the list of Board Rankers."
+        },
+        {
+            "question": "How do I save the edited changes?",
+            "answer": "Click the Save button inside the expanded accordion. The information will be updated and set back to read-only status."
+        },
+        {
+            "question": "What happens if I click cancel while editing past year records?",
+            "answer": "The fields revert to their last saved state, and the accordion is set back to its read-only view."
+        },
+        {
+            "question": "Can I edit Board Ranker details under this edit action?",
+            "answer": "Yes, clicking Edit unlocks both the overall academic performance fields and the Board Ranker lists for management."
+        },
+        {
+            "question": "Is there a limit on how many times I can edit saved records?",
+            "answer": "No, you can update past academic records as many times as necessary, provided you have the required permissions."
+        },
+        {
+            "question": "Can I change the academic year interval (e.g. 2023 to 2024) directly?",
+            "answer": "No, the academic years are pre-populated and fixed based on the school's calendar and establishment year."
+        },
+        {
+            "question": "Are edited values validated before saving?",
+            "answer": "Yes, editing uses the same strict validation rules: Total Students >= Appeared, and Appeared = Passed + Failed."
+        },
+        {
+            "question": "Will editing past performance records modify individual student marks in the database?",
+            "answer": "No, this module tracks only school-level and board-level summary performance statistics."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Edit button is not visible or disabled.",
+            "solution": "Ensure that no other academic year is currently in edit mode. Save or cancel any open edit operations first."
+        },
+        {
+            "issue": "Error saving edited values due to percentage mismatch.",
+            "solution": "Ensure the calculated School Result Percentage aligns correctly with the formula: (Passed Students / Students Appeared) * 100."
+        }
+    ],
+    "related_actions": [
+        "View Past Year Records",
+        "Add Board Ranker",
+        "Edit Board Ranker"
+    ]
+}

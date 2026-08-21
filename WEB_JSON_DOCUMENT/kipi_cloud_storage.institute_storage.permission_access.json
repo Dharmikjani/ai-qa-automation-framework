@@ -1,0 +1,152 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.permission_access",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "Manage Institute Storage Permissions",
+    "summary": "Manage access permissions for School/Institute Storage areas based on user roles and assigned rights.",
+    "purpose": "Allows School Admin to control and assign storage permissions to teachers and authorized staff so they can access and manage institute storage areas according to their assigned rights.",
+    "who_can_use": [
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage KIPI Cloud Storage permissions.",
+        "The user must have School Admin level access.",
+        "Institute Storage must be available in the system.",
+        "Users and roles must already exist before assigning permissions.",
+        "Storage permission settings must be configured in the system.",
+        "Teachers can access institute storage only after required permissions are assigned.",
+        "Authorized Staff can access institute storage only for explicitly assigned storage areas."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage Settings",
+            "description": "Access School/Institute Storage permission management settings."
+        },
+        {
+            "step": 3,
+            "title": "Select User or Role",
+            "description": "Select the teacher, authorized staff, or role for which permissions need to be managed."
+        },
+        {
+            "step": 4,
+            "title": "Configure Storage Permissions",
+            "description": "Assign required storage permissions such as View Storage, Open Files/Folders, Create Folder, Upload Files, Rename Folder, Move Files/Folders, and Delete Files/Folders."
+        },
+        {
+            "step": 5,
+            "title": "Review Permission Assignment",
+            "description": "Verify assigned permissions before saving changes."
+        },
+        {
+            "step": 6,
+            "title": "Save Storage Permissions",
+            "description": "Save the permission configuration for the selected user or role."
+        },
+        {
+            "step": 7,
+            "title": "Apply Access Changes",
+            "description": "The updated permissions are applied to the user's Institute Storage access."
+        }
+    ],
+    "validation": [
+        "Only authorized School Admin users can manage storage permissions.",
+        "Selected users or roles must exist in the system.",
+        "Permissions must be assigned according to available storage actions.",
+        "Users should not receive access beyond assigned rights.",
+        "Permission changes must be saved successfully before taking effect."
+    ],
+    "warnings": [
+        "Incorrect permission assignment may provide unwanted storage access.",
+        "Institute Storage access is permission-based and no access is granted by default.",
+        "Grant only required permissions according to user responsibilities.",
+        "Changing permissions affects the user's ability to view and manage storage content."
+    ],
+    "notes": [
+        "Institute Storage is a shared organizational storage system.",
+        "Storage access is controlled through role-based permissions.",
+        "School Admin controls and assigns permissions for staff and teachers.",
+        "Available permissions include View Storage, Open Files/Folders, Create Folder, Upload Files, Rename Folder, Move Files/Folders, and Delete Files/Folders.",
+        "Authorized Staff and Teachers can access only assigned institute storage areas.",
+        "Teacher Personal Storage permissions are separate from Institute Storage permissions.",
+        "Full Admin Control is available only for School Admin level access."
+    ],
+    "faq": [
+        {
+            "question": "What is Institute Storage Permission Management?",
+            "answer": "It allows School Admin to control who can access and manage School/Institute Storage."
+        },
+        {
+            "question": "Who can manage Institute Storage permissions?",
+            "answer": "Only users with School Admin level permission can manage Institute Storage permissions."
+        },
+        {
+            "question": "Why are permissions required for Institute Storage?",
+            "answer": "Permissions ensure users can access only the storage areas and actions assigned to them."
+        },
+        {
+            "question": "Can teachers access Institute Storage by default?",
+            "answer": "No. Teachers can access Institute Storage only after permissions are granted."
+        },
+        {
+            "question": "Can Authorized Staff access all institute storage?",
+            "answer": "No. Authorized Staff can access only explicitly assigned storage areas."
+        },
+        {
+            "question": "What permissions can be assigned?",
+            "answer": "Permissions include viewing storage, opening files/folders, creating folders, uploading files, renaming, moving, and deleting content."
+        },
+        {
+            "question": "Can School Admin provide full storage access?",
+            "answer": "Yes. School Admin can assign full management permissions according to system rules."
+        },
+        {
+            "question": "Are Teacher Personal Storage permissions managed here?",
+            "answer": "No. Teacher Personal Storage and Institute Storage operate separately."
+        },
+        {
+            "question": "What happens after changing permissions?",
+            "answer": "The updated permissions control the user's Institute Storage access and available actions."
+        },
+        {
+            "question": "Why can't a user access assigned storage?",
+            "answer": "Verify that permissions were saved correctly and the user account has active access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to manage storage permissions.",
+            "solution": "Verify that the logged-in user has School Admin level permission."
+        },
+        {
+            "issue": "User cannot access assigned institute storage.",
+            "solution": "Verify that the required storage permissions were assigned and saved."
+        },
+        {
+            "issue": "User has more access than expected.",
+            "solution": "Review assigned permissions and remove unnecessary access rights."
+        },
+        {
+            "issue": "Permission changes are not reflected.",
+            "solution": "Refresh storage access or verify that permission updates were successfully saved."
+        },
+        {
+            "issue": "Teacher cannot perform storage actions.",
+            "solution": "Verify that required action permissions are assigned."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "School Admin Full Storage Control",
+        "Access Institute Storage as Teacher",
+        "Access Institute Storage as Authorized Staff",
+        "View Storage Permissions",
+        "Storage Permission Action Control"
+    ]
+}

@@ -1,0 +1,158 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.results.regenerate_marksheet",
+    "module": "Exam Management",
+    "feature": "Exam Results",
+    "action": "Regenerate Marksheet",
+    "summary": "Regenerate a student's marksheet to reflect the latest examination results, including updated Grace Marks, Discretionary Marks, grades, percentage, and final result.",
+    "purpose": "Allows authorized users to generate an updated marksheet after changes have been made to examination marks or Principal Marks, ensuring the marksheet displays the latest calculated results.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to regenerate marksheets.",
+        "The student's examination result must already exist.",
+        "The student's marksheet must be available.",
+        "Any required examination mark updates or Principal Marks updates should already be saved.",
+        "The selected examination must be valid.",
+        "A Teacher can regenerate marksheets only for the standards assigned to them.",
+        "A Class Teacher can regenerate marksheets only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Results",
+            "description": "Navigate to the Exam Management module and open the Exam Results screen."
+        },
+        {
+            "step": 2,
+            "title": "Select Academic Details",
+            "description": "Select the Section, Stream, Standard, Division, and Examination."
+        },
+        {
+            "step": 3,
+            "title": "Locate the Student",
+            "description": "Find the student whose marksheet needs to be regenerated."
+        },
+        {
+            "step": 4,
+            "title": "Open Student Marksheet",
+            "description": "Click the View icon to open the student's detailed marksheet."
+        },
+        {
+            "step": 5,
+            "title": "Verify Updated Information",
+            "description": "Ensure all examination marks, GR Marks, and DIS Marks have been updated and saved successfully."
+        },
+        {
+            "step": 6,
+            "title": "Click Regenerate Marksheet",
+            "description": "Click the Regenerate Marksheet button to generate the latest version of the marksheet."
+        },
+        {
+            "step": 7,
+            "title": "System Recalculates Results",
+            "description": "The system recalculates subject marks, total marks, percentage, grade, Grace Marks, Discretionary Marks, and the final examination result."
+        },
+        {
+            "step": 8,
+            "title": "Review Updated Marksheet",
+            "description": "Verify that the regenerated marksheet displays the latest examination information."
+        }
+    ],
+    "validation": [
+        "The student's examination result must exist.",
+        "The student's marksheet must be available.",
+        "Any pending mark updates should be completed before regeneration.",
+        "Only authorized users can regenerate marksheets.",
+        "The selected examination must be valid."
+    ],
+    "warnings": [
+        "Regenerating the marksheet reflects the latest saved examination data.",
+        "Unsaved mark changes are not included in the regenerated marksheet.",
+        "Verify updated examination marks before regenerating.",
+        "Regenerated marksheets may display updated grades, percentages, and result status.",
+        "Only the latest saved data is considered during marksheet regeneration."
+    ],
+    "notes": [
+        "Regeneration recalculates all result-related values using the latest saved information.",
+        "Updated Grace Marks and Principal's Discretionary Marks are reflected after regeneration.",
+        "The student's final result may change if updated marks satisfy the passing criteria.",
+        "Previously generated marksheets remain outdated until regenerated.",
+        "Marksheet regeneration does not modify examination marks; it only refreshes the generated marksheet."
+    ],
+    "faq": [
+        {
+            "question": "What is Regenerate Marksheet?",
+            "answer": "It generates an updated version of the student's marksheet using the latest saved examination data."
+        },
+        {
+            "question": "Who can regenerate a marksheet?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can regenerate marksheets."
+        },
+        {
+            "question": "When should I regenerate a marksheet?",
+            "answer": "After updating examination marks, Grace Marks, or Principal's Discretionary Marks."
+        },
+        {
+            "question": "Does regenerating the marksheet change examination marks?",
+            "answer": "No. It only updates the generated marksheet using the latest saved examination data."
+        },
+        {
+            "question": "Will updated marks show automatically on the marksheet?",
+            "answer": "No. You must regenerate the marksheet to view updated results."
+        },
+        {
+            "question": "Can I regenerate marksheets for multiple students at once?",
+            "answer": "Yes, if bulk regeneration is supported by the application."
+        },
+        {
+            "question": "What happens to the previous marksheet after regeneration?",
+            "answer": "It is replaced by the updated marksheet containing the latest calculations."
+        },
+        {
+            "question": "Can a student's grade change after regeneration?",
+            "answer": "Yes, if the updated marks result in a different final grade calculation."
+        },
+        {
+            "question": "Does marksheet regeneration affect student attendance records?",
+            "answer": "No. It only updates examination result details."
+        },
+        {
+            "question": "Is there a limit to how many times a marksheet can be regenerated?",
+            "answer": "No. You can regenerate the marksheet as often as required to reflect correct details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Regenerate Marksheet option is not visible.",
+            "solution": "Verify that you have permission to regenerate marksheets and that the student's result has been generated."
+        },
+        {
+            "issue": "Marksheet does not reflect recent updates.",
+            "solution": "Ensure all changes were saved successfully before clicking the Regenerate button."
+        },
+        {
+            "issue": "Unable to regenerate marksheet.",
+            "solution": "Ensure that the selected academic details and student result record are valid."
+        },
+        {
+            "issue": "An error occurs during recalculation.",
+            "solution": "Verify that all entered marks, GR Marks, and DIS Marks satisfy system validation rules."
+        },
+        {
+            "issue": "Access denied while regenerating marksheet.",
+            "solution": "Confirm that your user account has permission to perform marksheet regeneration."
+        }
+    ],
+    "related_actions": [
+        "View Exam Results",
+        "View Student Marksheet",
+        "Update Principal Marks",
+        "Generate Final Exam Marksheet",
+        "Announce Result"
+    ]
+}

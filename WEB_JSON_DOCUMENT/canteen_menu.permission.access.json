@@ -1,0 +1,211 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.permission.access",
+    "module": "Canteen Menu",
+    "feature": "Permission Management",
+    "action": "Canteen Menu Permission Based Access",
+    "summary": "Control canteen menu access and actions based on assigned user permissions.",
+    "purpose": "Ensures that users can view, create, edit, and manage canteen menus according to their assigned roles and permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "User roles and permissions must be configured.",
+        "The user must have access to the Canteen Menu module.",
+        "Permission settings must be assigned by an authorized administrator."
+    ],
+    "permission_types": [
+        {
+            "permission": "View Canteen Menu",
+            "description": "Allows users to view monthly canteen menus."
+        },
+        {
+            "permission": "Add Canteen Menu",
+            "description": "Allows users to create new canteen menus."
+        },
+        {
+            "permission": "Edit Canteen Menu",
+            "description": "Allows users to update existing canteen menus."
+        },
+        {
+            "permission": "Multi-Date Menu Assignment",
+            "description": "Allows users to assign one menu to multiple working dates."
+        },
+        {
+            "permission": "Update Multi-Date Menu",
+            "description": "Allows users to update menus assigned to multiple dates."
+        }
+    ],
+    "role_access_rules": [
+        {
+            "role": "School Admin",
+            "access": [
+                "View Menu",
+                "Add Menu",
+                "Edit Menu",
+                "Assign Multi-Date Menu",
+                "Update Multi-Date Menu"
+            ]
+        },
+        {
+            "role": "Authorized Admin Staff",
+            "access": [
+                "Permissions assigned actions only"
+            ]
+        },
+        {
+            "role": "Student",
+            "access": [
+                "View Menu Only"
+            ]
+        },
+        {
+            "role": "Parent",
+            "access": [
+                "View Menu Only"
+            ]
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Permission Management",
+            "description": "Navigate to user role and permission settings."
+        },
+        {
+            "step": 2,
+            "title": "Select User Role",
+            "description": "Choose the role for which permissions need to be managed."
+        },
+        {
+            "step": 3,
+            "title": "Configure Canteen Menu Permissions",
+            "description": "Enable or disable required menu permissions."
+        },
+        {
+            "step": 4,
+            "title": "Save Permission Changes",
+            "description": "Apply updated access configuration."
+        },
+        {
+            "step": 5,
+            "title": "Verify User Access",
+            "description": "Login with the assigned role and verify available actions."
+        }
+    ],
+    "access_behavior": [
+        {
+            "condition": "View Permission Enabled",
+            "result": "User can view canteen menu calendar."
+        },
+        {
+            "condition": "Add Permission Enabled",
+            "result": "Add menu option is available."
+        },
+        {
+            "condition": "Edit Permission Enabled",
+            "result": "Edit menu option is available."
+        },
+        {
+            "condition": "Permission Disabled",
+            "result": "Related action is hidden or restricted."
+        }
+    ],
+    "validation": [
+        "Users should only access permitted actions.",
+        "Unauthorized actions should not be visible.",
+        "Student access should remain read-only.",
+        "Parent access should remain read-only.",
+        "Permission changes should apply correctly.",
+        "School admin should manage permissions successfully."
+    ],
+    "warnings": [
+        "Incorrect permissions may allow unauthorized menu changes.",
+        "Students and parents should not receive management permissions.",
+        "Permission changes affect user access immediately.",
+        "Only authorized administrators should modify permissions."
+    ],
+    "notes": [
+        "Canteen Menu follows role-based access control.",
+        "Management actions depend on assigned permissions.",
+        "Student and parent views are always read-only.",
+        "School users require permissions for menu management.",
+        "Permission configuration ensures secure menu operations."
+    ],
+    "faq": [
+        {
+            "question": "What is Canteen Menu Permission Based Access?",
+            "answer": "It controls who can view or manage canteen menus."
+        },
+        {
+            "question": "Who manages canteen menu permissions?",
+            "answer": "Authorized school administrators manage permissions."
+        },
+        {
+            "question": "Can students add menus?",
+            "answer": "No. Students only have view access."
+        },
+        {
+            "question": "Can parents edit menus?",
+            "answer": "No. Parents only have view access."
+        },
+        {
+            "question": "Can staff members manage menus?",
+            "answer": "Yes, if required permissions are assigned."
+        },
+        {
+            "question": "What happens if permission is removed?",
+            "answer": "The user loses access to that action."
+        },
+        {
+            "question": "Are permissions applied immediately?",
+            "answer": "Yes. Updated permissions affect user access."
+        },
+        {
+            "question": "Why can't a user add a menu?",
+            "answer": "Verify Add Canteen Menu permission."
+        },
+        {
+            "question": "Why can a user view but not edit menus?",
+            "answer": "The user may only have view permission."
+        },
+        {
+            "question": "Does permission affect student and parent views?",
+            "answer": "Yes. They remain restricted to view-only access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot access Canteen Menu.",
+            "solution": "Verify module access permission."
+        },
+        {
+            "issue": "Add Menu button is missing.",
+            "solution": "Verify Add Canteen Menu permission."
+        },
+        {
+            "issue": "Edit option is unavailable.",
+            "solution": "Verify Edit Canteen Menu permission."
+        },
+        {
+            "issue": "Unauthorized user can modify menus.",
+            "solution": "Review role permission configuration."
+        },
+        {
+            "issue": "Permission changes are not applied.",
+            "solution": "Refresh user session and verify permission update."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "Add Canteen Menu",
+        "Edit Canteen Menu",
+        "Multi-Date Menu Assignment",
+        "Student View Canteen Menu",
+        "Parent View Canteen Menu",
+        "Canteen Menu Change Impact Analysis"
+    ]
+}

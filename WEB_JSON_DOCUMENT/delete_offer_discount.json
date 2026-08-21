@@ -1,0 +1,142 @@
+{
+    "application": "WEB_APP",
+    "code": "offer_discount.delete",
+    "module": "Offer & Discount Management",
+    "feature": "Delete Offer & Discount",
+    "action": "Delete existing Offer / Discount",
+    "summary": "Permanently delete an offer or discount configuration from the system after confirmation.",
+    "purpose": "Enables administrators to clean up outdated or incorrectly configured offers and discounts.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the DELETE_OFFER permission.",
+        "The target offer configuration must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Click Delete Icon",
+            "description": "Locate the offer on the listing screen and click the Delete Icon on the offer card."
+        },
+        {
+            "step": 2,
+            "title": "Confirm in Modal",
+            "description": "Review the confirmation modal prompt: 'Are you sure you really want to delete [Offer Title]? This action cannot be undone.'"
+        },
+        {
+            "step": 3,
+            "title": "Complete Deletion",
+            "description": "Click Delete to confirm. The system removes the offer from the database and refreshes the list view."
+        }
+    ],
+    "validation": [
+        "The action requires explicit confirmation in the confirmation modal before deletion is processed."
+    ],
+    "warnings": [
+        "Deleting an offer is permanent and cannot be undone. Any active association with unpaid fee schedules will be removed."
+    ],
+    "notes": [
+        "If a user clicks Cancel on the confirmation modal, the modal closes without making any changes to the offer."
+    ],
+    "change_impact_analysis": {
+        "fees_collection": "If changes are made to the Offers & Discount module, verify the Fees Collection module on the school side to ensure the correct offers and discounts are processed during student fee payment."
+    },
+    "faq": [
+        {
+            "question": "Can School master Admin delete offers?",
+            "answer": "Yes, School master Admin can delete offers."
+        },
+        {
+            "question": "Can Teacher delete offers?",
+            "answer": "No, Teacher cannot delete offers."
+        },
+        {
+            "question": "Can Class Teacher delete offers?",
+            "answer": "No, Class Teacher cannot delete offers."
+        },
+        {
+            "question": "Can Authorized Staff delete offers?",
+            "answer": "Yes, Authorized Staff with the DELETE_OFFER permission can delete offers."
+        },
+        {
+            "question": "Can Students delete offers?",
+            "answer": "No, Students cannot delete offers."
+        },
+        {
+            "question": "Can Parents delete offers?",
+            "answer": "No, Parents cannot delete offers."
+        },
+        {
+            "question": "Is deleting an offer permanent?",
+            "answer": "Yes, deleting an offer is permanent and cannot be undone."
+        },
+        {
+            "question": "What prompt is displayed when I click the delete icon?",
+            "answer": "The confirmation modal displays: 'Are you sure you really want to delete [Offer Title]? This action cannot be undone.'"
+        },
+        {
+            "question": "What happens if I click 'Cancel' in the confirmation modal?",
+            "answer": "The modal closes immediately and the offer remains active in the system without changes."
+        },
+        {
+            "question": "What happens to students who currently have this discount applied on unpaid fee invoices?",
+            "answer": "The discount will be removed from their unpaid fee structure, and the full fee amount will be due."
+        },
+        {
+            "question": "Does deleting an offer affect historical transaction reports?",
+            "answer": "No, completed fee payments and past receipts that used the deleted offer remain intact for auditing purposes."
+        },
+        {
+            "question": "Can I delete an offer instead of pausing it?",
+            "answer": "Yes, though it is recommended to set the offer to Inactive if you plan to reuse it later, as deletion cannot be undone."
+        },
+        {
+            "question": "Will deleting an offer automatically refresh the listing page?",
+            "answer": "Yes, the list page automatically refreshes and removes the deleted offer's card once confirmed."
+        },
+        {
+            "question": "Can I delete multiple offers in bulk?",
+            "answer": "No, the delete flow is handled card-by-card and requires individual confirmation for each offer."
+        },
+        {
+            "question": "Why is the delete icon missing from some offer cards?",
+            "answer": "Ensure your user profile has been assigned the DELETE_OFFER permission, otherwise the delete action is hidden."
+        },
+        {
+            "question": "Where does the delete confirmation modal appear?",
+            "answer": "It appears as a popup dialog box overlaying the center of the screen."
+        },
+        {
+            "question": "What happens if a user is mid-payment when an offer is deleted?",
+            "answer": "If they have not completed the transaction, the payment will fail or recalculate without the deleted discount."
+        },
+        {
+            "question": "Is there a recycle bin or recovery option for deleted discounts?",
+            "answer": "No, the system does not have a recovery trash bin. You must manually recreate the offer if deleted in error."
+        },
+        {
+            "question": "Can I delete an offer that requires administrative approval?",
+            "answer": "Yes, as long as you have the required delete permission, you can delete any offer configuration regardless of its approval settings."
+        },
+        {
+            "question": "Should I verify Fees Collection after deletion?",
+            "answer": "Yes, verify that the deleted offer is no longer applicable to student fees on the checkout page."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Confirmation modal does not appear after clicking the delete icon.",
+            "solution": "Refresh your browser. If it still doesn't appear, ensure you have the required DELETE_OFFER permission."
+        },
+        {
+            "issue": "Deletion fails with a network or database error.",
+            "solution": "Check your network connection and verify if the offer is locked by any active transaction."
+        }
+    ],
+    "related_actions": [
+        "View Offer & Discount List",
+        "Toggle Offer Status"
+    ]
+}

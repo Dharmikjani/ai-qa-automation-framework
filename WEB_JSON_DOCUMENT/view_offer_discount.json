@@ -1,0 +1,146 @@
+{
+    "application": "WEB_APP",
+    "code": "offer_discount.view",
+    "module": "Offer & Discount Management",
+    "feature": "Offer & Discount List",
+    "action": "View Offer & Discount List",
+    "summary": "View all created offers and discounts categorized by Schemes, Exemptions, and Concessions.",
+    "purpose": "Enables administrators and authorized staff to view active, inactive, and pending offer and discount campaigns.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permissions to view the Offer & Discount module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Offer & Discount List",
+            "description": "Navigate to the Offer & Discount Management screen from the sidebar or finance dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Check Categories",
+            "description": "Browse configurations organized dynamically into Schemes, Exemptions, and Concessions."
+        },
+        {
+            "step": 3,
+            "title": "View Offer Card Details",
+            "description": "Click on any offer card to expand or open and view its details, including applicability, discount limits, and assigner roles."
+        }
+    ],
+    "validation": [],
+    "warnings": [
+        "Offers are only visible if the current date falls between the configured Start Date and End Date, and their status is toggled to Active."
+    ],
+    "notes": [
+        "Inactive offers and discounts are not displayed on the general list for selection.",
+        "A skeleton loader is shown during data retrieval, rendering placeholders for categories and grid cards.",
+        "If no configurations exist, an empty state renders an illustration with: 'No discounts found. Created offers and discount will be listed here'."
+    ],
+    "change_impact_analysis": {
+        "fees_collection": "If changes are made to the Offers & Discount module, verify the Fees Collection module on the school side to ensure the correct offers and discounts are processed during student fee payment."
+    },
+    "faq": [
+        {
+            "question": "Can School master Admin view the Offer & Discount List?",
+            "answer": "Yes, School master Admin can view the Offer & Discount List."
+        },
+        {
+            "question": "Can Teacher view the Offer & Discount List?",
+            "answer": "No, Teacher cannot view the Offer & Discount List."
+        },
+        {
+            "question": "Can Class Teacher view the Offer & Discount List?",
+            "answer": "No, Class Teacher cannot view the Offer & Discount List."
+        },
+        {
+            "question": "Can Authorized Staff view the Offer & Discount List?",
+            "answer": "Yes, Authorized Staff can view the Offer & Discount List."
+        },
+        {
+            "question": "Can Students view the Offer & Discount List?",
+            "answer": "No, Students cannot view the Offer & Discount List."
+        },
+        {
+            "question": "Can Parents view the Offer & Discount List?",
+            "answer": "No, Parents cannot view the Offer & Discount List."
+        },
+        {
+            "question": "What categories are offers grouped into?",
+            "answer": "Offers are grouped into Schemes, Exemptions, and Concessions."
+        },
+        {
+            "question": "Why can't I see an offer that I recently created?",
+            "answer": "Ensure the current date is between the configured Start Date and End Date, and that the offer status is toggled to Active. Inactive or expired/future offers are not displayed."
+        },
+        {
+            "question": "What is displayed in the empty state when no offers are available?",
+            "answer": "The system displays an illustration with the text: 'No discounts found. Created offers and discount will be listed here'."
+        },
+        {
+            "question": "What loading state is displayed when opening the page?",
+            "answer": "The page displays a skeleton loader containing placeholders for categories and grid cards during data retrieval."
+        },
+        {
+            "question": "Does this list display inactive offers?",
+            "answer": "No, inactive offers are hidden from the general list display."
+        },
+        {
+            "question": "Can I search for specific offers on this page?",
+            "answer": "Yes, you can search for offers by their title or details using the search filter."
+        },
+        {
+            "question": "How are dynamic dates validated on this page?",
+            "answer": "The system checks the system calendar date against each offer's configured Start Date and End Date to determine visibility."
+        },
+        {
+            "question": "Can I open and view the detailed configuration of an offer?",
+            "answer": "Yes, clicking on any offer card opens the detailed view of its eligibility rules, limit, and assigner roles."
+        },
+        {
+            "question": "Where does this module get its fee types from?",
+            "answer": "It fetches fee types from the centralized Fees Configuration setup in the portal."
+        },
+        {
+            "question": "Will a student see their active discounts on their portal?",
+            "answer": "Students cannot access this management list, but their applicable discounts will be visible to them in their Fee Details or Payment screens."
+        },
+        {
+            "question": "What happens if an offer's End Date is reached?",
+            "answer": "The offer automatically expires and is no longer displayed on the list or eligible for new applications."
+        },
+        {
+            "question": "Can I see which administrative roles are authorized to manually apply a discount?",
+            "answer": "Yes, the detail view of the card shows the 'Who can Assign' multi-select list configured for that offer."
+        },
+        {
+            "question": "Is there a limit on how many offers can be displayed on this page?",
+            "answer": "No, all valid active offers within their date range are dynamically loaded and displayed."
+        },
+        {
+            "question": "How does the 'Need Approval' checkbox affect the listing?",
+            "answer": "The detail view will display a tag or label indicating whether the discount application requires administrative approval."
+        },
+        {
+            "question": "What module is directly impacted when offers are added or edited?",
+            "answer": "The Fees Collection module is directly impacted and should be verified on the school side."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The list page is completely blank without even showing categories.",
+            "solution": "Verify your internet connection. If the connection is fine, ensure your user role has the required permissions to access offers."
+        },
+        {
+            "issue": "An active offer is missing from the list.",
+            "solution": "Check if the current date has passed the offer's End Date, or if the Start Date is in the future."
+        }
+    ],
+    "related_actions": [
+        "Create New Offer / Discount",
+        "Edit Offer / Discount",
+        "Toggle Offer Status"
+    ]
+}

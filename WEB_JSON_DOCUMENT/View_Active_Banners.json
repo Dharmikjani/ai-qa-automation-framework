@@ -1,0 +1,163 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.banner.active.view",
+  "module": "School Profile",
+  "feature": "Banner Preview",
+  "action": "View Active Banners",
+  "summary": "View all active banners available in the School Profile Banner Preview section.",
+  "purpose": "Allows users to view the active banners currently published by the school, providing easy access to the latest promotional information, announcements, achievements, and highlights.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to view the School Profile.",
+    "The school profile must already exist.",
+    "At least one active banner should be available.",
+    "A School master Admin can view all active banners.",
+    "An Authorized Admin Staff member can view active banners according to their assigned permissions.",
+    "Teachers can view active banners.",
+    "Students can view active banners.",
+    "Parents can view active banners."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Banner Preview",
+      "description": "Navigate to the Banner Preview section."
+    },
+    {
+      "step": 3,
+      "title": "View Active Banners",
+      "description": "Browse the list of active banners displayed in the School Profile."
+    },
+    {
+      "step": 4,
+      "title": "Review Banner Information",
+      "description": "View the images and promotional information displayed in each active banner."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view active banners.",
+    "Only active banners should be displayed.",
+    "Displayed banners should reflect the latest saved configuration.",
+    "Viewing active banners does not modify any information."
+  ],
+  "warnings": [
+    "Only active banners are displayed.",
+    "Inactive banners are not visible.",
+    "Viewing active banners is a read-only operation.",
+    "Banner information depends on the latest configured promotional content."
+  ],
+  "notes": [
+    "Only banners marked as active are displayed.",
+    "Active banners may contain announcements, achievements, admissions, events, and promotional highlights.",
+    "Banner information is updated automatically after configuration changes.",
+    "Users can browse all active banners available for the school.",
+    "Viewing active banners does not modify School Profile information."
+  ],
+  "faq": [
+    {
+      "question": "What are Active Banners?",
+      "answer": "Active Banners are promotional banners currently published and visible in the School Profile."
+    },
+    {
+      "question": "Who can view Active Banners?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Active Banners."
+    },
+    {
+      "question": "Where are Active Banners displayed?",
+      "answer": "Active Banners are displayed in the Banner Preview section of the School Profile."
+    },
+    {
+      "question": "What information can Active Banners contain?",
+      "answer": "They may contain announcements, achievements, admissions, events, and promotional information."
+    },
+    {
+      "question": "Can I view multiple Active Banners?",
+      "answer": "Yes. All available active banners are displayed."
+    },
+    {
+      "question": "Are inactive banners displayed?",
+      "answer": "No. Only banners marked as active are displayed."
+    },
+    {
+      "question": "Can I edit Active Banners?",
+      "answer": "No. Viewing Active Banners is a read-only operation."
+    },
+    {
+      "question": "Why can't I see any Active Banners?",
+      "answer": "No active banners may have been configured for the school."
+    },
+    {
+      "question": "Do Active Banners update automatically?",
+      "answer": "Yes. They reflect the latest active banner configuration."
+    },
+    {
+      "question": "Does viewing Active Banners modify any information?",
+      "answer": "No. Viewing Active Banners does not modify any school information."
+    },
+    {
+      "question": "Can School Master Admin view Active Banners?",
+      "answer": "Yes. School Master Admin can view all active banners."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Active Banners?",
+      "answer": "Yes. Authorized Admin Staff can view active banners according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Active Banners?",
+      "answer": "Yes. Teachers have view access to active banners."
+    },
+    {
+      "question": "Can Students view Active Banners?",
+      "answer": "Yes. Students have view-only access to active banners."
+    },
+    {
+      "question": "Can Parents view Active Banners?",
+      "answer": "Yes. Parents have view-only access to active banners."
+    },
+    {
+      "question": "Where can I find the latest school highlights?",
+      "answer": "The latest school highlights published through active banners are available in the Banner Preview section."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Active Banners are not displayed.",
+      "solution": "Verify that at least one banner has been configured as active."
+    },
+    {
+      "issue": "No banners are available.",
+      "solution": "Ensure that active promotional banners have been configured."
+    },
+    {
+      "issue": "Displayed banners appear outdated.",
+      "solution": "Refresh the page to load the latest active banner information."
+    },
+    {
+      "issue": "Unable to access Active Banners.",
+      "solution": "Verify that your account has permission to access the School Profile."
+    },
+    {
+      "issue": "Expected banner is missing.",
+      "solution": "Verify that the banner is active and available for display."
+    }
+  ],
+  "related_actions": [
+    "View Banner Preview",
+    "View Promotional Content",
+    "View School Profile",
+    "View Basic Information",
+    "View Photo Gallery"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.trustee.delete",
+  "module": "Complete School Information",
+  "feature": "Trustee Information",
+  "action": "Delete Trustee",
+  "summary": "Delete an existing trustee associated with the school's trust or governing body.",
+  "purpose": "Allows authorized users to permanently remove trustee records that are no longer required or are no longer associated with the school.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to delete Trustee Information.",
+    "The school profile must already exist.",
+    "At least one trustee record must already exist.",
+    "A School master Admin can manage the complete Trustee Information.",
+    "An Authorized Admin Staff member can manage the Trustee Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trustee Information",
+      "description": "Select the Trustee Information section."
+    },
+    {
+      "step": 3,
+      "title": "Select Trustee",
+      "description": "Choose the trustee record that needs to be removed."
+    },
+    {
+      "step": 4,
+      "title": "Click Delete",
+      "description": "Click the Delete option for the selected trustee."
+    },
+    {
+      "step": 5,
+      "title": "Confirm Deletion",
+      "description": "Review the selected trustee information and confirm the deletion."
+    },
+    {
+      "step": 6,
+      "title": "Delete Trustee",
+      "description": "Click Confirm or Delete to permanently remove the trustee record."
+    }
+  ],
+  "validation": [
+    "The user must have permission to delete Trustee Information.",
+    "The selected trustee record must exist.",
+    "Deletion confirmation is required before removing the trustee.",
+    "The trustee record should be removed successfully."
+  ],
+  "warnings": [
+    "Deleting a trustee permanently removes the trustee record.",
+    "The deleted trustee information cannot be recovered through the application.",
+    "Verify the selected trustee before confirming deletion.",
+    "Deleting trustee information may affect the school's complete profile."
+  ],
+  "notes": [
+    "Only authorized users can delete trustee records.",
+    "Deleted trustee information is removed from the Complete School Information module.",
+    "Profile Completion Progress may change after deleting a trustee.",
+    "The deletion takes effect immediately after confirmation.",
+    "Deleted trustee records cannot be restored through the application."
+  ],
+  "faq": [
+    {
+      "question": "What is Delete Trustee?",
+      "answer": "It allows authorized users to permanently remove an existing trustee record."
+    },
+    {
+      "question": "Who can delete trustees?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can delete trustee records."
+    },
+    {
+      "question": "Can I delete any trustee?",
+      "answer": "Yes. Authorized users can delete existing trustee records."
+    },
+    {
+      "question": "Is confirmation required before deleting?",
+      "answer": "Yes. The system requires confirmation before permanently deleting a trustee."
+    },
+    {
+      "question": "Can a deleted trustee be restored?",
+      "answer": "No. Deleted trustee records cannot be restored through the application."
+    },
+    {
+      "question": "Does deleting a trustee affect Profile Completion?",
+      "answer": "Yes. Removing trustee information may affect the school's profile completion progress."
+    },
+    {
+      "question": "Can I cancel the deletion?",
+      "answer": "Yes. Users can cancel the deletion before confirming it."
+    },
+    {
+      "question": "When is the trustee removed?",
+      "answer": "The trustee record is removed immediately after the deletion is confirmed."
+    },
+    {
+      "question": "Does deleting a trustee affect other school information?",
+      "answer": "Only the selected trustee record is removed. Other school information remains unchanged."
+    },
+    {
+      "question": "Why can't I delete a trustee?",
+      "answer": "Verify that you have permission and that the selected trustee record exists."
+    },
+    {
+      "question": "Can School Master Admin delete trustees?",
+      "answer": "Yes. School Master Admin has full permission to delete trustee records."
+    },
+    {
+      "question": "Can Authorized Admin Staff delete trustees?",
+      "answer": "Yes. Authorized Admin Staff can delete trustee records according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers delete trustees?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students delete trustees?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents delete trustees?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after a trustee is deleted?",
+      "answer": "The trustee record is permanently removed from the Complete School Information module and is no longer available for viewing."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to delete the trustee.",
+      "solution": "Verify that the selected trustee exists and that you have permission to delete trustee records."
+    },
+    {
+      "issue": "Delete option is not available.",
+      "solution": "Verify that your account has permission to delete Trustee Information."
+    },
+    {
+      "issue": "The trustee is still displayed after deletion.",
+      "solution": "Refresh the page after the trustee has been deleted successfully."
+    },
+    {
+      "issue": "Access denied while deleting a trustee.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Wrong trustee was deleted.",
+      "solution": "Deleted trustee records cannot be restored through the application. Verify the selected trustee carefully before confirming deletion."
+    }
+  ],
+  "related_actions": [
+    "View Trustee Information",
+    "Add Trustee",
+    "Edit Trustee",
+    "View Trust Information",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+    "application": "WEB_APP",
+    "code": "leave.apply",
+    "module": "Add Leave",
+    "feature": "Apply for Leave",
+    "action": "Apply Leave",
+    "summary": "Ask for time off and check your leave balance.",
+    "purpose": "To let teachers request days off like Full Day or Half Day.",
+    "who_can_use": [
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "You must have active leave types set up by the school."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Leave Page",
+            "description": "Go to the Leave module from your profile."
+        },
+        {
+            "step": 2,
+            "title": "Check Balance",
+            "description": "Look at how many leaves you have left."
+        },
+        {
+            "step": 3,
+            "title": "Apply for Leave",
+            "description": "Click to add a new leave. Pick Full Day, First Half, or Second Half."
+        },
+        {
+            "step": 4,
+            "title": "Fill Details",
+            "description": "Choose category, dates, and type a reason, then submit."
+        },
+        {
+            "step": 5,
+            "title": "Track Status",
+            "description": "Check the Leave List to see if it is Pending, Approved, or Rejected."
+        }
+    ],
+    "validation": [
+        "End Date is only needed for Full Day leaves.",
+        "You can only edit or cancel a request if it is still Pending."
+    ],
+    "warnings": [
+        "Once approved or rejected, you cannot edit or cancel the request."
+    ],
+    "notes": [
+        "Your leave balance updates automatically when a request is approved."
+    ],
+    "faq": [
+        {
+            "question": "I'm a student, can I apply for leave through this module?",
+            "answer": "No, students do not use the Leave module."
+        },
+        {
+            "question": "I'm a parent, how can I request leave for my child?",
+            "answer": "No, parents do not use the Leave module."
+        },
+        {
+            "question": "I am a teacher, can I use this to apply for time off?",
+            "answer": "Yes, teachers use this to ask for time off."
+        },
+        {
+            "question": "How do I check how many days of leave I still have available?",
+            "answer": "Check the Leave Balance section for total, used, and remaining leaves."
+        },
+        {
+            "question": "Will my leave balance automatically update after my leave is approved?",
+            "answer": "Yes, your leave balance goes down automatically."
+        },
+        {
+            "question": "Is it possible to request just a half day off?",
+            "answer": "Yes, you can pick Full Day, First Half, or Second Half."
+        },
+        {
+            "question": "I made a mistake on my leave request, can I change it?",
+            "answer": "Yes, but only if it is still Pending."
+        },
+        {
+            "question": "I don't need the leave anymore. How can I cancel it?",
+            "answer": "You can cancel it, but only if the status is still Pending."
+        },
+        {
+            "question": "Who receives my leave request after I submit it?",
+            "answer": "It is sent to the institute or your manager for approval."
+        },
+        {
+            "question": "What are the different statuses my request can show?",
+            "answer": "Your request can be Pending, Approved, Rejected, or Cancelled."
+        },
+        {
+            "question": "I am a Student. Can I apply leave?",
+            "answer": "No, Students do not have access to apply leave."
+        },
+        {
+            "question": "I am a Parent. Can I apply leave?",
+            "answer": "No, Parents do not have access to apply leave."
+        },
+        {
+            "question": "I am a Class teacher. Can I apply leave?",
+            "answer": "Yes, Class teachers have access to apply leave."
+        },
+        {
+            "question": "I am a School master Admin. Can I apply leave?",
+            "answer": "No, School master Admins do not have access to apply leave."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I apply leave?",
+            "answer": "No, Authorized Admin Staffs do not have access to apply leave."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't edit my leave request.",
+            "solution": "It has already been Approved or Rejected, so it cannot be changed."
+        }
+    ],
+    "related_actions": [
+        "Leave History",
+        "View Leave Requests"
+    ]
+}

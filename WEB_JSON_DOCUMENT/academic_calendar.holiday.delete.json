@@ -1,0 +1,115 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.holiday.delete",
+    "module": "Academic Calendar",
+    "feature": "Holiday Management",
+    "action": "Delete Holiday",
+    "summary": "Delete an existing holiday from the school calendar.",
+    "purpose": "Allows administrators to remove cancelled or incorrect holiday schedules, keeping the calendar clean.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to delete holidays.",
+        "The holiday must exist in the system.",
+        "A Teacher can delete holidays only for the standards assigned to them.",
+        "A Class Teacher can delete holidays only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Identify Creation Source",
+            "description": "Verify whether the holiday was created from Sidebar or the Academics module."
+        },
+        {
+            "step": 2,
+            "title": "Navigate to Interface",
+            "description": "Open Sidebar → Academic Calendar if Sidebar-created, or Academics → Academic Calendar if Academics-created."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Select the holiday on the calendar and click the Delete button."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Deletion",
+            "description": "Confirm the prompt to permanently delete the holiday."
+        }
+    ],
+    "validation": [
+        "Delete source validation: The deletion interface must match the creation source.",
+        "User confirmation must be provided."
+    ],
+    "warnings": [
+        "Deleting a holiday is permanent and cannot be undone.",
+        "If you attempt to delete a Sidebar holiday from Academics calendar, the delete option will be restricted."
+    ],
+    "notes": [
+        "Deleting a holiday removes it from the Planner, Custom Calendar, and Upcoming Schedules for all mapped users."
+    ],
+    "faq": [
+        {
+            "question": "Can I delete a holiday from any calendar screen?",
+            "answer": "No, it must be deleted from the same location it was created (either Sidebar or Academics calendar)."
+        },
+        {
+            "question": "Who can delete calendar holidays?",
+            "answer": "Authorized school staff and administrators with holiday delete privileges."
+        },
+        {
+            "question": "What happens if I try to delete a Sidebar holiday in Academics?",
+            "answer": "The delete button will not be active or will be hidden, and the system will block the operation."
+        },
+        {
+            "question": "Is deletion immediate?",
+            "answer": "Yes, once confirmed, the holiday is deleted from the database and calendar screens immediately."
+        },
+        {
+            "question": "Does deleting a holiday notify students?",
+            "answer": "The holiday disappears from their planner and schedules, and notification may be triggered depending on configuration."
+        },
+        {
+            "question": "Can I cancel a delete request?",
+            "answer": "Yes, clicking 'Cancel' in the confirmation prompt stops the deletion."
+        },
+        {
+            "question": "Does it delete history of past holidays?",
+            "answer": "Yes, if you delete a past holiday, it is removed from the calendar history."
+        },
+        {
+            "question": "Why is the delete button missing?",
+            "answer": "Check if you have correct permissions, and ensure you are using the correct calendar entry path (Sidebar vs Academics)."
+        },
+        {
+            "question": "Does it impact other calendars?",
+            "answer": "Yes, it removes the holiday from Planner, Custom Calendar, and Upcoming Schedules."
+        },
+        {
+            "question": "Can I delete multiple holidays at once?",
+            "answer": "No, holidays must be deleted individually."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is not available in Sidebar → Academic Calendar.",
+            "solution": "The holiday was likely created in Academics → Academic Calendar. Navigate there to delete it."
+        },
+        {
+            "issue": "Delete button is not available in Academics → Academic Calendar.",
+            "solution": "The holiday was likely created in Sidebar → Academic Calendar. Navigate there to delete it."
+        },
+        {
+            "issue": "Delete operation failed.",
+            "solution": "Verify network connection and check that the holiday still exists in the system."
+        }
+    ],
+    "related_actions": [
+        "Add Holiday",
+        "Edit Holiday",
+        "View Academic Calendar"
+    ]
+}

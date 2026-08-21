@@ -1,0 +1,99 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.view_details",
+    "module": "Bank Account",
+    "feature": "Bank Account Management",
+    "action": "View Bank Account Details",
+    "summary": "View complete and comprehensive information for a specific bank account.",
+    "purpose": "Allows administrators to inspect all configured details of an account, including contact info and location.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have permission to view bank accounts.",
+        "The selected bank account must exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Bank Account List",
+            "description": "Navigate to the centralized Bank Account List."
+        },
+        {
+            "step": 2,
+            "title": "Select Account",
+            "description": "Click on a specific bank account to view its details."
+        },
+        {
+            "step": 3,
+            "title": "Review Details",
+            "description": "View Account Holder Name, Bank Name, Branch Name, IFSC Code, Account Number, Registered Mobile Number, and Address Information."
+        }
+    ],
+    "validation": [
+        "Location details are dynamically displayed based on the configured pincode."
+    ],
+    "warnings": [
+        "Confidential information such as Account Number and Registered Mobile Number is displayed here; ensure screen privacy."
+    ],
+    "notes": [
+        "This view provides a deeper level of information than the centralized list."
+    ],
+    "faq": [
+        {
+            "question": "What information can I see in Bank Account Details?",
+            "answer": "Account Holder Name, Bank Name, Branch Name, IFSC Code, Account Number, Registered Mobile Number, and Address."
+        },
+        {
+            "question": "How do I access the details of an account?",
+            "answer": "Click on the account from the Bank Account List."
+        },
+        {
+            "question": "Who can view account details?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Can I see the IFSC code here?",
+            "answer": "Yes, the IFSC code is prominently displayed in the details view."
+        },
+        {
+            "question": "Is the registered mobile number visible?",
+            "answer": "Yes, contact details like the registered mobile number are shown."
+        },
+        {
+            "question": "How is the address displayed?",
+            "answer": "Address information is shown, and location details are based on the configured pincode."
+        },
+        {
+            "question": "Can I edit details from this screen?",
+            "answer": "Yes, typically there is an option to navigate to the edit screen from the details view."
+        },
+        {
+            "question": "Why is the location detail missing?",
+            "answer": "The pincode may not have been configured or is invalid."
+        },
+        {
+            "question": "Is viewing details a logged action?",
+            "answer": "Viewing is a read-only action and does not modify the account."
+        },
+        {
+            "question": "Can students view these details?",
+            "answer": "No, this module is strictly for administrative users."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot click on an account to view details.",
+            "solution": "Ensure your browser is up to date and that you have the correct view permissions."
+        },
+        {
+            "issue": "Some details appear blank.",
+            "solution": "Those fields may not have been filled out during creation. Edit the account to add the missing info."
+        }
+    ],
+    "related_actions": [
+        "Edit Bank Account",
+        "View Bank Account List"
+    ]
+}

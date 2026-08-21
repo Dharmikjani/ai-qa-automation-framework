@@ -1,0 +1,114 @@
+{
+    "application": "WEB_APP",
+    "code": "subject.group.delete",
+    "module": "Manage Subject Groups",
+    "feature": "Subject Group Management",
+    "action": "Delete Optional Subject Group",
+    "summary": "Permanently remove a subject group from a Standard.",
+    "purpose": "To clean up obsolete configurations and free up subjects to be assigned elsewhere.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "The subject group must exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Group to Delete",
+            "description": "Locate the subject group and initiate the delete action."
+        },
+        {
+            "step": 2,
+            "title": "Confirm Deletion",
+            "description": "A confirmation dialog will appear. Confirm the deletion."
+        }
+    ],
+    "validation": [
+        "Action must be explicitly confirmed to prevent accidental data loss."
+    ],
+    "warnings": [
+        "Deletion is permanent and will remove the selection rules associated with the group."
+    ],
+    "notes": [
+        "After deletion, all subjects previously in that group become available again as ungrouped primary subjects."
+    ],
+    "faq": [
+        {
+            "question": "Does deleting a group delete the subjects?",
+            "answer": "No, it only dissolves the group. The subjects return to the ungrouped Primary Subjects list."
+        },
+        {
+            "question": "Can I undo a deletion?",
+            "answer": "No, once confirmed, you would have to manually recreate the group."
+        },
+        {
+            "question": "Will I be warned before deletion?",
+            "answer": "Yes, a confirmation dialog is displayed before the group is permanently removed."
+        },
+        {
+            "question": "What exactly happens to the subjects after deletion?",
+            "answer": "They become ungrouped and are immediately available to be assigned to new groups."
+        },
+        {
+            "question": "Who has the authority to delete a group?",
+            "answer": "School master Admin, Authorized Staff, Teachers, and Class Teachers."
+        },
+        {
+            "question": "Should I delete a group if students have already picked from it?",
+            "answer": "No, it is highly discouraged as it will break existing student assignment data."
+        },
+        {
+            "question": "Do I need higher approval to delete?",
+            "answer": "If you have the permission role, only the UI confirmation dialog is required."
+        },
+        {
+            "question": "How long does the deletion process take?",
+            "answer": "It is immediate across the system once confirmed."
+        },
+        {
+            "question": "Does this action delete the core Primary Subjects?",
+            "answer": "No, primary subjects are safe and are never deleted from this module."
+        },
+        {
+            "question": "Can I delete all groups for a standard at once?",
+            "answer": "No, groups must be deleted individually."
+        },
+        {
+            "question": "I am a Student. Can I delete optional subject group?",
+            "answer": "No, Students do not have access to delete optional subject group."
+        },
+        {
+            "question": "I am a Parent. Can I delete optional subject group?",
+            "answer": "No, Parents do not have access to delete optional subject group."
+        },
+        {
+            "question": "I am a Teacher. Can I delete optional subject group?",
+            "answer": "Yes, Teachers have access to delete optional subject group."
+        },
+        {
+            "question": "I am a Class teacher. Can I delete optional subject group?",
+            "answer": "Yes, Class teachers have access to delete optional subject group."
+        },
+        {
+            "question": "I am a School master Admin. Can I delete optional subject group?",
+            "answer": "Yes, School master Admins have access to delete optional subject group."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I delete optional subject group?",
+            "answer": "Yes, Authorized Admin Staffs have access to delete optional subject group."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Deleted group's subjects are missing.",
+            "solution": "Refresh the page. They should now appear under the Primary Subjects section for that Standard."
+        }
+    ],
+    "related_actions": [
+        "Edit Optional Subject Group"
+    ]
+}

@@ -1,0 +1,187 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.user_type.grouping",
+    "module": "Designation",
+    "feature": "Designation List",
+    "action": "Designation User Type Grouping",
+    "summary": "Group designations based on assigned user types.",
+    "purpose": "Allows users to easily view and manage designations by separating them according to user categories.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "User must have View Designations permission.",
+        "Designation data must be available for the selected school/institute."
+    ],
+    "permission_required": {
+        "permission": "View Designations",
+        "description": "Allows users to view designation groups based on user types."
+    },
+    "available_user_types": [
+        {
+            "user_type": "Teacher",
+            "description": "Displays designations related to teaching users."
+        },
+        {
+            "user_type": "Student",
+            "description": "Displays designations related to student categories."
+        },
+        {
+            "user_type": "School Admin",
+            "description": "Displays designations related to school administration users."
+        },
+        {
+            "user_type": "Parents",
+            "description": "Displays designations related to parent categories."
+        }
+    ],
+    "grouping_rules": [
+        {
+            "rule": "User Type Based Grouping",
+            "description": "Designations are displayed under their assigned user type."
+        },
+        {
+            "rule": "Category Based Sub Grouping",
+            "description": "Each user type can contain multiple designation categories."
+        },
+        {
+            "rule": "Institute Specific Data",
+            "description": "Only designations belonging to the selected school/institute are displayed."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "Navigate to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Validate View Permission",
+            "description": "System checks View Designations permission."
+        },
+        {
+            "step": 3,
+            "title": "Load Designation Data",
+            "description": "System retrieves designation records."
+        },
+        {
+            "step": 4,
+            "title": "Group By User Type",
+            "description": "System organizes designations according to user type."
+        },
+        {
+            "step": 5,
+            "title": "View Designation Details",
+            "description": "User can expand the user type group to view categories and designation names."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "User Type",
+            "description": "Displays the primary designation grouping."
+        },
+        {
+            "field": "Designation Category",
+            "description": "Displays categories available under the selected user type."
+        },
+        {
+            "field": "Designation Name",
+            "description": "Displays designation names under the category."
+        }
+    ],
+    "validation": [
+        "Only users with View Designations permission can view user type grouping.",
+        "Teacher designations should appear under Teacher group.",
+        "Student designations should appear under Student group.",
+        "School Admin designations should appear under School Admin group.",
+        "Parents designations should appear under Parents group.",
+        "Designation data should not mix between user types."
+    ],
+    "warnings": [
+        "Users without View Designations permission cannot view designation grouping.",
+        "Incorrect user type mapping may display designations under the wrong group.",
+        "Changing user type during edit may move the designation to another group."
+    ],
+    "notes": [
+        "User Type Grouping improves designation organization.",
+        "Each designation belongs to a specific user type.",
+        "Grouping is automatically applied based on designation configuration.",
+        "User type grouping works together with designation category grouping.",
+        "Changes in designation assignment should be verified after updates."
+    ],
+    "faq": [
+        {
+            "question": "What is Designation User Type Grouping?",
+            "answer": "It organizes designations based on their assigned user type."
+        },
+        {
+            "question": "Who can view user type grouping?",
+            "answer": "Users with View Designations permission can view designation grouping."
+        },
+        {
+            "question": "Can a user view grouping without View Designations permission?",
+            "answer": "No, users without View Designations permission cannot access designation groups."
+        },
+        {
+            "question": "Which user types are available for grouping?",
+            "answer": "Teacher, Student, School Admin, and Parents user types are available."
+        },
+        {
+            "question": "Can one designation belong to multiple user types?",
+            "answer": "No, a designation is assigned according to its configured user type."
+        },
+        {
+            "question": "Does editing user type change designation grouping?",
+            "answer": "Yes, updating user type moves the designation to the selected group."
+        },
+        {
+            "question": "Are master designations included in user type grouping?",
+            "answer": "Yes, master designations are displayed according to their assigned user type."
+        },
+        {
+            "question": "Can users modify grouping directly?",
+            "answer": "No, grouping is based on designation configuration."
+        },
+        {
+            "question": "Why is a designation showing under the wrong user type?",
+            "answer": "Verify designation user type configuration."
+        },
+        {
+            "question": "Can designation grouping affect other institutes?",
+            "answer": "No, designation grouping is maintained based on institute-wise data."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Designation appears under incorrect user type.",
+            "solution": "Verify assigned user type configuration."
+        },
+        {
+            "issue": "User type groups are not displayed.",
+            "solution": "Verify View Designations permission and designation data availability."
+        },
+        {
+            "issue": "Designation is missing from user type group.",
+            "solution": "Verify designation mapping."
+        },
+        {
+            "issue": "Wrong institute designation appears.",
+            "solution": "Verify institute-wise designation data filtering."
+        },
+        {
+            "issue": "User can view grouping without permission.",
+            "solution": "Review role-based permission settings."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Designation Category Grouping",
+        "Add Designation",
+        "Edit Designation",
+        "View Institute-wise Designation Data",
+        "Designation Change Impact Analysis"
+    ]
+}

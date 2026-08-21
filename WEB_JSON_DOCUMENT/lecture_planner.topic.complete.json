@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.topic.complete",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "Mark Topic as Completed",
+    "summary": "Mark planned lecture topics as completed to update lecture progress and curriculum coverage tracking.",
+    "purpose": "Allows teachers and authorized users to record completed topics after teaching a lecture, ensuring accurate syllabus progress and topic completion tracking.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The lecture must already exist in the Lecture Planner.",
+        "Topics must be available from the Subject Index assigned to the lecture.",
+        "The user must have access to the selected lecture.",
+        "A Teacher can mark topics as completed only for the standards and subjects assigned to them.",
+        "A Class Teacher can mark topics as completed only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access lecture information."
+        },
+        {
+            "step": 2,
+            "title": "Select Lecture",
+            "description": "Open the lecture for which topic completion needs to be updated."
+        },
+        {
+            "step": 3,
+            "title": "Open Edit Topics",
+            "description": "Select the Edit Topics option to manage topic completion."
+        },
+        {
+            "step": 4,
+            "title": "Select Topic",
+            "description": "Choose the topic that has been completed during the lecture."
+        },
+        {
+            "step": 5,
+            "title": "Mark Topic Completed",
+            "description": "Update the selected topic status as Completed."
+        },
+        {
+            "step": 6,
+            "title": "Save Completion Status",
+            "description": "Save the updated topic completion information."
+        }
+    ],
+    "validation": [
+        "The selected lecture must exist.",
+        "The topic must belong to the Subject Index assigned to the lecture.",
+        "The topic completion status must be valid.",
+        "The user must have permission to update topic completion.",
+        "Completed topic data must be linked with the respective lecture."
+    ],
+    "warnings": [
+        "Marking topics as completed updates curriculum coverage tracking.",
+        "Incorrect completion status may affect syllabus progress reports.",
+        "Verify the completed topic before saving changes.",
+        "Only authorized users should update topic completion information."
+    ],
+    "notes": [
+        "Completed topics are linked with the respective lecture.",
+        "Topic completion data is used to measure curriculum coverage.",
+        "Topic completion information supports syllabus tracking.",
+        "Teachers can maintain daily teaching progress through topic completion updates.",
+        "Lecture Planner completion data is connected with Logbook and Syllabus Tracking modules."
+    ],
+    "faq": [
+        {
+            "question": "What is Mark Topic as Completed?",
+            "answer": "It allows users to mark a lecture topic as completed after teaching it."
+        },
+        {
+            "question": "Who can mark topics as completed?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can mark topics as completed."
+        },
+        {
+            "question": "Where do topics come from?",
+            "answer": "Topics are displayed from the Subject Index assigned to the lecture."
+        },
+        {
+            "question": "Why should topics be marked as completed?",
+            "answer": "Completed topics help track syllabus progress and curriculum coverage."
+        },
+        {
+            "question": "Can Teachers mark any topic as completed?",
+            "answer": "No. Teachers can update topic completion only for their assigned standards and subjects."
+        },
+        {
+            "question": "Does marking a topic completed update syllabus tracking?",
+            "answer": "Yes. Topic completion information contributes to syllabus tracking and curriculum coverage."
+        },
+        {
+            "question": "Can I change the completion status later?",
+            "answer": "Yes. Authorized users can update topic completion status through the available topic management options."
+        },
+        {
+            "question": "What happens after marking a topic completed?",
+            "answer": "The completed topic is linked with the lecture and reflected in topic completion tracking."
+        },
+        {
+            "question": "Is topic completion connected with Logbook?",
+            "answer": "Yes. Topic completion information is related to teacher Logbook activities and daily teaching records."
+        },
+        {
+            "question": "Why can't I mark a topic as completed?",
+            "answer": "Verify that the topic exists, the lecture has a Subject Index assigned, and you have the required permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Topic is not available for completion.",
+            "solution": "Verify that the topic exists in the Subject Index assigned to the lecture."
+        },
+        {
+            "issue": "Unable to save completed topic status.",
+            "solution": "Verify that the lecture and topic information are valid."
+        },
+        {
+            "issue": "Completed topic is not reflected in tracking.",
+            "solution": "Refresh the Lecture Planner and verify that the completion update was saved successfully."
+        },
+        {
+            "issue": "Teacher cannot update topic completion.",
+            "solution": "Verify that the teacher has access to the assigned standards and subjects."
+        },
+        {
+            "issue": "Access denied while updating topic status.",
+            "solution": "Verify user permissions for the Lecture Planner module."
+        }
+    ],
+    "related_actions": [
+        "Edit Lecture Topics",
+        "Mark Sub Topic as Completed",
+        "Update Topic Completion Status",
+        "View Topic Completion Tracking",
+        "View Syllabus Tracking",
+        "View Logbook"
+    ]
+}

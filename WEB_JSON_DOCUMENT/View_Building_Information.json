@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.building.view",
+  "module": "Complete School Information",
+  "feature": "Building Information",
+  "action": "View Building Information",
+  "summary": "View the building information associated with the school, including infrastructure and building-related details.",
+  "purpose": "Allows users to view the configured building information maintained for the school without making any modifications.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Building Information.",
+    "The school profile must already exist.",
+    "Building Information must be configured.",
+    "A School master Admin can view the complete Building Information.",
+    "An Authorized Admin Staff member can view the Building Information according to their assigned permissions.",
+    "Teachers can view the Building Information.",
+    "Students can view the Building Information.",
+    "Parents can view the Building Information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Building Information",
+      "description": "Select the Building Information section."
+    },
+    {
+      "step": 3,
+      "title": "View Building Details",
+      "description": "Review the available building information such as building name, infrastructure details, address, facilities, and other configured information."
+    },
+    {
+      "step": 4,
+      "title": "Review Information",
+      "description": "Verify the displayed Building Information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Building Information.",
+    "The school profile must exist.",
+    "Only the latest saved Building Information should be displayed.",
+    "Viewing Building Information does not modify any records."
+  ],
+  "warnings": [
+    "Building Information is displayed in read-only mode.",
+    "Only configured Building Information is displayed.",
+    "Users cannot edit Building Information from this screen.",
+    "Viewing Building Information does not update any records."
+  ],
+  "notes": [
+    "Building Information displays the configured infrastructure and building details of the school.",
+    "The displayed information reflects the latest saved configuration.",
+    "Only authorized users can edit Building Information through the appropriate management screens.",
+    "Students and Parents have view-only access.",
+    "Viewing Building Information is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Building Information?",
+      "answer": "Building Information displays the infrastructure and building details configured for the school."
+    },
+    {
+      "question": "Who can view Building Information?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Building Information."
+    },
+    {
+      "question": "What details are available in Building Information?",
+      "answer": "The section displays configured building details such as infrastructure information, building details, facilities, address, and other available information."
+    },
+    {
+      "question": "Can I edit Building Information from this page?",
+      "answer": "No. Building Information is available in read-only mode."
+    },
+    {
+      "question": "Can I view the school's infrastructure details?",
+      "answer": "Yes. Configured infrastructure details are displayed."
+    },
+    {
+      "question": "Can I view the building facilities?",
+      "answer": "Yes. Available building facilities are displayed if configured."
+    },
+    {
+      "question": "Why are some building details missing?",
+      "answer": "Only configured Building Information is displayed."
+    },
+    {
+      "question": "Does Building Information update automatically?",
+      "answer": "Yes. The displayed information reflects the latest saved configuration."
+    },
+    {
+      "question": "Does viewing Building Information modify any records?",
+      "answer": "No. Viewing Building Information is a read-only operation."
+    },
+    {
+      "question": "Can I print or download Building Information?",
+      "answer": "The availability of print or download options depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin view complete Building Information?",
+      "answer": "Yes. School Master Admin can view the complete Building Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Building Information?",
+      "answer": "Yes. Authorized Admin Staff can view Building Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Building Information?",
+      "answer": "Yes. Teachers have view access to Building Information."
+    },
+    {
+      "question": "Can Students view Building Information?",
+      "answer": "Yes. Students have view-only access to Building Information."
+    },
+    {
+      "question": "Can Parents view Building Information?",
+      "answer": "Yes. Parents have view-only access to Building Information."
+    },
+    {
+      "question": "Where can I find the school's building details?",
+      "answer": "The building details are available in the Building Information section of the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Building Information is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to access the Complete School Information module."
+    },
+    {
+      "issue": "Some building details are missing.",
+      "solution": "Only configured Building Information is displayed."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page to load the latest saved Building Information."
+    },
+    {
+      "issue": "Unable to access Building Information.",
+      "solution": "Verify that your account has permission to view Complete School Information."
+    },
+    {
+      "issue": "Building Information is incomplete.",
+      "solution": "Complete the missing Building Information through the appropriate management screens."
+    }
+  ],
+  "related_actions": [
+    "Add Building Information",
+    "Edit Building Information",
+    "View Complete School Information",
+    "View School Information",
+    "View Trust Information",
+    "View Profile Completion Progress"
+  ]
+}

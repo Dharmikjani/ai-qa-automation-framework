@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.permission.view",
+    "module": "KIPI Cloud Storage",
+    "feature": "Permission-Based Storage Access",
+    "action": "View Storage Permissions",
+    "summary": "View storage permissions assigned to users and roles for accessing KIPI Cloud Storage areas.",
+    "purpose": "Allows authorized users to understand available storage access rights and permission-based actions assigned within Personal Storage and Institute Storage.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have permission to view storage access information.",
+        "Storage permissions must be configured in the system.",
+        "The user account must be active.",
+        "A Teacher can view permissions applicable to their own storage access.",
+        "Authorized Staff can view permissions according to their assigned access scope.",
+        "School master Admin can view storage permissions according to administrative access."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Permission Information",
+            "description": "Access the storage permission details section."
+        },
+        {
+            "step": 3,
+            "title": "Identify User or Role",
+            "description": "Select the user or role for which storage permissions need to be viewed."
+        },
+        {
+            "step": 4,
+            "title": "View Assigned Permissions",
+            "description": "Review available storage permissions assigned to the selected user or role."
+        },
+        {
+            "step": 5,
+            "title": "Review Allowed Actions",
+            "description": "View available actions such as View Storage, Open Files/Folders, Create Folder, Upload Files, Rename Folder, Move Files/Folders, and Delete Files/Folders."
+        }
+    ],
+    "validation": [
+        "The user must have permission to view storage permissions.",
+        "Displayed permissions must match the user's role and access scope.",
+        "Restricted permission details must not be visible to unauthorized users.",
+        "Permission information must reflect the latest configuration.",
+        "Personal Storage and Institute Storage permissions must remain separate."
+    ],
+    "warnings": [
+        "Viewing permissions does not grant additional storage access.",
+        "Storage actions are available only according to assigned permissions.",
+        "Incorrect permission understanding may result in access issues.",
+        "Teacher Personal Storage and Institute Storage have different access rules."
+    ],
+    "notes": [
+        "Storage permissions control access to files, folders, and storage actions.",
+        "Permissions determine View Storage, Open Files/Folders, Create Folder, Upload Files, Rename Folder, Move Files/Folders, Delete Files/Folders, and Full Admin Control access.",
+        "Teacher Personal Storage follows user-wise isolated access rules.",
+        "Institute Storage follows role-based permission access.",
+        "School Admin manages and assigns storage permissions.",
+        "Authorized Staff and Teachers can access only assigned storage areas.",
+        "No access is granted by default without permission assignment."
+    ],
+    "faq": [
+        {
+            "question": "What is View Storage Permissions?",
+            "answer": "It allows users to view assigned storage access rights and available storage actions."
+        },
+        {
+            "question": "Who can view storage permissions?",
+            "answer": "Users with required permission access can view storage permissions according to their role."
+        },
+        {
+            "question": "Can viewing permissions change access?",
+            "answer": "No. Viewing permissions only displays assigned rights and does not modify access."
+        },
+        {
+            "question": "What storage permissions can be viewed?",
+            "answer": "Users can view permissions such as View Storage, Upload Files, Create Folder, Rename, Move, Delete, and Full Admin Control."
+        },
+        {
+            "question": "Can teachers view all users' permissions?",
+            "answer": "No. Teachers can view only permissions applicable to their own access scope."
+        },
+        {
+            "question": "Can Authorized Staff view all storage permissions?",
+            "answer": "No. Authorized Staff can view only assigned permission information."
+        },
+        {
+            "question": "Who manages storage permissions?",
+            "answer": "School Admin manages and assigns storage permissions."
+        },
+        {
+            "question": "Are Personal Storage and Institute Storage permissions different?",
+            "answer": "Yes. Personal Storage is user-specific while Institute Storage is permission-based."
+        },
+        {
+            "question": "Why can't I view storage permissions?",
+            "answer": "The user may not have permission to view storage access information."
+        },
+        {
+            "question": "Does permission viewing provide file access?",
+            "answer": "No. File access depends on separately assigned storage permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Storage permission details are not visible.",
+            "solution": "Verify that the user has permission to view storage access information."
+        },
+        {
+            "issue": "Incorrect permissions are displayed.",
+            "solution": "Review role and permission configuration."
+        },
+        {
+            "issue": "User cannot view assigned access rights.",
+            "solution": "Verify user role and storage permission mapping."
+        },
+        {
+            "issue": "Permission changes are not reflected.",
+            "solution": "Refresh the permission view and verify saved configuration."
+        },
+        {
+            "issue": "Unauthorized users can view permissions.",
+            "solution": "Review permission visibility settings."
+        }
+    ],
+    "related_actions": [
+        "Manage Institute Storage Permissions",
+        "View Teacher Personal Storage",
+        "View Institute Storage",
+        "School Admin Full Storage Control",
+        "Access Institute Storage as Teacher",
+        "Access Institute Storage as Authorized Staff"
+    ]
+}

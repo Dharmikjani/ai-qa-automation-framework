@@ -1,0 +1,220 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.storage.redeem",
+    "module": "KIPI Wallet",
+    "feature": "Storage Management",
+    "action": "Redeem Storage",
+    "summary": "Allows users to redeem received storage redeem codes and add KIPI Cloud Storage capacity to their wallet.",
+    "purpose": "Provides a secure process for users to claim transferred storage capacity using a valid redeem code.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Valid storage redeem code must be available.",
+        "Redeem code must not be already used."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can redeem received storage codes."
+        },
+        {
+            "condition": "Invalid Redeem Code",
+            "result": "Storage redemption request is rejected."
+        }
+    ],
+    "redeem_validation_rules": [
+        {
+            "validation": "Code Availability",
+            "description": "System verifies that the storage redeem code exists."
+        },
+        {
+            "validation": "Code Validity",
+            "description": "System checks whether the storage redeem code is valid."
+        },
+        {
+            "validation": "Already Redeemed Status",
+            "description": "System verifies that the redeem code has not already been used."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Section",
+            "description": "User navigates to Storage actions."
+        },
+        {
+            "step": 3,
+            "title": "Click Redeem Storage",
+            "description": "User selects Redeem Storage option."
+        },
+        {
+            "step": 4,
+            "title": "Open Redeem Drawer",
+            "description": "System opens the storage redeem drawer."
+        },
+        {
+            "step": 5,
+            "title": "Enter Storage Redeem Code",
+            "description": "User enters the received storage redeem code."
+        },
+        {
+            "step": 6,
+            "title": "Submit Redeem Request",
+            "description": "User submits the redeem code."
+        },
+        {
+            "step": 7,
+            "title": "Validate Redeem Code",
+            "description": "System validates code availability, validity, and redemption status."
+        },
+        {
+            "step": 8,
+            "title": "Add Storage Capacity",
+            "description": "System adds redeemed storage to user's wallet."
+        },
+        {
+            "step": 9,
+            "title": "Update Transaction History",
+            "description": "System creates storage redemption transaction entry."
+        }
+    ],
+    "successful_redemption_flow": [
+        {
+            "action": "Storage Addition",
+            "result": "Redeemed storage capacity is added to user's account."
+        },
+        {
+            "action": "Transaction Creation",
+            "result": "Storage redemption transaction is recorded."
+        },
+        {
+            "action": "Balance Update",
+            "result": "Updated storage balance is displayed."
+        }
+    ],
+    "failed_redemption_flow": [
+        {
+            "condition": "Invalid Code",
+            "result": "Storage is not added."
+        },
+        {
+            "condition": "Already Redeemed Code",
+            "result": "Code cannot be used again."
+        },
+        {
+            "condition": "Unavailable Code",
+            "result": "Redemption request fails."
+        }
+    ],
+    "storage_update_rules": [
+        {
+            "condition": "Successful Redemption",
+            "result": "Storage capacity is added to user's wallet."
+        },
+        {
+            "condition": "Failed Redemption",
+            "result": "Storage balance remains unchanged."
+        }
+    ],
+    "validation": [
+        "User must be logged in.",
+        "Storage redeem code must exist.",
+        "Storage redeem code must be valid.",
+        "Storage redeem code must not be already redeemed.",
+        "Storage should be added only after successful validation.",
+        "Transaction history should update after successful redemption."
+    ],
+    "warnings": [
+        "Invalid storage redeem codes cannot be redeemed.",
+        "Already used redeem codes cannot be reused.",
+        "Storage should not be added before validation completion.",
+        "Users should not share redeem codes with unauthorized users."
+    ],
+    "notes": [
+        "Redeem Storage allows users to claim transferred storage capacity.",
+        "Receiver receives storage only after successful redemption.",
+        "Every successful storage redemption creates a transaction record.",
+        "Redeem codes provide secure storage transfer between users.",
+        "Storage balance updates automatically after redemption."
+    ],
+    "faq": [
+        {
+            "question": "What is Redeem Storage?",
+            "answer": "It allows users to claim received storage codes and add storage capacity to their wallet."
+        },
+        {
+            "question": "Who can redeem storage?",
+            "answer": "Registered KIPI users can redeem valid storage codes."
+        },
+        {
+            "question": "Can a user redeem an invalid storage code?",
+            "answer": "No, invalid storage redeem codes cannot be redeemed."
+        },
+        {
+            "question": "Can a user redeem an already used storage code?",
+            "answer": "No, an already redeemed code cannot be used again."
+        },
+        {
+            "question": "What happens after successful storage redemption?",
+            "answer": "Storage capacity is added and transaction history is updated."
+        },
+        {
+            "question": "Is storage added before code validation?",
+            "answer": "No, storage is added only after successful redeem code validation."
+        },
+        {
+            "question": "Can users redeem storage without login?",
+            "answer": "No, users must be logged in to redeem storage."
+        },
+        {
+            "question": "Where can users view storage redemption records?",
+            "answer": "Storage redemption records are available in Wallet Transaction History."
+        },
+        {
+            "question": "Why is my storage redeem code rejected?",
+            "answer": "Verify code availability, validity, and redemption status."
+        },
+        {
+            "question": "Does redemption update storage balance automatically?",
+            "answer": "Yes, storage balance updates after successful redemption."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Storage redeem code is invalid.",
+            "solution": "Verify the entered code and ensure it is correct."
+        },
+        {
+            "issue": "Storage redeem code is already used.",
+            "solution": "Use a valid unused storage redeem code."
+        },
+        {
+            "issue": "Storage is not added after redemption.",
+            "solution": "Verify redemption status and transaction creation."
+        },
+        {
+            "issue": "Redeem Storage drawer is not opening.",
+            "solution": "Verify Wallet availability and user login status."
+        },
+        {
+            "issue": "Transaction history is not updated.",
+            "solution": "Verify successful storage redemption processing."
+        }
+    ],
+    "related_actions": [
+        "Send Storage",
+        "Generate Storage Redeem Code",
+        "View Storage Balance",
+        "View Storage Usage Limit",
+        "View Transaction Details",
+        "Wallet Change Impact Analysis"
+    ]
+}

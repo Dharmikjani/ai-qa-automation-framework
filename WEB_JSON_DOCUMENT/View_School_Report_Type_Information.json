@@ -1,0 +1,175 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.school_report_type_information.view",
+  "module": "Generate Reports",
+  "feature": "Report Types",
+  "action": "View School Report Type Information",
+  "summary": "View the available School Report Types supported by the Generate Reports module and understand their purpose.",
+  "purpose": "Allows authorized users to understand the available School Report Types and select the appropriate report before configuring report parameters and generating the report.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to access the Generate Reports module.",
+    "The Generate Reports dashboard must be available.",
+    "School Reports must be selected as the Report Type.",
+    "School Report Types must be configured in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select School Reports",
+      "description": "Choose School Reports from the Report Type options."
+    },
+    {
+      "step": 3,
+      "title": "Open School Report Type",
+      "description": "Locate the School Report Type dropdown displayed after selecting School Reports."
+    },
+    {
+      "step": 4,
+      "title": "View Available School Reports",
+      "description": "Review the available School Report Types and select the required report."
+    }
+  ],
+  "validation": [
+    "School Report Type is required when School Reports are selected.",
+    "Only supported School Report Types are displayed.",
+    "The selected School Report Type determines the additional report configuration fields.",
+    "Only one School Report Type can be selected for each report generation."
+  ],
+  "warnings": [
+    "School Report Type is available only after selecting School Reports.",
+    "Different School Report Types may display different configuration fields.",
+    "Verify the selected School Report Type before generating the report."
+  ],
+  "notes": [
+    "The Generate Reports module supports multiple School Report Types.",
+    "Available School Reports include Daily Book, Fee History, School Fee Collection, and User Leave History.",
+    "Some School Report Types require additional information such as Teacher selection or Date Range.",
+    "The selected School Report Type determines the report configuration displayed on the screen."
+  ],
+  "faq": [
+    {
+      "question": "What is School Report Type Information?",
+      "answer": "It provides information about the School Report Types available in the Generate Reports module."
+    },
+    {
+      "question": "Which School Report Types are available?",
+      "answer": "The available School Report Types are Daily Book, Fee History, School Fee Collection, and User Leave History."
+    },
+    {
+      "question": "When is School Report Type displayed?",
+      "answer": "School Report Type is displayed after selecting School Reports as the Report Type."
+    },
+    {
+      "question": "Is School Report Type mandatory?",
+      "answer": "Yes. A School Report Type must be selected when generating a School Report."
+    },
+    {
+      "question": "What is Daily Book?",
+      "answer": "Daily Book is one of the available School Report Types."
+    },
+    {
+      "question": "What is Fee History?",
+      "answer": "Fee History is one of the available School Report Types."
+    },
+    {
+      "question": "What is School Fee Collection?",
+      "answer": "School Fee Collection is one of the available School Report Types."
+    },
+    {
+      "question": "What is User Leave History?",
+      "answer": "User Leave History is one of the available School Report Types."
+    },
+    {
+      "question": "Can I change the School Report Type?",
+      "answer": "Yes. You can select a different School Report Type before generating the report."
+    },
+    {
+      "question": "Why do additional fields appear after selecting a School Report Type?",
+      "answer": "Some School Report Types require additional information such as Teacher selection or Date Range."
+    },
+    {
+      "question": "Can School Master Admin view School Report Type Information?",
+      "answer": "Yes. School Master Admin can view all available School Report Types and generate School Reports."
+    },
+    {
+      "question": "Can Authorized Admin Staff view School Report Type Information?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can view available School Report Types."
+    },
+    {
+      "question": "Can Teacher view School Report Type Information?",
+      "answer": "No. Teachers cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Class Teacher view School Report Type Information?",
+      "answer": "No. Class Teachers cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Student view School Report Type Information?",
+      "answer": "No. Students cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Parent view School Report Type Information?",
+      "answer": "No. Parents cannot access the Generate Reports module."
+    },
+    {
+      "question": "Which School Report Types are available?",
+      "answer": "The Generate Reports module supports Daily Book, Fee History, School Fee Collection, and User Leave History."
+    },
+    {
+      "question": "When is School Report Type available?",
+      "answer": "School Report Type is displayed only after selecting School Reports as the Report Type."
+    },
+    {
+      "question": "Is selecting a School Report Type mandatory?",
+      "answer": "Yes. A School Report Type must be selected before generating a School Report."
+    },
+    {
+      "question": "Does the selected School Report Type affect the report configuration?",
+      "answer": "Yes. The selected School Report Type determines the additional report configuration fields, such as Teacher selection or Date Range, where applicable."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "School Report Type is not displayed.",
+      "solution": "Verify that School Reports have been selected as the Report Type."
+    },
+    {
+      "issue": "Required School Report Type is missing.",
+      "solution": "Ensure the required School Report Type is configured and available."
+    },
+    {
+      "issue": "Additional report fields are not displayed.",
+      "solution": "Select the appropriate School Report Type that requires those fields."
+    },
+    {
+      "issue": "Unable to select a School Report Type.",
+      "solution": "Refresh the Generate Reports page and verify your access permissions."
+    },
+    {
+      "issue": "Generate Report button remains disabled.",
+      "solution": "Select a valid School Report Type and complete all other mandatory fields."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

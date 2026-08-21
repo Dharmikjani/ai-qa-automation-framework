@@ -1,0 +1,173 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.academic_information.subjects.select",
+  "module": "School Profile",
+  "feature": "Academic Information",
+  "action": "Select Subjects",
+  "summary": "Select or unselect Subjects for the selected Standards while editing the school's Academic Information.",
+  "purpose": "Allows authorized users to associate the required Subjects with selected Standards so that the school's academic structure accurately reflects the subjects offered by the school.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to edit Academic Information.",
+    "The school's Basic Information must be saved successfully.",
+    "The Board of Education and Medium of Instruction must already be configured.",
+    "At least one Standard must be selected.",
+    "Subjects must be available for the selected Standard.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Academic Information",
+      "description": "Navigate to the School Profile module and open the Academic Information section."
+    },
+    {
+      "step": 2,
+      "title": "Edit Academic Information",
+      "description": "Click Edit to modify the academic configuration."
+    },
+    {
+      "step": 3,
+      "title": "Select Standard",
+      "description": "Choose the Standard for which Subjects need to be selected."
+    },
+    {
+      "step": 4,
+      "title": "View Available Subjects",
+      "description": "Review the Subjects mapped to the selected Standard."
+    },
+    {
+      "step": 5,
+      "title": "Select or Unselect Subjects",
+      "description": "Choose the required Subjects or remove the selection for Subjects that are not applicable."
+    },
+    {
+      "step": 6,
+      "title": "Review Selection",
+      "description": "Verify the selected Subjects before saving."
+    },
+    {
+      "step": 7,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the Subject selection."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit Academic Information.",
+    "The Board of Education and Medium of Instruction must already be configured.",
+    "A Standard must be selected before selecting Subjects.",
+    "Only Subjects mapped to the selected Standard can be selected.",
+    "The selected Subjects must belong to the configured Board of Education and Medium of Instruction."
+  ],
+  "warnings": [
+    "Only Subjects mapped to the selected Standard are displayed.",
+    "Subjects cannot be deleted from the Academic Information screen.",
+    "Review the selected Subjects carefully before saving.",
+    "Changes become effective only after the Academic Information is successfully saved."
+  ],
+  "notes": [
+    "Subjects are displayed based on the selected Standard.",
+    "Only active Subjects configured in the Entity Master Module are available.",
+    "Users can only select or unselect Subjects.",
+    "Board of Education and Medium of Instruction remain read-only during this process.",
+    "Only authorized users can update Subject selections."
+  ],
+  "faq": [
+    {
+      "question": "What is Select Subjects?",
+      "answer": "It allows authorized users to select or unselect Subjects for the selected Standards."
+    },
+    {
+      "question": "Who can select Subjects?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can select Subjects."
+    },
+    {
+      "question": "Can I select Subjects without selecting a Standard?",
+      "answer": "No. A Standard must be selected before Subjects can be selected."
+    },
+    {
+      "question": "Where do the available Subjects come from?",
+      "answer": "The available Subjects are retrieved from the active academic hierarchy configured in the Entity Master Module."
+    },
+    {
+      "question": "Can I select multiple Subjects?",
+      "answer": "Yes. Multiple Subjects can be selected for a Standard."
+    },
+    {
+      "question": "Can I unselect previously selected Subjects?",
+      "answer": "Yes. Users can select or unselect Subjects while editing Academic Information."
+    },
+    {
+      "question": "Can I delete a Subject?",
+      "answer": "No. Subjects cannot be deleted from the Academic Information screen."
+    },
+    {
+      "question": "Why are some Subjects unavailable?",
+      "answer": "Only active Subjects mapped to the selected Standard are displayed."
+    },
+    {
+      "question": "When do the selected Subjects become effective?",
+      "answer": "The selected Subjects become part of the school's academic structure after the Academic Information is saved."
+    },
+    {
+      "question": "Can I change the Board of Education while selecting Subjects?",
+      "answer": "No. The Board of Education remains read-only after configuration."
+    },
+    {
+      "question": "Can School Master Admin select Subjects?",
+      "answer": "Yes. School Master Admin has full permission to select Subjects."
+    },
+    {
+      "question": "Can Authorized Admin Staff select Subjects?",
+      "answer": "Yes. Authorized Admin Staff can select Subjects according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers select Subjects?",
+      "answer": "No. Teachers have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Students select Subjects?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents select Subjects?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "What happens after selecting Subjects?",
+      "answer": "The selected Subjects become associated with the selected Standards after the updated Academic Information is successfully saved."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No Subjects are displayed.",
+      "solution": "Verify that a Standard is selected and that active Subjects are available for that Standard."
+    },
+    {
+      "issue": "Unable to save Subject selection.",
+      "solution": "Verify that the selected Subjects belong to the selected Standard."
+    },
+    {
+      "issue": "Some Subjects are missing.",
+      "solution": "Only active Subjects mapped to the selected Standard are displayed."
+    },
+    {
+      "issue": "Access denied while selecting Subjects.",
+      "solution": "Verify that your account has permission to edit Academic Information."
+    },
+    {
+      "issue": "Changes are not reflected.",
+      "solution": "Refresh the School Profile after successfully saving the Academic Information."
+    }
+  ],
+  "related_actions": [
+    "View Academic Information",
+    "Edit Academic Information",
+    "Select Standards",
+    "Add Subject to Standard",
+    "Configure Board of Education",
+    "Configure Medium of Instruction"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+    "application": "WEB_APP",
+    "code": "subject.group.view_primary",
+    "module": "Manage Subject Groups",
+    "feature": "Dashboard & Viewing",
+    "action": "View Ungrouped Primary Subjects",
+    "summary": "View subjects that are currently not assigned to any optional subject group within a standard.",
+    "purpose": "Helps administrators identify which subjects are mandatory or still available to be grouped as optional electives.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "Primary subjects must be assigned to the Standard."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Expand Standard",
+            "description": "Click on a Standard in the dashboard."
+        },
+        {
+            "step": 2,
+            "title": "View Primary Subjects",
+            "description": "Review the list of primary subjects that are not assigned to any group."
+        }
+    ],
+    "validation": [
+        "Subjects listed here are available for selection when creating a new subject group."
+    ],
+    "warnings": [
+        "Once a subject is added to a group, it is removed from this primary ungrouped list."
+    ],
+    "notes": [
+        "These subjects are displayed as read-only in this view."
+    ],
+    "faq": [
+        {
+            "question": "What does the Primary Subjects section show?",
+            "answer": "It shows all subjects under a Standard that have not been put into any optional subject group."
+        },
+        {
+            "question": "Can I edit the primary subject from here?",
+            "answer": "No, they are read-only here. To edit them, you must use the Subject Management module."
+        },
+        {
+            "question": "Why did a subject disappear from this list?",
+            "answer": "Because it was assigned to a Subject Group. A subject can only belong to one group."
+        },
+        {
+            "question": "Are all active subjects shown in this list?",
+            "answer": "Only those active subjects that are not assigned to a group for this specific standard."
+        },
+        {
+            "question": "How do I add a completely new primary subject to this list?",
+            "answer": "You must go to the main Subject Management module to create a new primary subject."
+        },
+        {
+            "question": "Can a subject be in multiple optional groups?",
+            "answer": "No, a subject can only belong to a maximum of one group per Standard."
+        },
+        {
+            "question": "Can I delete a primary subject from this screen?",
+            "answer": "No, this is a read-only view. Deletions must be done in Subject Management."
+        },
+        {
+            "question": "What if a subject is mandatory for all students?",
+            "answer": "Leave it as a primary subject; do not add it to an optional subject group."
+        },
+        {
+            "question": "Do inactive subjects appear here?",
+            "answer": "No, only active subjects are displayed."
+        },
+        {
+            "question": "Is there a limit to how many ungrouped subjects can exist?",
+            "answer": "No, there is no system limit on the number of primary subjects."
+        },
+        {
+            "question": "I am a Student. Can I view ungrouped primary subjects?",
+            "answer": "No, Students do not have access to view ungrouped primary subjects."
+        },
+        {
+            "question": "I am a Parent. Can I view ungrouped primary subjects?",
+            "answer": "No, Parents do not have access to view ungrouped primary subjects."
+        },
+        {
+            "question": "I am a Teacher. Can I view ungrouped primary subjects?",
+            "answer": "Yes, Teachers have access to view ungrouped primary subjects."
+        },
+        {
+            "question": "I am a Class teacher. Can I view ungrouped primary subjects?",
+            "answer": "Yes, Class teachers have access to view ungrouped primary subjects."
+        },
+        {
+            "question": "I am a School master Admin. Can I view ungrouped primary subjects?",
+            "answer": "Yes, School master Admins have access to view ungrouped primary subjects."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view ungrouped primary subjects?",
+            "answer": "Yes, Authorized Admin Staffs have access to view ungrouped primary subjects."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot find a specific subject to create a group.",
+            "solution": "Check if it is already assigned to another group, or verify it is active in Subject Management."
+        }
+    ],
+    "related_actions": [
+        "Create Optional Subject Group"
+    ]
+}

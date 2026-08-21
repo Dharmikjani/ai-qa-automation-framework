@@ -1,0 +1,167 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.submit",
+  "module": "Complete School Information",
+  "feature": "School Information",
+  "action": "Submit School Information",
+  "summary": "Submit the completed school information for final processing, approval, or publication according to the configured workflow.",
+  "purpose": "Allows authorized users to submit the completed and validated school profile after reviewing all required information so it can proceed to the next stage of the configured workflow.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to submit School Information.",
+    "The school profile must already exist.",
+    "All mandatory School Information must be completed.",
+    "School Information should pass all required validations.",
+    "A School master Admin can submit School Information.",
+    "An Authorized Admin Staff member can submit School Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Review School Information",
+      "description": "Verify that all required school profile sections are complete and accurate."
+    },
+    {
+      "step": 3,
+      "title": "Validate Information",
+      "description": "Ensure all mandatory validations are completed successfully."
+    },
+    {
+      "step": 4,
+      "title": "Click Submit",
+      "description": "Select the Submit School Information option."
+    },
+    {
+      "step": 5,
+      "title": "Confirm Submission",
+      "description": "Review the submission confirmation message and confirm the submission."
+    },
+    {
+      "step": 6,
+      "title": "Submission Completed",
+      "description": "The system submits the School Information for the next configured workflow stage, such as approval or publication."
+    }
+  ],
+  "validation": [
+    "The user must have permission to submit School Information.",
+    "The school profile must exist.",
+    "All mandatory School Information must be completed.",
+    "School Information must pass all configured validation rules.",
+    "The submission should complete successfully."
+  ],
+  "warnings": [
+    "Incomplete School Information may prevent successful submission.",
+    "Review all information carefully before submitting.",
+    "Only authorized users can submit School Information.",
+    "Depending on the workflow, editing may be restricted after submission until further action is completed."
+  ],
+  "notes": [
+    "Only validated School Information should be submitted.",
+    "Submission does not automatically guarantee approval if an approval workflow is configured.",
+    "Submitted School Information proceeds to the next configured workflow stage.",
+    "The submission status is maintained by the system.",
+    "Only authorized users can submit School Information."
+  ],
+  "faq": [
+    {
+      "question": "What is Submit School Information?",
+      "answer": "It allows authorized users to submit completed School Information for the next configured workflow stage."
+    },
+    {
+      "question": "Who can submit School Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can submit School Information."
+    },
+    {
+      "question": "Do I need to complete all required information before submitting?",
+      "answer": "Yes. All mandatory School Information must be completed before submission."
+    },
+    {
+      "question": "Is validation required before submission?",
+      "answer": "Yes. School Information should successfully pass all required validations before submission."
+    },
+    {
+      "question": "Can I review the information before submitting?",
+      "answer": "Yes. Users should review all School Information before confirming submission."
+    },
+    {
+      "question": "Can I cancel the submission before confirming?",
+      "answer": "Yes. Users can cancel the submission before confirming it."
+    },
+    {
+      "question": "What happens after submission?",
+      "answer": "The School Information moves to the next configured workflow stage, such as approval, verification, or publication."
+    },
+    {
+      "question": "Can I edit School Information after submission?",
+      "answer": "Editing depends on the configured workflow and user permissions."
+    },
+    {
+      "question": "Does submission automatically publish the School Information?",
+      "answer": "Not always. Publication depends on the configured workflow and approval process."
+    },
+    {
+      "question": "Can I submit School Information multiple times?",
+      "answer": "Submission availability depends on the current workflow status and system configuration."
+    },
+    {
+      "question": "Can School Master Admin submit School Information?",
+      "answer": "Yes. School Master Admin has full permission to submit School Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff submit School Information?",
+      "answer": "Yes. Authorized Admin Staff can submit School Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers submit School Information?",
+      "answer": "No. Teachers do not have permission to submit complete School Information."
+    },
+    {
+      "question": "Can Students submit School Information?",
+      "answer": "No. Students do not have permission to submit complete School Information."
+    },
+    {
+      "question": "Can Parents submit School Information?",
+      "answer": "No. Parents do not have permission to submit complete School Information."
+    },
+    {
+      "question": "How do I know if the submission was successful?",
+      "answer": "The system displays a successful submission confirmation and updates the School Information status."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to submit School Information.",
+      "solution": "Verify that all mandatory information has been completed and successfully validated."
+    },
+    {
+      "issue": "Submit option is not available.",
+      "solution": "Verify that your account has permission to submit School Information and that the workflow allows submission."
+    },
+    {
+      "issue": "Submission validation failed.",
+      "solution": "Review the validation messages, correct the identified issues, and try submitting again."
+    },
+    {
+      "issue": "Access denied while submitting School Information.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Submission completed but status is not updated.",
+      "solution": "Refresh the page or verify the workflow status after the submission process finishes."
+    }
+  ],
+  "related_actions": [
+    "Validate School Information",
+    "Preview School Information",
+    "Download School Information",
+    "View Complete School Information",
+    "View Profile Completion Progress",
+    "Publish School Information"
+  ]
+}

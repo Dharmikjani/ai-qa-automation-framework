@@ -1,0 +1,134 @@
+{
+    "application": "WEB_APP",
+    "code": "greetings.template.delete",
+    "module": "Greetings Management",
+    "feature": "Greeting Template Management",
+    "action": "Delete Greeting Template",
+    "summary": "Delete an existing greeting template from the templates list.",
+    "purpose": "Allows administrators and staff to permanently remove templates that are outdated or created in error.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage greetings.",
+        "The template to be deleted must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Template List",
+            "description": "Navigate to the Greetings Templates List and choose the category."
+        },
+        {
+            "step": 2,
+            "title": "Select Template",
+            "description": "Locate the greeting template you want to delete."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Click the Delete icon or button next to the template."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Deletion",
+            "description": "Confirm the prompt to permanently delete the template."
+        }
+    ],
+    "validation": [
+        "The template must exist.",
+        "User confirmation must be received.",
+        "The user must have permission to delete templates."
+    ],
+    "warnings": [
+        "Deleting a template is a permanent action and cannot be undone.",
+        "If you delete the default template, ensure you mark another template as default; otherwise, greetings for that category will stop displaying."
+    ],
+    "notes": [
+        "Deleted templates are removed from the greeting template list immediately."
+    ],
+    "faq": [
+        {
+            "question": "Can I delete a greeting template?",
+            "answer": "Yes. Authorized users can permanently remove any greeting template."
+        },
+        {
+            "question": "Who can delete templates?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Can Students or Parents delete templates?",
+            "answer": "No. Students and Parents do not have administrative access."
+        },
+        {
+            "question": "What happens if I delete a default template?",
+            "answer": "Greetings for that category will stop displaying until you mark another template as default."
+        },
+        {
+            "question": "Is deletion permanent?",
+            "answer": "Yes. Once confirmed, the template is deleted and cannot be recovered."
+        },
+        {
+            "question": "Does deleting a template affect past generated cards?",
+            "answer": "No, past displayed greeting logs are preserved, but the template cannot be reused."
+        },
+        {
+            "question": "Why is the delete button missing?",
+            "answer": "Ensure your user account has correct permissions to manage greetings."
+        },
+        {
+            "question": "Can I cancel a delete request?",
+            "answer": "Yes, clicking 'Cancel' in the confirmation prompt will abort the deletion."
+        },
+        {
+            "question": "Does deleting a template call a backend API?",
+            "answer": "Yes, it triggers a delete API to clean up database and image records."
+        },
+        {
+            "question": "How long does it take for deletion to reflect?",
+            "answer": "The template is removed from the list immediately upon confirmation."
+        },
+        {
+            "question": "Can I delete templates currently in use?",
+            "answer": "If it is the default template, the system allows deletion but warns you to assign a new default."
+        },
+        {
+            "question": "Does deleting a template delete the associated image?",
+            "answer": "Yes, the system cleans up the uploaded image from server storage."
+        },
+        {
+            "question": "Can I delete all templates in a category?",
+            "answer": "Yes, but remember that no greeting cards will display for that category if empty."
+        },
+        {
+            "question": "Can Class Teachers delete templates?",
+            "answer": "Yes, if they have the required delete privileges."
+        },
+        {
+            "question": "Is there a limit on how many templates I can delete?",
+            "answer": "No, you can delete as many templates as required."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is disabled.",
+            "solution": "Verify that you have delete permissions for Greetings Management."
+        },
+        {
+            "issue": "Deleted template is still visible.",
+            "solution": "Refresh the page to clear the cache and update the template list."
+        },
+        {
+            "issue": "No template available error.",
+            "solution": "If you deleted the last template, create a new one to enable greetings again."
+        }
+    ],
+    "related_actions": [
+        "Create Greeting Template",
+        "Edit Greeting Template",
+        "View Greeting Templates List"
+    ]
+}

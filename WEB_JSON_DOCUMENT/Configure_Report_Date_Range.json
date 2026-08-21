@@ -1,0 +1,185 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.date_range.configure",
+  "module": "Generate Reports",
+  "feature": "School Report Configuration",
+  "action": "Configure Report Date Range",
+  "summary": "Configure the Start Date and End Date for reports that require a date range before generating the report.",
+  "purpose": "Allows authorized users to define the reporting period for applicable reports by selecting a Start Date and End Date, ensuring the generated report contains data only for the specified date range.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "A Report Type requiring a date range must be selected.",
+    "If applicable, a School Report Type must be selected.",
+    "The report must support Start Date and End Date filtering."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select Report Type",
+      "description": "Choose the required Report Type and School Report Type, if applicable."
+    },
+    {
+      "step": 3,
+      "title": "Enter Start Date",
+      "description": "Select the Start Date for the report."
+    },
+    {
+      "step": 4,
+      "title": "Enter End Date",
+      "description": "Select the End Date for the report."
+    },
+    {
+      "step": 5,
+      "title": "Review Date Range",
+      "description": "Verify the selected reporting period before generating the report."
+    },
+    {
+      "step": 6,
+      "title": "Generate Report",
+      "description": "Generate the report using the selected date range."
+    }
+  ],
+  "validation": [
+    "Start Date is required for applicable reports.",
+    "End Date is required for applicable reports.",
+    "Both dates must be provided before generating the report.",
+    "Required fields must be completed before the Generate Report button is enabled."
+  ],
+  "warnings": [
+    "The generated report includes data only within the selected date range.",
+    "Verify the selected Start Date and End Date before generating the report.",
+    "Changing the date range changes the data included in the generated report."
+  ],
+  "notes": [
+    "Date Range is required only for applicable reports.",
+    "The reporting period is defined using the selected Start Date and End Date.",
+    "The selected date range is used while generating the report.",
+    "Users can modify the date range before generating the report."
+  ],
+  "faq": [
+    {
+      "question": "What is Configure Report Date Range?",
+      "answer": "It allows users to specify the Start Date and End Date for reports that support date-based filtering."
+    },
+    {
+      "question": "When is Date Range available?",
+      "answer": "Date Range is displayed only for reports that require Start Date and End Date."
+    },
+    {
+      "question": "Is Start Date mandatory?",
+      "answer": "Yes. Start Date is required for applicable reports."
+    },
+    {
+      "question": "Is End Date mandatory?",
+      "answer": "Yes. End Date is required for applicable reports."
+    },
+    {
+      "question": "Do all reports require a Date Range?",
+      "answer": "No. Only applicable reports require Start Date and End Date."
+    },
+    {
+      "question": "Can I change the selected dates?",
+      "answer": "Yes. The Start Date and End Date can be modified before generating the report."
+    },
+    {
+      "question": "What data is included in the report?",
+      "answer": "The report includes data that matches the selected reporting period."
+    },
+    {
+      "question": "Can I generate a report without selecting dates?",
+      "answer": "Only if the selected report does not require a Date Range."
+    },
+    {
+      "question": "What happens after selecting the date range?",
+      "answer": "The selected Start Date and End Date become part of the report configuration."
+    },
+    {
+      "question": "Why is the Date Range not displayed?",
+      "answer": "The selected report may not require Start Date and End Date."
+    },
+    {
+      "question": "Can School Master Admin configure the Report Date Range?",
+      "answer": "Yes. School Master Admin can configure the Report Date Range."
+    },
+    {
+      "question": "Can Authorized Admin Staff configure the Report Date Range?",
+      "answer": "Yes. Authorized Admin Staff can configure the Report Date Range if they have the required permission."
+    },
+    {
+      "question": "Can Teacher configure the Report Date Range?",
+      "answer": "No. Teachers cannot configure the Report Date Range."
+    },
+    {
+      "question": "Can Class Teacher configure the Report Date Range?",
+      "answer": "No. Class Teachers cannot configure the Report Date Range."
+    },
+    {
+      "question": "Can Student configure the Report Date Range?",
+      "answer": "No. Students cannot configure the Report Date Range."
+    },
+    {
+      "question": "Can Parent configure the Report Date Range?",
+      "answer": "No. Parents cannot configure the Report Date Range."
+    },
+    {
+      "question": "Can I configure a Start Date and End Date for a report?",
+      "answer": "Yes. You can configure a Start Date and End Date for reports that support date-based filtering."
+    },
+    {
+      "question": "Can I generate a report without selecting a Date Range?",
+      "answer": "Yes. Only reports that do not require a Date Range can be generated without selecting Start Date and End Date."
+    },
+    {
+      "question": "Can I change the Report Date Range before generating the report?",
+      "answer": "Yes. You can modify the Start Date and End Date before generating the report."
+    },
+    {
+      "question": "Can I use the Report Date Range for all Report Types?",
+      "answer": "No. The Report Date Range is available only for reports that support date-based filtering."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Date Range fields are not displayed.",
+      "solution": "Verify that the selected report supports Start Date and End Date."
+    },
+    {
+      "issue": "Generate Report button is disabled.",
+      "solution": "Complete the required Start Date and End Date fields if they are applicable."
+    },
+    {
+      "issue": "Generated report contains unexpected data.",
+      "solution": "Verify the selected Start Date and End Date before generating the report."
+    },
+    {
+      "issue": "Unable to select the reporting period.",
+      "solution": "Refresh the Generate Reports page and configure the report again."
+    },
+    {
+      "issue": "Date Range is missing for a report.",
+      "solution": "Only reports that support date-based filtering display the Start Date and End Date fields."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.group.expand_collapse",
+    "module": "Designation",
+    "feature": "Designation List",
+    "action": "Expand / Collapse Designation Group",
+    "summary": "Expand or collapse designation sections to view or hide designation details.",
+    "purpose": "Allows users to manage the visibility of grouped designation information by expanding or collapsing user type and designation category sections.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "User must have View Designations permission.",
+        "Designation List must be loaded successfully."
+    ],
+    "permission_required": {
+        "permission": "View Designations",
+        "description": "Required to access and view designation groups."
+    },
+    "group_structure": [
+        {
+            "level": "User Type",
+            "examples": [
+                "Teacher",
+                "Student",
+                "School Admin",
+                "Parents"
+            ]
+        },
+        {
+            "level": "Designation Category",
+            "examples": [
+                "Teaching Staff",
+                "Non-Teaching Staff",
+                "Management Staff",
+                "Student Category",
+                "Parents Category"
+            ]
+        },
+        {
+            "level": "Designation Name",
+            "description": "Displays individual designation names under the selected category."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation List",
+            "description": "Navigate to the Designation List page."
+        },
+        {
+            "step": 2,
+            "title": "Select Group Section",
+            "description": "Select the required User Type or Designation Category section."
+        },
+        {
+            "step": 3,
+            "title": "Expand Group",
+            "description": "Expand the selected section to view available designation details."
+        },
+        {
+            "step": 4,
+            "title": "View Designation Names",
+            "description": "Review designation names available under the selected category."
+        },
+        {
+            "step": 5,
+            "title": "Collapse Group",
+            "description": "Collapse the section to hide designation details."
+        }
+    ],
+    "behavior": [
+        {
+            "action": "Expand",
+            "result": "Displays child sections and designation names."
+        },
+        {
+            "action": "Collapse",
+            "result": "Hides child sections and designation names."
+        }
+    ],
+    "validation": [
+        "Only users with View Designations permission can expand designation groups.",
+        "User Type groups should display correctly.",
+        "Designation Category groups should display correctly.",
+        "Designation names should load under the correct category.",
+        "Expand and collapse actions should not modify designation data."
+    ],
+    "warnings": [
+        "Users without View Designations permission cannot view designation groups.",
+        "Expand/collapse only changes display visibility.",
+        "It does not create, update, or delete designation records."
+    ],
+    "notes": [
+        "Designation groups are organized by User Type and Category.",
+        "Users can expand required sections to view details.",
+        "Users can collapse sections to simplify the list view.",
+        "The action only affects the user interface display.",
+        "Designation data remains unchanged."
+    ],
+    "faq": [
+        {
+            "question": "What is Expand / Collapse Designation Group?",
+            "answer": "It allows users to show or hide designation details within grouped sections."
+        },
+        {
+            "question": "Who can expand or collapse designation groups?",
+            "answer": "Users with View Designations permission can expand or collapse designation groups."
+        },
+        {
+            "question": "Can a user expand designation groups without View Designations permission?",
+            "answer": "No, users without View Designations permission cannot access designation groups."
+        },
+        {
+            "question": "What groups can be expanded?",
+            "answer": "User Type and Designation Category groups can be expanded."
+        },
+        {
+            "question": "Does expanding a group change designation data?",
+            "answer": "No, expand and collapse only changes the display view."
+        },
+        {
+            "question": "Can users see designation names after expanding a category?",
+            "answer": "Yes, available designation names are displayed under the selected category."
+        },
+        {
+            "question": "Why can't I expand designation groups?",
+            "answer": "Verify View Designations permission and Designation List access."
+        },
+        {
+            "question": "Can expand/collapse actions affect other users?",
+            "answer": "No, it only changes the current user's view."
+        },
+        {
+            "question": "Are master designations affected by expand/collapse?",
+            "answer": "No, expand/collapse does not modify master or custom designations."
+        },
+        {
+            "question": "Can users manage designations from expand view?",
+            "answer": "Management actions depend on Add, Update, and Delete Designations permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Designation groups cannot be expanded.",
+            "solution": "Verify View Designations permission."
+        },
+        {
+            "issue": "Designation names are not displayed after expansion.",
+            "solution": "Verify designation category mapping."
+        },
+        {
+            "issue": "Wrong designations appear under a category.",
+            "solution": "Verify user type and category configuration."
+        },
+        {
+            "issue": "Expand/collapse option is not available.",
+            "solution": "Verify Designation List access."
+        },
+        {
+            "issue": "User can view groups without permission.",
+            "solution": "Review role-based permission settings."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Add Designation",
+        "Edit Designation",
+        "Delete Designation",
+        "Designation Permission Based Access"
+    ]
+}

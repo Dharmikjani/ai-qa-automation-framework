@@ -1,0 +1,157 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.delete_folder",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "Delete Institute Storage Folder",
+    "summary": "Delete folders from School/Institute Storage according to assigned permissions.",
+    "purpose": "Allows authorized users to permanently remove unnecessary folders and their contents from shared institute storage while maintaining permission-based storage control.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have Delete Folder permission in Institute Storage.",
+        "Institute Storage access must be granted to the user.",
+        "The selected folder must exist inside an accessible institute storage area.",
+        "The user must have permission to delete the selected folder.",
+        "A Teacher can delete folders only inside assigned institute storage areas.",
+        "Authorized Staff can delete folders only inside assigned institute storage areas.",
+        "School master Admin can delete folders across institute storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area based on assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Select Folder",
+            "description": "Select the institute storage folder that needs to be deleted."
+        },
+        {
+            "step": 4,
+            "title": "Choose Delete Option",
+            "description": "Select the Delete action from available folder actions."
+        },
+        {
+            "step": 5,
+            "title": "Review Confirmation Message",
+            "description": "Review the deletion confirmation message before permanently removing the folder."
+        },
+        {
+            "step": 6,
+            "title": "Confirm Folder Deletion",
+            "description": "Confirm the delete action to remove the selected folder and its contents."
+        },
+        {
+            "step": 7,
+            "title": "Verify Folder Removal",
+            "description": "Confirm that the deleted folder is removed from the institute storage structure."
+        }
+    ],
+    "validation": [
+        "The user must have Delete Folder permission.",
+        "The selected folder must exist.",
+        "The folder must belong to an accessible institute storage area.",
+        "Delete confirmation must be completed before removal.",
+        "Deletion must follow institute storage permission rules."
+    ],
+    "warnings": [
+        "Deleting a folder permanently removes the folder and its contents.",
+        "Files and sub-folders inside the deleted folder will also be removed.",
+        "Users should verify the selected folder before confirming deletion.",
+        "Deleted institute storage content may affect users who have access to that storage area.",
+        "Delete action cannot be performed without required permissions."
+    ],
+    "notes": [
+        "Institute Storage folders are shared organizational folders.",
+        "Folder deletion requires appropriate permission.",
+        "A confirmation dialog is displayed before deletion.",
+        "Deleted folders and contents are permanently removed from storage.",
+        "School Admin can manage deletion according to full storage control permissions.",
+        "Teacher and Authorized Staff deletion access depends on assigned rights.",
+        "Teacher Personal Storage and Institute Storage operate independently."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Institute Storage Folder?",
+            "answer": "It allows authorized users to permanently remove folders from School/Institute Storage."
+        },
+        {
+            "question": "Who can delete institute storage folders?",
+            "answer": "School Admin, Teachers, and Authorized Staff can delete folders if Delete Folder permission is assigned."
+        },
+        {
+            "question": "Can every teacher delete institute folders?",
+            "answer": "No. Teachers can delete only folders inside assigned institute storage areas."
+        },
+        {
+            "question": "Can Authorized Staff delete institute folders?",
+            "answer": "Yes, if Delete Folder permission is granted for the assigned storage area."
+        },
+        {
+            "question": "Is confirmation required before deleting a folder?",
+            "answer": "Yes. The system displays a confirmation message before permanently deleting the folder."
+        },
+        {
+            "question": "What happens when a folder is deleted?",
+            "answer": "The folder and all files and sub-folders inside it are permanently removed."
+        },
+        {
+            "question": "Can deleted institute folders be restored?",
+            "answer": "No. Deleted folders are permanently removed from storage."
+        },
+        {
+            "question": "Can School Admin delete any institute folder?",
+            "answer": "Yes. School Admin can delete folders according to full storage permissions."
+        },
+        {
+            "question": "Does deleting an institute folder affect Teacher Personal Storage?",
+            "answer": "No. Teacher Personal Storage and Institute Storage are separate systems."
+        },
+        {
+            "question": "Why can't I delete an institute folder?",
+            "answer": "Verify Delete Folder permission and folder access rights."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete option is not visible.",
+            "solution": "Verify that the user has Delete Folder permission in Institute Storage."
+        },
+        {
+            "issue": "Folder deletion fails.",
+            "solution": "Verify folder access, permission settings, and confirmation completion."
+        },
+        {
+            "issue": "Deleted folder is still visible.",
+            "solution": "Refresh the storage view and verify deletion completion."
+        },
+        {
+            "issue": "Teacher cannot delete institute folders.",
+            "solution": "Verify that Delete Folder permission is assigned for the storage area."
+        },
+        {
+            "issue": "Authorized Staff cannot delete folders.",
+            "solution": "Verify assigned institute storage permissions."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Create Institute Storage Folder",
+        "Upload Institute Storage File",
+        "Rename Institute Storage Folder",
+        "Move Institute Storage Folder",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control"
+    ]
+}

@@ -1,0 +1,180 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.standard_selection_behavior.view",
+  "module": "Generate Reports",
+  "feature": "Standard & Division Selection",
+  "action": "View Standard Selection Behavior",
+  "summary": "View how selecting a Standard automatically selects all Divisions associated with that Standard.",
+  "purpose": "Allows authorized users to understand the behavior of Standard selection while configuring report filters, making it easier to select all Divisions under a Standard in a single action.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "Student Reports or Teacher Reports must be selected as the Report Type.",
+    "The Standards & Divisions selection window must be available.",
+    "Standards and their Divisions must exist in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Standards & Divisions",
+      "description": "Open the Select Standard & Division window from the report filters."
+    },
+    {
+      "step": 2,
+      "title": "View Available Standards",
+      "description": "Review the list of available Standards and their associated Divisions."
+    },
+    {
+      "step": 3,
+      "title": "Select a Standard",
+      "description": "Select the checkbox for a Standard."
+    },
+    {
+      "step": 4,
+      "title": "Review Automatic Selection",
+      "description": "Verify that all Divisions under the selected Standard are automatically selected."
+    },
+    {
+      "step": 5,
+      "title": "Save Selection",
+      "description": "Click Save to apply the selected Standard and all associated Divisions to the report filters."
+    }
+  ],
+  "validation": [
+    "Selecting a Standard automatically selects all Divisions under that Standard.",
+    "All selected Divisions are applied to the report filters after saving.",
+    "Only available Standards and Divisions are displayed.",
+    "Users can select multiple Standards."
+  ],
+  "warnings": [
+    "Selecting a Standard automatically includes all its Divisions.",
+    "Review the selected Standards before saving.",
+    "Changing the Standard selection updates the associated Division selection."
+  ],
+  "notes": [
+    "Standard selection is designed to simplify selecting all Divisions for a Standard.",
+    "Each selected Standard automatically includes every Division configured under it.",
+    "Users can modify individual Division selections if required before saving.",
+    "The selected Standards and Divisions are applied to the report filters after clicking Save."
+  ],
+  "faq": [
+    {
+      "question": "What is Standard Selection Behavior?",
+      "answer": "It defines how the system behaves when a Standard is selected in the Standard & Division selection window."
+    },
+    {
+      "question": "What happens when I select a Standard?",
+      "answer": "All Divisions under the selected Standard are automatically selected."
+    },
+    {
+      "question": "Do I need to select each Division individually after selecting a Standard?",
+      "answer": "No. Selecting a Standard automatically selects all its Divisions."
+    },
+    {
+      "question": "Can I select multiple Standards?",
+      "answer": "Yes. Multiple Standards can be selected simultaneously."
+    },
+    {
+      "question": "Can I modify the selected Divisions after selecting a Standard?",
+      "answer": "Yes. Individual Divisions can be selected or deselected as required."
+    },
+    {
+      "question": "Will all Divisions be included in the generated report?",
+      "answer": "Yes. All Divisions under the selected Standard are included unless they are individually deselected."
+    },
+    {
+      "question": "When are the selected Standards applied?",
+      "answer": "The selected Standards and Divisions are applied after clicking Save."
+    },
+    {
+      "question": "Can I remove a Division after selecting a Standard?",
+      "answer": "Yes. Individual Divisions can be deselected without affecting other Standards."
+    },
+    {
+      "question": "Does selecting a Standard affect other Standards?",
+      "answer": "No. Only the selected Standard and its Divisions are affected."
+    },
+    {
+      "question": "Why were all Divisions selected automatically?",
+      "answer": "This is the default behavior of Standard selection to simplify report configuration."
+    },
+    {
+      "question": "Can School Master Admin view Standard Selection Behavior?",
+      "answer": "Yes. School Master Admin can view and use Standard Selection Behavior while configuring report filters."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Standard Selection Behavior?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can view and use Standard Selection Behavior."
+    },
+    {
+      "question": "Can Teacher view Standard Selection Behavior?",
+      "answer": "No. Teachers cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Class Teacher view Standard Selection Behavior?",
+      "answer": "No. Class Teachers cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Student view Standard Selection Behavior?",
+      "answer": "No. Students cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Parent view Standard Selection Behavior?",
+      "answer": "No. Parents cannot access the Generate Reports module."
+    },
+    {
+      "question": "What happens when I select a Standard?",
+      "answer": "Selecting a Standard automatically selects all Divisions associated with that Standard."
+    },
+    {
+      "question": "Can I deselect individual Divisions after selecting a Standard?",
+      "answer": "Yes. Individual Divisions can be selected or deselected independently before saving the selection."
+    },
+    {
+      "question": "Will all Divisions under a selected Standard be included in the report?",
+      "answer": "Yes. All Divisions are included unless one or more Divisions are individually deselected before saving."
+    },
+    {
+      "question": "Does selecting a Standard affect other Standards?",
+      "answer": "No. Selecting a Standard affects only that Standard and its associated Divisions."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Divisions are not selected after selecting a Standard.",
+      "solution": "Refresh the selection window and verify that Divisions are configured for the selected Standard."
+    },
+    {
+      "issue": "Some Divisions are missing.",
+      "solution": "Ensure that Divisions exist for the selected Standard."
+    },
+    {
+      "issue": "Unable to select a Standard.",
+      "solution": "Verify that the Standards & Divisions filter is available and your account has permission to generate reports."
+    },
+    {
+      "issue": "Selected Standards are not applied.",
+      "solution": "Click Save after selecting the Standard."
+    },
+    {
+      "issue": "Generated report does not include all expected Divisions.",
+      "solution": "Verify that the Standard and its Divisions were selected before generating the report."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.credit.redeem",
+    "module": "KIPI Wallet",
+    "feature": "Credit Management",
+    "action": "Redeem Credits",
+    "summary": "Allows users to redeem received credit redeem codes and add KIPI Credits to their wallet.",
+    "purpose": "Provides a secure process for users to claim transferred credits using a valid redeem code.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Valid credit redeem code must be available.",
+        "Redeem code must not be already used."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can redeem received credit codes."
+        },
+        {
+            "condition": "Invalid Redeem Code",
+            "result": "Redemption process is rejected."
+        }
+    ],
+    "redeem_validation_rules": [
+        {
+            "validation": "Code Availability",
+            "description": "System checks whether the redeem code exists."
+        },
+        {
+            "validation": "Code Validity",
+            "description": "System verifies whether the redeem code is valid."
+        },
+        {
+            "validation": "Already Redeemed Status",
+            "description": "System checks whether the code has already been used."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Redeem Credits",
+            "description": "User selects Redeem Credits option."
+        },
+        {
+            "step": 3,
+            "title": "Open Redeem Drawer",
+            "description": "System opens the redeem credit drawer."
+        },
+        {
+            "step": 4,
+            "title": "Enter Redeem Code",
+            "description": "User enters the received credit redeem code."
+        },
+        {
+            "step": 5,
+            "title": "Submit Redeem Request",
+            "description": "User submits the redeem code."
+        },
+        {
+            "step": 6,
+            "title": "Validate Redeem Code",
+            "description": "System validates code availability, validity, and redemption status."
+        },
+        {
+            "step": 7,
+            "title": "Add Credits",
+            "description": "System adds redeemed credits to user's wallet."
+        },
+        {
+            "step": 8,
+            "title": "Update Transaction History",
+            "description": "System creates credit redemption transaction entry."
+        }
+    ],
+    "successful_redemption_flow": [
+        {
+            "action": "Credit Addition",
+            "result": "Redeemed credits are added to user's wallet."
+        },
+        {
+            "action": "Transaction Creation",
+            "result": "Credit redemption transaction is recorded."
+        },
+        {
+            "action": "Balance Update",
+            "result": "Updated credit balance is displayed."
+        }
+    ],
+    "failed_redemption_flow": [
+        {
+            "condition": "Invalid Code",
+            "result": "Credits are not added."
+        },
+        {
+            "condition": "Already Redeemed Code",
+            "result": "Code cannot be used again."
+        },
+        {
+            "condition": "Unavailable Code",
+            "result": "Redemption request fails."
+        }
+    ],
+    "validation": [
+        "User must be logged in.",
+        "Redeem code must exist.",
+        "Redeem code must be valid.",
+        "Redeem code must not be already redeemed.",
+        "Credits should be added only after successful validation.",
+        "Transaction history should update after successful redemption."
+    ],
+    "warnings": [
+        "Invalid redeem codes cannot be redeemed.",
+        "Already used redeem codes cannot be reused.",
+        "Credits should not be added before validation completion.",
+        "Users should not share redeem codes with unauthorized users."
+    ],
+    "notes": [
+        "Redeem Credits allows users to claim transferred credits.",
+        "Receiver receives credits only after successful redemption.",
+        "Every successful redemption creates a transaction record.",
+        "Redeem codes provide secure credit transfer between users.",
+        "Credit balance updates automatically after redemption."
+    ],
+    "faq": [
+        {
+            "question": "What is Redeem Credits?",
+            "answer": "It allows users to claim received credit codes and add credits to their wallet."
+        },
+        {
+            "question": "Who can redeem credits?",
+            "answer": "Registered KIPI users can redeem valid credit codes."
+        },
+        {
+            "question": "Can a user redeem an invalid credit code?",
+            "answer": "No, invalid redeem codes cannot be redeemed."
+        },
+        {
+            "question": "Can a user redeem an already used redeem code?",
+            "answer": "No, an already redeemed code cannot be used again."
+        },
+        {
+            "question": "What happens after successful credit redemption?",
+            "answer": "Credits are added to the wallet and transaction history is updated."
+        },
+        {
+            "question": "Are credits added before code validation?",
+            "answer": "No, credits are added only after successful redeem code validation."
+        },
+        {
+            "question": "Can users redeem credits without logging in?",
+            "answer": "No, users must be logged in to redeem credits."
+        },
+        {
+            "question": "Where can users view redeemed credit records?",
+            "answer": "Redeemed credit records are available in Credit Transaction History."
+        },
+        {
+            "question": "Why is my redeem code rejected?",
+            "answer": "Verify code availability, validity, and redemption status."
+        },
+        {
+            "question": "Does redemption update credit balance automatically?",
+            "answer": "Yes, credit balance updates after successful redemption."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Redeem code is invalid.",
+            "solution": "Verify the entered code and ensure it is correct."
+        },
+        {
+            "issue": "Redeem code is already used.",
+            "solution": "Use a valid unused redeem code."
+        },
+        {
+            "issue": "Credits are not added after redemption.",
+            "solution": "Verify redemption status and transaction creation."
+        },
+        {
+            "issue": "Redeem drawer is not opening.",
+            "solution": "Verify Wallet availability and user login status."
+        },
+        {
+            "issue": "Transaction history is not updated.",
+            "solution": "Verify successful credit redemption processing."
+        }
+    ],
+    "related_actions": [
+        "Send Credits",
+        "Generate Credit Redeem Code",
+        "View Credit Balance",
+        "View Credit Transaction History",
+        "View Transaction Details",
+        "Wallet Change Impact Analysis"
+    ]
+}

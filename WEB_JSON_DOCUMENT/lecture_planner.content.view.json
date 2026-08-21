@@ -1,0 +1,142 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.content.view",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "View Lecture Content",
+    "summary": "View lecture content including chapters, topics, sub-topics, and teaching time linked with the Subject Index assigned to the lecture.",
+    "purpose": "Allows users to review planned lecture content and understand the curriculum topics associated with each lecture for effective topic tracking and syllabus coverage.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The lecture must exist in the Lecture Planner.",
+        "A Subject Index must be assigned to the lecture.",
+        "Subject Index data must be available for displaying chapters, topics, and sub-topics.",
+        "A Teacher can view lecture content only for the standards and subjects assigned to them.",
+        "A Class Teacher can view lecture content only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access lecture details."
+        },
+        {
+            "step": 2,
+            "title": "Select Lecture",
+            "description": "Open the required lecture from the lecture schedule view."
+        },
+        {
+            "step": 3,
+            "title": "Open Lecture Content",
+            "description": "View the content details associated with the selected lecture."
+        },
+        {
+            "step": 4,
+            "title": "Review Subject Index Content",
+            "description": "View Chapters, Topics, Sub Topics, and Teaching Time linked with the lecture."
+        },
+        {
+            "step": 5,
+            "title": "Review Topic Coverage",
+            "description": "Compare planned lecture topics with curriculum coverage information."
+        }
+    ],
+    "validation": [
+        "The selected lecture must exist.",
+        "Subject Index must be assigned to the lecture.",
+        "Chapter, Topic, and Sub Topic information must be available.",
+        "The user must have permission to view lecture content."
+    ],
+    "warnings": [
+        "Lecture content depends on the Subject Index assigned to the lecture.",
+        "If Subject Index data is unavailable, topic details may not be displayed.",
+        "Users can only view lecture content according to their assigned access permissions.",
+        "Changes in Subject Index can affect displayed lecture content."
+    ],
+    "notes": [
+        "Lecture content is displayed from the Subject Index assigned to the lecture.",
+        "The planner displays Chapters, Topics, Sub Topics, and Teaching Time.",
+        "Lecture content helps teachers track planned curriculum progress.",
+        "Topic completion information is linked with lecture content tracking.",
+        "Lecture content supports syllabus tracking and curriculum coverage measurement."
+    ],
+    "faq": [
+        {
+            "question": "What is View Lecture Content?",
+            "answer": "View Lecture Content allows users to see curriculum topics linked with a specific lecture."
+        },
+        {
+            "question": "Where does lecture content come from?",
+            "answer": "Lecture content is displayed from the Subject Index assigned to the lecture."
+        },
+        {
+            "question": "What information is displayed in lecture content?",
+            "answer": "It displays Chapters, Topics, Sub Topics, and Teaching Time."
+        },
+        {
+            "question": "What is Subject Index in Lecture Planner?",
+            "answer": "Subject Index contains the curriculum structure used to plan and track lecture topics."
+        },
+        {
+            "question": "Can Teachers view lecture content?",
+            "answer": "Yes. Teachers can view lecture content according to their assigned standards and subjects."
+        },
+        {
+            "question": "Can Class Teachers view lecture content?",
+            "answer": "Yes. Class Teachers can view lecture content for their assigned divisions or batches."
+        },
+        {
+            "question": "Why are topics not displayed in lecture content?",
+            "answer": "Verify that a Subject Index is assigned to the lecture and topic data is available."
+        },
+        {
+            "question": "Does lecture content help track syllabus completion?",
+            "answer": "Yes. Lecture content and completed topics are used to measure syllabus and curriculum coverage."
+        },
+        {
+            "question": "What is Teaching Time in lecture content?",
+            "answer": "Teaching Time represents the planned time allocated for covering the lecture topics."
+        },
+        {
+            "question": "Is lecture content connected with Logbook?",
+            "answer": "Yes. Lecture content tracking can be reviewed along with teacher Logbook information such as daily work, topics, sub-topics, lecture number, and time."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Lecture content is not displayed.",
+            "solution": "Verify that the lecture exists and a Subject Index is assigned."
+        },
+        {
+            "issue": "Topics or sub-topics are missing.",
+            "solution": "Verify that the Subject Index contains the required curriculum details."
+        },
+        {
+            "issue": "Incorrect lecture topics are displayed.",
+            "solution": "Review the assigned Subject Index and lecture configuration."
+        },
+        {
+            "issue": "Teacher cannot view lecture content.",
+            "solution": "Verify that the teacher has access to the assigned standards and subjects."
+        },
+        {
+            "issue": "Unable to access lecture content.",
+            "solution": "Verify that the user has permission to access the Lecture Planner module."
+        }
+    ],
+    "related_actions": [
+        "View Lecture Planner",
+        "View Lecture Schedule",
+        "Edit Lecture Topics",
+        "View Full Subject Index",
+        "View Topic Completion Tracking",
+        "View Syllabus Tracking",
+        "View Logbook"
+    ]
+}

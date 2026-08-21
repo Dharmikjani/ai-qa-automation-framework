@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.basic_information.view",
+  "module": "School Profile",
+  "feature": "Basic Information",
+  "action": "View Basic Information",
+  "summary": "View the school's primary information including contact details, branding, address, working days, and brochure from the School Profile.",
+  "purpose": "Allows users to view the school's primary information from a centralized location without modifying any data, ensuring quick access to the school's identity and contact information.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to view Basic Information.",
+    "The school profile must already exist.",
+    "Basic Information should be configured for the school.",
+    "A School master Admin can view the complete Basic Information.",
+    "An Authorized Admin Staff member can view Basic Information according to their assigned permissions.",
+    "Teachers can view the school's Basic Information.",
+    "Students can view the school's Basic Information.",
+    "Parents can view the school's Basic Information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Basic Information",
+      "description": "The Basic Information section opens automatically or can be selected from the available sections."
+    },
+    {
+      "step": 3,
+      "title": "Review School Details",
+      "description": "View the school's primary information displayed in the Basic Information section."
+    },
+    {
+      "step": 4,
+      "title": "Verify Required Information",
+      "description": "Review the displayed details such as school name, logo, contact information, address, working days, and brochure."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Basic Information.",
+    "The school profile must exist.",
+    "Only the latest saved Basic Information should be displayed.",
+    "Viewing Basic Information does not allow editing."
+  ],
+  "warnings": [
+    "Basic Information is displayed in read-only mode.",
+    "Some information may be unavailable if it has not yet been configured.",
+    "Board of Education and Medium of Instruction become read-only after configuration.",
+    "Users can only view information according to their assigned permissions."
+  ],
+  "notes": [
+    "Basic Information contains the school's primary identity and contact details.",
+    "The section displays School Name, School Logo, Cover Image, Email Address, Mobile Number, Website, Complete Address, Working Days, and School Brochure.",
+    "Board of Education and Medium of Instruction cannot be modified once configured.",
+    "Viewing Basic Information does not update any school records.",
+    "The displayed information reflects the latest saved school profile."
+  ],
+  "faq": [
+    {
+      "question": "What is Basic Information?",
+      "answer": "Basic Information displays the school's primary details such as name, logo, contact information, address, working days, and brochure."
+    },
+    {
+      "question": "Who can view Basic Information?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Basic Information according to their permissions."
+    },
+    {
+      "question": "What details are displayed in Basic Information?",
+      "answer": "It displays School Name, School Logo, Cover Image, Email Address, Mobile Number, Website, Complete Address, Working Days, and School Brochure."
+    },
+    {
+      "question": "Can I edit Basic Information while viewing it?",
+      "answer": "No. Viewing Basic Information is a read-only operation."
+    },
+    {
+      "question": "Can I view the school logo?",
+      "answer": "Yes. The School Logo is displayed in the Basic Information section."
+    },
+    {
+      "question": "Can I view the cover image?",
+      "answer": "Yes. The Cover Image is displayed as part of the Basic Information."
+    },
+    {
+      "question": "Can I view the school's contact details?",
+      "answer": "Yes. Email Address, Mobile Number, Website, and Complete Address are displayed."
+    },
+    {
+      "question": "Can I view the school brochure?",
+      "answer": "Yes. The uploaded School Brochure is available in the Basic Information section."
+    },
+    {
+      "question": "Why can't I see some information?",
+      "answer": "Some fields may not be displayed if they have not yet been configured."
+    },
+    {
+      "question": "Does Basic Information update automatically?",
+      "answer": "Yes. It displays the latest saved information from the School Profile."
+    },
+    {
+      "question": "Can School Master Admin view all Basic Information?",
+      "answer": "Yes. School Master Admin can view the complete Basic Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Basic Information?",
+      "answer": "Yes. Authorized Admin Staff can view Basic Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Basic Information?",
+      "answer": "Yes. Teachers have view-only access to the Basic Information."
+    },
+    {
+      "question": "Can Students view Basic Information?",
+      "answer": "Yes. Students have view-only access to the Basic Information."
+    },
+    {
+      "question": "Can Parents view Basic Information?",
+      "answer": "Yes. Parents have view-only access to the Basic Information."
+    },
+    {
+      "question": "Can Board of Education or Medium of Instruction be changed from this screen?",
+      "answer": "No. Once configured, Board of Education and Medium of Instruction remain read-only."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Basic Information is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to view it."
+    },
+    {
+      "issue": "School Logo or Cover Image is missing.",
+      "solution": "The images may not have been uploaded yet. Contact the School Master Admin if required."
+    },
+    {
+      "issue": "School Brochure is unavailable.",
+      "solution": "Verify that a School Brochure has been uploaded."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page to load the latest saved school information."
+    },
+    {
+      "issue": "Unable to access Basic Information.",
+      "solution": "Contact the School Master Admin to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "View School Profile",
+    "Edit Basic Information",
+    "View Academic Information",
+    "View Photo Gallery",
+    "View Testimonials",
+    "View Banner Preview"
+  ]
+}

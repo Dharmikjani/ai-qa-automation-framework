@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.building.facility.add",
+  "module": "Complete School Information",
+  "feature": "Building Information",
+  "action": "Add Building Facility",
+  "summary": "Add a facility to the school's building information.",
+  "purpose": "Allows authorized users to add building facilities such as classrooms, laboratories, libraries, playgrounds, auditoriums, and other infrastructure facilities to maintain complete school infrastructure information.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Building Information.",
+    "The school profile must already exist.",
+    "Building Information must already be available.",
+    "A School master Admin can manage the complete Building Information.",
+    "An Authorized Admin Staff member can manage the Building Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Building Information",
+      "description": "Select the Building Information section."
+    },
+    {
+      "step": 3,
+      "title": "Open Building Facilities",
+      "description": "Navigate to the Building Facilities section."
+    },
+    {
+      "step": 4,
+      "title": "Click Add Facility",
+      "description": "Click the Add Facility option."
+    },
+    {
+      "step": 5,
+      "title": "Enter Facility Information",
+      "description": "Provide the required facility details."
+    },
+    {
+      "step": 6,
+      "title": "Save Facility",
+      "description": "Click Save or Submit to add the building facility."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Building Information.",
+    "Required facility information must be completed before saving.",
+    "The entered facility information must be valid.",
+    "The facility should be saved successfully."
+  ],
+  "warnings": [
+    "Verify the facility information before saving.",
+    "Incorrect facility information may affect the school's infrastructure records.",
+    "Only authorized users can add building facilities.",
+    "Changes become effective after they are successfully saved."
+  ],
+  "notes": [
+    "Building facilities form part of the school's infrastructure information.",
+    "Multiple facilities can be added for the same school.",
+    "Only authorized users can add building facilities.",
+    "The latest saved facilities are displayed throughout the application.",
+    "Building facilities contribute to the school's complete profile."
+  ],
+  "faq": [
+    {
+      "question": "What is Add Building Facility?",
+      "answer": "It allows authorized users to add facilities to the school's building information."
+    },
+    {
+      "question": "Who can add building facilities?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can add building facilities."
+    },
+    {
+      "question": "What information can be added?",
+      "answer": "Users can add the required information for a building facility."
+    },
+    {
+      "question": "Can I add multiple facilities?",
+      "answer": "Yes. Multiple building facilities can be added."
+    },
+    {
+      "question": "Can I review the information before saving?",
+      "answer": "Yes. Users should review the facility information before saving."
+    },
+    {
+      "question": "Can I edit the facility later?",
+      "answer": "Yes. Authorized users can edit building facilities after they have been added."
+    },
+    {
+      "question": "Does adding a facility affect Profile Completion?",
+      "answer": "Yes. Completing building information may improve the school's profile completion progress."
+    },
+    {
+      "question": "When does the facility become available?",
+      "answer": "The facility becomes available after it is successfully saved."
+    },
+    {
+      "question": "Can I cancel before saving?",
+      "answer": "Yes. Users can cancel the operation before saving."
+    },
+    {
+      "question": "Does adding a facility affect other school information?",
+      "answer": "The facility becomes part of the Building Information section."
+    },
+    {
+      "question": "Can School Master Admin add building facilities?",
+      "answer": "Yes. School Master Admin has full permission to add building facilities."
+    },
+    {
+      "question": "Can Authorized Admin Staff add building facilities?",
+      "answer": "Yes. Authorized Admin Staff can add building facilities according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers add building facilities?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students add building facilities?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents add building facilities?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after a building facility is added?",
+      "answer": "The facility becomes part of the Building Information and is available throughout the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save the building facility.",
+      "solution": "Verify that all required fields have been completed with valid information."
+    },
+    {
+      "issue": "Add Facility option is not available.",
+      "solution": "Verify that your account has permission to manage Building Information."
+    },
+    {
+      "issue": "The newly added facility is not displayed.",
+      "solution": "Refresh the page after successfully saving the facility."
+    },
+    {
+      "issue": "Access denied while adding a facility.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some facility information cannot be saved.",
+      "solution": "Ensure that all mandatory fields contain valid information before submitting."
+    }
+  ],
+  "related_actions": [
+    "View Building Information",
+    "Edit Building Information",
+    "Edit Building Facility",
+    "Delete Building Facility",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

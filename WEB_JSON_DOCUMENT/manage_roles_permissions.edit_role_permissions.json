@@ -1,0 +1,267 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.edit_role_permissions",
+    "module": "Manage Roles & Permissions",
+    "feature": "Permission Configuration",
+    "action": "Edit Role Permissions",
+    "summary": "Allows authorized users to update permissions assigned to custom roles.",
+    "purpose": "Provides controlled access to modify role permission configurations by updating modules, features, and actions.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Permission Update Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Permission Update Permission.",
+        "Role must exist.",
+        "Selected role must be editable.",
+        "Permission configuration must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Permission Update Permission Available",
+            "result": "User can edit role permissions."
+        },
+        {
+            "condition": "Permission Update Permission Not Available",
+            "result": "Edit permission action is restricted."
+        },
+        {
+            "condition": "Default/System Role Selected",
+            "result": "Editing restrictions are applied based on system configuration."
+        }
+    ],
+    "editable_role_types": [
+        {
+            "type": "Custom Role",
+            "status": "Editable",
+            "description": "Administrator-created roles can have customized permissions."
+        },
+        {
+            "type": "Default Role",
+            "status": "Restricted",
+            "description": "System-created roles follow default role protection rules."
+        }
+    ],
+    "edit_role_permission_flow": [
+        {
+            "step": 1,
+            "title": "Select Custom Role",
+            "description": "User selects a custom role from the role list."
+        },
+        {
+            "step": 2,
+            "title": "Click Edit",
+            "description": "User opens permission editing mode."
+        },
+        {
+            "step": 3,
+            "title": "Load Current Permissions",
+            "description": "System displays existing module, feature, and action permissions."
+        },
+        {
+            "step": 4,
+            "title": "Modify Permissions",
+            "description": "User updates required permission selections."
+        },
+        {
+            "step": 5,
+            "title": "Save Changes",
+            "description": "User submits updated permission configuration."
+        },
+        {
+            "step": 6,
+            "title": "Validate Permissions",
+            "description": "System validates permission structure and access rules."
+        },
+        {
+            "step": 7,
+            "title": "Apply Updates",
+            "description": "Updated permissions are assigned to the role."
+        }
+    ],
+    "permission_edit_structure": {
+        "hierarchy": [
+            {
+                "level": "Module",
+                "description": "Controls module availability."
+            },
+            {
+                "level": "Feature",
+                "description": "Controls feature access within modules."
+            },
+            {
+                "level": "Action",
+                "description": "Controls operations available within features."
+            }
+        ],
+        "format": "Module → Feature → Actions"
+    },
+    "editable_permissions": [
+        {
+            "level": "Module",
+            "operations": [
+                "Enable Module",
+                "Disable Module"
+            ]
+        },
+        {
+            "level": "Feature",
+            "operations": [
+                "Enable Feature",
+                "Disable Feature"
+            ]
+        },
+        {
+            "level": "Action",
+            "operations": [
+                "Enable Action",
+                "Disable Action"
+            ]
+        }
+    ],
+    "permission_update_behavior": [
+        {
+            "condition": "Permission Added",
+            "result": "Role receives additional access."
+        },
+        {
+            "condition": "Permission Removed",
+            "result": "Role loses access to removed functionality."
+        }
+    ],
+    "validation": [
+        "User must have Permission Update Permission.",
+        "Only editable roles can be updated.",
+        "Permission hierarchy should remain valid.",
+        "Feature permission should belong to selected module.",
+        "Action permission should belong to selected feature.",
+        "Changes should save successfully."
+    ],
+    "security_rules": [
+        "Only authorized users can modify permissions.",
+        "Sensitive permissions should be assigned carefully.",
+        "Permission updates should be audited.",
+        "Unauthorized permission changes must be blocked."
+    ],
+    "impact_after_update": [
+        {
+            "impact": "User Access",
+            "description": "Users assigned with updated role receive new access."
+        },
+        {
+            "impact": "Module Visibility",
+            "description": "Available modules change according to updated permissions."
+        },
+        {
+            "impact": "Feature Availability",
+            "description": "Features become available or restricted."
+        },
+        {
+            "impact": "Action Availability",
+            "description": "Allowed operations change according to updated actions."
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Permission Data Loading",
+            "result": [
+                "Display loading placeholders.",
+                "Prevent incomplete editing."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Permissions Available",
+            "result": "Display: No permissions found for this role."
+        }
+    ],
+    "warnings": [
+        "Incorrect permission updates may provide unwanted access.",
+        "Removing critical permissions may affect user workflows.",
+        "Default roles should not be modified without proper authorization.",
+        "Permission changes can impact multiple users."
+    ],
+    "notes": [
+        "Edit Role Permissions is available only for authorized users.",
+        "Custom roles support permission customization.",
+        "Permission changes affect all users assigned to the role.",
+        "Module, Feature, and Action hierarchy must remain consistent.",
+        "Changes should be reviewed before saving."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Role Permissions?",
+            "answer": "It allows authorized users to modify permissions assigned to custom roles."
+        },
+        {
+            "question": "Who can edit role permissions?",
+            "answer": "Users with Permission Update Permission can edit role permissions."
+        },
+        {
+            "question": "Can default roles be edited?",
+            "answer": "Default role editing depends on system protection rules."
+        },
+        {
+            "question": "What permissions can be updated?",
+            "answer": "Module, feature, and action permissions can be updated."
+        },
+        {
+            "question": "What happens after permission update?",
+            "answer": "Users assigned to the role receive updated access."
+        },
+        {
+            "question": "Can removing permissions affect users?",
+            "answer": "Yes, users may lose access to removed functionality."
+        },
+        {
+            "question": "Can users edit permissions without access?",
+            "answer": "No, Permission Update Permission is required."
+        },
+        {
+            "question": "Why is Edit option unavailable?",
+            "answer": "Verify role type and Permission Update Permission."
+        },
+        {
+            "question": "Are permission changes immediate?",
+            "answer": "Yes, updated role permissions apply according to system configuration."
+        },
+        {
+            "question": "Why did permission update fail?",
+            "answer": "Verify role edit access, permission hierarchy, and configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit button is not visible.",
+            "solution": "Verify Permission Update Permission and role edit availability."
+        },
+        {
+            "issue": "Permission changes cannot be saved.",
+            "solution": "Verify validation rules and permission configuration."
+        },
+        {
+            "issue": "Updated access is not reflected.",
+            "solution": "Verify role assignment and permission refresh."
+        },
+        {
+            "issue": "Unauthorized user edited permissions.",
+            "solution": "Review permission validation and access control."
+        },
+        {
+            "issue": "Feature/action permissions are inconsistent.",
+            "solution": "Verify Module → Feature → Actions mapping."
+        }
+    ],
+    "related_actions": [
+        "View Role Permissions",
+        "Module Level Permission",
+        "Feature Level Permission",
+        "Action Level Permission",
+        "Delete Role",
+        "Reset Default Roles",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

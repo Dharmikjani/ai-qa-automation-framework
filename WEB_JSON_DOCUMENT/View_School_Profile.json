@@ -1,0 +1,163 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.view",
+  "module": "School Profile",
+  "feature": "Basic Information",
+  "action": "View School Profile",
+  "summary": "View the complete school profile from a centralized location, including basic information, academic information, photo gallery, testimonials, reviews, and promotional banners.",
+  "purpose": "Allows users to access a centralized view of the school's profile and related information without navigating to multiple modules, making it easier to understand the school's details and available information.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to view the School Profile.",
+    "The school profile should exist in the system.",
+    "A School master Admin can view the complete school profile.",
+    "An Authorized Admin Staff member can view the school profile according to their assigned permissions.",
+    "Teachers can view the school profile information.",
+    "Students can view the school profile information.",
+    "Parents can view the school profile information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module from the application."
+    },
+    {
+      "step": 2,
+      "title": "View School Information",
+      "description": "The system displays the complete School Profile."
+    },
+    {
+      "step": 3,
+      "title": "Browse Profile Sections",
+      "description": "Review the available sections including Basic Information, Academic Information, Photo Gallery, Testimonials & Reviews, and Banner Preview."
+    },
+    {
+      "step": 4,
+      "title": "Review Required Information",
+      "description": "Navigate through the available sections to view the required school information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view the School Profile.",
+    "The school profile must exist.",
+    "Only active school information should be displayed.",
+    "Displayed information should reflect the latest saved data."
+  ],
+  "warnings": [
+    "Viewing the School Profile does not modify any school information.",
+    "Some sections may appear empty if no information has been configured.",
+    "Users can only view information according to their assigned permissions.",
+    "Banner information depends on active banners configured in Banner Management."
+  ],
+  "notes": [
+    "The School Profile provides a centralized view of all school-related information.",
+    "The profile includes Basic Information, Academic Information, Photo Gallery, Testimonials & Reviews, and Banner Preview.",
+    "Changes made to school information are reflected in the School Profile after they are saved.",
+    "Only active promotional banners are displayed.",
+    "Viewing the School Profile is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is the School Profile?",
+      "answer": "The School Profile provides a centralized view of the school's information, academic details, gallery, testimonials, reviews, and promotional banners."
+    },
+    {
+      "question": "Who can view the School Profile?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view the School Profile according to their permissions."
+    },
+    {
+      "question": "What information is available in the School Profile?",
+      "answer": "The School Profile contains Basic Information, Academic Information, Photo Gallery, Testimonials & Reviews, and Banner Preview."
+    },
+    {
+      "question": "Can I edit the School Profile while viewing it?",
+      "answer": "No. Viewing the School Profile is a read-only operation."
+    },
+    {
+      "question": "Does the School Profile display academic information?",
+      "answer": "Yes. Academic Information is one of the available sections in the School Profile."
+    },
+    {
+      "question": "Can I view the Photo Gallery from the School Profile?",
+      "answer": "Yes. The School Profile includes the Photo Gallery section."
+    },
+    {
+      "question": "Can I view testimonials and reviews?",
+      "answer": "Yes. Testimonials & Reviews are available within the School Profile."
+    },
+    {
+      "question": "Does the School Profile display promotional banners?",
+      "answer": "Yes. Active promotional banners are displayed in the Banner Preview section."
+    },
+    {
+      "question": "Why are some sections empty?",
+      "answer": "Some sections may be empty if the corresponding information has not yet been configured."
+    },
+    {
+      "question": "Is the displayed information updated automatically?",
+      "answer": "Yes. The School Profile reflects the latest saved school information."
+    },
+    {
+      "question": "Can School Master Admin view the complete School Profile?",
+      "answer": "Yes. School Master Admin can view all available School Profile information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view the School Profile?",
+      "answer": "Yes. Authorized Admin Staff can view the School Profile according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view the School Profile?",
+      "answer": "Yes. Teachers have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Students view the School Profile?",
+      "answer": "Yes. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents view the School Profile?",
+      "answer": "Yes. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit the School Profile?",
+      "answer": "No. Viewing the School Profile does not allow editing. Editing depends on the user's assigned permissions."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "School Profile is not visible.",
+      "solution": "Verify that you have permission to access the School Profile module."
+    },
+    {
+      "issue": "Some profile sections are empty.",
+      "solution": "The corresponding information may not have been configured yet."
+    },
+    {
+      "issue": "Promotional banners are not displayed.",
+      "solution": "Verify that active banners are available in the Banner Management module."
+    },
+    {
+      "issue": "School information appears outdated.",
+      "solution": "Refresh the page to load the latest saved information."
+    },
+    {
+      "issue": "Unable to access the School Profile.",
+      "solution": "Contact the School Master Admin to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "View Basic Information",
+    "Edit Basic Information",
+    "View Academic Information",
+    "View Photo Gallery",
+    "View Testimonials",
+    "View Banner Preview"
+  ]
+}

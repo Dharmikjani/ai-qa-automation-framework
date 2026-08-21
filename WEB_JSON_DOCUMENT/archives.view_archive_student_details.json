@@ -1,0 +1,242 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.view_archive_student_details",
+    "module": "Archives",
+    "feature": "Archive Records",
+    "action": "View Archive Student Details",
+    "summary": "Allows authorized users to view complete information of an archived student record.",
+    "purpose": "Provides detailed visibility of archived student information before academic mapping or movement to a new academic structure.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with View Archives Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have View Archives Permission.",
+        "Archive student record must exist.",
+        "Student must be selected from archive list."
+    ],
+    "access_rules": [
+        {
+            "condition": "View Archives Permission Available",
+            "result": "User can open archive student details."
+        },
+        {
+            "condition": "View Archives Permission Not Available",
+            "result": "Student archive details access is restricted."
+        }
+    ],
+    "overview": {
+        "description": "Displays detailed information of selected archived student records.",
+        "usage": [
+            "Verify student archive information.",
+            "Review academic mapping.",
+            "Prepare student movement."
+        ]
+    },
+    "view_details_flow": [
+        {
+            "step": 1,
+            "title": "Open Archives",
+            "description": "User navigates to archive student listing."
+        },
+        {
+            "step": 2,
+            "title": "Search or Filter Student",
+            "description": "User finds required archived student record."
+        },
+        {
+            "step": 3,
+            "title": "Open Student Details",
+            "description": "User clicks view action."
+        },
+        {
+            "step": 4,
+            "title": "Load Archive Information",
+            "description": "System retrieves complete archived student details."
+        },
+        {
+            "step": 5,
+            "title": "Display Student Details",
+            "description": "System displays archive student information."
+        }
+    ],
+    "student_information_display": {
+        "description": "Displays available archived student information.",
+        "sections": [
+            {
+                "section": "Personal Information",
+                "fields": [
+                    "Student Name",
+                    "Student Details",
+                    "Contact Information"
+                ]
+            },
+            {
+                "section": "Academic Information",
+                "fields": [
+                    "Academic Year",
+                    "Board",
+                    "Medium",
+                    "Standard",
+                    "Batch / Division"
+                ]
+            },
+            {
+                "section": "Archive Information",
+                "fields": [
+                    "Archive Status",
+                    "Draft Status",
+                    "Archive Mapping Details"
+                ]
+            }
+        ]
+    },
+    "academic_mapping_details": {
+        "description": "Displays current academic placement information of archived student.",
+        "information": [
+            "Current Board",
+            "Current Medium",
+            "Current Standard",
+            "Current Batch / Division"
+        ]
+    },
+    "archive_status": {
+        "status": "Draft",
+        "description": "Archive records remain inactive until mapped to the required academic structure."
+    },
+    "available_actions": [
+        {
+            "action": "Move Student",
+            "description": "Allows moving archived student to new academic structure."
+        }
+    ],
+    "integration": [
+        {
+            "module": "Move Student To New Academic Structure",
+            "purpose": "Uses viewed archive details for student migration."
+        },
+        {
+            "module": "Clone To Next Year",
+            "purpose": "Uses cloned academic mapping information."
+        },
+        {
+            "module": "Add Student Import",
+            "purpose": "Displays imported additional student records."
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Student Details Loading",
+            "result": [
+                "Display loading placeholders.",
+                "Prevent incomplete information display."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "Archive Student Details Not Found",
+            "result": [
+                "Display record unavailable message.",
+                "Return user to archive list."
+            ]
+        }
+    ],
+    "validation": [
+        "Only archived students should be displayed.",
+        "Student details should match selected archive record.",
+        "Academic mapping information should be accurate.",
+        "Institute-wise data access should be maintained.",
+        "Unauthorized users should not view student details."
+    ],
+    "security_rules": [
+        "Student information should only be accessible to authorized users.",
+        "Archive records should not become active from view action.",
+        "Sensitive student data access should follow permissions."
+    ],
+    "warnings": [
+        "Viewing archive details does not activate the student.",
+        "Incorrect student selection may affect migration decisions.",
+        "Academic mapping should be verified before movement."
+    ],
+    "notes": [
+        "Archive student details provide complete record visibility.",
+        "Students remain archived until movement is completed.",
+        "View action does not modify student data.",
+        "Details help administrators verify migration requirements.",
+        "Permission control applies to archive details."
+    ],
+    "faq": [
+        {
+            "question": "What is View Archive Student Details?",
+            "answer": "It displays complete information of a selected archived student."
+        },
+        {
+            "question": "Who can view archive student details?",
+            "answer": "Users with View Archives Permission can view details."
+        },
+        {
+            "question": "Does viewing details activate the student?",
+            "answer": "No, viewing only displays archived information."
+        },
+        {
+            "question": "What information is displayed?",
+            "answer": "Student, academic, and archive status information is displayed."
+        },
+        {
+            "question": "Why is archive status shown?",
+            "answer": "It identifies that the student record is currently inactive or pending mapping."
+        },
+        {
+            "question": "Can users edit archive details from this screen?",
+            "answer": "No, this action only provides viewing capability."
+        },
+        {
+            "question": "Can students be moved from details page?",
+            "answer": "Yes, if Move Student permission is available."
+        },
+        {
+            "question": "Why are details not loading?",
+            "answer": "Verify archive record availability and service status."
+        },
+        {
+            "question": "Are archive details institute-specific?",
+            "answer": "Yes, archive data is managed according to selected institute."
+        },
+        {
+            "question": "Can unauthorized users access student details?",
+            "answer": "No, access is controlled through permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Student details are not displayed.",
+            "solution": "Verify selected archive record and data availability."
+        },
+        {
+            "issue": "Incorrect academic information displayed.",
+            "solution": "Verify archive mapping data."
+        },
+        {
+            "issue": "User cannot open details.",
+            "solution": "Verify View Archives Permission."
+        },
+        {
+            "issue": "Archive status is incorrect.",
+            "solution": "Verify draft/archive record status."
+        },
+        {
+            "issue": "Student movement information is incorrect.",
+            "solution": "Verify academic mapping details."
+        }
+    ],
+    "related_actions": [
+        "View Archive Student List",
+        "Archive Filters",
+        "Move Archive Student",
+        "Student Movement From Archives",
+        "Archives Change Impact Analysis"
+    ]
+}

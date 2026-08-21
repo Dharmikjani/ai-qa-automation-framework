@@ -1,0 +1,167 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.offline.create",
+    "module": "Exam Management",
+    "feature": "Offline Exam",
+    "action": "Create Offline Exam",
+    "summary": "Create an offline examination by configuring examination details, batches, classrooms, schedule, and examination type for the selected academic structure.",
+    "purpose": "Allows authorized users to create and schedule offline examinations for one or more batches, ensuring all examination details, classroom allocations, and timings are configured before the examination begins.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to create offline examinations.",
+        "The academic year must be active.",
+        "The academic hierarchy must be selected.",
+        "Active Exam Types must be available.",
+        "Active classrooms must exist in Room Management.",
+        "The required batches must exist.",
+        "The subject must be available.",
+        "A Teacher can create offline examinations only for the standards assigned to them.",
+        "A Class Teacher can create offline examinations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Academic section and open the Exam Management module."
+        },
+        {
+            "step": 2,
+            "title": "Click Create",
+            "description": "Click the Create button to create a new offline examination."
+        },
+        {
+            "step": 3,
+            "title": "Select Examination Mode",
+            "description": "Select Offline Exam as the examination mode."
+        },
+        {
+            "step": 4,
+            "title": "Select Exam Category",
+            "description": "Choose either Scheduled Exam or Previous Exam."
+        },
+        {
+            "step": 5,
+            "title": "Enter Examination Details",
+            "description": "Provide the Subject, Exam Title, Exam Type, Exam Date, Total Marks, and Passing Marks."
+        },
+        {
+            "step": 6,
+            "title": "Assign Batch and Classroom",
+            "description": "Select one or more batches, choose the classroom, and specify the examination start and end time."
+        },
+        {
+            "step": 7,
+            "title": "Review Examination Details",
+            "description": "Verify all examination information before creating the exam."
+        },
+        {
+            "step": 8,
+            "title": "Create Offline Exam",
+            "description": "Click Submit or Save to create the offline examination."
+        }
+    ],
+    "validation": [
+        "Subject selection is mandatory.",
+        "Exam Title is required.",
+        "Exam Type must be selected.",
+        "Exam Date is mandatory.",
+        "Total Marks and Passing Marks are required.",
+        "Passing Marks cannot exceed Total Marks.",
+        "At least one Batch must be selected.",
+        "A Classroom must be selected.",
+        "Start Time and End Time are mandatory.",
+        "End Time must be later than Start Time.",
+        "Only active Exam Types can be selected.",
+        "Only authorized users can create offline examinations."
+    ],
+    "warnings": [
+        "Verify the examination date before saving.",
+        "Ensure the selected classroom is available during the examination time.",
+        "Incorrect batch selection may assign the examination to the wrong students.",
+        "Scheduled Exam allows only future examination dates.",
+        "Previous Exam allows only past examination dates."
+    ],
+    "notes": [
+        "Multiple batches can be assigned to the same offline examination.",
+        "Only active classrooms are displayed for selection.",
+        "Exam Types are loaded from Type Management -> Exam Type.",
+        "Scheduled Exam and Previous Exam only control the available examination date range.",
+        "Results can be entered only after the examination is completed."
+    ],
+    "faq": [
+        {
+            "question": "What is Create Offline Exam?",
+            "answer": "It allows users to create and schedule an offline examination for one or more batches."
+        },
+        {
+            "question": "Who can create offline examinations?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can create offline examinations."
+        },
+        {
+            "question": "What is the difference between Scheduled Exam and Previous Exam?",
+            "answer": "Scheduled Exam allows only future examination dates, while Previous Exam allows only past examination dates."
+        },
+        {
+            "question": "Can I assign multiple batches to one examination?",
+            "answer": "Yes. Multiple batches can be assigned to the same offline examination."
+        },
+        {
+            "question": "Can I use any classroom?",
+            "answer": "No. Only active classrooms available in Room Management are displayed."
+        },
+        {
+            "question": "Where are Exam Types configured?",
+            "answer": "Exam Types are managed in Type Management -> Exam Type, and only active Exam Types are available."
+        },
+        {
+            "question": "Can I create an examination without selecting a classroom?",
+            "answer": "No. A classroom must be assigned before the examination can be created."
+        },
+        {
+            "question": "Can I edit the examination after creating it?",
+            "answer": "Yes. The examination can be edited until it is completed, subject to application rules."
+        },
+        {
+            "question": "When can examination results be entered?",
+            "answer": "Results can be entered only after the examination has been completed."
+        },
+        {
+            "question": "What happens after creating an offline examination?",
+            "answer": "The examination is scheduled and becomes available for timetable management, attendance validation, and result entry after completion."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to create the offline examination.",
+            "solution": "Ensure all mandatory fields are completed and the examination satisfies all validation rules."
+        },
+        {
+            "issue": "The required Exam Type is not available.",
+            "solution": "Verify that the Exam Type is active in Type Management."
+        },
+        {
+            "issue": "The required classroom is not displayed.",
+            "solution": "Ensure the classroom is active in Room Management."
+        },
+        {
+            "issue": "The selected examination date is not accepted.",
+            "solution": "Verify whether Scheduled Exam or Previous Exam has been selected and choose a valid date accordingly."
+        },
+        {
+            "issue": "The Save button is disabled.",
+            "solution": "Complete all mandatory fields including Subject, Exam Title, Exam Type, Batch, Classroom, Date, and Time."
+        }
+    ],
+    "related_actions": [
+        "Edit Offline Exam",
+        "Delete Offline Exam",
+        "Add Offline Exam Result",
+        "View Exam Results",
+        "Generate Final Exam Marksheet"
+    ]
+}

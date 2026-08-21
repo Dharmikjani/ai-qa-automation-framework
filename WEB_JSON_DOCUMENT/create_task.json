@@ -1,0 +1,130 @@
+{
+    "application": "WEB_APP",
+    "code": "task.create",
+    "module": "Task Management",
+    "feature": "Create Task",
+    "action": "Create Task",
+    "summary": "Create and assign a new task to staff or teachers.",
+    "purpose": "To let the school manage workflows by assigning responsibilities and setting deadlines.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff",
+        "Teacher"
+    ],
+    "pre_conditions": [
+        "You must have administrative permissions to create tasks.",
+        "The assigned user must be an active teacher or school staff member."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Task Management",
+            "description": "Go to the Task Management page."
+        },
+        {
+            "step": 2,
+            "title": "Create New Task",
+            "description": "Click the button to create a new task."
+        },
+        {
+            "step": 3,
+            "title": "Fill Details",
+            "description": "Provide a title, description, start date, and deadline date."
+        },
+        {
+            "step": 4,
+            "title": "Assign User",
+            "description": "Assign the task to a specific teacher or staff member. Add optional collaborators if needed."
+        },
+        {
+            "step": 5,
+            "title": "Save Task",
+            "description": "Save the task to formally assign it."
+        }
+    ],
+    "validation": [
+        "Each task must have exactly one assigned user."
+    ],
+    "warnings": [
+        "Ensure the deadline date is correct to avoid confusion."
+    ],
+    "notes": [
+        "Collaborators can help with the task but do not own it."
+    ],
+    "faq": [
+        {
+            "question": "What details do I need to create a task?",
+            "answer": "You need a title, description, start date, deadline, and to pick an assignee."
+        },
+        {
+            "question": "Can I assign a task to more than one person?",
+            "answer": "A task must be assigned to one primary user, but you can add multiple collaborators."
+        },
+        {
+            "question": "Who can I assign tasks to?",
+            "answer": "Only active teachers and school staff can be assigned tasks."
+        },
+        {
+            "question": "Do I have to add collaborators?",
+            "answer": "No, collaborators are completely optional."
+        },
+        {
+            "question": "Can a student see the tasks?",
+            "answer": "No, students do not have access to the Task Management module."
+        },
+        {
+            "question": "Can I set a task without a deadline?",
+            "answer": "No, a deadline date is required."
+        },
+        {
+            "question": "What is the initial status of a newly created task?",
+            "answer": "It is typically set to 'Open' by default."
+        },
+        {
+            "question": "Can I edit the task after creating it?",
+            "answer": "Yes, as long as it hasn't been marked as completed."
+        },
+        {
+            "question": "Are parents involved in task management?",
+            "answer": "No, this is strictly for internal school operations."
+        },
+        {
+            "question": "Will the assigned user get notified?",
+            "answer": "Yes, the system updates their task dashboard so they know they have a new task."
+        },
+        {
+            "question": "I am a Student. Can I create task?",
+            "answer": "No, Students do not have access to create task."
+        },
+        {
+            "question": "I am a Parent. Can I create task?",
+            "answer": "No, Parents do not have access to create task."
+        },
+        {
+            "question": "I am a Teacher. Can I create task?",
+            "answer": "Yes, Teachers have access to create task."
+        },
+        {
+            "question": "I am a Class teacher. Can I create task?",
+            "answer": "Yes, Class teachers have access to create task."
+        },
+        {
+            "question": "I am a School master Admin. Can I create task?",
+            "answer": "Yes, School master Admins have access to create task."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I create task?",
+            "answer": "Yes, Authorized Admin Staffs have access to create task."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I cannot find a user to assign the task to.",
+            "solution": "Make sure the user is marked as 'active' in the staff management directory."
+        }
+    ],
+    "related_actions": [
+        "View Task List",
+        "View Task Details"
+    ]
+}

@@ -1,0 +1,152 @@
+{
+    "application": "WEB_APP",
+    "code": "poll.create",
+    "module": "Poll Management",
+    "feature": "Create Poll",
+    "action": "Create Poll",
+    "summary": "Create a new poll by configuring target user groups, questions, options, selection limits, and expiration timings.",
+    "purpose": "Allows school administrators, teachers, and staff to conduct surveys or gather opinions from targeted standards, batches, or user types.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the required permission to create polls.",
+        "Target user types, standards, or batches must be configured and active."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Poll Module",
+            "description": "Navigate to the Poll Management module and open the Poll list page."
+        },
+        {
+            "step": 2,
+            "title": "Click Create New Poll",
+            "description": "Click the Create New Poll button to open the poll creation form."
+        },
+        {
+            "step": 3,
+            "title": "Define Target Audience",
+            "description": "Select the target User Types, participating Standards, and participating Batches."
+        },
+        {
+            "step": 4,
+            "title": "Enter Poll Content",
+            "description": "Provide the Poll Question and Poll Description."
+        },
+        {
+            "step": 5,
+            "title": "Add Poll Options",
+            "description": "Enter the Poll Options that participants can choose from."
+        },
+        {
+            "step": 6,
+            "title": "Configure Limits and Expiry",
+            "description": "Set the Maximum Selection Limit, Expiry Date, and Expiry Time."
+        },
+        {
+            "step": 7,
+            "title": "Submit Poll",
+            "description": "Click Submit to save and publish the poll."
+        }
+    ],
+    "validation": [
+        "Poll Question is required.",
+        "At least two Poll Options must be provided.",
+        "Maximum Selection Limit must be configured.",
+        "Expiry Date and Expiry Time are required.",
+        "The expiry date and time must be set in the future."
+    ],
+    "warnings": [
+        "Poll Options cannot be modified once the poll is created.",
+        "Ensure target audiences are selected accurately to prevent unwanted voting distributions."
+    ],
+    "notes": [
+        "After submission, the poll becomes available immediately to the selected target users."
+    ],
+    "faq": [
+        {
+            "question": "What is the Create Poll feature?",
+            "answer": "It is a tool used by authorized users to build, schedule, and distribute polls."
+        },
+        {
+            "question": "Who can create polls?",
+            "answer": "School Master Admins, Teachers, Class Teachers,Authorized Staff with creation permissions."
+        },
+        {
+            "question": "Can Students or Parents create polls?",
+            "answer": "No. Students and Parents do not have permission to create polls."
+        },
+        {
+            "question": "What parameters are required to create a poll?",
+            "answer": "You must select User Types, Standards, Batches, and enter the Question, Options, Selection Limit, Expiry Date, and Expiry Time."
+        },
+        {
+            "question": "Can I edit poll options after creation?",
+            "answer": "No. Poll Options cannot be modified after the poll has been created."
+        },
+        {
+            "question": "Is there a limit on the number of options?",
+            "answer": "The system supports multiple options, but at least two are required."
+        },
+        {
+            "question": "What is the Maximum Selection Limit?",
+            "answer": "It defines how many options a single user can select when casting their vote."
+        },
+        {
+            "question": "What happens after I submit the poll?",
+            "answer": "The poll is published and becomes available for voting to the selected target user groups."
+        },
+        {
+            "question": "Can I set a poll to expire in the past?",
+            "answer": "No. The system validates that the expiry date and time must be in the future."
+        },
+        {
+            "question": "Can I target specific standards?",
+            "answer": "Yes. You can select specific standards and batches to restrict who can participate."
+        },
+        {
+            "question": "Can a poll target multiple user types?",
+            "answer": "Yes. You can configure a poll to target teachers, parents, and students simultaneously."
+        },
+        {
+            "question": "Is description mandatory?",
+            "answer": "Poll Description is optional but recommended for providing context to voters."
+        },
+        {
+            "question": "Can I schedule a poll to open in the future?",
+            "answer": "By default, polls become active immediately upon submission, but scheduling options may be available."
+        },
+        {
+            "question": "How are results tracked?",
+            "answer": "Votes are recorded dynamically, and results display percentage distributions once cast."
+        },
+        {
+            "question": "Why did my poll save fail?",
+            "answer": "Ensure all required fields are filled out, target groups are selected, and at least two options are provided."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Save button is disabled.",
+            "solution": "Verify that you have entered the question, added at least two options, and set a valid future expiry date and time."
+        },
+        {
+            "issue": "Cannot select target standards.",
+            "solution": "Ensure that the selected standards are active in the school configuration."
+        },
+        {
+            "issue": "Access denied error is displayed.",
+            "solution": "Contact your system administrator to ensure your role has poll creation permissions."
+        }
+    ],
+    "related_actions": [
+        "Edit Poll",
+        "Delete Poll",
+        "View Poll Results",
+        "View Poll List"
+    ]
+}

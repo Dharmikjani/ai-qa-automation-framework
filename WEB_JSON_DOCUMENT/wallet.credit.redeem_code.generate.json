@@ -1,0 +1,191 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.credit.redeem_code.generate",
+    "module": "KIPI Wallet",
+    "feature": "Credit Transfer",
+    "action": "Generate Credit Redeem Code",
+    "summary": "Generate a unique redeem code after successful credit transfer verification.",
+    "purpose": "Allows the sender to securely transfer KIPI Credits by generating a redeem code that can be shared with the receiver.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must initiate Send Credits flow.",
+        "Receiver must be selected successfully.",
+        "Credit quantity must be entered.",
+        "OTP verification must be completed successfully.",
+        "Sender must have sufficient credit balance."
+    ],
+    "generation_rules": [
+        {
+            "condition": "Successful OTP Verification",
+            "result": "System generates a unique credit redeem code."
+        },
+        {
+            "condition": "Failed OTP Verification",
+            "result": "Redeem code is not generated."
+        }
+    ],
+    "redeem_code_information": [
+        {
+            "field": "Redeem Code",
+            "description": "Unique code generated for credit redemption."
+        },
+        {
+            "field": "Code Format",
+            "description": "System-generated alphanumeric redeem code."
+        },
+        {
+            "field": "Example",
+            "description": "3CD4-C712-8E8F-00F9"
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Complete Send Credit Details",
+            "description": "User selects receiver and enters credit quantity."
+        },
+        {
+            "step": 2,
+            "title": "Submit Credit Transfer",
+            "description": "User submits the credit transfer request."
+        },
+        {
+            "step": 3,
+            "title": "Verify OTP",
+            "description": "System sends OTP to registered email and user enters OTP."
+        },
+        {
+            "step": 4,
+            "title": "Validate OTP",
+            "description": "System verifies entered OTP."
+        },
+        {
+            "step": 5,
+            "title": "Generate Redeem Code",
+            "description": "System creates a unique redeem code."
+        },
+        {
+            "step": 6,
+            "title": "Display Redeem Code",
+            "description": "Generated code is displayed to the sender."
+        },
+        {
+            "step": 7,
+            "title": "Share Redeem Code",
+            "description": "Sender copies and shares the code with receiver."
+        }
+    ],
+    "redeem_code_actions": [
+        {
+            "action": "Copy Code",
+            "description": "Allows sender to copy the generated redeem code."
+        },
+        {
+            "action": "Share Code",
+            "description": "Allows sender to share the redeem code with receiver."
+        }
+    ],
+    "transaction_rules": [
+        {
+            "condition": "Code Generated",
+            "result": "Redeem process is available for receiver."
+        },
+        {
+            "condition": "Receiver Redeems Code",
+            "result": "Credits are added to receiver wallet and transaction is updated."
+        }
+    ],
+    "validation": [
+        "Redeem code should be generated only after successful OTP verification.",
+        "Each redeem code should be unique.",
+        "Redeem code should be linked with transferred credit amount.",
+        "Redeem code should be available for receiver redemption.",
+        "Invalid OTP should not generate a redeem code."
+    ],
+    "warnings": [
+        "Redeem code should not be shared with unauthorized users.",
+        "Receiver cannot receive credits until code redemption is completed.",
+        "Invalid or expired codes cannot be redeemed.",
+        "Duplicate redeem codes should not be generated."
+    ],
+    "notes": [
+        "Redeem code acts as a secure method for credit transfer.",
+        "Sender shares the generated code with receiver.",
+        "Receiver must redeem the code to receive credits.",
+        "OTP verification protects credit transfer security.",
+        "Redeem code activity is tracked through wallet transactions."
+    ],
+    "faq": [
+        {
+            "question": "What is Generate Credit Redeem Code?",
+            "answer": "It generates a unique code after OTP verification for transferring credits to another user."
+        },
+        {
+            "question": "When is a redeem code generated?",
+            "answer": "A redeem code is generated after successful OTP verification."
+        },
+        {
+            "question": "Can a redeem code be generated without OTP verification?",
+            "answer": "No, OTP verification is required before generating a redeem code."
+        },
+        {
+            "question": "Who receives the redeem code?",
+            "answer": "The sender receives the generated code and shares it with the receiver."
+        },
+        {
+            "question": "Does generating a redeem code immediately add credits to the receiver?",
+            "answer": "No, the receiver must redeem the code to receive credits."
+        },
+        {
+            "question": "Can the same redeem code be generated multiple times?",
+            "answer": "No, each redeem code must be unique."
+        },
+        {
+            "question": "What happens if OTP verification fails?",
+            "answer": "Redeem code generation will not be completed."
+        },
+        {
+            "question": "Can users share redeem codes?",
+            "answer": "Yes, the sender can copy and share the redeem code with the receiver."
+        },
+        {
+            "question": "Why is my redeem code not generated?",
+            "answer": "Verify OTP completion, transfer details, and credit balance."
+        },
+        {
+            "question": "Where can users track credit transfer activity?",
+            "answer": "Credit transfer activity is available in Credit Transaction History."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Redeem code is not generated.",
+            "solution": "Verify successful OTP verification and transfer details."
+        },
+        {
+            "issue": "OTP verification fails.",
+            "solution": "Enter valid OTP received on registered email."
+        },
+        {
+            "issue": "Redeem code cannot be shared.",
+            "solution": "Use Copy option and share manually with receiver."
+        },
+        {
+            "issue": "Receiver cannot redeem code.",
+            "solution": "Verify code validity and redemption status."
+        },
+        {
+            "issue": "Duplicate redeem code generated.",
+            "solution": "Verify redeem code generation process."
+        }
+    ],
+    "related_actions": [
+        "Send Credits",
+        "Redeem Credits",
+        "View Credit Transaction History",
+        "View Transaction Details",
+        "Wallet Change Impact Analysis"
+    ]
+}

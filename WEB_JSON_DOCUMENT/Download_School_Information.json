@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.download",
+  "module": "Complete School Information",
+  "feature": "School Information",
+  "action": "Download School Information",
+  "summary": "Download the complete school information in the supported document format.",
+  "purpose": "Allows authorized users to download the complete school profile, including all configured information, for offline viewing, sharing, reporting, or record keeping.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to download School Information.",
+    "The school profile must already exist.",
+    "At least one section of School Information must be available.",
+    "A School master Admin can download the complete School Information.",
+    "An Authorized Admin Staff member can download School Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Click Download",
+      "description": "Select the Download School Information option."
+    },
+    {
+      "step": 3,
+      "title": "Select Download Format",
+      "description": "Choose the available document format if multiple download formats are supported."
+    },
+    {
+      "step": 4,
+      "title": "Generate Document",
+      "description": "The system compiles the latest available School Information into a downloadable document."
+    },
+    {
+      "step": 5,
+      "title": "Download File",
+      "description": "Download the generated school information document to your device."
+    },
+    {
+      "step": 6,
+      "title": "Verify Download",
+      "description": "Open the downloaded file and verify that the required school information is included."
+    }
+  ],
+  "validation": [
+    "The user must have permission to download School Information.",
+    "The school profile must exist.",
+    "Only the latest saved School Information should be included in the download.",
+    "The download file should be generated successfully."
+  ],
+  "warnings": [
+    "Only saved information is included in the downloaded document.",
+    "Unsaved changes are not included in the download.",
+    "Only authorized users can download School Information.",
+    "Downloaded documents may contain confidential school information and should be handled securely."
+  ],
+  "notes": [
+    "The downloaded document contains the latest saved school profile information.",
+    "Only configured sections are included in the downloaded document.",
+    "The available download format depends on the system configuration.",
+    "Downloading School Information is a read-only operation.",
+    "The downloaded document can be used for reporting, verification, and record keeping."
+  ],
+  "faq": [
+    {
+      "question": "What is Download School Information?",
+      "answer": "It allows authorized users to download the complete school profile in a supported document format."
+    },
+    {
+      "question": "Who can download School Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can download School Information."
+    },
+    {
+      "question": "What information is included in the download?",
+      "answer": "The download includes all configured and saved School Information available in the Complete School Information module."
+    },
+    {
+      "question": "Can I choose the download format?",
+      "answer": "Yes. If multiple formats are supported by the system, users can select the required format."
+    },
+    {
+      "question": "Are unsaved changes included in the download?",
+      "answer": "No. Only the latest saved information is included."
+    },
+    {
+      "question": "Can I download the school profile multiple times?",
+      "answer": "Yes. Authorized users can download School Information whenever required."
+    },
+    {
+      "question": "Can I share the downloaded document?",
+      "answer": "Yes. The downloaded file can be shared according to your organization's policies."
+    },
+    {
+      "question": "Does downloading modify School Information?",
+      "answer": "No. Downloading School Information is a read-only operation."
+    },
+    {
+      "question": "Why are some sections missing in the downloaded document?",
+      "answer": "Only configured and saved School Information is included."
+    },
+    {
+      "question": "Can I print the downloaded document?",
+      "answer": "Yes. The downloaded document can be printed using supported software."
+    },
+    {
+      "question": "Can School Master Admin download complete School Information?",
+      "answer": "Yes. School Master Admin has full permission to download School Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff download School Information?",
+      "answer": "Yes. Authorized Admin Staff can download School Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers download School Information?",
+      "answer": "No. Teachers do not have permission to download complete School Information."
+    },
+    {
+      "question": "Can Students download School Information?",
+      "answer": "No. Students do not have permission to download complete School Information."
+    },
+    {
+      "question": "Can Parents download School Information?",
+      "answer": "No. Parents do not have permission to download complete School Information."
+    },
+    {
+      "question": "What happens after the download is completed?",
+      "answer": "The generated School Information document is saved to the user's device and can be viewed, printed, or shared."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to download School Information.",
+      "solution": "Verify that you have permission to download School Information and that the school profile exists."
+    },
+    {
+      "issue": "Download option is not available.",
+      "solution": "Verify that your account has permission to download School Information."
+    },
+    {
+      "issue": "Downloaded file is missing some information.",
+      "solution": "Only configured and saved School Information is included. Save pending changes before downloading."
+    },
+    {
+      "issue": "Download file cannot be opened.",
+      "solution": "Verify that the download completed successfully and use compatible software to open the file."
+    },
+    {
+      "issue": "Downloaded information appears outdated.",
+      "solution": "Save the latest changes and generate a new download."
+    }
+  ],
+  "related_actions": [
+    "Preview School Information",
+    "View Complete School Information",
+    "View School Information",
+    "Edit School Information",
+    "View Profile Completion Progress",
+    "Publish School Information"
+  ]
+}

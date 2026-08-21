@@ -1,0 +1,276 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.error_handling.validation",
+    "module": "KIPI Wallet",
+    "feature": "Wallet Error Handling",
+    "action": "Wallet Error Handling & Validation",
+    "summary": "Manage wallet-related errors and validate user actions during credit, storage, transaction, and redemption operations.",
+    "purpose": "Ensures wallet operations are processed securely by validating user inputs, balances, transactions, payments, and redeem codes.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Wallet service must be available.",
+        "User must perform a wallet-related operation."
+    ],
+    "validation_areas": [
+        {
+            "area": "Redeem Code Validation",
+            "description": "Validates credit and storage redeem codes before redemption."
+        },
+        {
+            "area": "Balance Validation",
+            "description": "Checks available credits and storage before transactions."
+        },
+        {
+            "area": "Receiver Validation",
+            "description": "Ensures transfer receiver is a registered KIPI user."
+        },
+        {
+            "area": "Payment Validation",
+            "description": "Validates payment completion before wallet updates."
+        },
+        {
+            "area": "Transaction Validation",
+            "description": "Ensures transaction status and records are correct."
+        }
+    ],
+    "error_scenarios": [
+        {
+            "error": "Invalid Redeem Code",
+            "description": "Entered redeem code does not exist or is invalid.",
+            "system_behavior": [
+                "Redemption fails.",
+                "Credits or storage are not added."
+            ]
+        },
+        {
+            "error": "Already Used Redeem Code",
+            "description": "Redeem code has already been redeemed.",
+            "system_behavior": [
+                "Redemption is blocked.",
+                "Code cannot be reused."
+            ]
+        },
+        {
+            "error": "Insufficient Credits",
+            "description": "User does not have enough credits.",
+            "system_behavior": [
+                "Credit purchase dependent actions fail.",
+                "Credit transfer cannot proceed.",
+                "Storage purchase cannot proceed."
+            ]
+        },
+        {
+            "error": "Insufficient Storage",
+            "description": "User does not have enough available storage for transfer.",
+            "system_behavior": [
+                "Storage transfer is blocked."
+            ]
+        },
+        {
+            "error": "Invalid Receiver",
+            "description": "Receiver is not a registered KIPI user.",
+            "system_behavior": [
+                "Receiver selection fails.",
+                "Transfer cannot proceed."
+            ]
+        },
+        {
+            "error": "Payment Failure",
+            "description": "Payment process is unsuccessful.",
+            "system_behavior": [
+                "Wallet balance remains unchanged.",
+                "Transaction status is marked Failed."
+            ]
+        },
+        {
+            "error": "Pending Transaction",
+            "description": "Transaction is waiting for confirmation.",
+            "system_behavior": [
+                "Wallet balance is not updated until completion.",
+                "Transaction remains Pending."
+            ]
+        },
+        {
+            "error": "Invalid Transaction Data",
+            "description": "Transaction information does not match expected data.",
+            "system_behavior": [
+                "Transaction processing is stopped.",
+                "Error is recorded."
+            ]
+        }
+    ],
+    "validation_rules": [
+        {
+            "rule": "User Authentication",
+            "description": "Only logged-in users can perform wallet operations."
+        },
+        {
+            "rule": "User-wise Wallet Access",
+            "description": "Users can manage only their own credits, storage, and transactions."
+        },
+        {
+            "rule": "Credit Balance Check",
+            "description": "System verifies available credits before deduction or transfer."
+        },
+        {
+            "rule": "Storage Balance Check",
+            "description": "System verifies available storage before transfer."
+        },
+        {
+            "rule": "Redeem Code Check",
+            "description": "System validates code availability, validity, and usage status."
+        },
+        {
+            "rule": "Payment Confirmation",
+            "description": "Wallet updates happen only after successful payment confirmation."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Initiate Wallet Action",
+            "description": "User performs wallet operation such as purchase, transfer, or redemption."
+        },
+        {
+            "step": 2,
+            "title": "Validate Request",
+            "description": "System validates user details, balance, and input data."
+        },
+        {
+            "step": 3,
+            "title": "Process Transaction",
+            "description": "System processes the wallet operation."
+        },
+        {
+            "step": 4,
+            "title": "Handle Result",
+            "description": "System updates wallet or displays error based on operation result."
+        },
+        {
+            "step": 5,
+            "title": "Create Transaction Record",
+            "description": "System records successful or failed transaction status."
+        }
+    ],
+    "balance_validation_rules": [
+        {
+            "condition": "Credit Balance Available",
+            "result": "Credit operation can proceed."
+        },
+        {
+            "condition": "Credit Balance Insufficient",
+            "result": "Operation is blocked."
+        },
+        {
+            "condition": "Storage Available",
+            "result": "Storage transfer can proceed."
+        },
+        {
+            "condition": "Storage Limit Reached",
+            "result": "Additional storage purchase is required."
+        }
+    ],
+    "security_validation": [
+        "Users cannot access another user's wallet.",
+        "OTP verification is required for credit and storage transfers.",
+        "Redeem codes cannot be reused.",
+        "Wallet balance cannot be manually modified.",
+        "Unauthorized wallet actions must be blocked."
+    ],
+    "validation": [
+        "All wallet inputs should be validated.",
+        "Failed operations should not update balances.",
+        "Successful operations should update balances correctly.",
+        "Error messages should be displayed clearly.",
+        "Transaction status should reflect actual processing result."
+    ],
+    "warnings": [
+        "Do not update wallet balance before successful validation.",
+        "Do not process transfers without receiver verification.",
+        "Do not allow invalid redeem code usage.",
+        "Do not allow duplicate transaction processing."
+    ],
+    "notes": [
+        "Wallet error handling protects user balance and transaction integrity.",
+        "All wallet operations require proper validation.",
+        "Transaction records help track successful and failed operations.",
+        "Security validation applies to credit and storage activities.",
+        "Error handling ensures reliable wallet management."
+    ],
+    "faq": [
+        {
+            "question": "What is Wallet Error Handling & Validation?",
+            "answer": "It manages wallet errors and validates operations before processing."
+        },
+        {
+            "question": "Can users redeem invalid codes?",
+            "answer": "No, invalid redeem codes cannot be redeemed."
+        },
+        {
+            "question": "Can users transfer credits without enough balance?",
+            "answer": "No, insufficient credit balance blocks transfers."
+        },
+        {
+            "question": "Can users send storage without enough storage?",
+            "answer": "No, storage transfer requires sufficient available storage."
+        },
+        {
+            "question": "Are failed payments added to wallet balance?",
+            "answer": "No, failed payments do not update wallet balance."
+        },
+        {
+            "question": "Can users modify wallet balance manually?",
+            "answer": "No, wallet balances are managed automatically."
+        },
+        {
+            "question": "Can unregistered users receive credits or storage?",
+            "answer": "No, only registered KIPI users can receive transfers."
+        },
+        {
+            "question": "Is OTP required for transfers?",
+            "answer": "Yes, OTP verification is required for credit and storage transfers."
+        },
+        {
+            "question": "Why did my wallet operation fail?",
+            "answer": "Verify input details, balance availability, and transaction status."
+        },
+        {
+            "question": "Are failed transactions recorded?",
+            "answer": "Yes, transaction status can be recorded as Failed."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Redeem code validation failed.",
+            "solution": "Verify code validity and redemption status."
+        },
+        {
+            "issue": "Transaction failed due to insufficient balance.",
+            "solution": "Add credits or storage before retrying."
+        },
+        {
+            "issue": "Payment completed but wallet not updated.",
+            "solution": "Verify payment confirmation and transaction processing."
+        },
+        {
+            "issue": "Transfer receiver not found.",
+            "solution": "Verify receiver registration and email address."
+        },
+        {
+            "issue": "Duplicate transaction created.",
+            "solution": "Review transaction processing and callback handling."
+        }
+    ],
+    "related_actions": [
+        "Buy Credits",
+        "Send Credits",
+        "Redeem Credits",
+        "Buy Storage",
+        "Send Storage",
+        "Redeem Storage",
+        "Wallet Change Impact Analysis"
+    ]
+}

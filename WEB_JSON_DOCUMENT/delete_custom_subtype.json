@@ -1,0 +1,102 @@
+{
+    "application": "WEB_APP",
+    "code": "type.management.delete_subtype",
+    "module": "Type Management",
+    "feature": "Subtype Management",
+    "action": "Delete Custom Subtype",
+    "summary": "Permanently remove a custom subtype from the system.",
+    "purpose": "To clean up unused or incorrectly created custom subtypes so they no longer appear as options.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "User must have permission to access Type Management.",
+        "The subtype must be a Custom Subtype.",
+        "The subtype must not be actively used in existing records (system validation may apply)."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Type Management",
+            "description": "Open the Type Management module."
+        },
+        {
+            "step": 2,
+            "title": "Locate Subtype",
+            "description": "Find the custom subtype you wish to delete."
+        },
+        {
+            "step": 3,
+            "title": "Delete Subtype",
+            "description": "Initiate the delete action and confirm the removal."
+        }
+    ],
+    "validation": [
+        "Only custom subtypes can be deleted."
+    ],
+    "warnings": [
+        "Default subtypes cannot be deleted.",
+        "Deleting a subtype is a permanent action."
+    ],
+    "notes": [
+        "If a custom subtype is heavily used in historical records, consider deactivating it instead of deleting it."
+    ],
+    "faq": [
+        {
+            "question": "Can I delete a default subtype?",
+            "answer": "No, default subtypes are locked by the system and cannot be deleted."
+        },
+        {
+            "question": "Can I delete a custom subtype?",
+            "answer": "Yes, custom subtypes can be deleted if they are no longer required."
+        },
+        {
+            "question": "Who has permission to delete custom subtypes?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "What happens to records using the deleted subtype?",
+            "answer": "System restrictions may prevent deletion if records depend on it. If allowed, it might impact data integrity. Deactivation is safer."
+        },
+        {
+            "question": "Can I undo a deletion?",
+            "answer": "No, deletion is permanent. You would need to recreate the subtype."
+        },
+        {
+            "question": "Should I delete or deactivate?",
+            "answer": "Deactivate if it was used in the past but is no longer needed. Delete only if it was created by mistake and never used."
+        },
+        {
+            "question": "Why is the delete button missing?",
+            "answer": "The subtype is likely a default subtype."
+        },
+        {
+            "question": "Does deleting a subtype remove it from selection lists immediately?",
+            "answer": "Yes, it is immediately removed from all related module dropdowns."
+        },
+        {
+            "question": "Can a teacher delete a subtype?",
+            "answer": "No, only administrators can manage subtypes."
+        },
+        {
+            "question": "Will deleting an exam term type delete the exams?",
+            "answer": "No, but it may cause errors if those exams still reference the deleted term. Proceed with caution."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Error when trying to delete.",
+            "solution": "The subtype may be linked to existing records. Try deactivating it instead."
+        },
+        {
+            "issue": "Cannot delete a subtype.",
+            "solution": "Verify that it is a custom subtype. Default subtypes cannot be deleted."
+        }
+    ],
+    "related_actions": [
+        "Deactivate Subtype"
+    ]
+}

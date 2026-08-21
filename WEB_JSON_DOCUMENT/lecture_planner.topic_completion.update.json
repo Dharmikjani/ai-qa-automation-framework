@@ -1,0 +1,156 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.topic_completion.update",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "Update Topic Completion Status",
+    "summary": "Update the completion status of lecture topics and sub-topics to maintain accurate teaching progress and curriculum coverage records.",
+    "purpose": "Allows teachers and authorized users to modify topic completion progress after completing lectures, ensuring that Lecture Planner, Logbook, and Syllabus Tracking data remain updated.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The lecture must already exist in the Lecture Planner.",
+        "Subject Index must be assigned to the lecture.",
+        "Topics and Sub Topics must be available from the assigned Subject Index.",
+        "The user must have access to the selected class, subject, and lecture.",
+        "A Teacher can update topic completion status only for the standards and subjects assigned to them.",
+        "A Class Teacher can update topic completion status only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access lecture completion information."
+        },
+        {
+            "step": 2,
+            "title": "Select Lecture",
+            "description": "Open the required lecture from the lecture schedule or planner view."
+        },
+        {
+            "step": 3,
+            "title": "Open Topic Completion",
+            "description": "Open the topic completion section from the lecture details."
+        },
+        {
+            "step": 4,
+            "title": "Review Subject Index Topics",
+            "description": "Review Chapters, Topics, and Sub Topics assigned to the lecture through the Subject Index."
+        },
+        {
+            "step": 5,
+            "title": "Update Completion Status",
+            "description": "Update the completion status of Topics and Sub Topics according to the actual lecture progress."
+        },
+        {
+            "step": 6,
+            "title": "Add Teaching Details",
+            "description": "Add required Teaching Aid details or additional lecture completion information if applicable."
+        },
+        {
+            "step": 7,
+            "title": "Submit Changes",
+            "description": "Save the updated completion status to update lecture progress records."
+        }
+    ],
+    "validation": [
+        "The lecture must exist.",
+        "The selected topic must belong to the Subject Index assigned to the lecture.",
+        "Completion status must be valid.",
+        "Only authorized users can update completion information.",
+        "Updated topic completion data must be linked with the respective lecture."
+    ],
+    "warnings": [
+        "Updating completion status affects syllabus progress and curriculum coverage tracking.",
+        "Incorrect completion updates may show inaccurate syllabus progress to students and parents.",
+        "Verify topic and sub-topic completion before submitting changes.",
+        "Completion updates may reflect in Lecture Planner, Logbook, and Syllabus Tracking modules."
+    ],
+    "notes": [
+        "Topic completion status is maintained lecture-wise.",
+        "Completed Chapters, Topics, and Sub Topics are tracked for curriculum coverage.",
+        "Teacher class completion flow can update topic status after completing a lecture from Upcoming Schedule Class Out flow.",
+        "During class completion, teachers can select Subject Index topics, sub-topics, and add Teaching Aid details.",
+        "Updated completion information is reflected in Teacher Logbook and Student/Parent Syllabus Tracking.",
+        "Topic completion helps measure overall syllabus completion progress."
+    ],
+    "faq": [
+        {
+            "question": "What is Update Topic Completion Status?",
+            "answer": "It allows users to update whether lecture topics and sub-topics have been completed."
+        },
+        {
+            "question": "Who can update topic completion status?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can update topic completion status."
+        },
+        {
+            "question": "Where does topic completion data come from?",
+            "answer": "Topic completion data is linked with the lecture and Subject Index assigned to that lecture."
+        },
+        {
+            "question": "When should topic completion status be updated?",
+            "answer": "Topic completion status should be updated after completing the lecture and covering the planned topics."
+        },
+        {
+            "question": "How does a teacher update completed topics?",
+            "answer": "The teacher completes the lecture from the Class Out flow, selects Subject Index topics and sub-topics, adds teaching details, and submits the update."
+        },
+        {
+            "question": "Does updating topic completion affect students?",
+            "answer": "Yes. Updated completion information is reflected in Student and Parent Syllabus Tracking."
+        },
+        {
+            "question": "Does topic completion update the Logbook?",
+            "answer": "Yes. Completion information is connected with the teacher Logbook module."
+        },
+        {
+            "question": "Can teachers update topics for any class?",
+            "answer": "No. Teachers can update completion status only for assigned classes and subjects."
+        },
+        {
+            "question": "What happens after submitting completion status?",
+            "answer": "The updated completion data is reflected in Lecture Planner, Logbook, and Syllabus Tracking."
+        },
+        {
+            "question": "Why is topic completion tracking important?",
+            "answer": "It helps measure curriculum coverage and syllabus completion progress."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Topic completion status cannot be updated.",
+            "solution": "Verify that the lecture exists, Subject Index is assigned, and the user has permission."
+        },
+        {
+            "issue": "Topics are not available for selection.",
+            "solution": "Verify that topics and sub-topics are configured in the assigned Subject Index."
+        },
+        {
+            "issue": "Updated completion is not visible in Syllabus Tracking.",
+            "solution": "Verify that the update was submitted successfully and refresh the tracking module."
+        },
+        {
+            "issue": "Teacher cannot update lecture completion.",
+            "solution": "Verify that the teacher is assigned to the selected class and subject."
+        },
+        {
+            "issue": "Logbook is not showing updated lecture information.",
+            "solution": "Verify that lecture completion details were saved successfully."
+        }
+    ],
+    "related_actions": [
+        "Edit Lecture Topics",
+        "Mark Topic as Completed",
+        "Mark Sub Topic as Completed",
+        "Add Teaching Aid Details",
+        "View Topic Completion Tracking",
+        "View Logbook",
+        "View Syllabus Tracking",
+        "View Upcoming Schedule"
+    ]
+}

@@ -1,0 +1,112 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.event.add",
+    "module": "Academic Calendar",
+    "feature": "Event Management",
+    "action": "Add Event",
+    "summary": "Create and schedule a new school event via the Academic Calendar.",
+    "purpose": "Allows administrators or teachers to define events applicable across the entire school or to specific divisions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage events on the calendar.",
+        "A Teacher can add events only for the standards assigned to them.",
+        "A Class Teacher can add events only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Calendar Screen",
+            "description": "Open the calendar from either Sidebar → Academic Calendar or Academics → Academic Calendar."
+        },
+        {
+            "step": 2,
+            "title": "Open Add Event Form",
+            "description": "Click the Add Event button to open the event creation dialog."
+        },
+        {
+            "step": 3,
+            "title": "Configure Event Details",
+            "description": "Enter the Event Title, Date, Start Time, and End Time. Optionally select specific Applicable Divisions."
+        },
+        {
+            "step": 4,
+            "title": "Save Event",
+            "description": "Click Save to create the event and publish it on the calendar."
+        }
+    ],
+    "validation": [
+        "Event Title is required.",
+        "Event Date is required.",
+        "Start Time and End Time are required.",
+        "End Time must be later than Start Time."
+    ],
+    "warnings": [
+        "The creation source (Sidebar vs Academics module) determines where this event can be edited or deleted later."
+    ],
+    "notes": [
+        "Events are displayed on the Academic Calendar based on the selected date.",
+        "Selecting no divisions schedules the event across the entire school by default."
+    ],
+    "faq": [
+        {
+            "question": "Where can I create calendar events?",
+            "answer": "You can add events from Sidebar → Academic Calendar or Academics → Academic Calendar."
+        },
+        {
+            "question": "What parameters define an event?",
+            "answer": "Event Title, Date, Start Time, End Time, and Applicable Divisions (Optional)."
+        },
+        {
+            "question": "Can I target specific divisions for an event?",
+            "answer": "Yes, selecting specific Applicable Divisions restricts event visibility to those divisions."
+        },
+        {
+            "question": "Who can see the event after it is created?",
+            "answer": "It is visible on the calendar to all users of the selected applicable divisions or the entire school if none were selected."
+        },
+        {
+            "question": "Who can create events in the Academic Calendar?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Does creating an event notify teachers and students?",
+            "answer": "Yes, events are updated immediately on the Planner and dashboard calendars of the target users."
+        },
+        {
+            "question": "Can I add an event without an End Time?",
+            "answer": "No, both Start Time and End Time are required fields for calendar validation."
+        },
+        {
+            "question": "Does the creation source matter?",
+            "answer": "Yes, events created from Sidebar can only be edited/deleted from Sidebar. Events created from Academics can only be edited/deleted from Academics."
+        },
+        {
+            "question": "What happens if I try to create an event on a holiday?",
+            "answer": "The system will allow it, but conflicts show on the calendar."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Event option is not visible.",
+            "solution": "Ensure that your user account has the required calendar add/edit permissions."
+        },
+        {
+            "issue": "Validation error on dates.",
+            "solution": "Verify that you selected a valid calendar date and that the times do not overlap incorrectly."
+        },
+        {
+            "issue": "Save operation fails.",
+            "solution": "Check your network connection and ensure all mandatory fields are correctly filled."
+        }
+    ],
+    "related_actions": [
+        "Edit Event",
+        "Delete Event",
+        "View Academic Calendar"
+    ]
+}

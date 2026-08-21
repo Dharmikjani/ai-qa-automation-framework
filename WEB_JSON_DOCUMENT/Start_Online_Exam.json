@@ -1,0 +1,152 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.online.start",
+    "module": "Exam Management",
+    "feature": "Online Exam",
+    "action": "Start Online Exam",
+    "summary": "Allows eligible students to start and attend an online MCQ examination during the scheduled examination time.",
+    "purpose": "Enables students to access the online examination, answer MCQ questions, save their responses, and submit the examination for automatic evaluation.",
+    "who_can_use": [
+        "Student"
+    ],
+    "pre_conditions": [
+        "The student must be enrolled in the assigned Standard and Batch.",
+        "The online examination must be active.",
+        "The scheduled examination start time must be reached.",
+        "The scheduled examination end time must not have passed.",
+        "The student must be eligible to attend the examination.",
+        "The examination must not have been submitted already."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Student Exam Module",
+            "description": "Log in to the student portal and navigate to the Online Exam section."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Examination",
+            "description": "Find the active online examination assigned to the student's Standard and Batch."
+        },
+        {
+            "step": 3,
+            "title": "Click Start Exam",
+            "description": "Click the Start Exam button to begin the examination."
+        },
+        {
+            "step": 4,
+            "title": "Answer Questions",
+            "description": "Read each question carefully and select the appropriate answer according to the configured answer selection type."
+        },
+        {
+            "step": 5,
+            "title": "Save Responses",
+            "description": "Save the selected answers while attempting the examination."
+        },
+        {
+            "step": 6,
+            "title": "Review Answers",
+            "description": "Review all answered questions before submitting the examination."
+        },
+        {
+            "step": 7,
+            "title": "Submit Examination",
+            "description": "Click Submit Exam to complete the examination."
+        },
+        {
+            "step": 8,
+            "title": "Automatic Submission",
+            "description": "If the student does not manually submit the examination, the system automatically submits it when the scheduled end time is reached."
+        }
+    ],
+    "validation": [
+        "The student must belong to the assigned Standard and Batch.",
+        "The examination must be active.",
+        "The examination must not have been submitted previously.",
+        "Students can answer questions only during the scheduled examination period.",
+        "Only eligible students can start the examination."
+    ],
+    "warnings": [
+        "Once the examination is submitted, answers cannot be modified.",
+        "The examination will be submitted automatically when the scheduled end time is reached.",
+        "Review all answers carefully before submitting.",
+        "Students should ensure a stable internet connection during the examination.",
+        "Negative marking may apply if it has been configured for the examination."
+    ],
+    "notes": [
+        "The Start Exam button becomes available only when the scheduled examination start time is reached.",
+        "Students can save their answers while attempting the examination.",
+        "Both Single Answer and Multiple Answer questions are supported according to the examination configuration.",
+        "Automatic evaluation is performed after the examination is submitted.",
+        "Students cannot restart an examination after submission."
+    ],
+    "faq": [
+        {
+            "question": "What is Start Online Exam?",
+            "answer": "It allows eligible students to begin an online MCQ examination during the scheduled examination period."
+        },
+        {
+            "question": "Who can start an online examination?",
+            "answer": "Only eligible students assigned to the examination's Standard and Batch can start the examination."
+        },
+        {
+            "question": "When does the Start Exam button appear?",
+            "answer": "The Start Exam button becomes available when the scheduled examination start time is reached."
+        },
+        {
+            "question": "Can I save my answers during the examination?",
+            "answer": "Yes. Students can save their selected answers while attempting the examination."
+        },
+        {
+            "question": "Can I change my answers before submitting?",
+            "answer": "Yes. Answers can be modified until the examination is submitted or automatically submitted."
+        },
+        {
+            "question": "What happens if I do not submit the examination?",
+            "answer": "The system automatically submits the examination when the scheduled end time is reached."
+        },
+        {
+            "question": "Can I reopen the examination after submission?",
+            "answer": "No. Once submitted, the examination cannot be reopened."
+        },
+        {
+            "question": "Does the system calculate my marks automatically?",
+            "answer": "Yes. The system automatically evaluates your responses using the configured answer key."
+        },
+        {
+            "question": "Can negative marking be applied?",
+            "answer": "Yes. Negative marking is applied if it has been configured for the examination."
+        },
+        {
+            "question": "What happens after submitting the examination?",
+            "answer": "The examination is evaluated automatically, and the result is generated according to the configured answer key."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Start Exam button is not visible.",
+            "solution": "Verify that the examination start time has been reached and that you are assigned to the examination."
+        },
+        {
+            "issue": "Unable to start the examination.",
+            "solution": "Ensure the examination is active and that you are eligible to attend it."
+        },
+        {
+            "issue": "Answers are not being saved.",
+            "solution": "Check your internet connection and try saving the answers again."
+        },
+        {
+            "issue": "The examination was submitted automatically.",
+            "solution": "The system automatically submits the examination when the scheduled end time is reached."
+        },
+        {
+            "issue": "Unable to modify answers after submission.",
+            "solution": "Once the examination has been submitted, answers cannot be changed."
+        }
+    ],
+    "related_actions": [
+        "Create Online Exam",
+        "Configure Answer Sheet",
+        "View Online Exam Result"
+    ]
+}

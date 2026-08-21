@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.principal.details.view",
+  "module": "Complete School Information",
+  "feature": "Principal Information",
+  "action": "View Principal Details",
+  "summary": "View the detailed information of the school's assigned Principal.",
+  "purpose": "Allows users to view the complete profile of the assigned Principal, including personal, professional, contact, and profile-related information in read-only mode.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Principal Information.",
+    "The school profile must already exist.",
+    "A Principal must already be assigned.",
+    "School Master Admin can view complete Principal details.",
+    "Authorized Admin Staff can view Principal details according to their assigned permissions.",
+    "Teachers can view Principal details.",
+    "Students can view Principal details.",
+    "Parents can view Principal details."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Principal Information",
+      "description": "Navigate to the Principal Information section."
+    },
+    {
+      "step": 3,
+      "title": "View Principal Details",
+      "description": "Select or open the assigned Principal to display detailed information."
+    },
+    {
+      "step": 4,
+      "title": "Review Principal Information",
+      "description": "Review the displayed Principal details such as name, designation, department, contact information, profile photo, signature status, qualification, experience, and other configured information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Principal Information.",
+    "A Principal must already be assigned.",
+    "Only the latest saved Principal information should be displayed.",
+    "Viewing Principal Details does not modify any records."
+  ],
+  "warnings": [
+    "Principal Details are displayed in read-only mode.",
+    "Only configured Principal information is displayed.",
+    "Users cannot edit Principal information from this screen.",
+    "Viewing Principal Details does not update any records."
+  ],
+  "notes": [
+    "Principal Details display the latest assigned Principal information.",
+    "The displayed information reflects the most recently saved Principal profile.",
+    "Only authorized users can edit Principal Information through management screens.",
+    "Students and Parents have view-only access.",
+    "Viewing Principal Details is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What are Principal Details?",
+      "answer": "Principal Details display the complete profile of the school's assigned Principal."
+    },
+    {
+      "question": "Who can view Principal Details?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Principal Details."
+    },
+    {
+      "question": "What information is displayed?",
+      "answer": "The page displays the Principal's name, designation, department, qualification, experience, contact information, profile photo, signature status, and other configured information."
+    },
+    {
+      "question": "Can I edit Principal Details from this page?",
+      "answer": "No. Principal Details are available in read-only mode."
+    },
+    {
+      "question": "Can I view the Principal's profile photo?",
+      "answer": "Yes. The uploaded Principal profile photo is displayed if available."
+    },
+    {
+      "question": "Can I view the Principal's signature?",
+      "answer": "Yes. The Principal Signature or its availability is displayed if configured."
+    },
+    {
+      "question": "Why are some Principal details missing?",
+      "answer": "Only configured Principal information is displayed."
+    },
+    {
+      "question": "Does Principal Information update automatically?",
+      "answer": "Yes. The displayed information reflects the latest saved Principal details."
+    },
+    {
+      "question": "Does viewing Principal Details modify any records?",
+      "answer": "No. Viewing Principal Details is a read-only operation."
+    },
+    {
+      "question": "Can I print or download Principal Details?",
+      "answer": "The availability of print or download options depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin view complete Principal Details?",
+      "answer": "Yes. School Master Admin can view complete Principal Details."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Principal Details?",
+      "answer": "Yes. Authorized Admin Staff can view Principal Details according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Principal Details?",
+      "answer": "Yes. Teachers can view Principal Details."
+    },
+    {
+      "question": "Can Students view Principal Details?",
+      "answer": "Yes. Students can view Principal Details."
+    },
+    {
+      "question": "Can Parents view Principal Details?",
+      "answer": "Yes. Parents can view Principal Details."
+    },
+    {
+      "question": "Where can I find the school's Principal Details?",
+      "answer": "Principal Details are available in the Principal Information section of the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Principal Details are not displayed.",
+      "solution": "Verify that a Principal has been assigned and that you have permission to view Principal Information."
+    },
+    {
+      "issue": "Some Principal information is missing.",
+      "solution": "Only configured Principal information is displayed. Missing information should be updated by an authorized user."
+    },
+    {
+      "issue": "Displayed Principal information appears outdated.",
+      "solution": "Refresh the page to load the latest saved Principal information."
+    },
+    {
+      "issue": "Unable to access Principal Details.",
+      "solution": "Verify that your account has permission to view Principal Information."
+    },
+    {
+      "issue": "Principal profile photo or signature is not displayed.",
+      "solution": "Verify that the profile photo or signature has been uploaded by an authorized user."
+    }
+  ],
+  "related_actions": [
+    "Assign Principal",
+    "Change Principal",
+    "Upload Principal Signature",
+    "Update Principal Signature",
+    "View Complete School Information",
+    "View Principal Information"
+  ]
+}

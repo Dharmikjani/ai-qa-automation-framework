@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.coinfrastructure.view",
+  "module": "Complete School Information",
+  "feature": "Co-Infrastructure",
+  "action": "View Co-Infrastructure",
+  "summary": "View the co-infrastructure facilities and resources available within the school.",
+  "purpose": "Allows users to view the school's co-infrastructure information such as laboratories, libraries, playgrounds, transport, hostels, sports facilities, auditoriums, and other shared infrastructure resources without making any modifications.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Co-Infrastructure.",
+    "The school profile must already exist.",
+    "Co-Infrastructure information must be configured.",
+    "School Master Admin can view complete Co-Infrastructure information.",
+    "Authorized Admin Staff can view Co-Infrastructure information according to their assigned permissions.",
+    "Teachers can view Co-Infrastructure information.",
+    "Students can view Co-Infrastructure information.",
+    "Parents can view Co-Infrastructure information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Co-Infrastructure",
+      "description": "Navigate to the Co-Infrastructure section."
+    },
+    {
+      "step": 3,
+      "title": "View Co-Infrastructure Details",
+      "description": "The system displays the configured co-infrastructure facilities available in the school."
+    },
+    {
+      "step": 4,
+      "title": "Review Information",
+      "description": "Review the available co-infrastructure details such as facility name, description, availability, capacity, and other configured information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Co-Infrastructure.",
+    "The school profile must exist.",
+    "Only the latest saved Co-Infrastructure information should be displayed.",
+    "Viewing Co-Infrastructure does not modify any records."
+  ],
+  "warnings": [
+    "Co-Infrastructure information is displayed in read-only mode.",
+    "Only configured facilities are displayed.",
+    "Users cannot modify Co-Infrastructure information from this screen.",
+    "Viewing Co-Infrastructure does not update any records."
+  ],
+  "notes": [
+    "Co-Infrastructure displays the facilities and shared infrastructure available in the school.",
+    "The displayed information reflects the latest saved configuration.",
+    "Only authorized users can edit Co-Infrastructure information through the appropriate management screens.",
+    "Students and Parents have view-only access.",
+    "Viewing Co-Infrastructure is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Co-Infrastructure?",
+      "answer": "Co-Infrastructure displays the shared facilities and infrastructure available in the school."
+    },
+    {
+      "question": "Who can view Co-Infrastructure?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Co-Infrastructure information."
+    },
+    {
+      "question": "What information is displayed?",
+      "answer": "The page displays configured co-infrastructure facilities such as laboratories, libraries, playgrounds, transport, hostels, auditoriums, sports facilities, and other available resources."
+    },
+    {
+      "question": "Can I edit Co-Infrastructure from this page?",
+      "answer": "No. Co-Infrastructure information is available in read-only mode."
+    },
+    {
+      "question": "Can I view all available facilities?",
+      "answer": "Yes. All configured co-infrastructure facilities are displayed."
+    },
+    {
+      "question": "Can I view facility descriptions?",
+      "answer": "Yes. Facility descriptions are displayed if configured."
+    },
+    {
+      "question": "Why are some facilities not displayed?",
+      "answer": "Only configured co-infrastructure facilities are displayed."
+    },
+    {
+      "question": "Does Co-Infrastructure update automatically?",
+      "answer": "Yes. The displayed information reflects the latest saved configuration."
+    },
+    {
+      "question": "Does viewing Co-Infrastructure modify any records?",
+      "answer": "No. Viewing Co-Infrastructure is a read-only operation."
+    },
+    {
+      "question": "Can I print or download Co-Infrastructure information?",
+      "answer": "The availability of print or download options depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin view complete Co-Infrastructure information?",
+      "answer": "Yes. School Master Admin can view complete Co-Infrastructure information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Co-Infrastructure information?",
+      "answer": "Yes. Authorized Admin Staff can view Co-Infrastructure information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Co-Infrastructure?",
+      "answer": "Yes. Teachers can view Co-Infrastructure information."
+    },
+    {
+      "question": "Can Students view Co-Infrastructure?",
+      "answer": "Yes. Students can view Co-Infrastructure information."
+    },
+    {
+      "question": "Can Parents view Co-Infrastructure?",
+      "answer": "Yes. Parents can view Co-Infrastructure information."
+    },
+    {
+      "question": "Where can I find the school's Co-Infrastructure details?",
+      "answer": "Co-Infrastructure information is available in the Co-Infrastructure section of the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Co-Infrastructure information is not displayed.",
+      "solution": "Verify that Co-Infrastructure has been configured and that you have permission to access the module."
+    },
+    {
+      "issue": "Some facilities are missing.",
+      "solution": "Only configured Co-Infrastructure facilities are displayed."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page to load the latest saved Co-Infrastructure information."
+    },
+    {
+      "issue": "Unable to access Co-Infrastructure.",
+      "solution": "Verify that your account has permission to view Co-Infrastructure."
+    },
+    {
+      "issue": "Facility information is incomplete.",
+      "solution": "An authorized administrator should update the missing Co-Infrastructure details."
+    }
+  ],
+  "related_actions": [
+    "Add Co-Infrastructure",
+    "Edit Co-Infrastructure",
+    "Delete Co-Infrastructure",
+    "View Building Information",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

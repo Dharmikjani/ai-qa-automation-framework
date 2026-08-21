@@ -1,0 +1,167 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.online.create",
+    "module": "Exam Management",
+    "feature": "Online Exam",
+    "action": "Create Online Exam",
+    "summary": "Create an MCQ-based online examination by configuring examination details, question settings, batches, classrooms, schedule, and answer key.",
+    "purpose": "Allows authorized users to create online examinations with configurable MCQ settings, answer selection types, examination schedules, and automatic result evaluation.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to create online examinations.",
+        "The academic year must be active.",
+        "The academic hierarchy must be selected.",
+        "Active Exam Types must be available.",
+        "Active classrooms must exist in Room Management.",
+        "The required batches must exist.",
+        "The subject must be available.",
+        "A Teacher can create online examinations only for the standards assigned to them.",
+        "A Class Teacher can create online examinations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Academic section and open the Exam Management module."
+        },
+        {
+            "step": 2,
+            "title": "Click Create",
+            "description": "Click the Create button to create a new examination."
+        },
+        {
+            "step": 3,
+            "title": "Select Online Exam",
+            "description": "Choose Online Exam as the examination mode."
+        },
+        {
+            "step": 4,
+            "title": "Enter Examination Details",
+            "description": "Provide the Subject, Exam Title, Exam Type, Exam Date, Total Marks, Passing Marks, batches, classroom, start time, and end time."
+        },
+        {
+            "step": 5,
+            "title": "Configure MCQ Settings",
+            "description": "Enter the total number of questions, number of options per question, answer selection type, marks per question, and negative marking if applicable."
+        },
+        {
+            "step": 6,
+            "title": "Configure Answer Sheet",
+            "description": "Define the correct answer for every question using the Answer Sheet."
+        },
+        {
+            "step": 7,
+            "title": "Review Examination",
+            "description": "Verify all examination details, MCQ configuration, and answer keys."
+        },
+        {
+            "step": 8,
+            "title": "Create Online Exam",
+            "description": "Click Submit or Save to create the online examination."
+        }
+    ],
+    "validation": [
+        "Subject selection is mandatory.",
+        "Exam Title is required.",
+        "Exam Type must be selected.",
+        "Exam Date is mandatory.",
+        "Total Marks and Passing Marks are required.",
+        "Passing Marks cannot exceed Total Marks.",
+        "At least one Batch must be selected.",
+        "A Classroom must be selected.",
+        "Start Time must be earlier than End Time.",
+        "Total number of questions must be greater than zero.",
+        "Every question must have at least one correct answer configured.",
+        "Only authorized users can create online examinations."
+    ],
+    "warnings": [
+        "All answer keys must be configured before submitting the examination.",
+        "Incorrect answer keys will affect automatic result evaluation.",
+        "Verify the examination schedule before saving.",
+        "Negative marking should be configured carefully.",
+        "Once the examination starts, editing and deletion are not allowed."
+    ],
+    "notes": [
+        "Online examinations support only MCQ-based questions.",
+        "Single Answer and Multiple Answer question types are supported.",
+        "Negative marking is optional.",
+        "Automatic result evaluation uses the configured answer keys.",
+        "Students can attend the examination only during the scheduled time."
+    ],
+    "faq": [
+        {
+            "question": "What is Create Online Exam?",
+            "answer": "It allows users to create an MCQ-based online examination with automatic result evaluation."
+        },
+        {
+            "question": "Who can create online examinations?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can create online examinations."
+        },
+        {
+            "question": "What type of questions are supported?",
+            "answer": "Only MCQ (Multiple Choice Question) examinations are supported."
+        },
+        {
+            "question": "Can I create Single Answer and Multiple Answer questions?",
+            "answer": "Yes. Both Single Answer and Multiple Answer question types are supported."
+        },
+        {
+            "question": "Is configuring the Answer Sheet mandatory?",
+            "answer": "Yes. Every question must have at least one correct answer before the examination can be created."
+        },
+        {
+            "question": "Can I enable negative marking?",
+            "answer": "Yes. Negative marking is optional and can be configured during examination creation."
+        },
+        {
+            "question": "Can multiple batches attend the same examination?",
+            "answer": "Yes. Multiple batches can be assigned to the same online examination."
+        },
+        {
+            "question": "Can I edit the examination after students start it?",
+            "answer": "No. Once the scheduled examination start time is reached, editing and deletion are no longer allowed."
+        },
+        {
+            "question": "How are results calculated?",
+            "answer": "The system automatically evaluates student answers using the configured answer keys and applies negative marking if enabled."
+        },
+        {
+            "question": "What happens after creating the online examination?",
+            "answer": "The examination becomes available for eligible students during the scheduled examination period."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to create the online examination.",
+            "solution": "Ensure all mandatory fields and question configurations have been completed."
+        },
+        {
+            "issue": "The Answer Sheet cannot be submitted.",
+            "solution": "Verify that every question has at least one correct answer selected."
+        },
+        {
+            "issue": "The required classroom is not displayed.",
+            "solution": "Ensure the classroom is active in Room Management."
+        },
+        {
+            "issue": "The Save button is disabled.",
+            "solution": "Complete all mandatory examination details, MCQ configuration, and Answer Sheet."
+        },
+        {
+            "issue": "The examination date or time is invalid.",
+            "solution": "Verify the examination schedule and ensure the end time is later than the start time."
+        }
+    ],
+    "related_actions": [
+        "Edit Online Exam",
+        "Delete Online Exam",
+        "Configure Answer Sheet",
+        "Start Online Exam",
+        "View Online Exam Result"
+    ]
+}

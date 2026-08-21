@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.gallery.album.create",
+  "module": "School Profile",
+  "feature": "Photo Gallery",
+  "action": "Create Photo Album",
+  "summary": "Create a photo album to organize gallery images into meaningful categories within the School Profile.",
+  "purpose": "Allows authorized users to create photo albums for organizing school images, making it easier for users to browse photographs based on events, activities, facilities, or other categories.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff", "Teacher"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to manage the Photo Gallery.",
+    "The school profile must already exist.",
+    "The Photo Gallery must be accessible.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions.",
+    "A Teacher can create photo albums for the school according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Photo Gallery",
+      "description": "Navigate to the Photo Gallery section."
+    },
+    {
+      "step": 3,
+      "title": "Click Create Album",
+      "description": "Select the Create Album option."
+    },
+    {
+      "step": 4,
+      "title": "Enter Album Information",
+      "description": "Provide the required album details such as the album name."
+    },
+    {
+      "step": 5,
+      "title": "Review Album Details",
+      "description": "Verify the entered album information before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Album",
+      "description": "Click Save or Submit to create the photo album."
+    }
+  ],
+  "validation": [
+    "The user must have permission to create photo albums.",
+    "The album name is required.",
+    "The album name should be valid before saving.",
+    "The Photo Gallery must be available."
+  ],
+  "warnings": [
+    "Verify the album name before saving.",
+    "Creating an album does not automatically upload images.",
+    "Images must be added separately after the album is created.",
+    "Only authorized users can create photo albums."
+  ],
+  "notes": [
+    "Photo albums help organize gallery images into categories.",
+    "Images can be added to the album after it is created.",
+    "Multiple albums can be created for different purposes.",
+    "Albums are displayed within the School Photo Gallery.",
+    "Only authorized users can create and manage albums."
+  ],
+  "faq": [
+    {
+      "question": "What is Create Photo Album?",
+      "answer": "It allows authorized users to create albums for organizing school gallery images."
+    },
+    {
+      "question": "Who can create photo albums?",
+      "answer": "School Master Admins, Authorized Admin Staff, and Teachers with the required permissions can create photo albums."
+    },
+    {
+      "question": "Is an album name mandatory?",
+      "answer": "Yes. An album name must be provided before the album can be created."
+    },
+    {
+      "question": "Does creating an album upload images?",
+      "answer": "No. Images must be uploaded separately after creating the album."
+    },
+    {
+      "question": "Can I create multiple albums?",
+      "answer": "Yes. Multiple photo albums can be created."
+    },
+    {
+      "question": "Can I add images later?",
+      "answer": "Yes. Images can be added to the album after it has been created."
+    },
+    {
+      "question": "Can albums be used for school events?",
+      "answer": "Yes. Albums can be created for events, activities, facilities, or any other gallery category."
+    },
+    {
+      "question": "Can I view the album after creating it?",
+      "answer": "Yes. The newly created album becomes available in the Photo Gallery."
+    },
+    {
+      "question": "Can I edit the album later?",
+      "answer": "Yes. Authorized users can manage album content after creation."
+    },
+    {
+      "question": "Can I delete the album later?",
+      "answer": "Yes. Authorized users can remove albums if required."
+    },
+    {
+      "question": "Can School Master Admin create photo albums?",
+      "answer": "Yes. School Master Admin has full permission to create photo albums."
+    },
+    {
+      "question": "Can Authorized Admin Staff create photo albums?",
+      "answer": "Yes. Authorized Admin Staff can create photo albums according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers create photo albums?",
+      "answer": "Yes. Teachers can create photo albums according to their assigned permissions."
+    },
+    {
+      "question": "Can Students create photo albums?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents create photo albums?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "What happens after creating a photo album?",
+      "answer": "The album becomes available in the School Photo Gallery, and images can be added to it."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to create the photo album.",
+      "solution": "Verify that the album name has been entered and that you have permission to manage the Photo Gallery."
+    },
+    {
+      "issue": "The Create Album option is unavailable.",
+      "solution": "Verify that your account has permission to manage the School Photo Gallery."
+    },
+    {
+      "issue": "The newly created album is not visible.",
+      "solution": "Refresh the Photo Gallery after successfully creating the album."
+    },
+    {
+      "issue": "Access denied while creating the album.",
+      "solution": "Verify that your account has permission to create photo albums."
+    },
+    {
+      "issue": "Unable to save the album.",
+      "solution": "Ensure that all required album information has been entered correctly."
+    }
+  ],
+  "related_actions": [
+    "Upload Gallery Images",
+    "View Photo Gallery",
+    "Delete Gallery Images",
+    "Manage Album Content",
+    "View School Profile"
+  ]
+}

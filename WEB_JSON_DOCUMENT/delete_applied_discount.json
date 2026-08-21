@@ -1,0 +1,145 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_collection.delete_discount",
+    "module": "Fees Collection",
+    "feature": "Delete Applied Benefits",
+    "action": "Remove Applied Offer / Discount",
+    "summary": "Remove an applied offer or discount benefit from a student's fee details, triggering an outstanding fee recalculation.",
+    "purpose": "Enables administrators to correct incorrect discount assignments or manually cancel applied offers.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have discount management permissions.",
+        "The target student must have an active applied offer or discount listed."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Student Details Page",
+            "description": "Search for the student on the Fees Collection list and navigate to their details page."
+        },
+        {
+            "step": 2,
+            "title": "Locate Applied Offer",
+            "description": "Locate the applied discount or benefit listed under the student's fee summary table."
+        },
+        {
+            "step": 3,
+            "title": "Remove Benefit",
+            "description": "Click the Delete icon next to the applied offer. The system removes the offer, recalculates the outstanding fees, and refreshes the student's details."
+        }
+    ],
+    "validation": [
+        "Only offers that have been applied but are not locked by completed payments can be removed."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Collection module, verify dependent modules: User Management (Student Profile), Fees Configuration, Offers & Discounts, and Accounting / Ledger Invoices.",
+        "Removing a discount will instantly increase the student's outstanding remaining balance."
+    ],
+    "notes": [
+        "Discounts applied to already settled and paid installments cannot be removed."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin delete applied discounts?",
+            "answer": "Yes, School master Admin can delete applied discounts."
+        },
+        {
+            "question": "Can Teacher delete applied discounts?",
+            "answer": "No, Teacher cannot delete applied discounts."
+        },
+        {
+            "question": "Can Class Teacher delete applied discounts?",
+            "answer": "No, Class Teacher cannot delete applied discounts."
+        },
+        {
+            "question": "Can Authorized Staff delete applied discounts?",
+            "answer": "Yes, Authorized Staff with required permissions can delete applied discounts."
+        },
+        {
+            "question": "Can Students delete applied discounts?",
+            "answer": "No, Students cannot delete applied discounts."
+        },
+        {
+            "question": "Can Parents delete applied discounts?",
+            "answer": "No, Parents cannot delete applied discounts."
+        },
+        {
+            "question": "What is the delete flow for applied benefits?",
+            "answer": "Locate the applied offer in the student's fee details, click the Delete icon next to it, and the system removes it, recalculates outstanding fees, and refreshes the page."
+        },
+        {
+            "question": "What happens to the student's outstanding fees after removing a discount?",
+            "answer": "The outstanding fee is immediately recalculated to reflect the removal of the discount, increasing the remaining balance due."
+        },
+        {
+            "question": "Can I remove a discount that was applied to a completed payment?",
+            "answer": "No, completed transactions are finalized. Discounts can only be removed from unpaid or pending fee installments."
+        },
+        {
+            "question": "Will student fee details refresh automatically after deletion?",
+            "answer": "Yes, the system automatically refreshes the student's fee summary and details cards immediately upon deletion."
+        },
+        {
+            "question": "Does removing an applied offer notify the parent?",
+            "answer": "No, the discount removal is an administrative update and does not send out auto-notifications unless customized."
+        },
+        {
+            "question": "Can I re-apply the same discount after deleting it?",
+            "answer": "Yes, as long as the discount campaign is still active and valid, you can re-apply it manually if needed."
+        },
+        {
+            "question": "Are student ledger logs updated when a discount is removed?",
+            "answer": "Yes, the removal is recorded in the student's audit trail and ledger history."
+        },
+        {
+            "question": "What changes must be verified in User Management if Fees Collection is modified?",
+            "answer": "Verify Standard, Division, GR Number, Roll Number, and Parent details in the Student Profile."
+        },
+        {
+            "question": "What changes must be verified in Fees Configuration if Fees Collection is modified?",
+            "answer": "Verify Payment Methods, Late Fee calculations, and Deposit Bank Accounts."
+        },
+        {
+            "question": "What changes must be verified in Offers & Discounts if Fees Collection is modified?",
+            "answer": "Verify applied Offers, Discounts, and fee calculations."
+        },
+        {
+            "question": "What changes must be verified in Accounting/Ledger Invoices if Fees Collection is modified?",
+            "answer": "Verify payment entries, ledger updates, and invoice generation."
+        },
+        {
+            "question": "Why is the delete icon next to the applied offer missing?",
+            "answer": "Ensure your user role has been granted permissions to manage or delete applied benefits, and check that the fee is not already paid."
+        },
+        {
+            "question": "Can I edit the discount amount instead of deleting it?",
+            "answer": "No, applied predefined offers cannot be modified on a student basis. You must delete the offer or adjust the balance using a wave-off."
+        },
+        {
+            "question": "Does deleting a discount affect the overall offer limit?",
+            "answer": "Yes, if the offer has a User Limit, deleting it from a student profile will restore one count back to the available claim limit."
+        },
+        {
+            "question": "Can multiple discounts be removed from a student's fees?",
+            "answer": "Yes, if multiple separate discounts have been applied to different fee heads, you can remove them individually."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is not clickable.",
+            "solution": "Verify if the fee head associated with the discount has already been paid or locked."
+        },
+        {
+            "issue": "The outstanding fee balance did not increase after deleting the discount.",
+            "solution": "Refresh your browser page to reload the recalculated fee invoice summary from the server."
+        }
+    ],
+    "related_actions": [
+        "View Fees Collection List",
+        "Collect Payments",
+        "Authorize Wave-Off"
+    ]
+}

@@ -1,0 +1,140 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.exam.view",
+    "module": "Academic Calendar",
+    "feature": "Exam Calendar",
+    "action": "View Scheduled Exams",
+    "summary": "View scheduled exam dates and details on the Academic Calendar.",
+    "purpose": "Provides a read-only reference of examination schedules alongside events and holidays.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Students",
+        "Parents"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the school portal.",
+        "Required hierarchical filters (Shift, Slot, Standard, Division) must be applied to load exam data.",
+        "The Student can view only the examination schedule for their assigned Standard and Division.",
+        "The Parent can view only the examination schedule for their associated child's Standard and Division."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Academic Calendar",
+            "description": "Navigate to the Academic Calendar screen."
+        },
+        {
+            "step": 2,
+            "title": "Apply Filters",
+            "description": "School users such as School Master Admin, Teacher, Class Teacher, and Authorized Staff must select the required Shift, Slot, Standard, and Division filters to load the examination schedule. Students and Parents are not required to apply these filters because the system automatically displays the examination schedule based on the student's assigned Standard and Division."
+        },
+        {
+            "step": 3,
+            "title": "View Exam Details",
+            "description": "Locate exam schedule blocks on the calendar dates and click to view reference details (such as subject, start time, end time)."
+        }
+    ],
+    "validation": [
+        "Filters must be applied to display exam data.",
+        "Calendar view is read-only for exams.",
+        "Students can view only their assigned Standard and Division examination schedule.",
+        "Parents can view only the examination schedule of their associated child."
+    ],
+    "warnings": [
+        "The Academic Calendar does not allow exam creation or modification. Manage exams via the Exam Management module."
+    ],
+    "notes": [
+        "Exam information is displayed for reference purposes only.",
+        "Students are not provided with Shift, Slot, Standard, or Division filters.",
+        "Parents are not provided with Shift, Slot, Standard, or Division filters.",
+        "The Academic Calendar automatically displays the examination schedule based on the logged-in student's academic assignment or the parent's associated child."
+    ],
+    "faq": [
+        {
+            "question": "Can I schedule or edit exams from the Academic Calendar?",
+            "answer": "No, the Academic Calendar does not allow exam creation or modification. Manage exams via the Exam Management module."
+        },
+        {
+            "question": "Why are exams not showing by default?",
+            "answer": "Exam schedules are loaded only after selecting the appropriate Shift, Slot, Standard, and Division filters."
+        },
+        {
+            "question": "Who can view exam schedules?",
+            "answer": "All school users including Admins, Teachers, Staff, Students, and Parents."
+        },
+        {
+            "question": "What details are displayed for exams?",
+            "answer": "Exam title, dates, timings, and mapped subject information."
+        },
+        {
+            "question": "Can I delete an exam schedule from this calendar?",
+            "answer": "No, this is a read-only display module for exams."
+        },
+        {
+            "question": "Are exam schedules real-time?",
+            "answer": "Yes, they pull directly from configurations saved in the Exam Management module."
+        },
+        {
+            "question": "Do I need special permissions to view exams here?",
+            "answer": "No, as long as you have view permissions for the Academic Calendar."
+        },
+        {
+            "question": "Can Parents view exam schedules?",
+            "answer": "Yes, parents can view exam dates for their children by filtering for the correct standard and division."
+        },
+        {
+            "question": "What happens if an exam timing is updated in Exam Management?",
+            "answer": "The update propagates and shows on the Academic Calendar automatically."
+        },
+        {
+            "question": "Does viewing exams require a connection?",
+            "answer": "Yes, an active network connection is required to fetch scheduling details."
+        },
+        {
+            "question": "Do Students need to apply filters to view exam schedules?",
+            "answer": "No. Students are not required to apply filters. The system automatically displays the examination schedule for their assigned Standard and Division."
+        },
+        {
+            "question": "Do Parents need to apply filters?",
+            "answer": "No. Parents are not required to apply filters. The system automatically displays the examination schedule for their associated child's Standard and Division."
+        },
+        {
+            "question": "Can Students view another Standard's examination schedule?",
+            "answer": "No. Students can view only the examination schedule of their assigned Standard and Division."
+        },
+        {
+            "question": "Can Parents view examination schedules of other students?",
+            "answer": "No. Parents can view only the examination schedule of their associated child."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Exams are not loading.",
+            "solution": "Apply the Shift, Slot, Standard, and Division filters to load the exam schedule data."
+        },
+        {
+            "issue": "Exam details seem incorrect.",
+            "solution": "Verify the schedules in the Exam Management module, which is the source of truth for exam data."
+        },
+        {
+            "issue": "Cannot click on an exam block.",
+            "solution": "Ensure page loading is complete. Note that no edit options are available since this screen is read-only."
+        },
+        {
+            "issue": "A Student cannot find the filter options.",
+            "solution": "Students are not provided with calendar filters. The system automatically displays the examination schedule for their assigned Standard and Division."
+        },
+        {
+            "issue": "A Parent cannot change the Standard or Division filters.",
+            "solution": "Parents cannot modify calendar filters because the schedule is automatically displayed for their associated child's Standard and Division."
+        }
+    ],
+    "related_actions": [
+        "View Academic Calendar",
+        "Add Event",
+        "Add Holiday"
+    ]
+}

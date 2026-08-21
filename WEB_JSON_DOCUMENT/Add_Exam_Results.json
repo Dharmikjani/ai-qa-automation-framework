@@ -1,0 +1,161 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.result.add",
+    "module": "Exam Management",
+    "feature": "Result Management",
+    "action": "Add Exam Results",
+    "summary": "Enter subject-wise marks for students after the examination has been completed.",
+    "purpose": "Allows authorized users to record examination marks for each student in a selected batch and subject. The entered marks are used for result calculation and result announcement.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to add examination results.",
+        "The examination date must have passed.",
+        "The examination must be scheduled.",
+        "The selected batch must contain students.",
+        "The subject must be assigned to the selected examination.",
+        "Students must be available for the selected batch.",
+        "A Teacher can add results only for the standards assigned to them.",
+        "A Class Teacher can add results only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Result Management",
+            "description": "Navigate to the Exam Management module and open the Result Management section."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Choose the examination for which marks need to be entered."
+        },
+        {
+            "step": 3,
+            "title": "Click Add Result",
+            "description": "Click the Add Result button. This option becomes available only after the examination date has passed."
+        },
+        {
+            "step": 4,
+            "title": "Select the Batch",
+            "description": "Choose the batch whose student marks will be entered."
+        },
+        {
+            "step": 5,
+            "title": "Select the Subject",
+            "description": "Choose the subject for which marks need to be recorded."
+        },
+        {
+            "step": 6,
+            "title": "Enter Student Marks",
+            "description": "Enter the obtained marks for each student displayed in the selected batch."
+        },
+        {
+            "step": 7,
+            "title": "Review the Marks",
+            "description": "Verify all entered marks to ensure they are accurate before submission."
+        },
+        {
+            "step": 8,
+            "title": "Save Results",
+            "description": "Click Save or Submit to store the marks for the selected subject."
+        }
+    ],
+    "validation": [
+        "The examination date must be completed before results can be entered.",
+        "A batch must be selected.",
+        "A subject must be selected.",
+        "Marks are required for each student.",
+        "Entered marks cannot exceed the maximum marks configured for the subject.",
+        "Marks cannot be negative.",
+        "Only authorized users can enter examination results."
+    ],
+    "warnings": [
+        "Verify marks carefully before saving.",
+        "Incorrect marks may affect the student's final result.",
+        "Results should be entered only after verifying the answer sheets.",
+        "Marks should not exceed the subject's maximum marks.",
+        "Saving incorrect marks may require additional updates before result announcement."
+    ],
+    "notes": [
+        "Marks are entered subject-wise for each batch.",
+        "Results can only be entered after the examination date has passed.",
+        "Each subject must have marks entered before results can be announced.",
+        "Saved marks are used for final result calculation.",
+        "The Announce Result option remains disabled until marks for all subjects are completed."
+    ],
+    "faq": [
+        {
+            "question": "What is Add Exam Results?",
+            "answer": "It is the process of entering subject-wise examination marks for students after an examination is completed."
+        },
+        {
+            "question": "Who can add examination results?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can enter examination results."
+        },
+        {
+            "question": "When does the Add Result option become available?",
+            "answer": "The Add Result option becomes available only after the scheduled examination date has passed."
+        },
+        {
+            "question": "Can I enter results before the examination date?",
+            "answer": "No. Results can only be entered after the examination has been completed."
+        },
+        {
+            "question": "How are marks entered?",
+            "answer": "Marks are entered subject-wise for every student in the selected batch."
+        },
+        {
+            "question": "Can I enter results for multiple subjects at once?",
+            "answer": "No. Results are entered separately for each subject."
+        },
+        {
+            "question": "Can I edit marks after saving?",
+            "answer": "Yes. Authorized users can update marks before the results are officially announced, subject to system permissions."
+        },
+        {
+            "question": "What happens after marks are saved?",
+            "answer": "The marks are stored in the system and become part of the student's examination record."
+        },
+        {
+            "question": "Do all subjects need marks before announcing results?",
+            "answer": "Yes. Marks must be entered for every subject before the Announce Result option is enabled."
+        },
+        {
+            "question": "What happens if I enter incorrect marks?",
+            "answer": "The marks should be corrected before the examination results are announced."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Add Result button is not visible.",
+            "solution": "Verify that the examination date has passed and that you have permission to enter results."
+        },
+        {
+            "issue": "No students are displayed.",
+            "solution": "Ensure the correct batch has been selected and that students are assigned to that batch."
+        },
+        {
+            "issue": "Unable to save the entered marks.",
+            "solution": "Verify that all mandatory fields are completed and that the entered marks satisfy the validation rules."
+        },
+        {
+            "issue": "The selected subject is not available.",
+            "solution": "Confirm that the subject has been scheduled for the selected examination."
+        },
+        {
+            "issue": "An invalid marks error is displayed.",
+            "solution": "Ensure the entered marks are within the allowed range and do not exceed the maximum marks."
+        }
+    ],
+    "related_actions": [
+        "View Exam Timetable",
+        "Schedule Subject Exam",
+        "Announce Result",
+        "Generate Final Exam Marksheet",
+        "View Exam Results"
+    ]
+}

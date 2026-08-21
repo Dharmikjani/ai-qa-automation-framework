@@ -1,0 +1,162 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.bulk.move_files_folders",
+    "module": "KIPI Cloud Storage",
+    "feature": "Bulk Actions",
+    "action": "Bulk Move Storage Files/Folders",
+    "summary": "Move multiple selected files and folders together from one storage location to another based on assigned permissions.",
+    "purpose": "Allows users to reorganize multiple storage items efficiently by moving selected files and folders in a single operation.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have Move permission for files/folders.",
+        "The user must have access to the source storage location.",
+        "The destination folder must be accessible to the user.",
+        "Multiple files or folders must be selected before performing bulk move.",
+        "A Teacher can move files/folders only within accessible personal storage or assigned institute storage areas.",
+        "Authorized Staff can move files/folders only within assigned institute storage areas.",
+        "School master Admin can move files/folders according to full storage access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Location",
+            "description": "Navigate to the folder containing files and folders that need to be moved."
+        },
+        {
+            "step": 3,
+            "title": "Select Multiple Items",
+            "description": "Select multiple files and folders using bulk selection."
+        },
+        {
+            "step": 4,
+            "title": "Choose Bulk Move Action",
+            "description": "Select the Move option from available bulk actions."
+        },
+        {
+            "step": 5,
+            "title": "Select Destination Folder",
+            "description": "Choose the destination folder where selected files and folders should be moved."
+        },
+        {
+            "step": 6,
+            "title": "Review Move Details",
+            "description": "Verify selected items and destination location before confirming the move operation."
+        },
+        {
+            "step": 7,
+            "title": "Confirm Bulk Move",
+            "description": "Confirm the action to move selected files and folders."
+        },
+        {
+            "step": 8,
+            "title": "Verify Updated Location",
+            "description": "Confirm that all selected files and folders are available in the new destination."
+        }
+    ],
+    "validation": [
+        "At least one file or folder must be selected.",
+        "The user must have Move permission.",
+        "The destination folder must be accessible.",
+        "Selected items must belong to accessible storage areas.",
+        "Bulk move must follow storage permission rules.",
+        "The move operation must complete successfully."
+    ],
+    "warnings": [
+        "Bulk move affects multiple files and folders at the same time.",
+        "Users should verify selected items before confirming the operation.",
+        "Moving folders also moves their files and sub-folders.",
+        "Bulk move does not create duplicate copies.",
+        "Users cannot move items into restricted storage locations."
+    ],
+    "notes": [
+        "Bulk Move helps users organize multiple storage items efficiently.",
+        "Users can move multiple files, folders, or both together.",
+        "Storage permissions remain applicable after moving items.",
+        "Moving items changes their location but does not change ownership.",
+        "Teacher Personal Storage and Institute Storage follow separate access rules.",
+        "School Admin can perform bulk move operations according to full storage control permissions.",
+        "Selected item count is displayed during bulk actions."
+    ],
+    "faq": [
+        {
+            "question": "What is Bulk Move Storage Files/Folders?",
+            "answer": "It allows users to move multiple selected files and folders together to another storage location."
+        },
+        {
+            "question": "Who can perform bulk move?",
+            "answer": "School Admin, Teachers, and Authorized Staff can perform bulk move if Move permission is assigned."
+        },
+        {
+            "question": "Can teachers move files from all storage areas?",
+            "answer": "No. Teachers can move items only from accessible storage locations."
+        },
+        {
+            "question": "Can files and folders be moved together?",
+            "answer": "Yes. Users can select and move multiple files and folders in one operation."
+        },
+        {
+            "question": "Does bulk move create duplicate files?",
+            "answer": "No. Bulk move changes the storage location without creating copies."
+        },
+        {
+            "question": "Does moving folders move their contents?",
+            "answer": "Yes. Moving folders also moves their files and sub-folders."
+        },
+        {
+            "question": "Can users move items to any folder?",
+            "answer": "No. Users can move items only to accessible destination folders."
+        },
+        {
+            "question": "Does bulk move change permissions?",
+            "answer": "No. Permissions remain controlled by storage access rules."
+        },
+        {
+            "question": "Can School Admin perform bulk move across storage areas?",
+            "answer": "Yes, according to full storage access permissions."
+        },
+        {
+            "question": "Why can't I perform bulk move?",
+            "answer": "Verify Move permission, selected items, and destination folder access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Bulk Move option is not visible.",
+            "solution": "Verify that the user has Move permission for files/folders."
+        },
+        {
+            "issue": "Destination folder cannot be selected.",
+            "solution": "Verify that the destination folder is accessible."
+        },
+        {
+            "issue": "Bulk move operation fails.",
+            "solution": "Verify selected item permissions and storage availability."
+        },
+        {
+            "issue": "Some selected items were not moved.",
+            "solution": "Check whether the user has permission to move all selected files and folders."
+        },
+        {
+            "issue": "Moved items are not visible.",
+            "solution": "Refresh the destination folder and verify storage access."
+        }
+    ],
+    "related_actions": [
+        "Bulk Select Storage Files",
+        "Move Institute Storage File",
+        "Move Institute Storage Folder",
+        "Delete Storage Files/Folders",
+        "View Storage Dashboard",
+        "View Storage Permissions"
+    ]
+}

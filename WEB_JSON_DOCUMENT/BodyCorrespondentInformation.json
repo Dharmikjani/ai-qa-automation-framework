@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.correspondent.view",
+  "module": "Complete School Information",
+  "feature": "Trust/Body Correspondent Information",
+  "action": "View Trust/Body Correspondent Information",
+  "summary": "View the Trust/Body Correspondent information associated with the school, including the correspondent's profile and contact details.",
+  "purpose": "Allows users to view the Trust/Body Correspondent information maintained for the school without making any modifications.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Trust/Body Correspondent Information.",
+    "The school profile must already exist.",
+    "Trust/Body Correspondent Information must be configured.",
+    "A School master Admin can view the complete Trust/Body Correspondent Information.",
+    "An Authorized Admin Staff member can view the Trust/Body Correspondent Information according to their assigned permissions.",
+    "Teachers can view the Trust/Body Correspondent Information.",
+    "Students can view the Trust/Body Correspondent Information.",
+    "Parents can view the Trust/Body Correspondent Information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trust/Body Correspondent Information",
+      "description": "Select the Trust/Body Correspondent Information section."
+    },
+    {
+      "step": 3,
+      "title": "View Correspondent Details",
+      "description": "Review the available Trust/Body Correspondent details such as name, designation, contact information, address, and other configured information."
+    },
+    {
+      "step": 4,
+      "title": "Review Information",
+      "description": "Verify the displayed Trust/Body Correspondent information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Trust/Body Correspondent Information.",
+    "The school profile must exist.",
+    "Only the latest saved Trust/Body Correspondent Information should be displayed.",
+    "Viewing Trust/Body Correspondent Information does not modify any records."
+  ],
+  "warnings": [
+    "Trust/Body Correspondent Information is displayed in read-only mode.",
+    "Only configured information is displayed.",
+    "Users cannot edit Trust/Body Correspondent Information from this screen.",
+    "Viewing Trust/Body Correspondent Information does not update any records."
+  ],
+  "notes": [
+    "Trust/Body Correspondent Information displays the configured details of the correspondent associated with the school.",
+    "The displayed information reflects the latest saved configuration.",
+    "Only authorized users can edit Trust/Body Correspondent Information through the appropriate management screens.",
+    "Students and Parents have view-only access.",
+    "Viewing Trust/Body Correspondent Information is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Trust/Body Correspondent Information?",
+      "answer": "Trust/Body Correspondent Information displays the details of the correspondent associated with the school's trust or governing body."
+    },
+    {
+      "question": "Who can view Trust/Body Correspondent Information?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Trust/Body Correspondent Information."
+    },
+    {
+      "question": "What details are available?",
+      "answer": "The section displays the correspondent's configured details such as name, designation, contact information, address, and other available information."
+    },
+    {
+      "question": "Can I edit Trust/Body Correspondent Information from this page?",
+      "answer": "No. The information is available in read-only mode."
+    },
+    {
+      "question": "Can I view the correspondent's contact information?",
+      "answer": "Yes. Configured contact details are displayed."
+    },
+    {
+      "question": "Can I view the correspondent's designation?",
+      "answer": "Yes. The correspondent's designation is displayed if configured."
+    },
+    {
+      "question": "Why are some details missing?",
+      "answer": "Only configured Trust/Body Correspondent Information is displayed."
+    },
+    {
+      "question": "Does the displayed information update automatically?",
+      "answer": "Yes. The information reflects the latest saved configuration."
+    },
+    {
+      "question": "Does viewing this information modify any records?",
+      "answer": "No. Viewing the information is a read-only operation."
+    },
+    {
+      "question": "Can I print or download Trust/Body Correspondent Information?",
+      "answer": "The availability of print or download options depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin view the complete Trust/Body Correspondent Information?",
+      "answer": "Yes. School Master Admin can view the complete information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Trust/Body Correspondent Information?",
+      "answer": "Yes. Authorized Admin Staff can view the information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Trust/Body Correspondent Information?",
+      "answer": "Yes. Teachers have view access to the information."
+    },
+    {
+      "question": "Can Students view Trust/Body Correspondent Information?",
+      "answer": "Yes. Students have view-only access to the information."
+    },
+    {
+      "question": "Can Parents view Trust/Body Correspondent Information?",
+      "answer": "Yes. Parents have view-only access to the information."
+    },
+    {
+      "question": "Where can I find the Trust/Body Correspondent details?",
+      "answer": "The details are available in the Trust/Body Correspondent Information section of the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Trust/Body Correspondent Information is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to access the Complete School Information module."
+    },
+    {
+      "issue": "Some correspondent details are missing.",
+      "solution": "Only configured Trust/Body Correspondent Information is displayed."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page to load the latest saved information."
+    },
+    {
+      "issue": "Unable to access Trust/Body Correspondent Information.",
+      "solution": "Verify that your account has permission to view Complete School Information."
+    },
+    {
+      "issue": "Trust/Body Correspondent Information is incomplete.",
+      "solution": "Complete the missing information through the appropriate management screens."
+    }
+  ],
+  "related_actions": [
+    "Add Trust/Body Correspondent Information",
+    "Edit Trust/Body Correspondent Information",
+    "View Trust Information",
+    "View Complete School Information",
+    "View Profile Completion Progress",
+    "View School Information"
+  ]
+}

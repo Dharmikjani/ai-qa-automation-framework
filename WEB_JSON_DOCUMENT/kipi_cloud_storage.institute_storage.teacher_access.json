@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.teacher_access",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "Access Institute Storage as Teacher",
+    "summary": "Allow teachers to access School/Institute Storage based on permissions assigned by the School Admin.",
+    "purpose": "Allows teachers to access shared institute storage areas for managing organizational files and folders according to their assigned storage permissions.",
+    "who_can_use": [
+        "Teacher"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The teacher account must be active.",
+        "Institute Storage access must be granted by School Admin.",
+        "Required storage permissions must be assigned to the teacher.",
+        "The teacher must access KIPI Cloud Storage from the available dashboard navigation entry point.",
+        "A Teacher can access only institute storage areas explicitly assigned to them.",
+        "A Teacher cannot access another teacher's personal storage."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard or profile menu."
+        },
+        {
+            "step": 2,
+            "title": "Check Teacher Storage Permission",
+            "description": "The system verifies whether the teacher has permission to access School/Institute Storage."
+        },
+        {
+            "step": 3,
+            "title": "Open Institute Storage",
+            "description": "Access the institute storage area assigned to the teacher."
+        },
+        {
+            "step": 4,
+            "title": "View Assigned Folders and Files",
+            "description": "View folders and files available according to assigned storage permissions."
+        },
+        {
+            "step": 5,
+            "title": "Perform Allowed Storage Actions",
+            "description": "Perform available actions such as view, create, upload, rename, move, or delete according to assigned permissions."
+        }
+    ],
+    "validation": [
+        "The teacher must have institute storage access permission.",
+        "Only assigned storage areas should be visible.",
+        "Available actions must match assigned permissions.",
+        "Teacher Personal Storage must remain separate from Institute Storage.",
+        "Unauthorized institute folders must not be accessible."
+    ],
+    "warnings": [
+        "Teachers do not get Institute Storage access by default.",
+        "Access is completely permission-based.",
+        "Teachers cannot view or manage storage areas not assigned to them.",
+        "Institute Storage access does not provide access to other teachers' personal storage.",
+        "Incorrect permission assignment may expose restricted organizational files."
+    ],
+    "notes": [
+        "Institute Storage is a shared organizational storage system.",
+        "School Admin controls teacher access through storage permissions.",
+        "Teachers can perform actions only according to assigned rights.",
+        "Available actions may include View Storage, Open Files/Folders, Create Folder, Upload Files, Rename Folder, Move Files/Folders, and Delete Files/Folders.",
+        "Teacher Personal Storage and Institute Storage operate independently.",
+        "Storage actions are controlled through role-based permissions.",
+        "Changes made in institute storage are reflected for users who have access to that storage area."
+    ],
+    "faq": [
+        {
+            "question": "Can teachers access Institute Storage?",
+            "answer": "Yes. Teachers can access Institute Storage only when required permissions are granted."
+        },
+        {
+            "question": "Who gives Institute Storage permission to teachers?",
+            "answer": "School Admin assigns Institute Storage permissions to teachers."
+        },
+        {
+            "question": "Can every teacher access Institute Storage?",
+            "answer": "No. Access is granted only to teachers with assigned permissions."
+        },
+        {
+            "question": "Can teachers access another teacher's personal storage?",
+            "answer": "No. Teacher Personal Storage is isolated and separate from Institute Storage."
+        },
+        {
+            "question": "What actions can teachers perform in Institute Storage?",
+            "answer": "Teachers can perform actions such as viewing, creating folders, uploading, renaming, moving, or deleting files based on assigned permissions."
+        },
+        {
+            "question": "Can teachers manage all institute files?",
+            "answer": "No. Teachers can manage only assigned storage areas."
+        },
+        {
+            "question": "Can School Admin remove teacher storage access?",
+            "answer": "Yes. School Admin can update or remove assigned storage permissions."
+        },
+        {
+            "question": "Does Institute Storage affect Teacher Personal Storage?",
+            "answer": "No. Both storage systems operate independently."
+        },
+        {
+            "question": "Why can't a teacher see Institute Storage?",
+            "answer": "The teacher may not have required storage permissions assigned."
+        },
+        {
+            "question": "Can teachers upload files to Institute Storage?",
+            "answer": "Yes, if upload permission is granted for the assigned storage area."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Teacher cannot access Institute Storage.",
+            "solution": "Verify that School Admin has assigned Institute Storage access permissions."
+        },
+        {
+            "issue": "Teacher can view folders but cannot perform actions.",
+            "solution": "Verify action-level permissions such as upload, rename, move, or delete."
+        },
+        {
+            "issue": "Unauthorized institute folders are visible.",
+            "solution": "Review teacher storage permission configuration."
+        },
+        {
+            "issue": "Teacher storage access was removed unexpectedly.",
+            "solution": "Verify role permissions and recent storage access changes."
+        },
+        {
+            "issue": "Teacher cannot upload files in Institute Storage.",
+            "solution": "Verify that upload permission is enabled for the assigned storage area."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Manage Institute Storage Permissions",
+        "Access Institute Storage as Authorized Staff",
+        "View Storage Permissions",
+        "Storage Permission Action Control",
+        "Upload File",
+        "Create New Folder"
+    ]
+}

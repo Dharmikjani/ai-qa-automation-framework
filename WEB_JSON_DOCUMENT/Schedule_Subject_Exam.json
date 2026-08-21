@@ -1,0 +1,155 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.timetable.schedule_subject",
+    "module": "Exam Management",
+    "feature": "Exam Timetable",
+    "action": "Schedule Subject Exam",
+    "summary": "Schedule a subject examination by assigning the exam date and time for a specific subject within an existing examination.",
+    "purpose": "Allows authorized users to create the examination timetable by scheduling subject-wise exams for selected standards, ensuring every subject has an assigned examination date and time.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage the exam timetable.",
+        "A bulk exam or individual exam must already exist.",
+        "The subject must be available for the selected standard.",
+        "The examination must be active and available for timetable scheduling.",
+        "A Teacher can schedule subject exams only for the standards assigned to them.",
+        "A Class teacher can schedule subject exams only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Timetable",
+            "description": "Navigate to the Exam Management module and open the Exam Timetable screen."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Choose the examination for which the subject needs to be scheduled."
+        },
+        {
+            "step": 3,
+            "title": "Click Add Subject",
+            "description": "Click the Add Subject button to schedule a new subject examination."
+        },
+        {
+            "step": 4,
+            "title": "Select the Subject",
+            "description": "Choose the subject that will be scheduled for the examination."
+        },
+        {
+            "step": 5,
+            "title": "Assign Exam Date and Time",
+            "description": "Select the examination date, start time, and end time for the selected subject."
+        },
+        {
+            "step": 6,
+            "title": "Review the Schedule",
+            "description": "Verify that the selected subject, examination date, and timings are correct."
+        },
+        {
+            "step": 7,
+            "title": "Save the Schedule",
+            "description": "Click Save or Submit to add the subject to the examination timetable."
+        }
+    ],
+    "validation": [
+        "A subject must be selected before saving.",
+        "Exam date is mandatory.",
+        "Start time and end time are required.",
+        "The end time must be later than the start time.",
+        "Duplicate scheduling for the same subject should not be allowed unless permitted by the system.",
+        "The user must have permission to manage the examination timetable."
+    ],
+    "warnings": [
+        "Incorrect scheduling may create examination conflicts.",
+        "Ensure that the selected examination date falls within the academic year.",
+        "Verify subject timings before saving the timetable.",
+        "Changing scheduled examinations later may impact students and staff.",
+        "Avoid assigning overlapping examination timings for the same standard."
+    ],
+    "notes": [
+        "Each subject should normally be scheduled only once for a particular examination.",
+        "Preparatory leave can be configured separately after scheduling examinations.",
+        "Scheduled subjects become visible in the Exam Timetable.",
+        "The timetable can be modified later if editing is permitted.",
+        "Subject scheduling is managed independently for each examination."
+    ],
+    "faq": [
+        {
+            "question": "What is Schedule Subject Exam?",
+            "answer": "It is the process of assigning an examination date and time to a subject within an existing examination."
+        },
+        {
+            "question": "Who can schedule subject examinations?",
+            "answer": "Users with Exam Timetable management permissions, such as School Admins and Exam Administrators, can schedule subject examinations."
+        },
+        {
+            "question": "Can I schedule multiple subjects for the same examination?",
+            "answer": "Yes. Each examination can contain multiple scheduled subjects."
+        },
+        {
+            "question": "Is selecting a subject mandatory?",
+            "answer": "Yes. A subject must be selected before the examination schedule can be saved."
+        },
+        {
+            "question": "Can I change the examination date after scheduling?",
+            "answer": "Yes. Authorized users can edit the scheduled examination if editing is allowed."
+        },
+        {
+            "question": "Can multiple subjects be scheduled on the same day?",
+            "answer": "Yes. Multiple subjects can be scheduled on the same day provided they follow the school's examination schedule."
+        },
+        {
+            "question": "What happens after the subject is scheduled?",
+            "answer": "The subject appears in the Exam Timetable and becomes part of the examination schedule."
+        },
+        {
+            "question": "Can I delete a scheduled subject later?",
+            "answer": "Yes. Users with appropriate permissions can remove scheduled subjects from the timetable."
+        },
+        {
+            "question": "Can I assign preparatory leave after scheduling the subject?",
+            "answer": "Yes. Preparatory leave can be configured separately from the Exam Timetable."
+        },
+        {
+            "question": "Why is my subject not appearing in the timetable?",
+            "answer": "Verify that the schedule was successfully saved and that the subject was assigned to the selected examination."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save the scheduled subject.",
+            "solution": "Ensure all mandatory fields such as subject, exam date, start time, and end time are completed."
+        },
+        {
+            "issue": "The required subject is not available.",
+            "solution": "Verify that the subject exists for the selected standard and is active."
+        },
+        {
+            "issue": "The selected examination cannot be found.",
+            "solution": "Confirm that the examination has already been created and is available for timetable management."
+        },
+        {
+            "issue": "The scheduled subject does not appear in the timetable.",
+            "solution": "Refresh the timetable or reopen the examination to verify that the schedule was successfully saved."
+        },
+        {
+            "issue": "Time validation prevents saving.",
+            "solution": "Ensure the end time is later than the start time and that the selected timings satisfy the system rules."
+        }
+    ],
+    "related_actions": [
+        "View Exam Timetable",
+        "Edit Scheduled Exam",
+        "Delete Scheduled Exam",
+        "Add Subject to Exam",
+        "Add Standard Preparatory Leave",
+        "Add All Standards Preparatory Leave",
+        "Add Exam Results"
+    ]
+}

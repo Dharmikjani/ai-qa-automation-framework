@@ -1,0 +1,228 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.permission_based_access",
+    "module": "Manage User Roles",
+    "feature": "Access Control",
+    "action": "Permission Based Access",
+    "summary": "Controls access to Manage User Roles actions based on assigned permissions.",
+    "purpose": "Ensures only authorized users can view users, update roles, assign designations, and create designations.",
+    "who_can_use": [
+        "Users with Assigned Permissions"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Permission configuration must be available.",
+        "User role must be mapped with required permissions."
+    ],
+    "access_rules": [
+        {
+            "condition": "Required Permission Available",
+            "result": "User can perform the permitted action."
+        },
+        {
+            "condition": "Required Permission Not Available",
+            "result": "Action access is restricted."
+        }
+    ],
+    "permission_mapping": [
+        {
+            "action": "View User Roles",
+            "permission_required": "User Role View Permission",
+            "description": "Allows users to view user list with role and designation information."
+        },
+        {
+            "action": "Change Role",
+            "permission_required": "Role Update Permission",
+            "description": "Allows users to update assigned user roles."
+        },
+        {
+            "action": "Add Designation",
+            "permission_required": "Designation Add Permission",
+            "description": "Allows users to create custom designations."
+        },
+        {
+            "action": "Assign Designation",
+            "permission_required": "Designation Assign Permission",
+            "description": "Allows users to assign designations to users."
+        }
+    ],
+    "permission_controlled_actions": [
+        {
+            "action": "View User Role List",
+            "required_permission": "User Role View Permission",
+            "access": [
+                "View user records",
+                "View assigned roles",
+                "View assigned designations"
+            ]
+        },
+        {
+            "action": "Search User",
+            "required_permission": "User Role View Permission",
+            "access": [
+                "Search users",
+                "Filter user records"
+            ]
+        },
+        {
+            "action": "Change User Role",
+            "required_permission": "Role Update Permission",
+            "access": [
+                "Open Change Role option",
+                "Update user role"
+            ]
+        },
+        {
+            "action": "Assign Designation",
+            "required_permission": "Designation Assign Permission",
+            "access": [
+                "View designation dropdown",
+                "Update user designation"
+            ]
+        },
+        {
+            "action": "Add New Designation",
+            "required_permission": "Designation Add Permission",
+            "access": [
+                "Open designation form",
+                "Create custom designation"
+            ]
+        }
+    ],
+    "permission_validation_flow": [
+        {
+            "step": 1,
+            "title": "User Opens Module",
+            "description": "System identifies logged-in user's permissions."
+        },
+        {
+            "step": 2,
+            "title": "Check Required Permission",
+            "description": "System validates permission for requested action."
+        },
+        {
+            "step": 3,
+            "title": "Allow or Restrict Action",
+            "description": "System provides access based on permission availability."
+        },
+        {
+            "step": 4,
+            "title": "Display Available Actions",
+            "description": "Only permitted actions are visible to the user."
+        }
+    ],
+    "restricted_access_behavior": [
+        {
+            "condition": "Permission Missing",
+            "result": [
+                "Action button hidden or disabled.",
+                "User cannot perform restricted operation."
+            ]
+        },
+        {
+            "condition": "Unauthorized API Request",
+            "result": [
+                "Request is rejected.",
+                "Permission validation error is displayed."
+            ]
+        }
+    ],
+    "security_rules": [
+        "Users can perform only assigned actions.",
+        "Permission checks should apply on UI and API level.",
+        "Unauthorized role changes must be blocked.",
+        "Unauthorized designation changes must be blocked.",
+        "User data access must follow permission rules."
+    ],
+    "validation": [
+        "Permission should be checked before every restricted action.",
+        "Role assignment requires Role Update Permission.",
+        "Designation assignment requires Designation Assign Permission.",
+        "Designation creation requires Designation Add Permission.",
+        "User list visibility requires User Role View Permission."
+    ],
+    "warnings": [
+        "Do not rely only on frontend permission checks.",
+        "Missing API permission validation can create security issues.",
+        "Users should not access hidden actions through direct API calls.",
+        "Permission changes may affect module availability."
+    ],
+    "notes": [
+        "Manage User Roles is completely permission controlled.",
+        "Permissions define available actions for administrators.",
+        "Role and designation updates require separate permissions.",
+        "Permission management controls user responsibilities.",
+        "Access changes should reflect immediately after permission updates."
+    ],
+    "faq": [
+        {
+            "question": "What is Permission Based Access in Manage User Roles?",
+            "answer": "It controls user access to role and designation management actions through permissions."
+        },
+        {
+            "question": "Who can view user roles?",
+            "answer": "Users with User Role View Permission can view user roles."
+        },
+        {
+            "question": "Who can change user roles?",
+            "answer": "Users with Role Update Permission can change user roles."
+        },
+        {
+            "question": "Who can add new designations?",
+            "answer": "Users with Designation Add Permission can create designations."
+        },
+        {
+            "question": "Who can assign designations?",
+            "answer": "Users with Designation Assign Permission can assign designations."
+        },
+        {
+            "question": "Can users without permission access actions?",
+            "answer": "No, restricted actions are blocked."
+        },
+        {
+            "question": "Are permission checks required on API?",
+            "answer": "Yes, permission validation should be applied on backend APIs."
+        },
+        {
+            "question": "Can hidden buttons prevent unauthorized access completely?",
+            "answer": "No, backend permission validation is also required."
+        },
+        {
+            "question": "Why is an action unavailable?",
+            "answer": "Verify whether the required permission is assigned."
+        },
+        {
+            "question": "Do permission changes affect module access?",
+            "answer": "Yes, permission updates can change available actions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot view User Role List.",
+            "solution": "Verify User Role View Permission."
+        },
+        {
+            "issue": "Change Role option is missing.",
+            "solution": "Verify Role Update Permission."
+        },
+        {
+            "issue": "Add Designation option is unavailable.",
+            "solution": "Verify Designation Add Permission."
+        },
+        {
+            "issue": "Assign Designation option is unavailable.",
+            "solution": "Verify Designation Assign Permission."
+        },
+        {
+            "issue": "Unauthorized access detected.",
+            "solution": "Review role-permission mapping and API validation."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Change User Role",
+        "Assign Designation",
+        "Add New Designation",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

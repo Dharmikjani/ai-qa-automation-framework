@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.personal_storage.create_folder",
+    "module": "KIPI Cloud Storage",
+    "feature": "Teacher Personal Storage",
+    "action": "Create Personal Folder",
+    "summary": "Create a private folder inside Teacher Personal Storage for organizing personal files and documents.",
+    "purpose": "Allows teachers to create and organize their own folders within isolated personal storage while maintaining privacy and user-wise storage separation.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to Teacher Personal Storage.",
+        "The storage limit must be available for creating new content.",
+        "The folder name must be provided before creation.",
+        "A Teacher can create folders only inside their own personal storage.",
+        "A School master Admin can create folders according to granted storage permissions.",
+        "Teacher-created folders are private by default."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Teacher Personal Storage",
+            "description": "Navigate to the Teacher Personal Storage area."
+        },
+        {
+            "step": 2,
+            "title": "Click Create Folder",
+            "description": "Select the option to create a new folder."
+        },
+        {
+            "step": 3,
+            "title": "Enter Folder Name",
+            "description": "Provide a valid name for the new folder."
+        },
+        {
+            "step": 4,
+            "title": "Select Folder Location",
+            "description": "Choose the location where the folder should be created within personal storage."
+        },
+        {
+            "step": 5,
+            "title": "Submit Folder Creation",
+            "description": "Save the folder to create it inside Teacher Personal Storage."
+        },
+        {
+            "step": 6,
+            "title": "View Created Folder",
+            "description": "The newly created folder appears in the storage structure according to user access."
+        }
+    ],
+    "validation": [
+        "Folder name is required.",
+        "Folder name must be valid according to system rules.",
+        "The user must have permission to create folders.",
+        "Storage availability must be sufficient.",
+        "The folder must be created inside an accessible storage location."
+    ],
+    "warnings": [
+        "Folders created in Teacher Personal Storage are private by default.",
+        "Other teachers cannot access personal folders without explicit sharing permission.",
+        "Creating folders does not provide access to other users.",
+        "Storage limits may affect folder creation availability."
+    ],
+    "notes": [
+        "Teachers can create personal folders to organize their own documents.",
+        "Personal folders are stored inside user-specific isolated storage.",
+        "Teacher Personal Storage and School/Institute Storage are separate systems.",
+        "Created folders can later be renamed, moved, or deleted according to permissions.",
+        "Folders can be created inside existing folders within accessible personal storage.",
+        "Personal storage content is not visible to other users by default."
+    ],
+    "faq": [
+        {
+            "question": "What is Create Personal Folder?",
+            "answer": "Create Personal Folder allows teachers to create private folders inside their own personal storage."
+        },
+        {
+            "question": "Who can create personal folders?",
+            "answer": "Teachers with storage access can create personal folders. School Admin can create folders according to granted permissions."
+        },
+        {
+            "question": "Where are personal folders created?",
+            "answer": "Personal folders are created inside Teacher Personal Storage."
+        },
+        {
+            "question": "Are created folders private?",
+            "answer": "Yes. Teacher-created folders are private by default."
+        },
+        {
+            "question": "Can another teacher access my personal folder?",
+            "answer": "No. Another teacher cannot access personal folders unless explicit permission is provided."
+        },
+        {
+            "question": "Can I create folders inside existing folders?",
+            "answer": "Yes. Users can create folders inside available folder locations."
+        },
+        {
+            "question": "What information is required to create a folder?",
+            "answer": "A valid Folder Name is required."
+        },
+        {
+            "question": "Can School Admin create folders in teacher storage?",
+            "answer": "Yes, if appropriate storage permissions are available."
+        },
+        {
+            "question": "What happens after folder creation?",
+            "answer": "The folder is displayed in the storage structure according to user access."
+        },
+        {
+            "question": "Why can't I create a personal folder?",
+            "answer": "Verify folder permission, storage availability, and user access rights."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to create a personal folder.",
+            "solution": "Verify that the user has permission and available storage capacity."
+        },
+        {
+            "issue": "Folder creation button is not visible.",
+            "solution": "Verify that folder creation permission is assigned."
+        },
+        {
+            "issue": "Folder name cannot be saved.",
+            "solution": "Verify that the folder name is valid and meets system requirements."
+        },
+        {
+            "issue": "Created folder is not visible.",
+            "solution": "Refresh the storage view and verify the folder location."
+        },
+        {
+            "issue": "Another user can access personal folder.",
+            "solution": "Review folder sharing and permission settings."
+        }
+    ],
+    "related_actions": [
+        "View Teacher Personal Storage",
+        "Upload Personal Storage File",
+        "Rename Personal Folder",
+        "Move Personal Files/Folders",
+        "Delete Personal Files/Folders",
+        "View Storage Permissions"
+    ]
+}

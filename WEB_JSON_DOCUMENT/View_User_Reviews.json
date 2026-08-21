@@ -1,0 +1,155 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.reviews.view",
+  "module": "Complete School Information",
+  "feature": "Testimonials & Reviews",
+  "action": "View User Reviews",
+  "summary": "View all reviews submitted by users for the selected school.",
+  "purpose": "Allows authorized administrators to view user reviews submitted by students, parents, teachers, and other eligible users, including reviewer information, rating, review message, and review status for monitoring and management.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Testimonials & Reviews feature must be available.",
+    "The user must have permission to view User Reviews.",
+    "The selected school must exist.",
+    "At least one user review should be available for the selected school.",
+    "A School master Admin can view all user reviews.",
+    "An Authorized Admin Staff member can view user reviews according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Testimonials & Reviews",
+      "description": "Navigate to the Testimonials & Reviews section."
+    },
+    {
+      "step": 3,
+      "title": "Open User Reviews",
+      "description": "Select the User Reviews tab or section."
+    },
+    {
+      "step": 4,
+      "title": "Review User Reviews",
+      "description": "View the list of submitted reviews, including reviewer name, user type, class (if applicable), rating, review message, and status."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view User Reviews.",
+    "The review must belong to the selected school.",
+    "All available reviews should be displayed according to user permissions.",
+    "Viewing user reviews does not modify any records."
+  ],
+  "warnings": [
+    "User Reviews are displayed in read-only mode.",
+    "Viewing reviews does not activate, deactivate, edit, or delete them.",
+    "Only authorized users can manage review status.",
+    "Inactive reviews remain hidden from the School Profile."
+  ],
+  "notes": [
+    "The User Reviews page displays both Active and Inactive reviews.",
+    "Each review includes reviewer information, rating, review message, and current status.",
+    "Ratings are displayed in read-only mode.",
+    "Only Active reviews are displayed on the School Profile.",
+    "Viewing reviews is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is View User Reviews?",
+      "answer": "It allows authorized users to view all reviews submitted for the selected school."
+    },
+    {
+      "question": "Who can view user reviews?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can view user reviews."
+    },
+    {
+      "question": "What information is displayed for each review?",
+      "answer": "Each review displays the reviewer name, user type, class (if applicable), rating, review message, and status."
+    },
+    {
+      "question": "Can I view both Active and Inactive reviews?",
+      "answer": "Yes. The management section displays both Active and Inactive reviews."
+    },
+    {
+      "question": "Can I edit a review from this page?",
+      "answer": "No. User Reviews are displayed in read-only mode."
+    },
+    {
+      "question": "Can I view reviews from students, parents, and teachers?",
+      "answer": "Yes. Reviews submitted by all supported user types are displayed."
+    },
+    {
+      "question": "Can I modify the user rating?",
+      "answer": "No. Ratings are displayed in read-only mode and cannot be modified by administrators."
+    },
+    {
+      "question": "Does viewing reviews change their status?",
+      "answer": "No. Viewing reviews does not modify their status."
+    },
+    {
+      "question": "Why is a review not visible on the School Profile?",
+      "answer": "Only reviews with Active status are displayed on the School Profile."
+    },
+    {
+      "question": "Can I see the reviewer's class?",
+      "answer": "Yes. Class information is displayed when applicable."
+    },
+    {
+      "question": "Can School Master Admin view all user reviews?",
+      "answer": "Yes. School Master Admin has full access to all user reviews."
+    },
+    {
+      "question": "Can Authorized Admin Staff view user reviews?",
+      "answer": "Yes. Authorized Admin Staff can view user reviews according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view the User Reviews management page?",
+      "answer": "No. Teachers cannot access the User Reviews management section."
+    },
+    {
+      "question": "Can Students view the User Reviews management page?",
+      "answer": "No. Students cannot access the User Reviews management section."
+    },
+    {
+      "question": "Can Parents view the User Reviews management page?",
+      "answer": "No. Parents cannot access the User Reviews management section."
+    },
+    {
+      "question": "What happens after opening the User Reviews page?",
+      "answer": "The system displays all reviews associated with the selected school for monitoring and management."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No user reviews are displayed.",
+      "solution": "Verify that reviews exist for the selected school and that you have permission to view them."
+    },
+    {
+      "issue": "Some user reviews are missing.",
+      "solution": "Ensure the reviews belong to the selected school and refresh the page."
+    },
+    {
+      "issue": "Unable to access User Reviews.",
+      "solution": "Verify that your account has permission to view User Reviews."
+    },
+    {
+      "issue": "Displayed review information appears outdated.",
+      "solution": "Refresh the page to load the latest review information."
+    },
+    {
+      "issue": "A review is not visible on the School Profile.",
+      "solution": "Verify that the review status is Active. Only Active reviews are displayed on the School Profile."
+    }
+  ],
+  "related_actions": [
+    "View Testimonials",
+    "View Testimonial Details",
+    "Activate Testimonial",
+    "Deactivate Testimonial",
+    "View Active Testimonials",
+    "Monitor Ratings & Feedback"
+  ]
+}

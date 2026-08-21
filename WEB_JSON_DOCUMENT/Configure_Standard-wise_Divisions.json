@@ -1,0 +1,184 @@
+{
+  "application": "WEB_APP",
+  "code": "division.standard_configuration",
+  "module": "Manage Division / Batch",
+  "feature": "Division Configuration",
+  "action": "Configure Standard-wise Divisions",
+  "summary": "Configure the required number of divisions for each Standard after selecting the Shift Type and Slot.",
+  "purpose": "Allows authorized administrators to define the required number of divisions for each applicable Standard. The system automatically generates unique division names based on the selected division count.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to create divisions.",
+    "Standards must already exist in the system.",
+    "Active Shift Types must be configured.",
+    "A valid Shift Type and Slot must be selected.",
+    "Eligible Standards must be available for the selected Shift Type and Slot."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Select Shift Type",
+      "description": "Choose the required Shift Type."
+    },
+    {
+      "step": 3,
+      "title": "Select Slot",
+      "description": "Select the required Slot available for the selected Shift Type."
+    },
+    {
+      "step": 4,
+      "title": "Review Standard Information",
+      "description": "View all applicable Standards along with the available Division Names, Minimum Required Divisions, and Division Count Selector."
+    },
+    {
+      "step": 5,
+      "title": "Configure Division Count",
+      "description": "Select the required number of divisions for each Standard using the Division Count Selector."
+    },
+    {
+      "step": 6,
+      "title": "Submit Configuration",
+      "description": "Click Submit to create divisions for the configured Standards."
+    }
+  ],
+  "validation": [
+    "Shift Type is mandatory.",
+    "Slot is mandatory.",
+    "A valid Division Count must be selected for each Standard.",
+    "Division Count cannot be less than the minimum required value.",
+    "Division names are generated automatically and remain unique within each Standard.",
+    "Duplicate division names cannot be created."
+  ],
+  "warnings": [
+    "Only eligible Standards are displayed after selecting the Shift Type and Slot.",
+    "Division Count cannot be less than the existing required divisions.",
+    "Division names are generated automatically by the system.",
+    "Verify the selected configuration before submitting."
+  ],
+  "notes": [
+    "Standard-wise configuration allows multiple Standards to be configured in a single operation.",
+    "Each Standard displays its available Division Names, Minimum Required Divisions, and Division Count Selector.",
+    "The system automatically creates unique division names based on the selected division count.",
+    "The configured divisions are created immediately after successful submission."
+  ],
+  "faq": [
+    {
+      "question": "What is Standard-wise Division Configuration?",
+      "answer": "It allows administrators to configure the required number of divisions for each Standard."
+    },
+    {
+      "question": "When are Standards displayed?",
+      "answer": "Standards are displayed after selecting a valid Shift Type and Slot."
+    },
+    {
+      "question": "What information is displayed for each Standard?",
+      "answer": "The system displays Standard Name, Available Division Names, Minimum Required Divisions, and the Division Count Selector."
+    },
+    {
+      "question": "Can I configure multiple Standards at the same time?",
+      "answer": "Yes. Multiple Standards can be configured during a single division creation process."
+    },
+    {
+      "question": "How are division names assigned?",
+      "answer": "The system automatically assigns unique division names based on the selected division count."
+    },
+    {
+      "question": "Can I manually enter the division names?",
+      "answer": "No. Division names are generated automatically by the system."
+    },
+    {
+      "question": "Can I select different division counts for different Standards?",
+      "answer": "Yes. Each Standard has its own Division Count Selector."
+    },
+    {
+      "question": "What happens after clicking Submit?",
+      "answer": "The system creates divisions for the selected Standards using automatically generated unique division names."
+    },
+    {
+      "question": "Can duplicate division names be created?",
+      "answer": "No. Duplicate division names are not allowed within the same Standard."
+    },
+    {
+      "question": "Why is a Standard not displayed?",
+      "answer": "Only Standards applicable to the selected Shift Type and Slot are displayed."
+    },
+    {
+      "question": "Can School Master Admin configure Standard-wise Divisions?",
+      "answer": "Yes. School Master Admin can configure Standard-wise Divisions."
+    },
+    {
+      "question": "Can Authorized Admin Staff configure Standard-wise Divisions?",
+      "answer": "Yes. Authorized Admin Staff can configure Standard-wise Divisions if they have the required permission."
+    },
+    {
+      "question": "Can Teacher configure Standard-wise Divisions?",
+      "answer": "No. Teachers cannot configure Standard-wise Divisions."
+    },
+    {
+      "question": "Can Class Teacher configure Standard-wise Divisions?",
+      "answer": "No. Class Teachers cannot configure Standard-wise Divisions."
+    },
+    {
+      "question": "Can Student configure Standard-wise Divisions?",
+      "answer": "No. Students cannot configure Standard-wise Divisions."
+    },
+    {
+      "question": "Can Parent configure Standard-wise Divisions?",
+      "answer": "No. Parents cannot configure Standard-wise Divisions."
+    },
+    {
+      "question": "Can I configure Standard-wise Divisions for multiple Standards at the same time?",
+      "answer": "Yes. Multiple Standards can be configured during a single division creation process."
+    },
+    {
+      "question": "Can I manually enter Division names while configuring Standard-wise Divisions?",
+      "answer": "No. Division names are generated automatically by the system."
+    },
+
+    {
+      "question": "Can duplicate Division names be created during Standard-wise Division configuration?",
+      "answer": "No. Division names are automatically generated and remain unique within each Standard."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Standards are not displayed.",
+      "solution": "Verify that a valid Shift Type and Slot have been selected."
+    },
+    {
+      "issue": "Unable to configure Division Count.",
+      "solution": "Ensure the selected value meets the minimum required division count."
+    },
+    {
+      "issue": "Division names are not generated.",
+      "solution": "Verify that a valid Division Count has been selected and submit the configuration."
+    },
+    {
+      "issue": "Unable to create divisions.",
+      "solution": "Verify that all mandatory fields have been completed successfully."
+    },
+    {
+      "issue": "Duplicate division name error.",
+      "solution": "The system automatically generates unique division names. Review the configuration and try again."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

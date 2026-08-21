@@ -1,0 +1,214 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.empty_state_handling",
+    "module": "Manage User Roles",
+    "feature": "User List Management",
+    "action": "Empty State Handling",
+    "summary": "Display meaningful empty state information when no users are available for the selected User Type or search criteria.",
+    "purpose": "Provides clear user guidance when data is unavailable and improves user experience.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with User Role View Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have User Role View Permission.",
+        "User Type selection should be completed."
+    ],
+    "access_rules": [
+        {
+            "condition": "User Role View Permission Available",
+            "result": "User can view empty state information."
+        },
+        {
+            "condition": "User Role View Permission Not Available",
+            "result": "Module access is restricted."
+        }
+    ],
+    "empty_state_scenarios": [
+        {
+            "scenario": "No Teachers Found",
+            "condition": "Selected User Type is Teacher and no records exist.",
+            "display_message": "No teachers found."
+        },
+        {
+            "scenario": "No Students Found",
+            "condition": "Selected User Type is Student and no records exist.",
+            "display_message": "No students found."
+        },
+        {
+            "scenario": "No Institute Admin Found",
+            "condition": "Selected User Type is Institute Admin and no records exist.",
+            "display_message": "No institute admins found."
+        },
+        {
+            "scenario": "No Parents Found",
+            "condition": "Selected User Type is Parent and no records exist.",
+            "display_message": "No parents found."
+        },
+        {
+            "scenario": "No Search Result Found",
+            "condition": "Search keyword does not match any user.",
+            "display_message": "No users available."
+        }
+    ],
+    "empty_state_components": [
+        {
+            "component": "Empty State Icon",
+            "description": "Visual indication that no data is available."
+        },
+        {
+            "component": "Empty State Message",
+            "description": "Displays reason why records are unavailable."
+        },
+        {
+            "component": "Empty State Description",
+            "description": "Provides additional information to user."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select User Type",
+            "description": "Administrator selects required User Type."
+        },
+        {
+            "step": 2,
+            "title": "Load User Records",
+            "description": "System retrieves users based on selection."
+        },
+        {
+            "step": 3,
+            "title": "Check Available Records",
+            "description": "System verifies whether user records exist."
+        },
+        {
+            "step": 4,
+            "title": "Display Empty State",
+            "description": "System displays empty state when no records are found."
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "Users Available",
+            "result": "User table is displayed."
+        },
+        {
+            "condition": "No Users Available",
+            "result": "Empty state message is displayed."
+        },
+        {
+            "condition": "No Search Match",
+            "result": "Search-specific empty state is displayed."
+        }
+    ],
+    "supported_user_types": [
+        {
+            "user_type": "Teacher",
+            "empty_message": "No teachers found."
+        },
+        {
+            "user_type": "Student",
+            "empty_message": "No students found."
+        },
+        {
+            "user_type": "Institute Admin",
+            "empty_message": "No institute admins found."
+        },
+        {
+            "user_type": "Parent",
+            "empty_message": "No parents found."
+        }
+    ],
+    "validation": [
+        "Empty state should appear only when records are unavailable.",
+        "Correct message should display according to selected User Type.",
+        "Empty state should not appear when user records exist.",
+        "Search empty state should display when no matching records are found.",
+        "Empty state should follow permission rules."
+    ],
+    "warnings": [
+        "Do not display incorrect empty messages.",
+        "Do not hide available user records.",
+        "Empty state should not bypass permission checks.",
+        "Error state and empty state should be handled separately."
+    ],
+    "notes": [
+        "Empty states improve clarity when no data exists.",
+        "Different user types display relevant messages.",
+        "Empty state does not indicate a system error.",
+        "Users can change filters or add users to view records.",
+        "Permission-based access applies even during empty state display."
+    ],
+    "faq": [
+        {
+            "question": "What is Empty State Handling?",
+            "answer": "It displays helpful information when no users are available."
+        },
+        {
+            "question": "When is empty state displayed?",
+            "answer": "It is displayed when no records exist for selected User Type or search criteria."
+        },
+        {
+            "question": "What message is shown when no teachers exist?",
+            "answer": "The system displays 'No teachers found.'"
+        },
+        {
+            "question": "What message is shown when no students exist?",
+            "answer": "The system displays 'No students found.'"
+        },
+        {
+            "question": "What happens when search returns no results?",
+            "answer": "The system displays a no users available message."
+        },
+        {
+            "question": "Is empty state a system error?",
+            "answer": "No, it indicates that no matching data is available."
+        },
+        {
+            "question": "Can users perform actions from empty state?",
+            "answer": "Available actions depend on module permissions and configuration."
+        },
+        {
+            "question": "Does empty state bypass permissions?",
+            "answer": "No, permission validation remains active."
+        },
+        {
+            "question": "Why am I seeing an empty state?",
+            "answer": "Verify selected User Type, institute data, and available user records."
+        },
+        {
+            "question": "Can empty state appear after filtering?",
+            "answer": "Yes, it appears when filters or search return no records."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Empty state displayed even when users exist.",
+            "solution": "Verify user loading API and filter conditions."
+        },
+        {
+            "issue": "Incorrect empty message displayed.",
+            "solution": "Verify User Type mapping and message configuration."
+        },
+        {
+            "issue": "Search shows wrong empty state.",
+            "solution": "Verify search filtering logic."
+        },
+        {
+            "issue": "Users cannot access empty state page.",
+            "solution": "Verify User Role View Permission."
+        },
+        {
+            "issue": "Loading and empty state overlap.",
+            "solution": "Handle loading, error, and empty states separately."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Search User",
+        "User List Pagination & Sorting",
+        "Permission Based Access",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,96 @@
+{
+    "application": "WEB_APP",
+    "code": "type.management.rules",
+    "module": "Type Management",
+    "feature": "Type Management Rules",
+    "action": "Default vs Custom Subtype Rules",
+    "summary": "Business logic and permission rules governing the management of default versus custom subtypes.",
+    "purpose": "Clarifies the restrictions placed on system-generated default types compared to user-generated custom subtypes.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "User is interacting with the Type Management module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Rule for Default Types",
+            "description": "All default Types (e.g., Lecture, Exam, Payment) are created by the Super Admin and cannot be edited or deleted by the school."
+        },
+        {
+            "step": 2,
+            "title": "Rule for Default Subtypes",
+            "description": "Default subtypes cannot be edited or deleted. However, they can be activated or deactivated."
+        },
+        {
+            "step": 3,
+            "title": "Rule for Custom Subtypes",
+            "description": "Custom subtypes created by the school can be added, edited, deleted, activated, and deactivated freely."
+        }
+    ],
+    "validation": [
+        "System prevents edit/delete actions on default subtypes via UI restrictions."
+    ],
+    "warnings": [
+        "Do not attempt to bypass system restrictions on default subtypes, as they are crucial for core system functions."
+    ],
+    "notes": [
+        "These rules maintain system stability while offering schools flexibility through custom subtypes."
+    ],
+    "faq": [
+        {
+            "question": "Can I edit a default Type like 'Leave'?",
+            "answer": "No, default types are managed by Super Admin and cannot be edited."
+        },
+        {
+            "question": "Can I delete a default subtype?",
+            "answer": "No, default subtypes are locked from deletion."
+        },
+        {
+            "question": "How do I stop using a default subtype?",
+            "answer": "You can deactivate it so it no longer appears in selection lists."
+        },
+        {
+            "question": "What can I do with a custom subtype?",
+            "answer": "You can create, edit, delete, activate, and deactivate custom subtypes."
+        },
+        {
+            "question": "Who defines the default subtypes?",
+            "answer": "The system Super Admin."
+        },
+        {
+            "question": "Can I rename a default subtype?",
+            "answer": "No, editing is restricted for default subtypes."
+        },
+        {
+            "question": "Can I rename a custom subtype?",
+            "answer": "Yes, custom subtypes can be fully edited."
+        },
+        {
+            "question": "Why are default subtypes locked?",
+            "answer": "To prevent accidental deletion of critical classifications required by standard system workflows."
+        },
+        {
+            "question": "Can I add a custom subtype to any Type?",
+            "answer": "Yes, custom subtypes can be added under any of the default system Types."
+        },
+        {
+            "question": "Are custom subtypes shared with other schools?",
+            "answer": "No, custom subtypes are specific to your school."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit and Delete buttons are missing for a subtype.",
+            "solution": "This is expected behavior for default subtypes."
+        }
+    ],
+    "related_actions": [
+        "Create Custom Subtype",
+        "Edit Custom Subtype"
+    ]
+}

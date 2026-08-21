@@ -1,0 +1,64 @@
+{
+    "application": "WEB_APP",
+    "code": "link.fees.account.retrieval",
+    "module": "Link Fees and Account",
+    "feature": "Fee Type Master Data Retrieval",
+    "action": "View Available Fee Types",
+    "summary": "Rules for fetching and displaying fee types available for bank account linking.",
+    "purpose": "Ensures that only valid and active fee categories from the Type Management system can be mapped to bank accounts.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "Fee types must be created and marked as 'Active' in the Type Management module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Module",
+            "description": "Open the Link Fees and Account module."
+        },
+        {
+            "step": 2,
+            "title": "View Fee Types",
+            "description": "The system automatically retrieves and displays active fee types under General Fee Types and Service Fee Types."
+        }
+    ],
+    "validation": [
+        "Only active fee types are retrieved. Inactive fee types will not appear in the list."
+    ],
+    "warnings": [
+        "If a fee type is deactivated in Type Management, it will disappear from this mapping list."
+    ],
+    "notes": [
+        "This ensures the school only maps accounts for fee types they actively intend to collect."
+    ],
+    "faq": [
+        {
+            "question": "Why is a fee type not showing in the list?",
+            "answer": "Only active fee types are displayed. Ensure the fee type is marked as 'Active' in Type Management."
+        },
+        {
+            "question": "What kind of fee types can be mapped?",
+            "answer": "Both General Fee Types and Service Fee Types can be mapped."
+        },
+        {
+            "question": "Who controls which fee types appear?",
+            "answer": "The Type Management module controls the availability and status of fee types."
+        },
+        {
+            "question": "Can I map an inactive fee type?",
+            "answer": "No, inactive fee types are hidden and cannot be mapped."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "A newly created fee type is missing.",
+            "solution": "Verify in Type Management that the fee type was saved correctly and activated."
+        }
+    ],
+    "related_actions": [
+        "Bank Account Linking"
+    ]
+}

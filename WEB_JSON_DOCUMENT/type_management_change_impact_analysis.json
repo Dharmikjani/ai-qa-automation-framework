@@ -1,0 +1,108 @@
+{
+    "application": "WEB_APP",
+    "code": "type.management.impact_analysis",
+    "module": "Type Management",
+    "feature": "Change Impact Analysis",
+    "action": "Type Management Change Impact Analysis",
+    "summary": "Guidelines for verifying how changes to subtypes in Type Management impact related modules.",
+    "purpose": "Ensures administrators understand that adding, editing, or altering the status of a subtype instantly affects where and how it can be selected across the system.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "A subtype has been newly added, updated, activated, or deactivated."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Verify Activation Impact",
+            "description": "If a subtype is activated, verify that it becomes available for selection in the related module."
+        },
+        {
+            "step": 2,
+            "title": "Verify Deactivation Impact",
+            "description": "If a subtype is deactivated, verify that it is no longer available for selection in the related module."
+        },
+        {
+            "step": 3,
+            "title": "Verify Specific Module Connections",
+            "description": "Check specific modules based on the type changed (e.g., Master Timetable for Lecture Type, Leave Management for Leave Type, etc.)."
+        }
+    ],
+    "validation": [
+        "Lecture Type affects Master/Batch Wise Timetable.",
+        "Exam and Exam Term Types affect Exam-related modules.",
+        "Payment Type affects Payment modules.",
+        "Leave Type affects Leave Management.",
+        "Holiday Type affects Holiday Management.",
+        "Material Type affects Material modules.",
+        "Service/General Fee Types affect Link Fees & Account and corresponding Fee modules.",
+        "Book Assessment Type affects Book Assessment.",
+        "Room Type affects Classroom/Infrastructure."
+    ],
+    "warnings": [
+        "Failure to verify impacts may result in users being unable to complete workflows in other modules."
+    ],
+    "notes": [
+        "This dynamic linking ensures central control over all classification types."
+    ],
+    "faq": [
+        {
+            "question": "Where should I check if I add a new Leave Type?",
+            "answer": "Verify in the Leave Management module when creating a new leave request."
+        },
+        {
+            "question": "What modules does Room Type affect?",
+            "answer": "Classroom and Infrastructure modules."
+        },
+        {
+            "question": "If I deactivate a Payment Type, who is impacted?",
+            "answer": "Users accessing Payment-related modules will no longer see it as an option."
+        },
+        {
+            "question": "Why check the Master Timetable?",
+            "answer": "Because Lecture Types are selected when configuring the Master Timetable and Batch Wise Timetable."
+        },
+        {
+            "question": "What does Book Assessment Type impact?",
+            "answer": "The Book Assessment modules."
+        },
+        {
+            "question": "Are Service Fee and General Fee Types related to the same modules?",
+            "answer": "Both affect the Link Fees & Account module, as well as their specific respective fee modules."
+        },
+        {
+            "question": "Is the impact immediate?",
+            "answer": "Yes, changes in Type Management are reflected instantly across the system."
+        },
+        {
+            "question": "Does this impact historical data?",
+            "answer": "No, activating or deactivating only impacts the ability to select the type for new entries."
+        },
+        {
+            "question": "What if an active type is not showing in Holiday Management?",
+            "answer": "Ensure you are checking the correct module and refresh the page. Check if the type is a Holiday Type."
+        },
+        {
+            "question": "Who should perform this verification?",
+            "answer": "The administrator who made the change in Type Management."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "A newly added type is not visible in its related module.",
+            "solution": "Verify that the type was saved successfully and is set to Active."
+        },
+        {
+            "issue": "Users complain an option is missing.",
+            "solution": "Check Type Management to see if the subtype was accidentally deactivated."
+        }
+    ],
+    "related_actions": [
+        "Activate Subtype",
+        "Deactivate Subtype"
+    ]
+}

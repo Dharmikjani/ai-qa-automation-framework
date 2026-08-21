@@ -1,0 +1,99 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.deactivate",
+    "module": "Bank Account",
+    "feature": "Account Status Management",
+    "action": "Deactivate Bank Account",
+    "summary": "Deactivate a currently active bank account to prevent it from being used in future transactions.",
+    "purpose": "To manage account availability and suspend the usage of an account without permanently deleting its records.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage bank account statuses.",
+        "The bank account must currently be active."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "View Bank Account List",
+            "description": "Navigate to the Bank Account List."
+        },
+        {
+            "step": 2,
+            "title": "Select Active Account",
+            "description": "Identify the active bank account you want to deactivate."
+        },
+        {
+            "step": 3,
+            "title": "Deactivate Account",
+            "description": "Change the status to 'Inactive' to disable its usage."
+        }
+    ],
+    "validation": [
+        "Inactive accounts are hidden from selection in the Link Account Module and Fees Configuration."
+    ],
+    "warnings": [
+        "Deactivating the default account may disrupt ongoing fee collections. Ensure another account is set as default."
+    ],
+    "notes": [
+        "Deactivation preserves past transaction histories linked to the account, unlike deletion."
+    ],
+    "faq": [
+        {
+            "question": "What happens when I deactivate a bank account?",
+            "answer": "It becomes unavailable for selection in financial modules like Fees Configuration."
+        },
+        {
+            "question": "Can I deactivate the default bank account?",
+            "answer": "Yes, but it is highly recommended to set another default account first to avoid disruptions."
+        },
+        {
+            "question": "Who can deactivate an account?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Does deactivating an account delete its history?",
+            "answer": "No, all past transactions and records remain intact."
+        },
+        {
+            "question": "Can I reactivate an account later?",
+            "answer": "Yes, you can easily activate it again from the Bank Account List."
+        },
+        {
+            "question": "Why should I deactivate instead of delete?",
+            "answer": "Deactivation preserves records and prevents issues with modules that depend on historical data."
+        },
+        {
+            "question": "Will teachers see deactivated accounts?",
+            "answer": "No, inactive accounts do not appear in selection dropdowns."
+        },
+        {
+            "question": "Is there a limit on how many accounts can be deactivated?",
+            "answer": "No, there is no limit."
+        },
+        {
+            "question": "How do I know an account is deactivated?",
+            "answer": "Its status will show as 'Inactive' in the Bank Account List."
+        },
+        {
+            "question": "Does deactivation require approval?",
+            "answer": "Not inherently within the system, but you should follow your school's internal policies."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot deactivate the account.",
+            "solution": "Check your permissions or confirm if the account is already inactive."
+        },
+        {
+            "issue": "Deactivated account still shows in a dropdown.",
+            "solution": "Clear cache or refresh the page. Inactive accounts should not be visible for selection."
+        }
+    ],
+    "related_actions": [
+        "Activate Bank Account",
+        "Delete Bank Account"
+    ]
+}

@@ -1,0 +1,159 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.final_marksheet.generate",
+    "module": "Exam Management",
+    "feature": "Generate Final Exam Marksheet",
+    "action": "Generate Final Exam Marksheet",
+    "summary": "Generate and download final examination marksheets for all students of a selected Standard and Division using a selected marksheet configuration.",
+    "purpose": "Allows authorized users to generate the final examination marksheets based on the configured marksheet settings, examination weightage, and calculated student results for a selected Standard and Division.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to generate final examination marksheets.",
+        "A marksheet configuration must already exist.",
+        "All examination results must be entered and finalized.",
+        "The selected Standard and Division must contain eligible students.",
+        "The selected marksheet configuration must be associated with the selected Standard.",
+        "A Teacher can generate marksheets only for the standards assigned to them.",
+        "A Class Teacher can generate marksheets only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Generate Final Exam Marksheet",
+            "description": "Navigate to the Exam Management module and open the Generate Final Exam Marksheet screen."
+        },
+        {
+            "step": 2,
+            "title": "Select Standard",
+            "description": "Choose the Standard for which the final marksheets need to be generated."
+        },
+        {
+            "step": 3,
+            "title": "Select Division or Batch",
+            "description": "Select the Division or Batch containing the students."
+        },
+        {
+            "step": 4,
+            "title": "Click Generate",
+            "description": "Click the Generate button to continue with the marksheet generation process."
+        },
+        {
+            "step": 5,
+            "title": "Select Marksheet Configuration",
+            "description": "Choose the required marksheet configuration that should be used for generating the final marksheets."
+        },
+        {
+            "step": 6,
+            "title": "Review Configuration",
+            "description": "Verify that the selected Standard, Division, and marksheet configuration are correct."
+        },
+        {
+            "step": 7,
+            "title": "Generate Final Marksheet",
+            "description": "Click Generate to calculate the final examination results and generate the marksheets."
+        },
+        {
+            "step": 8,
+            "title": "Download Marksheet",
+            "description": "The system generates and downloads the final examination marksheets for all eligible students."
+        }
+    ],
+    "validation": [
+        "A Standard must be selected.",
+        "A Division or Batch must be selected.",
+        "A valid marksheet configuration must be selected.",
+        "The selected configuration must belong to the selected Standard.",
+        "Student examination results must be available.",
+        "Only authorized users can generate final examination marksheets."
+    ],
+    "warnings": [
+        "Ensure all examination results have been finalized before generating marksheets.",
+        "Verify that the correct marksheet configuration has been selected.",
+        "Regenerating marksheets after configuration changes may produce different results.",
+        "Review student results before distributing generated marksheets.",
+        "Any pending examination marks may result in incomplete marksheets."
+    ],
+    "notes": [
+        "Final marksheets are generated using the selected marksheet configuration.",
+        "Examination weightage and marksheet arrangement are applied during calculation.",
+        "Generated marksheets include the student's final examination performance.",
+        "Marksheets can be regenerated if permitted by the application.",
+        "Only eligible students in the selected Standard and Division are included."
+    ],
+    "faq": [
+        {
+            "question": "What is Generate Final Exam Marksheet?",
+            "answer": "It is the process of generating the final examination marksheets for students using the configured marksheet settings."
+        },
+        {
+            "question": "Who can generate final examination marksheets?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can generate final examination marksheets."
+        },
+        {
+            "question": "Is selecting a Standard mandatory?",
+            "answer": "Yes. A Standard must be selected before marksheets can be generated."
+        },
+        {
+            "question": "Do I need to select a Division or Batch?",
+            "answer": "Yes. Marksheets are generated for the selected Division or Batch."
+        },
+        {
+            "question": "Why do I need to select a marksheet configuration?",
+            "answer": "The marksheet configuration determines how the student's final marks, weightage, and subject arrangement are calculated and displayed."
+        },
+        {
+            "question": "Can I generate marksheets without entering examination results?",
+            "answer": "No. Student examination results must be available before final marksheets can be generated."
+        },
+        {
+            "question": "Can I regenerate final marksheets?",
+            "answer": "Yes. Marksheets can be regenerated if changes have been made to results or the marksheet configuration, subject to application rules."
+        },
+        {
+            "question": "Will all students receive a marksheet?",
+            "answer": "Yes. Marksheets are generated for all eligible students in the selected Standard and Division or Batch."
+        },
+        {
+            "question": "What happens after marksheets are generated?",
+            "answer": "The system generates and downloads the final examination marksheets for the selected students."
+        },
+        {
+            "question": "What should I verify before generating marksheets?",
+            "answer": "Verify the Standard, Division, marksheet configuration, and ensure all examination results have been finalized."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to generate the final marksheet.",
+            "solution": "Verify that the Standard, Division, and marksheet configuration have been selected correctly."
+        },
+        {
+            "issue": "The required marksheet configuration is not displayed.",
+            "solution": "Ensure the configuration exists and belongs to the selected Standard."
+        },
+        {
+            "issue": "Some students are missing from the generated marksheets.",
+            "solution": "Verify that the students belong to the selected Division and that their examination results are available."
+        },
+        {
+            "issue": "Generated marks are incorrect.",
+            "solution": "Review the marksheet configuration, examination weightage, and student examination results before regenerating the marksheets."
+        },
+        {
+            "issue": "The Generate button is disabled.",
+            "solution": "Complete all mandatory selections including Standard, Division or Batch, and Marksheet Configuration."
+        }
+    ],
+    "related_actions": [
+        "Create Marksheet Configuration",
+        "Configure Exam Weightage",
+        "Configure Marksheet Arrangement",
+        "Edit Marksheet Configuration",
+        "View Exam Results"
+    ]
+}

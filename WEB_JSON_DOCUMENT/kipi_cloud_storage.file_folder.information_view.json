@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.file_folder.information_view",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Dashboard",
+    "action": "Storage File and Folder Information View",
+    "summary": "View detailed information of files and folders available inside KIPI Cloud Storage based on user access permissions.",
+    "purpose": "Allows users to view basic file and folder details such as name, type, size, and available actions for better storage management.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The selected file or folder must exist inside an accessible storage location.",
+        "The user must have permission to view storage content information.",
+        "Storage Dashboard must be available.",
+        "A Teacher can view file/folder information only from accessible personal storage or assigned institute storage areas.",
+        "Authorized Staff can view file/folder information only from assigned institute storage areas.",
+        "School master Admin can view file/folder information according to full storage access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Navigate to Storage Location",
+            "description": "Open the folder where files or folders are available."
+        },
+        {
+            "step": 3,
+            "title": "Select File or Folder",
+            "description": "Select the required file or folder to view available information."
+        },
+        {
+            "step": 4,
+            "title": "View Information Details",
+            "description": "View available details such as file/folder name, type, size, and available actions."
+        },
+        {
+            "step": 5,
+            "title": "Perform Available Actions",
+            "description": "Perform actions according to assigned permissions."
+        }
+    ],
+    "validation": [
+        "Selected file or folder must exist.",
+        "User must have permission to view storage information.",
+        "Displayed information must match actual storage content.",
+        "Restricted file or folder information must not be visible.",
+        "Available actions must follow assigned permissions."
+    ],
+    "warnings": [
+        "Viewing file or folder information does not provide additional access.",
+        "Users can view information only for accessible storage content.",
+        "Available actions depend on assigned permissions.",
+        "Information view does not modify files or folders."
+    ],
+    "notes": [
+        "Storage Dashboard displays file and folder information.",
+        "File and folder details include Name, Type, Size, and Available Actions.",
+        "Information visibility follows role-based storage permissions.",
+        "Teacher Personal Storage and Institute Storage have separate access rules.",
+        "School Admin can view information according to full storage control.",
+        "Authorized Staff can view only assigned institute storage information."
+    ],
+    "faq": [
+        {
+            "question": "What is Storage File and Folder Information View?",
+            "answer": "It allows users to view details of files and folders stored inside KIPI Cloud Storage."
+        },
+        {
+            "question": "What information is displayed for files and folders?",
+            "answer": "The system displays details such as Name, Type, Size, and Available Actions."
+        },
+        {
+            "question": "Who can view file and folder information?",
+            "answer": "Users with KIPI Cloud Storage access can view information according to permissions."
+        },
+        {
+            "question": "Can teachers view all file information?",
+            "answer": "No. Teachers can view information only for accessible personal storage and assigned institute storage."
+        },
+        {
+            "question": "Can Authorized Staff view all institute file information?",
+            "answer": "No. Authorized Staff can view only assigned institute storage content."
+        },
+        {
+            "question": "Can School Admin view all storage information?",
+            "answer": "Yes, according to full storage access permissions."
+        },
+        {
+            "question": "Does viewing information change files?",
+            "answer": "No. Information view only displays file and folder details."
+        },
+        {
+            "question": "Does file information view allow downloading?",
+            "answer": "No. Download or other actions depend on assigned permissions."
+        },
+        {
+            "question": "Does information view work in Grid and List View?",
+            "answer": "Yes. File and folder information is available according to the selected storage view."
+        },
+        {
+            "question": "Why can't I view file information?",
+            "answer": "Verify storage access permission and file/folder visibility."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "File or folder information is not displayed.",
+            "solution": "Verify storage access and selected item availability."
+        },
+        {
+            "issue": "Incorrect file size or type is shown.",
+            "solution": "Refresh storage information and verify file details."
+        },
+        {
+            "issue": "Restricted file information is visible.",
+            "solution": "Review storage permission configuration."
+        },
+        {
+            "issue": "Available actions are missing.",
+            "solution": "Verify user permissions for required storage actions."
+        },
+        {
+            "issue": "User cannot view folder information.",
+            "solution": "Verify folder access permissions."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "View Storage Grid View",
+        "View Storage List View",
+        "Preview Institute Storage File",
+        "Search Storage",
+        "Navigate Storage Breadcrumb Folder Hierarchy",
+        "View Storage Permissions"
+    ]
+}

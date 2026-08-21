@@ -1,0 +1,104 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.disable_payment_method",
+    "module": "Fee Configuration",
+    "feature": "Payment Method Configuration",
+    "action": "Disable Payment Method",
+    "summary": "Disable a currently active payment method to stop accepting it during fee collection.",
+    "purpose": "Provides control over accepted payment methods, preventing users from selecting unsupported options during fee collection.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to modify Fee Configuration settings.",
+        "The payment method must currently be enabled."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Fee Configuration",
+            "description": "Navigate to the Fee Configuration module."
+        },
+        {
+            "step": 2,
+            "title": "Locate Payment Methods",
+            "description": "Find the payment method you wish to stop offering."
+        },
+        {
+            "step": 3,
+            "title": "Disable Method",
+            "description": "Toggle the setting to disable the payment method."
+        },
+        {
+            "step": 4,
+            "title": "Save Settings",
+            "description": "Save changes to update the system configuration."
+        }
+    ],
+    "validation": [
+        "Disabled payment methods are immediately removed from selection dropdowns in the Fees Collection Module."
+    ],
+    "warnings": [
+        "Disabling a payment method may affect ongoing fee collections if students were planning to use that method."
+    ],
+    "notes": [
+        "Disabling a payment method does not affect historical payments made using that method."
+    ],
+    "faq": [
+        {
+            "question": "What happens when I disable a payment method?",
+            "answer": "It is no longer displayed as an option during fee collection."
+        },
+        {
+            "question": "Can I disable Cash?",
+            "answer": "Yes, any supported payment method can be disabled."
+        },
+        {
+            "question": "Will disabling a method delete past records?",
+            "answer": "No, historical fee collection records remain unchanged."
+        },
+        {
+            "question": "Who has the authority to disable a payment method?",
+            "answer": "Only users with permissions to modify Fee Configuration, such as School master Admin."
+        },
+        {
+            "question": "Where does the disabled method disappear from?",
+            "answer": "It disappears from both the Link Fees And Account Module and the Fees Collection Module."
+        },
+        {
+            "question": "Can I re-enable a disabled payment method?",
+            "answer": "Yes, you can enable it again at any time."
+        },
+        {
+            "question": "Why is a payment method missing during fee collection?",
+            "answer": "It may have been disabled in the Fee Configuration Module."
+        },
+        {
+            "question": "Does disabling UPI remove its linked bank account?",
+            "answer": "The mapping may remain in configuration, but it will not be active for new collections."
+        },
+        {
+            "question": "Do I need to unlink a bank account before disabling a method?",
+            "answer": "No, simply disabling the payment method stops its usage."
+        },
+        {
+            "question": "Will parents be notified if a payment method is disabled?",
+            "answer": "No, the system does not send automated notifications for this action."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot modify settings to disable a method.",
+            "solution": "Ensure your user account has the required administrative permissions."
+        },
+        {
+            "issue": "Disabled method still showing in fee collection.",
+            "solution": "Refresh the Fees Collection page or ensure the configuration was saved successfully."
+        }
+    ],
+    "related_actions": [
+        "Enable Payment Method",
+        "Configure Multiple Payment Methods"
+    ]
+}

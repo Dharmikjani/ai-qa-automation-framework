@@ -1,0 +1,291 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.permission_based_access",
+    "module": "Archives",
+    "feature": "Access Control",
+    "action": "Permission Based Access",
+    "summary": "Controls access to Archives features and actions based on assigned user permissions.",
+    "purpose": "Ensures only authorized users can view archive records, move students, and perform archive-related operations.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with Assigned Archive Permissions"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User role and permission mapping must exist.",
+        "Archive permissions must be configured."
+    ],
+    "access_rules": [
+        {
+            "condition": "Required Permission Available",
+            "result": "User can access the allowed archive action."
+        },
+        {
+            "condition": "Required Permission Not Available",
+            "result": "Action access is restricted."
+        }
+    ],
+    "permission_overview": {
+        "description": "All Archives operations are controlled through permission-based access.",
+        "controlled_operations": [
+            "View Archives",
+            "View Archive Student Details",
+            "Move Students",
+            "Academic Year Conversion",
+            "Clone Data"
+        ]
+    },
+    "permission_mapping": [
+        {
+            "action": "View Archives",
+            "permission_required": "View Archives Permission",
+            "description": "Allows users to open Archives and view archived student records."
+        },
+        {
+            "action": "View Archive Student Details",
+            "permission_required": "View Archives Permission",
+            "description": "Allows users to view complete archived student information."
+        },
+        {
+            "action": "Move Student",
+            "permission_required": "Move Students Permission",
+            "description": "Allows users to move archived students to new academic structure."
+        },
+        {
+            "action": "Import Student Data",
+            "permission_required": "Student Import Permission",
+            "description": "Allows users to import additional student records."
+        },
+        {
+            "action": "Clone Academic Data",
+            "permission_required": "Clone Data Permission",
+            "description": "Allows users to execute Clone To Next Year process."
+        },
+        {
+            "action": "Convert Into New Year",
+            "permission_required": "Academic Year Conversion Permission",
+            "description": "Allows users to convert cloned academic data."
+        }
+    ],
+    "permission_controlled_actions": [
+        {
+            "action": "View Archive Student List",
+            "required_permission": "View Archives Permission",
+            "allowed_operations": [
+                "Open Archives module",
+                "View archive records",
+                "Apply archive filters"
+            ]
+        },
+        {
+            "action": "View Student Details",
+            "required_permission": "View Archives Permission",
+            "allowed_operations": [
+                "Open student details",
+                "View academic information",
+                "View archive status"
+            ]
+        },
+        {
+            "action": "Move Students",
+            "required_permission": "Move Students Permission",
+            "allowed_operations": [
+                "Select archived students",
+                "Choose target academic structure",
+                "Complete student movement"
+            ]
+        },
+        {
+            "action": "Import Students",
+            "required_permission": "Student Import Permission",
+            "allowed_operations": [
+                "Import government data",
+                "Create additional student records"
+            ]
+        },
+        {
+            "action": "Clone Data",
+            "required_permission": "Clone Data Permission",
+            "allowed_operations": [
+                "Select clone options",
+                "Execute academic data cloning"
+            ]
+        }
+    ],
+    "permission_validation_flow": [
+        {
+            "step": 1,
+            "title": "User Opens Archives",
+            "description": "System identifies logged-in user's permissions."
+        },
+        {
+            "step": 2,
+            "title": "Check Required Permission",
+            "description": "System validates permission for requested action."
+        },
+        {
+            "step": 3,
+            "title": "Display Allowed Actions",
+            "description": "System shows only permitted operations."
+        },
+        {
+            "step": 4,
+            "title": "Execute Authorized Action",
+            "description": "User performs operation after validation."
+        }
+    ],
+    "ui_behavior": [
+        {
+            "condition": "Permission Available",
+            "result": [
+                "Action button displayed.",
+                "User can perform operation."
+            ]
+        },
+        {
+            "condition": "Permission Missing",
+            "result": [
+                "Action hidden or disabled.",
+                "Operation cannot be executed."
+            ]
+        }
+    ],
+    "api_security_validation": {
+        "required": true,
+        "rules": [
+            "Backend must validate archive permissions.",
+            "Unauthorized API requests must be rejected.",
+            "Frontend visibility should not be considered security."
+        ]
+    },
+    "security_rules": [
+        "Student archive information must be protected.",
+        "Student movement requires explicit permission.",
+        "Import operations require separate access.",
+        "Migration actions should be restricted.",
+        "Permission checks should apply at UI and API levels."
+    ],
+    "validation": [
+        "User permission mapping should be correct.",
+        "Restricted actions should not be accessible.",
+        "Permission changes should reflect correctly.",
+        "Archive data should remain secure.",
+        "Unauthorized operations should be blocked."
+    ],
+    "error_handling": [
+        {
+            "error": "Permission Denied",
+            "behavior": "Display access restriction message."
+        },
+        {
+            "error": "Invalid Permission Mapping",
+            "behavior": "Prevent action execution."
+        },
+        {
+            "error": "Unauthorized API Request",
+            "behavior": "Reject request."
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Permission Loading",
+            "result": [
+                "Display loading state.",
+                "Prevent restricted actions until validation completes."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Permissions Available",
+            "result": [
+                "Display access unavailable message."
+            ]
+        }
+    ],
+    "warnings": [
+        "Incorrect permissions may expose student data.",
+        "Movement permissions should be assigned carefully.",
+        "Frontend-only permission handling is insufficient.",
+        "Migration operations require higher authorization."
+    ],
+    "notes": [
+        "Archives follows centralized permission management.",
+        "Different actions require different permissions.",
+        "Permissions control visibility and execution.",
+        "Backend validation is mandatory.",
+        "Access changes can affect user capabilities immediately."
+    ],
+    "faq": [
+        {
+            "question": "What is Permission Based Access in Archives?",
+            "answer": "It controls archive features according to assigned user permissions."
+        },
+        {
+            "question": "Who can view Archives?",
+            "answer": "Users with View Archives Permission can access archive records."
+        },
+        {
+            "question": "Who can move students?",
+            "answer": "Users with Move Students Permission can move archived students."
+        },
+        {
+            "question": "Who can import student data?",
+            "answer": "Users with Student Import Permission can import student records."
+        },
+        {
+            "question": "Can users bypass permissions from UI?",
+            "answer": "No, backend permission validation prevents unauthorized access."
+        },
+        {
+            "question": "Why is Move Student unavailable?",
+            "answer": "Verify Move Students Permission."
+        },
+        {
+            "question": "Why are archive actions hidden?",
+            "answer": "Required permissions may not be assigned."
+        },
+        {
+            "question": "Do permission changes affect access immediately?",
+            "answer": "Yes, updated permissions can change user capabilities."
+        },
+        {
+            "question": "Are import and movement permissions separate?",
+            "answer": "Yes, each sensitive operation requires specific permission."
+        },
+        {
+            "question": "Why are API checks required?",
+            "answer": "To prevent unauthorized operations."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot open Archives.",
+            "solution": "Verify View Archives Permission."
+        },
+        {
+            "issue": "Move option is missing.",
+            "solution": "Verify Move Students Permission."
+        },
+        {
+            "issue": "Import option is unavailable.",
+            "solution": "Verify Student Import Permission."
+        },
+        {
+            "issue": "Clone option is unavailable.",
+            "solution": "Verify Clone Data Permission."
+        },
+        {
+            "issue": "Unauthorized user can access records.",
+            "solution": "Verify frontend and backend permission validation."
+        }
+    ],
+    "related_actions": [
+        "Archive Record Actions",
+        "Student Movement From Archives",
+        "Import From Government Data (UDISE / SS Gujarat)",
+        "Clone To Next Year Flow",
+        "Archives Change Impact Analysis"
+    ]
+}

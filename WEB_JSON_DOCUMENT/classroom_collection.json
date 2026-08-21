@@ -1,0 +1,106 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.classroom.collection.manage",
+    "module": "Classroom Collection",
+    "feature": "Manage Classroom Collection",
+    "action": "Manage Classroom Collection Events",
+    "summary": "Create and manage classroom-wise collection events for students.",
+    "purpose": "To organize collection events by assigning collectors, defining amounts, and tracking payments or refund requests for students.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff",
+        "Teacher",
+        "Class teacher"
+    ],
+    "pre_conditions": [
+        "The standard and division must have enrolled students."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Create Collection Event",
+            "description": "Provide Event Title, Collection Amount, Event Date, Collectors, Standards, and Divisions (Batches) to create a new event."
+        },
+        {
+            "step": 2,
+            "title": "Edit or Delete Collection Event",
+            "description": "Modify the event details or delete it permanently (requires confirmation)."
+        },
+        {
+            "step": 3,
+            "title": "View Collection Details",
+            "description": "Open the event to see Event Information, Total Amount, Collected Amount, and Student-wise Collection Status by Division."
+        },
+        {
+            "step": 4,
+            "title": "Collect Payment",
+            "description": "Select a student from the assigned division and collect the payment to instantly update their status to Collected."
+        },
+        {
+            "step": 5,
+            "title": "Initiate Refund Request",
+            "description": "If needed, select a student with collected payment and request a refund to change status to Pending Refund."
+        }
+    ],
+    "validation": [
+        "Multiple Standards and Divisions can be assigned to a single collection event."
+    ],
+    "warnings": [
+        "Once a collection event is deleted, it is permanently removed.",
+        "The refund is not completed until it is approved in the Refund module."
+    ],
+    "notes": [
+        "Collection status includes: Pending, Collected, Pending Refund, and Refunded.",
+        "Collection status is updated automatically based on payment and refund actions."
+    ],
+    "faq": [
+        {
+            "question": "What is the Classroom Collection module?",
+            "answer": "It allows the School to create and manage classroom-wise collection events for students."
+        },
+        {
+            "question": "What details are needed to create an event?",
+            "answer": "You need the Event Title, Collection Amount, Event Date, Collectors, Standards, and Divisions."
+        },
+        {
+            "question": "Can I assign an event to multiple classes?",
+            "answer": "Yes, multiple Standards and Divisions can be assigned to a single collection event."
+        },
+        {
+            "question": "How do I collect a payment?",
+            "answer": "Open the Collection Details, select the Division, find the student, and click to collect the payment."
+        },
+        {
+            "question": "How does the refund process work?",
+            "answer": "Initiate a refund request for a collected payment. The status changes to Pending Refund until it is approved in the Refund module."
+        },
+        {
+            "question": "I am a Student. Can I manage classroom collections?",
+            "answer": "No, Students do not have access to manage classroom collections."
+        },
+        {
+            "question": "I am a Parent. Can I manage classroom collections?",
+            "answer": "No, Parents do not have access to manage classroom collections."
+        },
+        {
+            "question": "I am a Teacher. Can I manage classroom collections?",
+            "answer": "Yes, Teachers have access to manage classroom collections."
+        },
+        {
+            "question": "I am a Class teacher. Can I manage classroom collections?",
+            "answer": "Yes, Class teachers have access to manage classroom collections."
+        },
+        {
+            "question": "I am a School master Admin. Can I manage classroom collections?",
+            "answer": "Yes, School master Admins have access to manage classroom collections."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I manage classroom collections?",
+            "answer": "Yes, Authorized Admin Staffs have access to manage classroom collections."
+        }
+    ],
+    "troubleshooting": [],
+    "related_actions": [
+        "Refund"
+    ]
+}

@@ -1,0 +1,167 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.board_configuration.status.view",
+  "module": "School Profile",
+  "feature": "Board Configuration",
+  "action": "View Board Configuration Status",
+  "summary": "View the current Board Configuration status to determine whether the Board of Education and Medium of Instruction have been configured for the school.",
+  "purpose": "Allows users to verify the current Board Configuration status, understand whether further configuration is required, and identify whether the system is in initial setup mode or update mode.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to view the School Profile.",
+    "The school profile must exist.",
+    "A School master Admin can view the complete Board Configuration status.",
+    "An Authorized Admin Staff member can view the Board Configuration status according to their assigned permissions.",
+    "Teachers can view the Board Configuration status.",
+    "Students can view the Board Configuration status.",
+    "Parents can view the Board Configuration status."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Basic Information",
+      "description": "Navigate to the Basic Information section."
+    },
+    {
+      "step": 3,
+      "title": "View Board Configuration",
+      "description": "Review the configured Board of Education and Medium of Instruction."
+    },
+    {
+      "step": 4,
+      "title": "Verify Configuration Status",
+      "description": "Check whether the Board Configuration is completed or pending."
+    },
+    {
+      "step": 5,
+      "title": "Review Available Actions",
+      "description": "If configuration is pending, the Next button is displayed. If configuration is complete, the Save button is displayed and Board of Education and Medium of Instruction remain read-only."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view the School Profile.",
+    "The displayed Board Configuration status must reflect the latest saved configuration.",
+    "Board of Education and Medium of Instruction should appear as read-only after configuration.",
+    "The displayed action buttons should match the current configuration status."
+  ],
+  "warnings": [
+    "Board of Education and Medium of Instruction cannot be modified once they are configured.",
+    "The Next button is available only when Board Configuration has not been completed.",
+    "The Save button is displayed only after Board Configuration has been completed.",
+    "Viewing the Board Configuration status does not modify any school information."
+  ],
+  "notes": [
+    "The system behaves differently depending on whether the Board of Education has been configured.",
+    "When Board Configuration is incomplete, users can proceed to configure the Board of Education, Medium of Instruction, and Academic Information.",
+    "After configuration, only editable school information can be updated.",
+    "Board of Education and Medium of Instruction remain read-only after configuration.",
+    "Viewing the Board Configuration status is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Board Configuration Status?",
+      "answer": "It shows whether the Board of Education and Medium of Instruction have been configured for the school."
+    },
+    {
+      "question": "Who can view the Board Configuration Status?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view the Board Configuration Status according to their permissions."
+    },
+    {
+      "question": "What happens if the Board of Education is not configured?",
+      "answer": "The Next button is displayed, allowing users to continue configuring the Board of Education, Medium of Instruction, and Academic Information."
+    },
+    {
+      "question": "What happens after the Board of Education is configured?",
+      "answer": "The Next button is replaced with the Save button, and the Board of Education and Medium of Instruction become read-only."
+    },
+    {
+      "question": "Can I determine whether Board Configuration is complete?",
+      "answer": "Yes. The Board Configuration Status indicates whether the configuration has been completed."
+    },
+    {
+      "question": "Can I modify the Board of Education from this screen?",
+      "answer": "No. Once configured, the Board of Education remains read-only."
+    },
+    {
+      "question": "Can I modify the Medium of Instruction from this screen?",
+      "answer": "No. Once configured, the Medium of Instruction remains read-only."
+    },
+    {
+      "question": "Why is the Next button not visible?",
+      "answer": "The Next button is hidden after the Board of Education has been configured."
+    },
+    {
+      "question": "Why is the Save button displayed?",
+      "answer": "The Save button is displayed after the Board Configuration has been completed, allowing users to update editable school information."
+    },
+    {
+      "question": "Does viewing the Board Configuration Status change any settings?",
+      "answer": "No. Viewing the Board Configuration Status is a read-only operation."
+    },
+    {
+      "question": "Can School Master Admin view the complete Board Configuration Status?",
+      "answer": "Yes. School Master Admin can view the complete Board Configuration Status."
+    },
+    {
+      "question": "Can Authorized Admin Staff view the Board Configuration Status?",
+      "answer": "Yes. Authorized Admin Staff can view the Board Configuration Status according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view the Board Configuration Status?",
+      "answer": "Yes. Teachers have view-only access to the Board Configuration Status."
+    },
+    {
+      "question": "Can Students view the Board Configuration Status?",
+      "answer": "Yes. Students have view-only access to the Board Configuration Status."
+    },
+    {
+      "question": "Can Parents view the Board Configuration Status?",
+      "answer": "Yes. Parents have view-only access to the Board Configuration Status."
+    },
+    {
+      "question": "How can I know whether Academic Information can be configured?",
+      "answer": "If the Board Configuration is incomplete, users can proceed to configure Academic Information using the Next button."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Board Configuration Status is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to access the School Profile module."
+    },
+    {
+      "issue": "The Next button is missing.",
+      "solution": "The Board of Education has already been configured, so only the Save button is available."
+    },
+    {
+      "issue": "Board of Education cannot be edited.",
+      "solution": "This is expected because it becomes read-only after configuration."
+    },
+    {
+      "issue": "Medium of Instruction cannot be edited.",
+      "solution": "This is expected because it becomes read-only after configuration."
+    },
+    {
+      "issue": "Configuration status appears incorrect.",
+      "solution": "Refresh the page to load the latest saved Board Configuration."
+    }
+  ],
+  "related_actions": [
+    "Configure Board of Education",
+    "Configure Medium of Instruction",
+    "View Basic Information",
+    "Edit Basic Information",
+    "View Academic Information"
+  ]
+}

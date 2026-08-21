@@ -1,0 +1,157 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_reminders.configure",
+    "module": "Fees Reminder",
+    "feature": "Reminder Settings",
+    "action": "Configure Reminder Settings",
+    "summary": "Configure automated fee reminder templates, timing, frequency, and stages for sending pending fee notifications.",
+    "purpose": "Enables administrators to set up templates for Due Soon, Due Today, Late Payment, and Over Due reminder stages.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage reminder settings.",
+        "Template layout designs must be drafted or imported."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Reminder Stage",
+            "description": "Choose a reminder stage to configure (Due Soon, Due Today, Late Payment, or Over Due)."
+        },
+        {
+            "step": 2,
+            "title": "Define Schedule Rules",
+            "description": "Enter the Occur Before (Days) or Occur After (Days) values to determine when the reminder becomes applicable relative to the fee due date."
+        },
+        {
+            "step": 3,
+            "title": "Set Frequency and Timing",
+            "description": "Define the frequency and execution time (e.g., daily check at 5:00 AM) for when the system scans and sends reminders."
+        },
+        {
+            "step": 4,
+            "title": "Compose Template Message",
+            "description": "Write the reminder message body, incorporating predefined keywords that dynamically pull actual student fee details when sending."
+        },
+        {
+            "step": 5,
+            "title": "Select Default Template and Save",
+            "description": "Choose the default template (e.g., Template 1) and save the configuration to activate the reminder stage settings."
+        }
+    ],
+    "validation": [
+        "Reminder Type selection is required.",
+        "Occur Before and Occur After days must be positive integers or zero.",
+        "Frequency execution time must be in a valid format (e.g. HH:MM AM/PM).",
+        "Predefined keywords in templates must match system-supported tags."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Reminder module, verify dependent items: Student Fee Records, Fee Collection, and Reminder Settings. Verify that fee reminders are sent correctly to the selected students."
+    ],
+    "notes": [
+        "Predefined keywords are automatically replaced with actual student fee details (e.g., Student Name, Remaining Amount, Due Date) during dispatch.",
+        "Each reminder stage (Due Soon, Due Today, Late Payment, Over Due) can have its own message template and timing rules."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin configure reminder settings?",
+            "answer": "Yes, School master Admin can configure reminder settings."
+        },
+        {
+            "question": "Can Teacher configure reminder settings?",
+            "answer": "No, Teacher cannot configure reminder settings."
+        },
+        {
+            "question": "Can Class Teacher configure reminder settings?",
+            "answer": "No, Class Teacher cannot configure reminder settings."
+        },
+        {
+            "question": "Can Authorized Staff configure reminder settings?",
+            "answer": "Yes, Authorized Staff with required permissions can configure reminder settings."
+        },
+        {
+            "question": "Can Students configure reminder settings?",
+            "answer": "No, Students cannot configure reminder settings."
+        },
+        {
+            "question": "Can Parents configure reminder settings?",
+            "answer": "No, Parents cannot configure reminder settings."
+        },
+        {
+            "question": "What reminder stages can I configure?",
+            "answer": "You can configure templates and schedule rules for: Due Soon, Due Today, Late Payment, and Over Due."
+        },
+        {
+            "question": "What is the difference between 'Occur Before' and 'Occur After' fields?",
+            "answer": "'Occur Before' defines how many days prior to the due date reminders should be sent (e.g., 3 days before). 'Occur After' defines how many days after the due date reminders should be sent for late fees."
+        },
+        {
+            "question": "How do predefined keywords work in the reminder message?",
+            "answer": "Predefined keywords act as placeholders (e.g., [Student_Name], [Amount_Due]) that are automatically replaced with actual student fee details when sending the mail."
+        },
+        {
+            "question": "What is the purpose of setting a 'Frequency' time like 5:00 AM?",
+            "answer": "It tells the system exactly when to execute the background daily check to find eligible students and dispatch the reminders."
+        },
+        {
+            "question": "Can I have multiple active templates for the same stage?",
+            "answer": "You can create multiple templates, but you must select one as the 'Default Template' to be used for automated dispatches."
+        },
+        {
+            "question": "If I edit a template, will it affect already sent emails?",
+            "answer": "No, edits only apply to future reminders that are sent out after the template changes are saved."
+        },
+        {
+            "question": "What changes must be verified in Student Fee Records if this module is modified?",
+            "answer": "Ensure that the student's remaining amount and due dates are correctly evaluated according to the reminder stage."
+        },
+        {
+            "question": "What changes must be verified in Fee Collection if this module is modified?",
+            "answer": "Verify that paid students do not receive overdue reminders."
+        },
+        {
+            "question": "Is it possible to disable automated reminders for a specific stage?",
+            "answer": "Yes, you can set the Occur Before/After days to 0 or disable the template to pause automated checking."
+        },
+        {
+            "question": "What happens if a student has no parent email linked?",
+            "answer": "The system will log a delivery failure or skip the student. Verify the email addresses in User Management."
+        },
+        {
+            "question": "Can I customize the timing for different standards?",
+            "answer": "The timing and frequency are set globally for each reminder stage, applicable to all standards."
+        },
+        {
+            "question": "Are email reminders sent to parents immediately upon saving settings?",
+            "answer": "No, saving settings updates the configurations. Automated reminders are sent at the scheduled frequency time."
+        },
+        {
+            "question": "How do I ensure the keywords are typed correctly?",
+            "answer": "Use the keyword insert helper buttons in the template editor instead of typing them manually."
+        },
+        {
+            "question": "Can I configure text/SMS reminders here too?",
+            "answer": "This action details email reminder configuration; SMS settings are handled if configured separately in portal integrations."
+        },
+        {
+            "question": "What is the default occurrence configuration for 'Due Soon' reminders?",
+            "answer": "Typically set to occur 3 days before the due date, with 0 days after, executing daily at 5:00 AM using Template 1."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Automated reminders are not being sent at 5:00 AM.",
+            "solution": "Ensure the template is set as default, and verify that the background reminder service is running on the server."
+        },
+        {
+            "issue": "Predefined keywords are appearing as raw text in parent emails.",
+            "solution": "Verify that the keyword syntax matches the system rules exactly (e.g. capitalization and curly brackets) and re-save the template."
+        }
+    ],
+    "related_actions": [
+        "View Fees Reminders",
+        "Send Manual Reminder"
+    ]
+}

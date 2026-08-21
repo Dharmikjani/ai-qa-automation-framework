@@ -1,0 +1,149 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.topic_completion_tracking.view",
+    "module": "Lecture Planner",
+    "feature": "Topic Completion Tracking",
+    "action": "View Topic Completion Tracking",
+    "summary": "View completed Chapters, Topics, and Sub Topics linked with lectures to track curriculum progress.",
+    "purpose": "Allows users to monitor completed syllabus portions and measure curriculum coverage based on lecture-wise topic completion data.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "Lecture completion data must exist in the system.",
+        "Topics and Sub Topics must be available from the assigned Subject Index.",
+        "Completed topic information must be linked with lectures.",
+        "A Teacher can view topic completion tracking only for the standards and subjects assigned to them.",
+        "A Class Teacher can view topic completion tracking only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access topic completion information."
+        },
+        {
+            "step": 2,
+            "title": "Select Required Filters",
+            "description": "Select Standard, Division, Subject, and Teacher filters to view relevant completion tracking data."
+        },
+        {
+            "step": 3,
+            "title": "Open Topic Completion Tracking",
+            "description": "Access the topic completion tracking information linked with lectures."
+        },
+        {
+            "step": 4,
+            "title": "Review Completed Chapters",
+            "description": "View chapters that have been completed through lecture progress updates."
+        },
+        {
+            "step": 5,
+            "title": "Review Completed Topics and Sub Topics",
+            "description": "View completed Topics and Sub Topics to understand detailed syllabus progress."
+        },
+        {
+            "step": 6,
+            "title": "Analyze Curriculum Coverage",
+            "description": "Review completion progress used to measure overall curriculum coverage."
+        }
+    ],
+    "validation": [
+        "Lecture completion data must exist.",
+        "Completed topics must be linked with respective lectures.",
+        "Subject Index information must be available.",
+        "The user must have permission to view completion tracking data.",
+        "Only authorized academic data should be displayed."
+    ],
+    "warnings": [
+        "Topic completion tracking depends on accurate lecture completion updates.",
+        "Incorrect topic completion updates may affect curriculum coverage reports.",
+        "Users should verify completed topics before making academic decisions.",
+        "Completion visibility depends on user access permissions."
+    ],
+    "notes": [
+        "Completed topics are linked with the respective lectures.",
+        "The planner tracks Completed Chapters, Completed Topics, and Completed Sub Topics.",
+        "Topic completion data is used to measure curriculum coverage.",
+        "Teacher Class Out completion flow updates topic completion information.",
+        "Updated completion data is reflected in Lecture Planner, Logbook, and Student/Parent Syllabus Tracking.",
+        "Topic completion tracking helps schools monitor syllabus completion progress."
+    ],
+    "faq": [
+        {
+            "question": "What is Topic Completion Tracking?",
+            "answer": "Topic Completion Tracking shows completed Chapters, Topics, and Sub Topics linked with lectures."
+        },
+        {
+            "question": "Why is topic completion tracking used?",
+            "answer": "It helps schools measure syllabus progress and curriculum coverage."
+        },
+        {
+            "question": "What information is tracked?",
+            "answer": "The system tracks Completed Chapters, Completed Topics, and Completed Sub Topics."
+        },
+        {
+            "question": "Where does completion data come from?",
+            "answer": "Completion data comes from lecture topic updates performed during lecture completion."
+        },
+        {
+            "question": "How does a teacher update completion tracking?",
+            "answer": "Teachers update completion through the Class Out lecture completion flow by selecting Subject Index topics, sub-topics, and submitting details."
+        },
+        {
+            "question": "Does topic completion update student syllabus tracking?",
+            "answer": "Yes. Completed topics contribute to Student and Parent Syllabus Tracking."
+        },
+        {
+            "question": "Does topic completion update Logbook?",
+            "answer": "Yes. Lecture completion information is connected with the Teacher Logbook module."
+        },
+        {
+            "question": "Can Teachers view all completion tracking data?",
+            "answer": "No. Teachers can view completion tracking only for assigned standards and subjects."
+        },
+        {
+            "question": "Why is completed topic information not visible?",
+            "answer": "Verify that the lecture completion process was submitted successfully and topic data is linked correctly."
+        },
+        {
+            "question": "How is curriculum coverage calculated?",
+            "answer": "Curriculum coverage is measured using completed topic information from lectures."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Completed topics are not displayed.",
+            "solution": "Verify that lecture completion details were submitted successfully."
+        },
+        {
+            "issue": "Topic completion data is incorrect.",
+            "solution": "Review lecture completion updates and verify selected topics and sub-topics."
+        },
+        {
+            "issue": "Syllabus Tracking is not updated.",
+            "solution": "Verify that topic completion data is saved and synchronized successfully."
+        },
+        {
+            "issue": "Teacher cannot view completion tracking.",
+            "solution": "Verify that the teacher has access to the assigned standards and subjects."
+        },
+        {
+            "issue": "Unable to access tracking information.",
+            "solution": "Verify Lecture Planner permissions for the user."
+        }
+    ],
+    "related_actions": [
+        "Update Topic Completion Status",
+        "Mark Topic as Completed",
+        "Mark Sub Topic as Completed",
+        "View Curriculum Coverage",
+        "View Syllabus Tracking",
+        "View Logbook",
+        "View Lecture Planner"
+    ]
+}

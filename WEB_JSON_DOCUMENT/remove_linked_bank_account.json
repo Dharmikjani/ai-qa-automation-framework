@@ -1,0 +1,100 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.remove_linked_bank_account",
+    "module": "Fee Configuration",
+    "feature": "Bank Account Linking",
+    "action": "Remove Linked Bank Account",
+    "summary": "Unlink a bank account from a specific payment method.",
+    "purpose": "Used when a payment method should no longer route to a specific account, often prior to disabling the method or linking a new account.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have permission to modify Fee Configuration.",
+        "A bank account must be currently linked."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Bank Account Linking",
+            "description": "Navigate to the Bank Account Linking section in Fee Configuration."
+        },
+        {
+            "step": 2,
+            "title": "Locate Mapping",
+            "description": "Find the payment method whose link needs to be removed."
+        },
+        {
+            "step": 3,
+            "title": "Remove Link",
+            "description": "Clear the selection or use the remove option to unlink the account."
+        },
+        {
+            "step": 4,
+            "title": "Save Changes",
+            "description": "Save the configuration."
+        }
+    ],
+    "validation": [
+        "If Cheque, UPI, or PDC remain enabled, you may be required to select a new bank account before saving."
+    ],
+    "warnings": [
+        "Removing a linked bank account from an active payment method like UPI may prevent that method from functioning until a new account is linked."
+    ],
+    "notes": [
+        "Removing a link does not delete the bank account from the system."
+    ],
+    "faq": [
+        {
+            "question": "Can I completely unlink a bank account?",
+            "answer": "Yes, you can remove the link from a payment method."
+        },
+        {
+            "question": "What happens if I unlink an account from UPI?",
+            "answer": "Since UPI requires a bank account, you might need to link a new one or disable UPI entirely."
+        },
+        {
+            "question": "Does unlinking an account delete it?",
+            "answer": "No, the account remains in the Bank Account module."
+        },
+        {
+            "question": "Who can remove a linked bank account?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Why would I remove a link?",
+            "answer": "If an account is closed or you are switching settlement destinations."
+        },
+        {
+            "question": "Can I remove a link and leave the payment method active?",
+            "answer": "For mandatory methods (Cheque, UPI, PDC), you usually must provide a replacement link."
+        },
+        {
+            "question": "Does removing the link affect historical data?",
+            "answer": "No, past transactions are preserved."
+        },
+        {
+            "question": "Where is the remove option located?",
+            "answer": "In the Bank Account Linking section."
+        },
+        {
+            "question": "Will settlements fail if a link is removed?",
+            "answer": "Yes, if a method is used without a destination account, processing may fail."
+        },
+        {
+            "question": "Do I need to unlink an account to disable a method?",
+            "answer": "No, disabling the method directly is sufficient."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot save after removing a link.",
+            "solution": "If the payment method is still enabled and requires a bank account, you must link a new one."
+        }
+    ],
+    "related_actions": [
+        "Change Linked Bank Account",
+        "Disable Payment Method"
+    ]
+}

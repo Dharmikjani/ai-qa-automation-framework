@@ -1,0 +1,160 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.history.details.view",
+  "module": "Certificate Management",
+  "feature": "Certificate History",
+  "action": "View Certificate Details",
+  "summary": "View detailed information of a previously generated certificate from the Certificate History.",
+  "purpose": "Allows authorized users to review complete certificate information before opening, downloading, or regenerating the certificate.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view Certificate History.",
+    "The Certificate Management module must be accessible.",
+    "The required certificate must already exist in Certificate History.",
+    "Certificate generation should have been completed successfully.",
+    "A School master Admin can view certificate details across the school.",
+    "An Authorized Admin Staff member can view certificate details according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate Management",
+      "description": "Navigate to the Certificate Management module."
+    },
+    {
+      "step": 2,
+      "title": "Open Certificate History",
+      "description": "Select the Certificate History option."
+    },
+    {
+      "step": 3,
+      "title": "Locate Certificate Record",
+      "description": "Search or filter the required certificate if necessary."
+    },
+    {
+      "step": 4,
+      "title": "View Certificate Details",
+      "description": "Click the View or Details option for the selected certificate."
+    },
+    {
+      "step": 5,
+      "title": "Review Certificate Information",
+      "description": "Review the displayed student and certificate information before opening or regenerating the certificate."
+    }
+  ],
+  "validation": [
+    "The certificate record must exist in Certificate History.",
+    "The user must have permission to view certificate details.",
+    "Displayed certificate information should match the stored certificate record.",
+    "Certificate details should reflect the latest generated information."
+  ],
+  "warnings": [
+    "Certificate Details are available only for generated certificates.",
+    "Verify certificate information before downloading or sharing the certificate.",
+    "Only authorized users should access certificate details.",
+    "Viewing certificate details does not modify certificate records."
+  ],
+  "notes": [
+    "Certificate Details provide information about the generated certificate.",
+    "Users can review certificate information before opening the certificate PDF.",
+    "Certificate Details are retrieved from Certificate History.",
+    "Certificate records remain available for future reference.",
+    "Viewing certificate details is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is View Certificate Details?",
+      "answer": "It allows users to review detailed information about a previously generated certificate."
+    },
+    {
+      "question": "Who can view certificate details?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can view certificate details."
+    },
+    {
+      "question": "Where can I view certificate details?",
+      "answer": "Certificate Details can be viewed from the Certificate History page."
+    },
+    {
+      "question": "Can I view details before opening the certificate PDF?",
+      "answer": "Yes. Certificate Details can be reviewed before opening the generated certificate."
+    },
+    {
+      "question": "What information is available in Certificate Details?",
+      "answer": "Certificate Details display the stored information associated with the generated certificate."
+    },
+    {
+      "question": "Can I regenerate the certificate after viewing the details?",
+      "answer": "Yes. Generated certificates can be regenerated from Certificate History."
+    },
+    {
+      "question": "Does viewing certificate details modify the certificate?",
+      "answer": "No. Viewing certificate details is a read-only operation."
+    },
+    {
+      "question": "Can I search for a certificate before viewing its details?",
+      "answer": "Yes. Search and filter options can be used to locate the certificate."
+    },
+    {
+      "question": "Why can't I find certificate details?",
+      "answer": "Verify that the certificate exists in Certificate History and that you have permission to access it."
+    },
+    {
+      "question": "Can I download the certificate after viewing its details?",
+      "answer": "Yes. The generated certificate can be opened and downloaded if required."
+    },
+    {
+      "question": "Can School Master Admin view all certificate details?",
+      "answer": "Yes. School Master Admin can view certificate details across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff view certificate details?",
+      "answer": "Yes. Authorized Admin Staff can view certificate details according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view certificate details?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Does viewing certificate details regenerate the certificate?",
+      "answer": "No. Viewing certificate details only displays the stored certificate information."
+    },
+    {
+      "question": "Can certificate details be edited from this page?",
+      "answer": "No. Certificate Details are available only for viewing."
+    },
+    {
+      "question": "What should I do if certificate information appears incorrect?",
+      "answer": "Verify the generated certificate record and regenerate the certificate if necessary."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Certificate Details are not available.",
+      "solution": "Verify that the certificate exists in Certificate History."
+    },
+    {
+      "issue": "Unable to access Certificate Details.",
+      "solution": "Ensure your account has permission to view Certificate History."
+    },
+    {
+      "issue": "Certificate information appears incorrect.",
+      "solution": "Refresh the page and verify the certificate record."
+    },
+    {
+      "issue": "Unable to locate the certificate.",
+      "solution": "Use the Search or Filter options to locate the required certificate."
+    },
+    {
+      "issue": "Certificate Details page is not loading.",
+      "solution": "Refresh the application and verify that the certificate record is available."
+    }
+  ],
+  "related_actions": [
+    "View Certificate History",
+    "Search Certificate History",
+    "Filter Certificate History",
+    "Open Generated Certificate",
+    "Generate Individual Certificate",
+    "Generate Bulk Certificates"
+  ]
+}

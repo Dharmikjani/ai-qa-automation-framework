@@ -1,0 +1,104 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.change_linked_bank_account",
+    "module": "Fee Configuration",
+    "feature": "Bank Account Linking",
+    "action": "Change Linked Bank Account",
+    "summary": "Update or change the bank account currently linked to a payment method.",
+    "purpose": "Allows administrators to re-route settlements to a different bank account when school banking requirements change.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have permission to modify Fee Configuration.",
+        "A bank account must already be linked to the payment method."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Bank Account Linking",
+            "description": "Navigate to the Bank Account Linking section in Fee Configuration."
+        },
+        {
+            "step": 2,
+            "title": "Identify Current Link",
+            "description": "Locate the payment method with the bank account you want to change."
+        },
+        {
+            "step": 3,
+            "title": "Select New Account",
+            "description": "Choose a different active School Bank Account from the dropdown."
+        },
+        {
+            "step": 4,
+            "title": "Save Changes",
+            "description": "Save the configuration to apply the new link."
+        }
+    ],
+    "validation": [
+        "Only active School Bank Accounts are retrieved and available for selection."
+    ],
+    "warnings": [
+        "Changing a linked account affects where future fee settlements for that method are deposited."
+    ],
+    "notes": [
+        "Historical settlements are not affected by this change."
+    ],
+    "faq": [
+        {
+            "question": "Can I change a linked bank account?",
+            "answer": "Yes, you can update it at any time from the Bank Account Linking section."
+        },
+        {
+            "question": "Who can change a linked bank account?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Does changing the link affect past payments?",
+            "answer": "No, it only re-routes future settlements."
+        },
+        {
+            "question": "Why can't I see the account I want to link?",
+            "answer": "The new account must be set to 'Active' in the Bank Account module to appear."
+        },
+        {
+            "question": "Can I change the account for just UPI?",
+            "answer": "Yes, you can change the linked account for a specific payment method independently."
+        },
+        {
+            "question": "What happens during the transition?",
+            "answer": "Once saved, all new fee collections for that method will instantly use the new bank account."
+        },
+        {
+            "question": "Is an approval required to change the linked account?",
+            "answer": "Not within the system, but you should follow your school's financial policies."
+        },
+        {
+            "question": "Can I revert the change?",
+            "answer": "Yes, you can change it back by selecting the original account again."
+        },
+        {
+            "question": "Does this impact Past Year pending collections?",
+            "answer": "Only if you specifically change the linked account for the Past Year configuration."
+        },
+        {
+            "question": "Can I change it to an inactive account?",
+            "answer": "No, inactive accounts cannot be selected."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "New account not saving.",
+            "solution": "Ensure you click the Save button and verify that the account is active."
+        },
+        {
+            "issue": "Cannot access the change option.",
+            "solution": "Verify your user permissions."
+        }
+    ],
+    "related_actions": [
+        "Link Bank Account",
+        "Remove Linked Bank Account"
+    ]
+}

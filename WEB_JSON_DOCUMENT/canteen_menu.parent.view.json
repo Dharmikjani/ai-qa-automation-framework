@@ -1,0 +1,187 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.parent.view",
+    "module": "Canteen Menu",
+    "feature": "Parent View",
+    "action": "Parent View Canteen Menu",
+    "summary": "Allow parents to view the published monthly canteen menu.",
+    "purpose": "Provides parents with read-only access to school canteen menu information for their child's school.",
+    "who_can_use": [
+        "Parent"
+    ],
+    "pre_conditions": [
+        "Parent must be logged in.",
+        "Parent must be linked with a student.",
+        "Student school must have Canteen Menu access.",
+        "Published canteen menus should be available.",
+        "Academic year configuration must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Parent Login",
+            "result": "Parent can access the canteen menu view."
+        },
+        {
+            "condition": "Student Linked With School",
+            "result": "Parent can view the associated school's menu."
+        },
+        {
+            "condition": "No Menu Available",
+            "result": "Calendar displays available dates without menu items."
+        }
+    ],
+    "parent_permissions": {
+        "access_type": "Read Only",
+        "can_view": [
+            "Monthly Canteen Menu",
+            "Working Day Menu Items",
+            "Non-Working Day N/A Status",
+            "Month Navigation"
+        ],
+        "cannot_perform": [
+            "Add Menu",
+            "Edit Menu",
+            "Update Menu",
+            "Delete Menu",
+            "Assign Menu Dates"
+        ]
+    },
+    "steps": [
+        {
+            "step": 1,
+            "title": "Login as Parent",
+            "description": "Parent logs into the school application."
+        },
+        {
+            "step": 2,
+            "title": "Open Canteen Menu",
+            "description": "Navigate to the Canteen Menu section."
+        },
+        {
+            "step": 3,
+            "title": "Load Monthly Calendar",
+            "description": "The system displays the monthly canteen menu calendar."
+        },
+        {
+            "step": 4,
+            "title": "Navigate Month",
+            "description": "Parent can move between available months within the academic year."
+        },
+        {
+            "step": 5,
+            "title": "View Daily Menu",
+            "description": "Parent can view menu items assigned for working days."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Date",
+            "description": "Displays the menu date."
+        },
+        {
+            "field": "Day",
+            "description": "Displays the day name."
+        },
+        {
+            "field": "Daily Menu Items",
+            "description": "Displays food items available for the selected day."
+        },
+        {
+            "field": "Non-Working Day Status",
+            "description": "Displays N/A for holidays and non-working days."
+        }
+    ],
+    "validation": [
+        "Parent should access only view functionality.",
+        "Monthly menu calendar should load successfully.",
+        "Working day menus should display correctly.",
+        "Non-working days should display N/A.",
+        "Parent should not see menu management actions.",
+        "Displayed menu should match published school menu."
+    ],
+    "warnings": [
+        "Parents cannot modify canteen menu data.",
+        "Menu visibility depends on school published menus.",
+        "Parents cannot assign menus to dates.",
+        "Access depends on student linking and school configuration."
+    ],
+    "notes": [
+        "Parent Canteen Menu view is read-only.",
+        "Parents can view their child's school canteen menu.",
+        "Parents can navigate available academic year months.",
+        "Only authorized school users manage menus.",
+        "Menu updates made by school users are reflected in parent view."
+    ],
+    "faq": [
+        {
+            "question": "What is Parent View Canteen Menu?",
+            "answer": "It allows parents to view the published school canteen menu."
+        },
+        {
+            "question": "Can parents add or edit menus?",
+            "answer": "No. Parents have read-only access."
+        },
+        {
+            "question": "What can parents view?",
+            "answer": "Parents can view monthly menus, working day menus, and N/A days."
+        },
+        {
+            "question": "Can parents navigate months?",
+            "answer": "Yes. Parents can navigate available academic year months."
+        },
+        {
+            "question": "Why can't a parent see the menu?",
+            "answer": "Verify student linking, school menu availability, and access configuration."
+        },
+        {
+            "question": "Can parents assign menus to multiple dates?",
+            "answer": "No. Menu assignment is available only to authorized school users."
+        },
+        {
+            "question": "Can parents update incorrect menu information?",
+            "answer": "No. Parents cannot modify menu records."
+        },
+        {
+            "question": "Are holidays displayed to parents?",
+            "answer": "Yes. Non-working days are displayed as N/A."
+        },
+        {
+            "question": "Do parents see updated menus automatically?",
+            "answer": "Yes. Saved school menu updates are reflected in parent view."
+        },
+        {
+            "question": "Who manages parent-visible menus?",
+            "answer": "Authorized school users manage canteen menus."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Parent cannot access Canteen Menu.",
+            "solution": "Verify parent login access and student-school linking."
+        },
+        {
+            "issue": "Menu is not visible.",
+            "solution": "Verify that the school has published menu records."
+        },
+        {
+            "issue": "Incorrect menu displayed.",
+            "solution": "Verify school menu assignment and updates."
+        },
+        {
+            "issue": "Parent sees edit options.",
+            "solution": "Verify parent read-only permission settings."
+        },
+        {
+            "issue": "Month navigation is unavailable.",
+            "solution": "Verify academic year configuration."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "Navigate Canteen Menu Month",
+        "View Working Day Menu",
+        "Student View Canteen Menu",
+        "Canteen Menu Permission Based Access",
+        "Canteen Menu Change Impact Analysis"
+    ]
+}

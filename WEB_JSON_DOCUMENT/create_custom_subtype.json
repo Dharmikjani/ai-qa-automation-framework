@@ -1,0 +1,106 @@
+{
+    "application": "WEB_APP",
+    "code": "type.management.create_subtype",
+    "module": "Type Management",
+    "feature": "Subtype Management",
+    "action": "Create Custom Subtype",
+    "summary": "Create a new custom subtype under an existing system-defined type.",
+    "purpose": "Allows schools to define custom subtypes (e.g., specific Leave Types or Fee Types) that are tailored to their specific operations and appear as options in related modules.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "User must have permission to access the Type Management module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Type Management",
+            "description": "Open the Type Management module from the configuration menu."
+        },
+        {
+            "step": 2,
+            "title": "Select a Type",
+            "description": "Select the default system type (e.g., Leave, Exam, Payment) where you want to add a subtype."
+        },
+        {
+            "step": 3,
+            "title": "Add Custom Subtype",
+            "description": "Click to add a new subtype and enter the required details."
+        },
+        {
+            "step": 4,
+            "title": "Save",
+            "description": "Save the new custom subtype to make it available for selection in related modules."
+        }
+    ],
+    "validation": [
+        "Custom subtypes must be associated with an existing system-defined default type.",
+        "The subtype name must be valid and clearly identifiable."
+    ],
+    "warnings": [
+        "Newly created subtypes will be available globally across the system in the related modules."
+    ],
+    "notes": [
+        "Only custom subtypes can be created; default types are pre-defined by the Super Admin."
+    ],
+    "faq": [
+        {
+            "question": "Can I create a brand new Type?",
+            "answer": "No, you can only create custom subtypes under the default types provided by the Super Admin."
+        },
+        {
+            "question": "Who can create a custom subtype?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Where does my new custom subtype appear?",
+            "answer": "It appears as a selectable option in the module related to that type (e.g., Leave Types in Leave Management)."
+        },
+        {
+            "question": "Can I create multiple custom subtypes?",
+            "answer": "Yes, you can create as many custom subtypes as required by the school."
+        },
+        {
+            "question": "Does creating a custom subtype make it active immediately?",
+            "answer": "Typically yes, new custom subtypes are active upon creation."
+        },
+        {
+            "question": "Can a teacher create a custom subtype?",
+            "answer": "No, this is an administrative configuration."
+        },
+        {
+            "question": "What is an example of a custom subtype?",
+            "answer": "Creating 'Sick Leave' or 'Community Leave' under the default 'Leave' type."
+        },
+        {
+            "question": "Will a new Exam Term Type show up in Exam Management?",
+            "answer": "Yes, any new subtype added will be available for selection in its related module."
+        },
+        {
+            "question": "Can I edit the custom subtype later?",
+            "answer": "Yes, custom subtypes can be edited after creation."
+        },
+        {
+            "question": "Is it mandatory to create custom subtypes?",
+            "answer": "It is optional, but often necessary if the default subtypes do not cover all school scenarios."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot find the option to add a subtype.",
+            "solution": "Verify that you have selected a valid Type and that you have administrative permissions."
+        },
+        {
+            "issue": "New subtype is not appearing in the related module.",
+            "solution": "Refresh the related module or ensure the new subtype is marked as Active."
+        }
+    ],
+    "related_actions": [
+        "Edit Custom Subtype",
+        "Delete Custom Subtype"
+    ]
+}

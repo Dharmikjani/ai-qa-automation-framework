@@ -1,0 +1,231 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.feature_level_permission",
+    "module": "Manage Roles & Permissions",
+    "feature": "Permission Configuration",
+    "action": "Feature Level Permission",
+    "summary": "Manages and displays permissions assigned at the feature level under selected modules for a role.",
+    "purpose": "Allows administrators to control which features inside a module are accessible for a specific role.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Permission View Access",
+        "Users with Permission Update Access"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have required permission access.",
+        "Role must be selected.",
+        "Module permissions must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Permission View Access Available",
+            "result": "User can view feature-level permissions."
+        },
+        {
+            "condition": "Permission Update Access Available",
+            "result": "User can modify feature-level permissions."
+        },
+        {
+            "condition": "Required Permission Not Available",
+            "result": "Feature permission management is restricted."
+        }
+    ],
+    "feature_permission_structure": {
+        "description": "Feature level permission exists under a selected module.",
+        "hierarchy": [
+            "Module",
+            "Feature",
+            "Action"
+        ],
+        "format": "Module → Feature → Actions"
+    },
+    "feature_level_definition": {
+        "description": "A feature represents a specific functionality inside a module.",
+        "example": {
+            "module": "Student Management",
+            "features": [
+                "Student List",
+                "Student Profile",
+                "Manage Student"
+            ]
+        }
+    },
+    "feature_permission_flow": [
+        {
+            "step": 1,
+            "title": "Select Role",
+            "description": "User selects required role from role list."
+        },
+        {
+            "step": 2,
+            "title": "Select Module",
+            "description": "User expands a module to view available features."
+        },
+        {
+            "step": 3,
+            "title": "Load Features",
+            "description": "System displays features assigned under the selected module."
+        },
+        {
+            "step": 4,
+            "title": "View Feature Permissions",
+            "description": "User reviews feature-level access configuration."
+        }
+    ],
+    "feature_display": {
+        "fields": [
+            {
+                "field": "Feature Name",
+                "description": "Displays available feature name under module."
+            },
+            {
+                "field": "Assigned Status",
+                "description": "Displays whether feature permission is assigned."
+            }
+        ]
+    },
+    "feature_assignment_rules": [
+        {
+            "condition": "Feature Assigned",
+            "result": "Role can access the feature according to action permissions."
+        },
+        {
+            "condition": "Feature Not Assigned",
+            "result": "Feature is unavailable for the role."
+        }
+    ],
+    "feature_dependency": {
+        "depends_on": [
+            "Module Level Permission",
+            "Action Level Permission"
+        ],
+        "description": "Feature access depends on module availability and allowed actions."
+    },
+    "feature_expansion": {
+        "enabled": true,
+        "behavior": [
+            "User can expand module section.",
+            "Available features are displayed.",
+            "Assigned actions are shown under each feature."
+        ]
+    },
+    "examples": [
+        {
+            "module": "Student Management",
+            "feature": "Manage Student",
+            "actions": [
+                "View",
+                "Add",
+                "Edit",
+                "Delete"
+            ]
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Feature Permissions Loading",
+            "result": [
+                "Display loading placeholders.",
+                "Prevent incorrect feature information."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Feature Permission Available",
+            "result": "No features found under selected module."
+        }
+    ],
+    "validation": [
+        "Only authorized users can view feature permissions.",
+        "Features should load according to selected module.",
+        "Only assigned features should be displayed.",
+        "Feature permissions should match role configuration.",
+        "Feature access should depend on module permission."
+    ],
+    "warnings": [
+        "Granting feature access without correct actions may cause incomplete access.",
+        "Incorrect feature mapping may expose unauthorized functionality.",
+        "Feature changes can affect user experience."
+    ],
+    "notes": [
+        "Features are second-level permission groups.",
+        "Features define specific functionality inside modules.",
+        "Action permissions control operations available within features.",
+        "Feature permissions work together with module and action permissions.",
+        "Only authorized users should modify feature permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Feature Level Permission?",
+            "answer": "It controls access to specific features available inside a module."
+        },
+        {
+            "question": "Where does Feature Permission exist?",
+            "answer": "Feature permissions exist under Module Level Permission."
+        },
+        {
+            "question": "What is the permission hierarchy?",
+            "answer": "The hierarchy is Module → Feature → Actions."
+        },
+        {
+            "question": "Who can view feature permissions?",
+            "answer": "Users with permission view access can view feature permissions."
+        },
+        {
+            "question": "Who can update feature permissions?",
+            "answer": "Users with permission update access can modify feature permissions."
+        },
+        {
+            "question": "Can a feature be accessed without module permission?",
+            "answer": "No, module permission is required before feature access."
+        },
+        {
+            "question": "What happens when a feature is removed?",
+            "answer": "The role loses access to that feature."
+        },
+        {
+            "question": "Can users view actions under features?",
+            "answer": "Yes, assigned actions are displayed under each feature."
+        },
+        {
+            "question": "Why is a feature not displayed?",
+            "answer": "Verify module permission and feature configuration."
+        },
+        {
+            "question": "Does viewing features change permissions?",
+            "answer": "No, viewing only displays existing configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Features are not displayed.",
+            "solution": "Verify selected module and feature configuration."
+        },
+        {
+            "issue": "Incorrect features are displayed.",
+            "solution": "Verify module-feature permission mapping."
+        },
+        {
+            "issue": "Feature access is not working.",
+            "solution": "Verify action permissions under the feature."
+        },
+        {
+            "issue": "Feature permission update failed.",
+            "solution": "Verify Permission Update Access."
+        },
+        {
+            "issue": "Unauthorized user can modify features.",
+            "solution": "Review permission update validation."
+        }
+    ],
+    "related_actions": [
+        "View Role Permissions",
+        "Module Level Permission",
+        "Action Level Permission",
+        "Edit Role Permissions",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

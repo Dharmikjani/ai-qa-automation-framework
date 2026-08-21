@@ -1,0 +1,234 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.approval_based_role_designation_update",
+    "module": "Manage User Roles",
+    "feature": "Approval Workflow",
+    "action": "Approval Based Role & Designation Update",
+    "summary": "Manage role and designation changes through an approval workflow before applying updates.",
+    "purpose": "Ensures controlled modification of user access and responsibilities when approval-based updates are enabled.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with Role Update Permission",
+        "Users with Designation Assign Permission",
+        "Approvers with Approval Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Role or designation update request must be initiated.",
+        "Approval workflow must be enabled.",
+        "Approver configuration must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Role Update Permission Available",
+            "result": "User can create role update request."
+        },
+        {
+            "condition": "Designation Assign Permission Available",
+            "result": "User can create designation update request."
+        },
+        {
+            "condition": "Approval Permission Available",
+            "result": "Approver can review and process requests."
+        },
+        {
+            "condition": "Required Permission Not Available",
+            "result": "Restricted actions are not accessible."
+        }
+    ],
+    "approval_trigger_conditions": [
+        {
+            "condition": "Role Change Requested",
+            "result": "System checks approval requirement."
+        },
+        {
+            "condition": "Designation Change Requested",
+            "result": "System checks approval requirement."
+        }
+    ],
+    "approval_flow": [
+        {
+            "step": 1,
+            "title": "Administrator Updates Role/Designation",
+            "description": "Administrator selects user and changes role or designation."
+        },
+        {
+            "step": 2,
+            "title": "Check Approval Requirement",
+            "description": "System verifies whether approval workflow is enabled."
+        },
+        {
+            "step": 3,
+            "title": "Create Approval Request",
+            "description": "System creates an approval request instead of applying changes immediately."
+        },
+        {
+            "step": 4,
+            "title": "Approver Reviews Request",
+            "description": "Approver reviews requested role or designation changes."
+        },
+        {
+            "step": 5,
+            "title": "Approve Request",
+            "description": "Approved changes are applied to the user."
+        },
+        {
+            "step": 6,
+            "title": "Update User Access",
+            "description": "System updates role permissions and designation information."
+        }
+    ],
+    "approval_request_information": [
+        {
+            "field": "User Information",
+            "description": "Displays user whose role/designation is being updated."
+        },
+        {
+            "field": "Current Role",
+            "description": "Displays existing assigned role."
+        },
+        {
+            "field": "New Role",
+            "description": "Displays requested role change."
+        },
+        {
+            "field": "Current Designation",
+            "description": "Displays existing designation."
+        },
+        {
+            "field": "New Designation",
+            "description": "Displays requested designation change."
+        },
+        {
+            "field": "Request Status",
+            "description": "Displays approval request status."
+        }
+    ],
+    "approval_status": [
+        {
+            "status": "Pending",
+            "description": "Request is waiting for approver action."
+        },
+        {
+            "status": "Approved",
+            "description": "Requested changes are applied successfully."
+        },
+        {
+            "status": "Rejected",
+            "description": "Requested changes are not applied."
+        }
+    ],
+    "direct_update_flow": {
+        "condition": "Approval Not Required",
+        "process": [
+            "Role/designation changes are applied immediately.",
+            "User access updates instantly."
+        ]
+    },
+    "role_impact_after_approval": [
+        {
+            "impact": "Module Access",
+            "description": "User module access changes according to new role."
+        },
+        {
+            "impact": "Feature Visibility",
+            "description": "Available features update based on permissions."
+        },
+        {
+            "impact": "User Responsibility",
+            "description": "Designation reflects updated responsibility."
+        }
+    ],
+    "validation": [
+        "Approval workflow must be enabled for approval-based changes.",
+        "Approver must have required approval permission.",
+        "Requested role must be valid.",
+        "Requested designation must be valid for selected User Type.",
+        "Changes should apply only after approval.",
+        "Rejected requests should not update user information."
+    ],
+    "warnings": [
+        "Role changes should not be applied before approval.",
+        "Unauthorized users should not approve requests.",
+        "Rejected requests should not affect user access.",
+        "Incorrect approval configuration may impact user permissions."
+    ],
+    "notes": [
+        "Approval workflow provides controlled role and designation management.",
+        "Sensitive access changes can require approval before activation.",
+        "Direct update is available when approval is disabled.",
+        "Approved role changes affect permissions and module access.",
+        "Approved designation changes update user responsibilities."
+    ],
+    "faq": [
+        {
+            "question": "What is Approval Based Role & Designation Update?",
+            "answer": "It manages role and designation changes through an approval workflow before applying updates."
+        },
+        {
+            "question": "When is approval required?",
+            "answer": "Approval is required when approval workflow is enabled for role or designation changes."
+        },
+        {
+            "question": "Who can approve role changes?",
+            "answer": "Users with approval permission can review and approve requests."
+        },
+        {
+            "question": "Are changes applied immediately after request creation?",
+            "answer": "No, changes are applied only after approval when approval workflow is enabled."
+        },
+        {
+            "question": "What happens after approval?",
+            "answer": "Role/designation updates are applied and user access is updated."
+        },
+        {
+            "question": "What happens if a request is rejected?",
+            "answer": "Requested changes are not applied."
+        },
+        {
+            "question": "Can role changes bypass approval?",
+            "answer": "No, approval workflow controls whether changes require approval."
+        },
+        {
+            "question": "Does role approval affect permissions?",
+            "answer": "Yes, approved role changes affect user permissions and access."
+        },
+        {
+            "question": "Can designation updates require approval?",
+            "answer": "Yes, designation changes can follow approval workflow."
+        },
+        {
+            "question": "Why is my role update pending?",
+            "answer": "The request is waiting for approver review."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Approval request is not created.",
+            "solution": "Verify approval workflow configuration."
+        },
+        {
+            "issue": "Approver cannot view request.",
+            "solution": "Verify approval permission assignment."
+        },
+        {
+            "issue": "Approved change is not applied.",
+            "solution": "Verify approval completion and update processing."
+        },
+        {
+            "issue": "Rejected request changed user access.",
+            "solution": "Review approval status handling."
+        },
+        {
+            "issue": "Role permission not updated after approval.",
+            "solution": "Verify role-permission mapping."
+        }
+    ],
+    "related_actions": [
+        "Change User Role",
+        "Assign Designation",
+        "Add New Designation",
+        "Permission Based Access",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

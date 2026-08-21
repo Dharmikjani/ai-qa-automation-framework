@@ -1,0 +1,157 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.master.protection",
+    "module": "Designation",
+    "feature": "Master Designation Management",
+    "action": "Protect Master Designation",
+    "summary": "Prevent system-created master designations from being edited or deleted.",
+    "purpose": "Ensures default system designations remain unchanged and available across all schools/institutes.",
+    "who_can_use": [
+        "System"
+    ],
+    "pre_conditions": [
+        "Master designations must exist in the system.",
+        "Designation module must be available.",
+        "Master designation rules must be configured."
+    ],
+    "protection_rules": [
+        {
+            "rule": "Edit Protection",
+            "description": "Master designations cannot be modified by users."
+        },
+        {
+            "rule": "Delete Protection",
+            "description": "Master designations cannot be removed from the system."
+        },
+        {
+            "rule": "Automatic Availability",
+            "description": "Master designations are available automatically."
+        },
+        {
+            "rule": "System Controlled",
+            "description": "Only system-level changes can manage master designation records."
+        }
+    ],
+    "protected_actions": [
+        {
+            "action": "Edit Master Designation",
+            "result": "Edit option is disabled or unavailable."
+        },
+        {
+            "action": "Delete Master Designation",
+            "result": "Delete option is disabled or unavailable."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Identify Master Designation",
+            "description": "System identifies designation records marked as master/system created."
+        },
+        {
+            "step": 2,
+            "title": "Apply Protection Rules",
+            "description": "System applies edit and delete restrictions."
+        },
+        {
+            "step": 3,
+            "title": "Display Designation",
+            "description": "Master designation remains visible in the designation list."
+        },
+        {
+            "step": 4,
+            "title": "Restrict User Actions",
+            "description": "Users cannot modify or remove master designations."
+        }
+    ],
+    "validation": [
+        "Master designations should be available automatically.",
+        "Edit action should not be allowed for master designations.",
+        "Delete action should not be allowed for master designations.",
+        "Custom designations should remain editable based on permissions.",
+        "Master designation data should remain unchanged."
+    ],
+    "warnings": [
+        "Master designations must not be modified by school users.",
+        "Removing master designations may affect system consistency.",
+        "Protection rules should always remain enabled."
+    ],
+    "notes": [
+        "Master designation protection is system-controlled.",
+        "Only custom designations can be edited or deleted.",
+        "Protection applies regardless of user permissions.",
+        "Master designations are shared system defaults.",
+        "The feature maintains designation consistency across schools/institutes."
+    ],
+    "faq": [
+        {
+            "question": "What is Protect Master Designation?",
+            "answer": "It prevents system-created master designations from being edited or deleted."
+        },
+        {
+            "question": "Can users edit master designations?",
+            "answer": "No, master designations cannot be edited."
+        },
+        {
+            "question": "Can users delete master designations?",
+            "answer": "No, master designations cannot be deleted."
+        },
+        {
+            "question": "Can Update Designations permission allow editing master designations?",
+            "answer": "No, master designation protection overrides user permissions."
+        },
+        {
+            "question": "Can Delete Designations permission allow deleting master designations?",
+            "answer": "No, master designation protection prevents deletion."
+        },
+        {
+            "question": "Why are master designations protected?",
+            "answer": "Master designations are system defaults and must remain unchanged."
+        },
+        {
+            "question": "Can custom designations be protected like master designations?",
+            "answer": "No, custom designations follow normal permission-based management."
+        },
+        {
+            "question": "Who manages master designation changes?",
+            "answer": "Master designation changes are controlled by the system."
+        },
+        {
+            "question": "Are master designations available automatically?",
+            "answer": "Yes, they are available automatically in the designation module."
+        },
+        {
+            "question": "Why can't I remove a master designation?",
+            "answer": "Master designations are protected and cannot be deleted."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User can edit a master designation.",
+            "solution": "Verify master designation protection configuration."
+        },
+        {
+            "issue": "User can delete a master designation.",
+            "solution": "Verify delete restriction rules for master designations."
+        },
+        {
+            "issue": "Master designation is missing.",
+            "solution": "Verify system master designation availability."
+        },
+        {
+            "issue": "Custom designation is incorrectly protected.",
+            "solution": "Verify designation type classification."
+        },
+        {
+            "issue": "Permission changes affect master designations.",
+            "solution": "Ensure master protection rules override user permissions."
+        }
+    ],
+    "related_actions": [
+        "View Master Designations",
+        "Edit Designation",
+        "Delete Designation",
+        "Designation Permission Based Access",
+        "Designation Change Impact Analysis"
+    ]
+}

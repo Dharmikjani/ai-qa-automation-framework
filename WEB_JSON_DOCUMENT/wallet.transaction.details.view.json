@@ -1,0 +1,245 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.transaction.details.view",
+    "module": "KIPI Wallet",
+    "feature": "Transaction Management",
+    "action": "View Transaction Details",
+    "summary": "Display complete information of a selected wallet transaction.",
+    "purpose": "Allows users to view detailed information about credit and storage transactions for better tracking and transparency.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Transaction record must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can view details of their own transactions."
+        },
+        {
+            "condition": "Transaction Belongs To Another User",
+            "result": "Access is restricted."
+        }
+    ],
+    "transaction_detail_information": [
+        {
+            "field": "Transaction ID",
+            "description": "Displays unique transaction identifier."
+        },
+        {
+            "field": "Transaction Type",
+            "description": "Displays type of wallet activity."
+        },
+        {
+            "field": "Transaction Date & Time",
+            "description": "Displays transaction creation date and time."
+        },
+        {
+            "field": "Credit Amount",
+            "description": "Displays credit amount involved in transaction."
+        },
+        {
+            "field": "Storage Amount",
+            "description": "Displays storage amount involved in transaction."
+        },
+        {
+            "field": "Sender Information",
+            "description": "Displays sender details for transfer transactions."
+        },
+        {
+            "field": "Receiver Information",
+            "description": "Displays receiver details for transfer transactions."
+        },
+        {
+            "field": "Payment Information",
+            "description": "Displays payment related details for purchase transactions."
+        },
+        {
+            "field": "Transaction Status",
+            "description": "Displays current transaction status."
+        }
+    ],
+    "supported_transaction_details": [
+        {
+            "transaction_type": "Credit Purchase",
+            "details": [
+                "Credit quantity",
+                "Payment information",
+                "Transaction status"
+            ]
+        },
+        {
+            "transaction_type": "Storage Purchase",
+            "details": [
+                "Storage quantity",
+                "Credit deduction",
+                "Transaction status"
+            ]
+        },
+        {
+            "transaction_type": "Credit Transfer",
+            "details": [
+                "Sender information",
+                "Receiver information",
+                "Credit amount"
+            ]
+        },
+        {
+            "transaction_type": "Storage Transfer",
+            "details": [
+                "Sender information",
+                "Receiver information",
+                "Storage amount"
+            ]
+        },
+        {
+            "transaction_type": "Credit Redemption",
+            "details": [
+                "Redeemed credit amount",
+                "Transaction status"
+            ]
+        },
+        {
+            "transaction_type": "Storage Redemption",
+            "details": [
+                "Redeemed storage amount",
+                "Transaction status"
+            ]
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Transaction History",
+            "description": "User navigates to Wallet Transaction History."
+        },
+        {
+            "step": 3,
+            "title": "Select Transaction",
+            "description": "User selects a transaction record."
+        },
+        {
+            "step": 4,
+            "title": "Load Transaction Details",
+            "description": "System retrieves complete transaction information."
+        },
+        {
+            "step": 5,
+            "title": "Display Transaction Details",
+            "description": "System displays transaction information."
+        }
+    ],
+    "transaction_status_information": [
+        {
+            "status": "Successful",
+            "description": "Transaction completed successfully."
+        },
+        {
+            "status": "Pending",
+            "description": "Transaction is awaiting completion."
+        },
+        {
+            "status": "Failed",
+            "description": "Transaction was not completed successfully."
+        }
+    ],
+    "validation": [
+        "User should only access their own transaction details.",
+        "Transaction information should match transaction history.",
+        "Transaction ID should be unique.",
+        "Credit and storage amounts should display correctly.",
+        "Transaction status should be accurate."
+    ],
+    "warnings": [
+        "Users cannot view another user's transaction details.",
+        "Transaction details cannot be edited manually.",
+        "Failed transactions should not update wallet balance.",
+        "Sensitive payment information should be protected."
+    ],
+    "notes": [
+        "Transaction Details provide complete wallet activity information.",
+        "Details depend on transaction type.",
+        "Transfer transactions display sender and receiver information.",
+        "Purchase transactions display payment information.",
+        "Transaction status helps users track completion."
+    ],
+    "faq": [
+        {
+            "question": "What is View Transaction Details?",
+            "answer": "It displays complete information of a selected wallet transaction."
+        },
+        {
+            "question": "Who can view transaction details?",
+            "answer": "Registered KIPI users can view details of their own transactions."
+        },
+        {
+            "question": "Can users view another user's transaction details?",
+            "answer": "No, users can only view their own transaction information."
+        },
+        {
+            "question": "What information is displayed in transaction details?",
+            "answer": "Transaction ID, type, date, amount, sender, receiver, payment details, and status are displayed."
+        },
+        {
+            "question": "Are payment details displayed for purchases?",
+            "answer": "Yes, purchase transactions display payment-related information."
+        },
+        {
+            "question": "Are sender and receiver details displayed for transfers?",
+            "answer": "Yes, transfer transactions display sender and receiver information."
+        },
+        {
+            "question": "Can users edit transaction details?",
+            "answer": "No, transaction details cannot be modified by users."
+        },
+        {
+            "question": "Can failed transactions update wallet balance?",
+            "answer": "No, failed transactions do not update wallet balance."
+        },
+        {
+            "question": "Why can't I view transaction details?",
+            "answer": "Verify login status and ensure the transaction belongs to your wallet."
+        },
+        {
+            "question": "Where can users open transaction details?",
+            "answer": "Users can open details from Wallet Transaction History."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Transaction details are not loading.",
+            "solution": "Verify transaction availability and wallet service status."
+        },
+        {
+            "issue": "Incorrect transaction information displayed.",
+            "solution": "Verify transaction record and wallet data."
+        },
+        {
+            "issue": "Transaction details are unavailable.",
+            "solution": "Ensure the transaction exists in user's wallet history."
+        },
+        {
+            "issue": "User can access another user's transaction.",
+            "solution": "Review wallet transaction access control."
+        },
+        {
+            "issue": "Payment information is missing.",
+            "solution": "Verify transaction type and payment record creation."
+        }
+    ],
+    "related_actions": [
+        "View Wallet Transaction History",
+        "View Credit Transaction History",
+        "View Credit Balance",
+        "View Storage Balance",
+        "Wallet Change Impact Analysis"
+    ]
+}

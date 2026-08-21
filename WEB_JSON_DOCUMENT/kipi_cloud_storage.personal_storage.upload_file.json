@@ -1,0 +1,153 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.personal_storage.upload_file",
+    "module": "KIPI Cloud Storage",
+    "feature": "Teacher Personal Storage",
+    "action": "Upload Personal Storage File",
+    "summary": "Upload files into Teacher Personal Storage for secure personal document management.",
+    "purpose": "Allows teachers to upload and store their personal files inside their isolated storage area while maintaining user-wise storage separation and storage capacity control.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to Teacher Personal Storage.",
+        "The selected upload folder must be accessible to the user.",
+        "Available storage capacity must be sufficient for uploading files.",
+        "The uploaded file type must be supported by the system.",
+        "A Teacher can upload files only into their own personal storage.",
+        "A School master Admin can upload files according to granted storage permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Teacher Personal Storage",
+            "description": "Navigate to the Teacher Personal Storage area."
+        },
+        {
+            "step": 2,
+            "title": "Select Upload Location",
+            "description": "Choose the folder where the file needs to be uploaded."
+        },
+        {
+            "step": 3,
+            "title": "Click Upload File",
+            "description": "Select the upload option to add files into the selected folder."
+        },
+        {
+            "step": 4,
+            "title": "Select Files",
+            "description": "Choose one or multiple supported files from the device."
+        },
+        {
+            "step": 5,
+            "title": "Validate Storage Capacity",
+            "description": "The system checks available storage space before uploading files."
+        },
+        {
+            "step": 6,
+            "title": "Upload Files",
+            "description": "Upload selected files into the selected personal storage folder."
+        },
+        {
+            "step": 7,
+            "title": "View Uploaded Files",
+            "description": "The uploaded files become available inside Teacher Personal Storage."
+        }
+    ],
+    "validation": [
+        "The user must have upload permission.",
+        "The selected folder must be accessible.",
+        "Uploaded files must be supported formats.",
+        "Available storage capacity must be sufficient.",
+        "File upload must complete successfully before files become available."
+    ],
+    "warnings": [
+        "Uploading files consumes available storage capacity.",
+        "Files uploaded into Teacher Personal Storage remain private by default.",
+        "Other teachers cannot access uploaded files without explicit sharing permission.",
+        "Additional files cannot be uploaded after reaching the storage limit until more storage is available."
+    ],
+    "notes": [
+        "Teachers can upload images, PDF documents, videos, and other supported files.",
+        "Multiple files can be uploaded at the same time.",
+        "Uploaded files are stored inside the selected personal storage folder.",
+        "Teacher Personal Storage is separate from School/Institute Storage.",
+        "Storage usage is calculated according to the user's available storage plan.",
+        "Uploaded files can later be renamed, moved, previewed, copied, or deleted according to permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Upload Personal Storage File?",
+            "answer": "It allows teachers to upload files into their private Teacher Personal Storage."
+        },
+        {
+            "question": "Who can upload files to personal storage?",
+            "answer": "Teachers with storage access can upload files into their own personal storage."
+        },
+        {
+            "question": "Where are uploaded files stored?",
+            "answer": "Uploaded files are stored inside the selected folder within Teacher Personal Storage."
+        },
+        {
+            "question": "Can I upload multiple files at once?",
+            "answer": "Yes. Users can upload multiple supported files simultaneously."
+        },
+        {
+            "question": "What file types are supported?",
+            "answer": "Supported file types include images, PDF documents, videos, and other supported document formats."
+        },
+        {
+            "question": "Can another teacher access my uploaded files?",
+            "answer": "No. Personal storage files are private unless explicitly shared or permission is granted."
+        },
+        {
+            "question": "What happens when storage limit is reached?",
+            "answer": "Additional files cannot be uploaded until extra storage capacity is purchased or available space is increased."
+        },
+        {
+            "question": "Can School Admin upload files to teacher storage?",
+            "answer": "Yes, if the required storage permissions are available."
+        },
+        {
+            "question": "Does uploading a file affect institute storage?",
+            "answer": "No. Teacher Personal Storage and School/Institute Storage operate independently."
+        },
+        {
+            "question": "Why is file upload failing?",
+            "answer": "Verify storage availability, file format support, upload permission, and selected folder access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "File upload is not working.",
+            "solution": "Verify upload permission, file format, and available storage capacity."
+        },
+        {
+            "issue": "Storage limit exceeded during upload.",
+            "solution": "Purchase additional storage or remove unnecessary files."
+        },
+        {
+            "issue": "Uploaded file is not visible.",
+            "solution": "Refresh the folder and verify that the upload completed successfully."
+        },
+        {
+            "issue": "File type is not supported.",
+            "solution": "Upload a supported file format."
+        },
+        {
+            "issue": "Teacher cannot upload files.",
+            "solution": "Verify Teacher Personal Storage access and upload permissions."
+        }
+    ],
+    "related_actions": [
+        "View Teacher Personal Storage",
+        "Create Personal Folder",
+        "Rename Personal Folder",
+        "Move Personal Files/Folders",
+        "Delete Personal Files/Folders",
+        "View Storage Limit",
+        "Purchase Additional Storage"
+    ]
+}

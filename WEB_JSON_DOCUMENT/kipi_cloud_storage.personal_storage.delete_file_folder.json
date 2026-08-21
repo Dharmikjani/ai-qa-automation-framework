@@ -1,0 +1,146 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.personal_storage.delete_file_folder",
+    "module": "KIPI Cloud Storage",
+    "feature": "Teacher Personal Storage",
+    "action": "Delete Personal Files/Folders",
+    "summary": "Delete files and folders from Teacher Personal Storage based on assigned permissions.",
+    "purpose": "Allows teachers to remove unnecessary personal files and folders from their isolated storage space while maintaining secure storage management.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to Teacher Personal Storage.",
+        "The selected file or folder must exist.",
+        "The user must have delete permission for the selected file or folder.",
+        "A Teacher can delete only files and folders from their own personal storage.",
+        "A School master Admin can delete files and folders according to granted storage permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Teacher Personal Storage",
+            "description": "Navigate to the Teacher Personal Storage area."
+        },
+        {
+            "step": 2,
+            "title": "Select File or Folder",
+            "description": "Select the file or folder that needs to be deleted."
+        },
+        {
+            "step": 3,
+            "title": "Choose Delete Option",
+            "description": "Select the Delete action from available storage actions."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Delete Action",
+            "description": "Review the confirmation message and confirm deletion."
+        },
+        {
+            "step": 5,
+            "title": "Delete File or Folder",
+            "description": "The selected file or folder is permanently removed from storage."
+        },
+        {
+            "step": 6,
+            "title": "Verify Removal",
+            "description": "Confirm that the deleted file or folder is no longer available in the storage structure."
+        }
+    ],
+    "validation": [
+        "The selected file or folder must exist.",
+        "The user must have delete permission.",
+        "Delete confirmation must be completed before removal.",
+        "The selected item must belong to an accessible storage area.",
+        "Deletion must complete successfully before updating storage information."
+    ],
+    "warnings": [
+        "Deleted files and folders are permanently removed from storage.",
+        "Deleting a folder also removes its contained files and sub-folders.",
+        "Users should verify selected items before confirming deletion.",
+        "Deleted personal storage content cannot be accessed after removal."
+    ],
+    "notes": [
+        "Teachers can delete files and folders from their own personal storage.",
+        "Delete action requires proper permission.",
+        "A confirmation dialog is displayed before deletion.",
+        "Deleted files and folders are permanently removed.",
+        "Teacher Personal Storage remains isolated from other users.",
+        "Deleting files reduces used storage capacity according to storage calculation."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Personal Files/Folders?",
+            "answer": "It allows users to permanently remove files and folders from Teacher Personal Storage."
+        },
+        {
+            "question": "Who can delete personal files and folders?",
+            "answer": "Teachers with delete permission can delete their own personal files and folders."
+        },
+        {
+            "question": "Can a teacher delete another teacher's files?",
+            "answer": "No. Teacher Personal Storage is isolated and teachers cannot delete another teacher's content."
+        },
+        {
+            "question": "Is confirmation required before deletion?",
+            "answer": "Yes. The system displays a confirmation message before permanently deleting files or folders."
+        },
+        {
+            "question": "What happens when a folder is deleted?",
+            "answer": "The folder and its contents are permanently removed from storage."
+        },
+        {
+            "question": "Can deleted files be restored?",
+            "answer": "No. Deleted files and folders are permanently removed from storage."
+        },
+        {
+            "question": "Can School Admin delete teacher files?",
+            "answer": "Yes, if the required storage permission is granted."
+        },
+        {
+            "question": "Does deleting files affect storage usage?",
+            "answer": "Yes. Deleted files reduce the used storage capacity."
+        },
+        {
+            "question": "Why can't I delete a file or folder?",
+            "answer": "Verify delete permission and confirm that the selected item is accessible."
+        },
+        {
+            "question": "Does deletion affect shared access?",
+            "answer": "Yes. Once deleted, the file or folder is no longer available to users who had access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete option is not available.",
+            "solution": "Verify that the user has delete permission for the selected file or folder."
+        },
+        {
+            "issue": "File or folder cannot be deleted.",
+            "solution": "Verify that the item exists and belongs to an accessible storage area."
+        },
+        {
+            "issue": "Deleted content is still visible.",
+            "solution": "Refresh the storage view and verify deletion completion."
+        },
+        {
+            "issue": "User cannot delete personal content.",
+            "solution": "Verify Teacher Personal Storage access and delete permissions."
+        },
+        {
+            "issue": "Wrong file or folder was selected.",
+            "solution": "Review the selected item before confirming deletion."
+        }
+    ],
+    "related_actions": [
+        "View Teacher Personal Storage",
+        "Create Personal Folder",
+        "Upload Personal Storage File",
+        "Rename Personal Folder",
+        "Move Personal Files/Folders",
+        "View Storage Permissions"
+    ]
+}

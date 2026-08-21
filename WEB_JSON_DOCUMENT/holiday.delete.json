@@ -1,0 +1,145 @@
+{
+    "application": "WEB_APP",
+    "code": "holiday.delete",
+    "module": "Holiday",
+    "feature": "Holiday Management",
+    "action": "Delete Holiday",
+    "summary": "Delete an existing holiday that is no longer required or was created incorrectly.",
+    "purpose": "Allows authorized users to permanently remove a holiday from the school holiday calendar, ensuring that outdated or incorrect holiday records are no longer visible to school users.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to delete holidays.",
+        "The holiday must already exist.",
+        "The holiday must be eligible for deletion.",
+        "The user should verify that the selected holiday is no longer required.",
+        "A Teacher can delete holidays only for the standards assigned to them.",
+        "A Class Teacher can delete holidays only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Holiday Management",
+            "description": "Navigate to the Holiday module and open the Holiday Management screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Holiday",
+            "description": "Find the holiday that needs to be deleted."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Click the Delete icon corresponding to the selected holiday."
+        },
+        {
+            "step": 4,
+            "title": "Review Deletion",
+            "description": "Verify that the correct holiday has been selected for deletion."
+        },
+        {
+            "step": 5,
+            "title": "Confirm Deletion",
+            "description": "Click Confirm or Delete to permanently remove the holiday."
+        },
+        {
+            "step": 6,
+            "title": "Holiday Deleted",
+            "description": "The system removes the holiday and updates all applicable school schedules and calendars."
+        }
+    ],
+    "validation": [
+        "The holiday must exist.",
+        "The user must have permission to delete holidays.",
+        "User confirmation is required before deletion.",
+        "The selected holiday must be eligible for deletion.",
+        "Only authorized users can delete holidays."
+    ],
+    "warnings": [
+        "Deleting a holiday is a permanent action.",
+        "Verify the selected holiday carefully before confirming deletion.",
+        "Deleting a holiday removes it from all school holiday displays.",
+        "Incorrect deletion may affect school schedules and calendars.",
+        "Deleted holidays cannot be restored through the application."
+    ],
+    "notes": [
+        "Once deleted, the holiday is no longer visible to school users.",
+        "The deleted holiday is removed from all locations where holidays are displayed.",
+        "Authorized users can delete holidays whenever required.",
+        "Deleting a holiday updates the school's holiday information immediately.",
+        "If the holiday is required again, it must be created as a new holiday."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Holiday?",
+            "answer": "Delete Holiday allows authorized users to permanently remove an existing holiday from the system."
+        },
+        {
+            "question": "Who can delete a holiday?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with the required permissions can delete holidays."
+        },
+        {
+            "question": "Will I receive a confirmation before deleting a holiday?",
+            "answer": "Yes. The system asks for confirmation before permanently deleting the holiday."
+        },
+        {
+            "question": "Can I restore a deleted holiday?",
+            "answer": "No. Once deleted, the holiday cannot be restored and must be created again if required."
+        },
+        {
+            "question": "Who can no longer see the holiday after deletion?",
+            "answer": "The deleted holiday is removed for all users associated with the school."
+        },
+        {
+            "question": "Will deleting a holiday update the school calendar?",
+            "answer": "Yes. The deleted holiday is removed from all locations where holidays are displayed."
+        },
+        {
+            "question": "Can I delete any holiday?",
+            "answer": "You can delete only those holidays for which you have the required permissions and that are eligible for deletion."
+        },
+        {
+            "question": "Does deleting a holiday affect planners and schedules?",
+            "answer": "Yes. The holiday is removed from school schedules and other holiday display locations."
+        },
+        {
+            "question": "What happens after deleting a holiday?",
+            "answer": "The holiday is permanently removed and is no longer available anywhere in the application."
+        },
+        {
+            "question": "Why can't I delete a holiday?",
+            "answer": "Verify that the holiday exists, is eligible for deletion, and that you have the required permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to delete the holiday.",
+            "solution": "Verify that the holiday exists and satisfies the deletion requirements."
+        },
+        {
+            "issue": "The Delete option is not visible.",
+            "solution": "Verify that your account has permission to delete holidays."
+        },
+        {
+            "issue": "The holiday still appears after deletion.",
+            "solution": "Refresh the application and verify that the holiday was deleted successfully."
+        },
+        {
+            "issue": "Access denied while deleting the holiday.",
+            "solution": "Contact the system administrator to verify your user permissions."
+        },
+        {
+            "issue": "The wrong holiday was deleted.",
+            "solution": "Create a new holiday with the correct information because deleted holidays cannot be restored."
+        }
+    ],
+    "related_actions": [
+        "Create Holiday",
+        "Edit Holiday",
+        "View Holiday Visibility"
+    ]
+}

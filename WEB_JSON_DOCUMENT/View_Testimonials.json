@@ -1,0 +1,155 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.testimonials.view",
+  "module": "Complete School Information",
+  "feature": "Testimonials & Reviews",
+  "action": "View Testimonials",
+  "summary": "View all testimonials and reviews submitted for the selected school.",
+  "purpose": "Allows authorized users to view testimonials submitted by students, parents, teachers, and other users, including user details, ratings, testimonial messages, and current status for review and management.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Testimonials & Reviews.",
+    "The school profile must already exist.",
+    "At least one testimonial should be available for the selected school.",
+    "A School master Admin can view all testimonials.",
+    "An Authorized Admin Staff member can view testimonials according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Testimonials & Reviews",
+      "description": "Navigate to the Testimonials & Reviews section."
+    },
+    {
+      "step": 3,
+      "title": "Load Testimonials",
+      "description": "The system displays all testimonials associated with the selected school."
+    },
+    {
+      "step": 4,
+      "title": "Review Testimonial List",
+      "description": "Review the displayed testimonials, including user name, user type, class (if applicable), rating, testimonial message, and status."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Testimonials & Reviews.",
+    "The testimonial must belong to the selected school.",
+    "All available testimonials should be displayed according to system permissions.",
+    "Viewing testimonials does not modify any records."
+  ],
+  "warnings": [
+    "Testimonials are displayed in read-only mode.",
+    "Viewing testimonials does not change their status.",
+    "Only authorized users can manage testimonial status.",
+    "Inactive testimonials remain visible only in the management section."
+  ],
+  "notes": [
+    "The testimonial list includes both Active and Inactive testimonials.",
+    "Each testimonial displays the user name, user type, class (if applicable), rating, testimonial message, and status.",
+    "The rating is displayed in read-only mode.",
+    "Only Active testimonials are shown on the School Profile.",
+    "Viewing testimonials is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is View Testimonials?",
+      "answer": "It allows authorized users to view all testimonials submitted for the selected school."
+    },
+    {
+      "question": "Who can view testimonials?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can view all testimonials."
+    },
+    {
+      "question": "What information is displayed for each testimonial?",
+      "answer": "Each testimonial displays the user name, user type, class (if applicable), rating, testimonial message, and status."
+    },
+    {
+      "question": "Can I view both Active and Inactive testimonials?",
+      "answer": "Yes. The management section displays both Active and Inactive testimonials."
+    },
+    {
+      "question": "Can I edit a testimonial while viewing it?",
+      "answer": "No. Viewing testimonials is a read-only operation."
+    },
+    {
+      "question": "Can I view testimonials from students, parents, and teachers?",
+      "answer": "Yes. Testimonials submitted by all supported user types are displayed."
+    },
+    {
+      "question": "Is the user rating editable?",
+      "answer": "No. The rating is displayed in read-only mode and cannot be modified by administrators."
+    },
+    {
+      "question": "Does viewing testimonials change their status?",
+      "answer": "No. Viewing testimonials does not activate, deactivate, or modify them."
+    },
+    {
+      "question": "Why is a testimonial not visible on the School Profile?",
+      "answer": "Only testimonials with Active status are displayed on the School Profile."
+    },
+    {
+      "question": "Can I see the class of the user?",
+      "answer": "Yes. Class information is displayed when applicable."
+    },
+    {
+      "question": "Can School Master Admin view all testimonials?",
+      "answer": "Yes. School Master Admin has full access to view all testimonials."
+    },
+    {
+      "question": "Can Authorized Admin Staff view testimonials?",
+      "answer": "Yes. Authorized Admin Staff can view testimonials according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view the testimonial management page?",
+      "answer": "No. Teachers cannot access the testimonial management section."
+    },
+    {
+      "question": "Can Students view the testimonial management page?",
+      "answer": "No. Students cannot access the testimonial management section."
+    },
+    {
+      "question": "Can Parents view the testimonial management page?",
+      "answer": "No. Parents cannot access the testimonial management section."
+    },
+    {
+      "question": "What happens after opening the Testimonials page?",
+      "answer": "The system displays all testimonials associated with the selected school for review and management."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No testimonials are displayed.",
+      "solution": "Verify that testimonials exist for the selected school and that you have permission to view them."
+    },
+    {
+      "issue": "Some testimonials are missing.",
+      "solution": "Ensure the testimonials belong to the selected school and refresh the page."
+    },
+    {
+      "issue": "Unable to access Testimonials & Reviews.",
+      "solution": "Verify that your account has permission to view the Testimonials & Reviews section."
+    },
+    {
+      "issue": "Displayed testimonial information appears outdated.",
+      "solution": "Refresh the page to load the latest testimonial information."
+    },
+    {
+      "issue": "A testimonial is not visible on the School Profile.",
+      "solution": "Verify that the testimonial status is Active. Only Active testimonials are displayed on the School Profile."
+    }
+  ],
+  "related_actions": [
+    "View Testimonial Details",
+    "Manage Testimonials",
+    "Activate Testimonial",
+    "Deactivate Testimonial",
+    "View Active Testimonials",
+    "View Testimonials on School Profile"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "application": "WEB_APP",
+  "code": "approval_request.edit_approve",
+  "module": "Approval Request",
+  "feature": "Approval Request Management",
+  "action": "Edit & Approve Request",
+  "summary": "Edit the details of a pending approval request before approving and publishing it live, allowing administrators to fix typos, swap images, change categories, or modify content before publication.",
+  "purpose": "Allows administrators to review, modify, and approve pending requests in a single workflow, ensuring that published content meets quality standards and organizational guidelines without requiring staff to resubmit corrected requests.",
+  "who_can_use": [
+    "School master Admin",
+    "Institute Admin",
+    "Authorized Administrators with edit and approval permissions"
+  ],
+  "pre_conditions": [
+    "The user must have administrator or edit & approve permissions.",
+    "The approval request must exist and be in Pending status.",
+    "The request must contain valid data for the target module (BANNERMA, PHOTOGAL, or DESIGNATION).",
+    "The user must have permission to edit and approve requests for the specific module.",
+    "Edit & Approve must be enabled for the module in Setup → Roles & Permissions.",
+    "The user must have access to the editing interface for the specific module."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Approval Request Page",
+      "description": "Navigate to the Approval Request page to view all pending requests."
+    },
+    {
+      "step": 2,
+      "title": "Select Request to Edit",
+      "description": "Identify the pending approval request that needs editing before approval."
+    },
+    {
+      "step": 3,
+      "title": "Click on the Request Card",
+      "description": "Click anywhere on the request card to open the editing window or page for the specific module."
+    },
+    {
+      "step": 4,
+      "title": "Review Current Content",
+      "description": "Examine the proposed changes and identify areas that need modification."
+    },
+    {
+      "step": 5,
+      "title": "Make Required Changes",
+      "description": "Edit the content based on the module type (Banner, Photo Album, or Designation) and the available editable fields."
+    },
+    {
+      "step": 6,
+      "title": "Verify Edited Content",
+      "description": "Review all modified details to ensure they are accurate and complete."
+    },
+    {
+      "step": 7,
+      "title": "Approve & Save",
+      "description": "Click Approve & Save to apply the changes and publish the updated content live immediately."
+    },
+    {
+      "step": 8,
+      "title": "Confirmation",
+      "description": "The system processes the edit and approval, publishing the modified content. The request status changes to Approved."
+    }
+  ],
+  "validation": [
+    "The user must have edit and approve permissions for the specific module.",
+    "The request must be in Pending status.",
+    "All mandatory fields for the specific module must be provided.",
+    "For Banners (BANNERMA): Image format must be JPG, PNG, or WEBP, and file size must not exceed 2MB.",
+    "For Banners (BANNERMA): Link URL must be valid if provided.",
+    "For Photo Albums (PHOTOGAL): Album Name must be provided.",
+    "For Photo Albums (PHOTOGAL): Album Date must be valid.",
+    "For Designations (DESIGNAT): User Type, Designation Category, and Designation Title are required.",
+    "The target module must be active and accessible.",
+    "Edit & Approve must be enabled for the module in Setup → Roles & Permissions."
+  ],
+  "warnings": [
+    "Edit & Approve publishes the modified content immediately, making it visible to all users.",
+    "Verify all edits carefully before approving to avoid publishing incorrect or incomplete content.",
+    "Changes made during Edit & Approve cannot be automatically undone after approval.",
+    "Ensure uploaded images meet format and size requirements before saving.",
+    "Incorrect edits may affect user-facing content, school communication, or staff assignments.",
+    "Review all mandatory fields before submitting the approved version."
+  ],
+  "notes": [
+    "Edit & Approve combines editing and approval into a single streamlined workflow.",
+    "The editing interface varies based on the module type being approved.",
+    "For Banners: Users can upload new images, change link URLs, and toggle Active/Inactive status.",
+    "For Photo Albums: Users can edit album names, change dates, add new photos, delete individual photos, and toggle Active/Inactive status.",
+    "For Designations: Users can select User Type, Designation Category, and modify Designation Title.",
+    "Edited content is published immediately after approval.",
+    "Staff members are not notified separately about edits made by administrators.",
+    "The Edit & Approve option helps reduce the number of resubmissions required from staff."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit & Approve Request?",
+      "answer": "Edit & Approve allows administrators to modify a pending request's content before approving and publishing it live."
+    },
+    {
+      "question": "Who can use Edit & Approve?",
+      "answer": "School Master Admins, Institute Admins, and Authorized Administrators with edit and approve permissions can use this feature."
+    },
+    {
+      "question": "What can I edit before approving?",
+      "answer": "Editable content depends on the module: Banners (image, link, status), Photo Albums (name, date, photos, status), and Designations (type, category, title)."
+    },
+    {
+      "question": "How do I access the edit interface?",
+      "answer": "Click anywhere on the pending request card to open the editing window or full-page editor."
+    },
+    {
+      "question": "What happens after I click Approve & Save?",
+      "answer": "The edited content is published immediately and becomes visible to all relevant users."
+    },
+    {
+      "question": "Can I cancel the edit and return to review?",
+      "answer": "Yes. You can close the editing interface without saving to return to the Approval Request page."
+    },
+    {
+      "question": "Will staff members be notified about my edits?",
+      "answer": "Staff members are not automatically notified about edits made by administrators during approval."
+    },
+    {
+      "question": "Can I edit any pending request?",
+      "answer": "You can edit pending requests for modules where you have edit and approve permissions."
+    },
+    {
+      "question": "What if I make a mistake during editing?",
+      "answer": "Verify all changes before clicking Approve & Save. Mistakes can only be corrected by submitting a new request."
+    },
+    {
+      "question": "Why can't I edit a request?",
+      "answer": "Verify that the request is pending, you have edit and approve permissions, and Edit & Approve is enabled for the module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Edit interface does not open when clicking the card.",
+      "solution": "Ensure the request is pending. Check your permissions and verify the module supports editing."
+    },
+    {
+      "issue": "Approve & Save button is disabled.",
+      "solution": "Complete all mandatory fields and resolve any validation errors before saving."
+    },
+    {
+      "issue": "Unable to upload a new image.",
+      "solution": "Verify the image format (JPG, PNG, WEBP) and ensure file size is under 2MB."
+    },
+    {
+      "issue": "Changes are not visible after approval.",
+      "solution": "Refresh the application and verify that the content was published successfully."
+    },
+    {
+      "issue": "Access denied while editing.",
+      "solution": "Contact the system administrator to verify your user permissions and role assignments."
+    },
+    {
+      "issue": "Photo deletion is not working.",
+      "solution": "Verify you have permission to delete photos. Try refreshing the edit page."
+    },
+    {
+      "issue": "Designation title changes are not saved.",
+      "solution": "Ensure the new title is not a duplicate of an existing designation and does not contain invalid characters."
+    }
+  ],
+  "related_actions": [
+    "Approve Request",
+    "Decline Request",
+    "View Approval Request Visibility",
+    "View Module Information",
+    "Approval Request Change Impact Analysis"
+  ]
+}

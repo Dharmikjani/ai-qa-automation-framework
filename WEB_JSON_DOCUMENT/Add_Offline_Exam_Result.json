@@ -1,0 +1,163 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.offline.result.add",
+    "module": "Exam Management",
+    "feature": "Offline Exam",
+    "action": "Add Offline Exam Result",
+    "summary": "Enter and save subject-wise marks for students after an offline examination has been completed.",
+    "purpose": "Allows authorized users to record examination marks for students who attended an offline examination. The saved marks are used for result calculation, marksheet generation, and result publication.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to add offline examination results.",
+        "The offline examination must exist.",
+        "The examination must be completed.",
+        "For Scheduled Exams, the examination end time must have passed.",
+        "For Previous Exams, at least 2 minutes must have passed since the examination was created.",
+        "Attendance records must exist for the selected batch.",
+        "Students must belong to the selected batch.",
+        "A Teacher can add offline examination results only for the standards assigned to them.",
+        "A Class Teacher can add offline examination results only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Academic section and open the Exam Management module."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Offline Examination",
+            "description": "Find the completed offline examination for which results need to be entered."
+        },
+        {
+            "step": 3,
+            "title": "Click Add Result",
+            "description": "Click the Add Result option available for the selected examination."
+        },
+        {
+            "step": 4,
+            "title": "Select Batch",
+            "description": "Choose the batch whose student marks need to be entered."
+        },
+        {
+            "step": 5,
+            "title": "Verify Eligible Students",
+            "description": "The system displays only students who have attendance records for the selected batch."
+        },
+        {
+            "step": 6,
+            "title": "Enter Student Marks",
+            "description": "Enter the obtained marks for each eligible student."
+        },
+        {
+            "step": 7,
+            "title": "Review Marks",
+            "description": "Verify all entered marks before saving."
+        },
+        {
+            "step": 8,
+            "title": "Save Results",
+            "description": "Click Save or Submit to store the examination results."
+        }
+    ],
+    "validation": [
+        "The examination must be completed before results can be entered.",
+        "For Scheduled Exams, the examination end time must have passed.",
+        "For Previous Exams, at least 2 minutes must have passed since the examination was created.",
+        "A batch must be selected.",
+        "Only students with attendance records are displayed.",
+        "Marks cannot exceed the configured Total Marks.",
+        "Marks cannot be negative.",
+        "Only authorized users can add offline examination results."
+    ],
+    "warnings": [
+        "Verify all marks carefully before saving.",
+        "Incorrect marks may affect the student's final result.",
+        "Only students with attendance records are eligible for result entry.",
+        "Results should be entered only after verifying the evaluated answer sheets.",
+        "Review all entries before submission."
+    ],
+    "notes": [
+        "Results are entered batch-wise.",
+        "Only eligible students with attendance records are displayed.",
+        "Saved marks are used for final result calculation.",
+        "The examination must satisfy the completion criteria before result entry is allowed.",
+        "Result data is used during marksheet generation."
+    ],
+    "faq": [
+        {
+            "question": "What is Add Offline Exam Result?",
+            "answer": "It is the process of entering student marks after an offline examination has been completed."
+        },
+        {
+            "question": "Who can add offline examination results?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can add offline examination results."
+        },
+        {
+            "question": "When can results be entered for a Scheduled Exam?",
+            "answer": "Results can be entered only after the examination end time has passed."
+        },
+        {
+            "question": "When can results be entered for a Previous Exam?",
+            "answer": "Results can be entered approximately 2 minutes after the examination is created."
+        },
+        {
+            "question": "Why are some students not displayed?",
+            "answer": "Only students with attendance records for the selected batch are eligible for result entry."
+        },
+        {
+            "question": "Can I enter marks before the examination is completed?",
+            "answer": "No. Results can only be entered after the examination satisfies the completion conditions."
+        },
+        {
+            "question": "Can I update marks after saving?",
+            "answer": "Yes. Authorized users can update saved marks if permitted by the application."
+        },
+        {
+            "question": "Are marks entered for all batches together?",
+            "answer": "No. Results are entered separately for each selected batch."
+        },
+        {
+            "question": "What happens after saving the results?",
+            "answer": "The marks are stored and become available for result calculation and marksheet generation."
+        },
+        {
+            "question": "How does attendance affect result entry?",
+            "answer": "Students without attendance records for the selected batch are not available for result entry."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Add Result option is not available.",
+            "solution": "Verify that the examination is completed and that the required waiting period has passed."
+        },
+        {
+            "issue": "No students are displayed.",
+            "solution": "Ensure attendance has been recorded for the selected batch."
+        },
+        {
+            "issue": "Unable to save examination results.",
+            "solution": "Verify that all mandatory marks have been entered and satisfy the validation rules."
+        },
+        {
+            "issue": "Marks exceed the allowed limit.",
+            "solution": "Ensure the entered marks do not exceed the configured Total Marks."
+        },
+        {
+            "issue": "Access denied while adding results.",
+            "solution": "Confirm that your account has permission to add offline examination results."
+        }
+    ],
+    "related_actions": [
+        "Create Offline Exam",
+        "Edit Offline Exam",
+        "Delete Offline Exam",
+        "View Exam Results",
+        "Generate Final Exam Marksheet"
+    ]
+}

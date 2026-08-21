@@ -1,0 +1,180 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.menu.multi_date_update",
+    "module": "Canteen Menu",
+    "feature": "Menu Management",
+    "action": "Update Multi-Date Menu",
+    "summary": "Update menu items or assigned dates for a menu that is applied to multiple working days.",
+    "purpose": "Allows authorized school users to modify a common menu assignment across multiple selected working dates in a single action.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit canteen menus.",
+        "The selected multi-date menu record must exist.",
+        "The selected dates must be working days.",
+        "The user must have access to the Canteen Menu module."
+    ],
+    "update_scope": [
+        {
+            "field": "Selected Dates",
+            "description": "Allows adding, removing, or changing assigned working dates."
+        },
+        {
+            "field": "Menu Items",
+            "description": "Allows updating the common menu applied to selected dates."
+        }
+    ],
+    "update_rules": [
+        {
+            "condition": "Menu Items Updated",
+            "result": "Updated menu is reflected on all assigned dates."
+        },
+        {
+            "condition": "Dates Updated",
+            "result": "Menu assignment changes apply to updated working dates."
+        },
+        {
+            "condition": "Non-Working Date Selected",
+            "result": "Date cannot be included in menu assignment."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Canteen Menu Module",
+            "description": "Navigate to the Canteen Menu management section."
+        },
+        {
+            "step": 2,
+            "title": "Select Multi-Date Menu",
+            "description": "Choose an existing menu assigned to multiple dates."
+        },
+        {
+            "step": 3,
+            "title": "Open Edit Multi-Date Menu",
+            "description": "Open the update menu screen."
+        },
+        {
+            "step": 4,
+            "title": "Modify Selected Dates",
+            "description": "Update the working dates where the menu should apply."
+        },
+        {
+            "step": 5,
+            "title": "Update Menu Items",
+            "description": "Modify the common menu details."
+        },
+        {
+            "step": 6,
+            "title": "Validate Changes",
+            "description": "The system validates dates and menu information."
+        },
+        {
+            "step": 7,
+            "title": "Save Updated Menu",
+            "description": "Save changes for all selected dates."
+        },
+        {
+            "step": 8,
+            "title": "Verify Calendar Display",
+            "description": "Confirm updated menu appears on all assigned dates."
+        }
+    ],
+    "validation": [
+        "Selected menu record must exist.",
+        "User must have edit permission.",
+        "All assigned dates must be valid working days.",
+        "Updated menu items must be saved successfully.",
+        "Changes should reflect on all selected dates.",
+        "Calendar should display updated menu information."
+    ],
+    "warnings": [
+        "Updating a multi-date menu affects multiple working days.",
+        "Incorrect date changes may remove or add menus on unintended dates.",
+        "Non-working days cannot receive menu assignments.",
+        "Students and parents cannot update menus."
+    ],
+    "notes": [
+        "Multi-Date Menu Update allows bulk modification of assigned menus.",
+        "A single update can affect multiple working days.",
+        "Updated menus are immediately reflected on the calendar.",
+        "Student and parent views automatically display updated menus.",
+        "Only authorized school users can update multi-date assignments."
+    ],
+    "faq": [
+        {
+            "question": "What is Update Multi-Date Menu?",
+            "answer": "It allows updating a menu that is assigned to multiple working dates."
+        },
+        {
+            "question": "Who can update multi-date menus?",
+            "answer": "Authorized school users with edit permission can update them."
+        },
+        {
+            "question": "What can be updated?",
+            "answer": "Assigned dates and menu items can be updated."
+        },
+        {
+            "question": "Does updating affect all assigned dates?",
+            "answer": "Yes. Changes apply to all selected assigned dates."
+        },
+        {
+            "question": "Can holidays be added during update?",
+            "answer": "No. Only working dates are allowed."
+        },
+        {
+            "question": "Can students update multi-date menus?",
+            "answer": "No. Students have view-only access."
+        },
+        {
+            "question": "Can parents update multi-date menus?",
+            "answer": "No. Parents have view-only access."
+        },
+        {
+            "question": "Why can't I update a menu?",
+            "answer": "Verify edit permission and menu availability."
+        },
+        {
+            "question": "Where can updated menus be viewed?",
+            "answer": "Updated menus are displayed on the monthly calendar."
+        },
+        {
+            "question": "Does updating create a new menu?",
+            "answer": "No. It updates the existing multi-date menu assignment."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Update option is not available.",
+            "solution": "Verify canteen menu edit permission."
+        },
+        {
+            "issue": "Changes are not reflected on all dates.",
+            "solution": "Verify selected dates and save completion."
+        },
+        {
+            "issue": "Invalid dates are selected.",
+            "solution": "Remove non-working dates and select valid working days."
+        },
+        {
+            "issue": "Menu appears incorrectly after update.",
+            "solution": "Verify date assignment and updated menu details."
+        },
+        {
+            "issue": "User cannot update multi-date menu.",
+            "solution": "Verify user permission configuration."
+        }
+    ],
+    "related_actions": [
+        "Multi-Date Menu Assignment",
+        "Add Canteen Menu",
+        "Edit Canteen Menu",
+        "View Canteen Menu Calendar",
+        "View Working Day Menu",
+        "Student View Canteen Menu"
+    ]
+}

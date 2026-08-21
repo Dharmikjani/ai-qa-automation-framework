@@ -1,0 +1,236 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.change_user_role",
+    "module": "Manage User Roles",
+    "feature": "Role Assignment",
+    "action": "Change User Role",
+    "summary": "Allows authorized administrators to update the assigned role of a user.",
+    "purpose": "Provides administrators the ability to modify user access levels and permissions according to school/institute requirements.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with Role Update Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Role Update Permission.",
+        "Target user must exist.",
+        "Available roles must be configured in Roles and Permissions module."
+    ],
+    "access_rules": [
+        {
+            "condition": "Role Update Permission Available",
+            "result": "User can change assigned roles."
+        },
+        {
+            "condition": "Role Update Permission Not Available",
+            "result": "Role change action is restricted."
+        }
+    ],
+    "role_information": {
+        "description": "Roles define user access levels and available permissions.",
+        "source": "Roles and Permissions module"
+    },
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage User Roles",
+            "description": "Administrator opens the Manage User Roles module."
+        },
+        {
+            "step": 2,
+            "title": "Select User Type",
+            "description": "Administrator selects required user category."
+        },
+        {
+            "step": 3,
+            "title": "Find User",
+            "description": "Administrator searches or selects the required user."
+        },
+        {
+            "step": 4,
+            "title": "Open Change Role",
+            "description": "Administrator clicks Change Role action."
+        },
+        {
+            "step": 5,
+            "title": "Open Change Role Modal",
+            "description": "System displays role selection modal."
+        },
+        {
+            "step": 6,
+            "title": "Select New Role",
+            "description": "Administrator selects the required role."
+        },
+        {
+            "step": 7,
+            "title": "Submit Role Change",
+            "description": "Administrator submits the role update request."
+        },
+        {
+            "step": 8,
+            "title": "Update User Role",
+            "description": "System updates the user's assigned role after validation."
+        }
+    ],
+    "role_update_flow": [
+        {
+            "action": "Select User",
+            "result": "Selected user's current role information is displayed."
+        },
+        {
+            "action": "Choose New Role",
+            "result": "Available roles are displayed for selection."
+        },
+        {
+            "action": "Submit Changes",
+            "result": "System validates and updates role information."
+        },
+        {
+            "action": "Successful Update",
+            "result": "User receives updated access based on new role."
+        }
+    ],
+    "role_impact": [
+        {
+            "impact": "Module Access",
+            "description": "Role controls available modules for the user."
+        },
+        {
+            "impact": "Feature Visibility",
+            "description": "Role controls visible features and actions."
+        },
+        {
+            "impact": "Permission Availability",
+            "description": "Role determines assigned permissions."
+        },
+        {
+            "impact": "User Responsibilities",
+            "description": "Role defines user's system responsibilities."
+        }
+    ],
+    "approval_workflow": {
+        "supported": true,
+        "description": "Role changes may require approval based on institute configuration.",
+        "approval_flow": [
+            {
+                "step": 1,
+                "action": "Administrator changes role",
+                "result": "System checks approval requirement."
+            },
+            {
+                "step": 2,
+                "action": "Approval Required",
+                "result": "Approval request is created."
+            },
+            {
+                "step": 3,
+                "action": "Approver Reviews Request",
+                "result": "Role change waits for approval."
+            },
+            {
+                "step": 4,
+                "action": "Approved",
+                "result": "New role is applied."
+            }
+        ]
+    },
+    "direct_update_flow": {
+        "condition": "Approval Not Required",
+        "result": [
+            "Role changes are applied immediately.",
+            "User access updates instantly."
+        ]
+    },
+    "validation": [
+        "User must have Role Update Permission.",
+        "Selected role must exist.",
+        "Role must be available for assignment.",
+        "Updated role should be reflected correctly.",
+        "User access should update according to new role.",
+        "Approval should be completed before applying changes when enabled."
+    ],
+    "warnings": [
+        "Unauthorized users cannot change roles.",
+        "Incorrect role assignment may provide unwanted access.",
+        "Approval-required changes should not be applied before approval.",
+        "Role changes may affect multiple module permissions."
+    ],
+    "notes": [
+        "Roles control user access levels across the system.",
+        "Role updates impact module visibility and available actions.",
+        "Role assignment depends on permission configuration.",
+        "Approval workflow can control sensitive role changes.",
+        "Updated roles should be reflected immediately after successful update."
+    ],
+    "faq": [
+        {
+            "question": "What is Change User Role?",
+            "answer": "It allows authorized administrators to update a user's assigned role."
+        },
+        {
+            "question": "Who can change user roles?",
+            "answer": "Only users with Role Update Permission can change roles."
+        },
+        {
+            "question": "Can users without permission change roles?",
+            "answer": "No, role update access is restricted."
+        },
+        {
+            "question": "What happens after changing a user's role?",
+            "answer": "The user's access changes according to the newly assigned role."
+        },
+        {
+            "question": "Do role changes affect module access?",
+            "answer": "Yes, roles control module access, features, and permissions."
+        },
+        {
+            "question": "Can role changes require approval?",
+            "answer": "Yes, if approval workflow is enabled."
+        },
+        {
+            "question": "Are role changes immediate?",
+            "answer": "Yes, when approval is not required, changes apply immediately."
+        },
+        {
+            "question": "Where are roles configured?",
+            "answer": "Roles are created and managed through the Roles and Permissions module."
+        },
+        {
+            "question": "Can any role be assigned to any user?",
+            "answer": "Role availability depends on system configuration and permissions."
+        },
+        {
+            "question": "Why did user access not update after role change?",
+            "answer": "Verify role update completion, approval status, and permission configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Change Role option is not visible.",
+            "solution": "Verify Role Update Permission."
+        },
+        {
+            "issue": "Role update failed.",
+            "solution": "Verify selected role configuration and user information."
+        },
+        {
+            "issue": "User access did not change.",
+            "solution": "Verify role update status and permission refresh."
+        },
+        {
+            "issue": "Approval request was not created.",
+            "solution": "Verify approval workflow configuration."
+        },
+        {
+            "issue": "Incorrect permissions after role update.",
+            "solution": "Review role-permission mapping."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Assign Designation",
+        "Role Permission Management",
+        "Approval Based Role Update",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

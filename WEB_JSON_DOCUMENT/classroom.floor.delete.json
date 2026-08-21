@@ -1,0 +1,113 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.floor.delete",
+    "module": "Classroom",
+    "feature": "Floor Deletion",
+    "action": "Delete Floor",
+    "summary": "Delete an entire floor from the school's classroom infrastructure list.",
+    "purpose": "Allows administrators to remove configured floors when they are no longer part of the school's setup or were created in error.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage classrooms.",
+        "The floor must contain zero classrooms before it can be deleted."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Floor Accordion List",
+            "description": "Navigate to the Classroom module and locate the Floor & Classroom List."
+        },
+        {
+            "step": 2,
+            "title": "Verify Classroom Count",
+            "description": "Ensure the target floor has zero classrooms. If classrooms exist, they must be deleted or moved first."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete Floor",
+            "description": "Click the Delete icon available on the floor accordion header (visible only when empty)."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Deletion",
+            "description": "Confirm the deletion prompt to permanently remove the floor from the system."
+        }
+    ],
+    "validation": [
+        "A floor can only be deleted when it contains zero classrooms.",
+        "The user must have permission to delete floors."
+    ],
+    "warnings": [
+        "Deleting a floor is permanent and cannot be undone.",
+        "If classrooms are assigned to the floor, the delete option is automatically hidden and disabled."
+    ],
+    "notes": [
+        "Floor deletion is not permitted until all classrooms have been removed from the floor."
+    ],
+    "faq": [
+        {
+            "question": "How do I delete a floor?",
+            "answer": "Click the Delete icon in the floor accordion header, which is visible only when the floor has zero classrooms."
+        },
+        {
+            "question": "Why is the Delete Floor icon not visible?",
+            "answer": "The Delete icon is hidden if the floor contains classrooms. You must remove all classrooms first."
+        },
+        {
+            "question": "Can I delete a floor that contains inactive classrooms?",
+            "answer": "No. Inactive classrooms are still rooms. The floor must contain zero classrooms of any status."
+        },
+        {
+            "question": "Can I undo a floor deletion?",
+            "answer": "No, deleting a floor is permanent. You must configure it again if it was deleted in error."
+        },
+        {
+            "question": "Who can delete floors?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with delete permissions."
+        },
+        {
+            "question": "Do I need to delete rooms individually before deleting a floor?",
+            "answer": "Yes, you must edit the floor and delete all classrooms, save the changes, and then delete the floor."
+        },
+        {
+            "question": "What happens to the rooms when a floor is deleted?",
+            "answer": "Since you can only delete empty floors, no rooms are affected. The floor entry itself is removed."
+        },
+        {
+            "question": "Is user confirmation required?",
+            "answer": "Yes, a confirmation prompt is displayed before the system processes the deletion."
+        },
+        {
+            "question": "Will deleting a floor affect other floors?",
+            "answer": "No, it only removes the selected empty floor from the list."
+        },
+        {
+            "question": "How does the system enforce floor deletion limits?",
+            "answer": "The system hides the Delete icon on the UI and rejects deletion calls at the API level if classrooms exist."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is not visible.",
+            "solution": "Verify that all classrooms have been completely removed from the floor and changes were saved."
+        },
+        {
+            "issue": "Delete fails with validation error.",
+            "solution": "Ensure that no hidden or system classrooms are mapped to the floor in the database."
+        },
+        {
+            "issue": "Access denied while deleting floor.",
+            "solution": "Ensure your user account has permission to delete floors within classroom management."
+        }
+    ],
+    "related_actions": [
+        "View Floor & Classroom List",
+        "Edit Floor & Classrooms",
+        "Bulk Create Floors & Classrooms"
+    ]
+}

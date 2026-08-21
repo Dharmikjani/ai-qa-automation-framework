@@ -1,0 +1,129 @@
+{
+    "application": "WEB_APP",
+    "code": "poll.results.view",
+    "module": "Poll Management",
+    "feature": "Poll Results",
+    "action": "View Poll Results",
+    "summary": "View real-time or finalized poll results, including option choices, percentages, and total votes cast.",
+    "purpose": "Provides authorized users with statistical insights into participant choices for both running and expired polls.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Student",
+        "Parent"
+    ],
+    "pre_conditions": [
+        "The user must have the required permission to view poll results.",
+        "The poll must have recorded votes to display statistics."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Poll Details",
+            "description": "Locate the target poll (Running or Expired) and open the details screen."
+        },
+        {
+            "step": 2,
+            "title": "Access Results Tab",
+            "description": "Click on the Results tab or section within the poll details page."
+        },
+        {
+            "step": 3,
+            "title": "Review Statistics",
+            "description": "Examine the distribution of votes including option choices, vote percentages, total votes, and overall statistics."
+        }
+    ],
+    "validation": [
+        "The user must have permission to view results.",
+        "Results must display option choices, percentages, and totals accurately."
+    ],
+    "warnings": [
+        "Running poll results are subject to change as more participants cast their votes.",
+        "Verify permission levels if the results section is not accessible."
+    ],
+    "notes": [
+        "Poll results are available for both Running and Expired polls based on user permissions."
+    ],
+    "faq": [
+        {
+            "question": "What information is shown in poll results?",
+            "answer": "Results display Poll Options, Vote Percentage, Total Votes, and Overall Poll Statistics."
+        },
+        {
+            "question": "Who can view poll results?",
+            "answer": "Users with the required permission can view results (e.g. Admins, Teachers, Parents, Students)."
+        },
+        {
+            "question": "Can I view results for running polls?",
+            "answer": "Yes. Results are updated in real-time and are available for running polls based on user permissions."
+        },
+        {
+            "question": "Can I view results for expired polls?",
+            "answer": "Yes, finalized results are available for expired polls to authorized users."
+        },
+        {
+            "question": "Can Students and Parents view poll results?",
+            "answer": "Yes, if the creator enabled results visibility for participants."
+        },
+        {
+            "question": "Are results anonymous?",
+            "answer": "Yes, overall results show only percentages and counts, preserving voter privacy."
+        },
+        {
+            "question": "How is the vote percentage calculated?",
+            "answer": "It is calculated as: (Votes for Option / Total Votes Cast) * 100."
+        },
+        {
+            "question": "Does voting update the results in real-time?",
+            "answer": "Yes, results refresh to display updated statistics as votes are cast."
+        },
+        {
+            "question": "Can I export poll results?",
+            "answer": "Depending on administrative features, exporting to CSV or PDF may be available to Admins."
+        },
+        {
+            "question": "Why are results not visible?",
+            "answer": "Verify if results viewing is restricted to specific roles, or check if the poll has no votes yet."
+        },
+        {
+            "question": "Can I see who voted for which option?",
+            "answer": "No, standard user interfaces only display aggregated percentages and counts to maintain anonymity."
+        },
+        {
+            "question": "Is results view updated after expiry?",
+            "answer": "No, results become static once the poll reaches its expiry date and time."
+        },
+        {
+            "question": "What are overall poll statistics?",
+            "answer": "They include total participating users, total votes cast, and general activity metrics."
+        },
+        {
+            "question": "Can I reset poll results?",
+            "answer": "No. To clear results, you must delete the poll and recreate a new one."
+        },
+        {
+            "question": "Does deactivating a user remove their vote from results?",
+            "answer": "No, recorded votes are preserved in the historical statistics."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Results tab is not visible.",
+            "solution": "Verify that your account has the correct permissions, or check if the creator restricted results visibility."
+        },
+        {
+            "issue": "Percentages do not add up to 100%.",
+            "solution": "This can occur when the poll allows multiple selections, which means total choices exceed the voter count."
+        },
+        {
+            "issue": "Results are showing zero votes.",
+            "solution": "Ensure that target users have started participating in the poll."
+        }
+    ],
+    "related_actions": [
+        "View Poll List",
+        "Participate in Poll"
+    ]
+}

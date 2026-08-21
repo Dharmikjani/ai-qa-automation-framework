@@ -1,0 +1,100 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.delete",
+    "module": "Bank Account",
+    "feature": "Bank Account Management",
+    "action": "Delete Bank Account",
+    "summary": "Delete a bank account that is no longer required.",
+    "purpose": "Removes obsolete or unnecessary bank accounts from the system to maintain a clean record.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage and delete bank accounts.",
+        "The account must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "View Bank Account List",
+            "description": "Navigate to the centralized Bank Account List."
+        },
+        {
+            "step": 2,
+            "title": "Select Account",
+            "description": "Identify the bank account that is no longer needed."
+        },
+        {
+            "step": 3,
+            "title": "Delete Account",
+            "description": "Initiate the delete action and confirm the deletion."
+        }
+    ],
+    "validation": [
+        "The system may restrict deletion if the account is currently mapped as the default account or actively used in ongoing transactions."
+    ],
+    "warnings": [
+        "Deleting a bank account is a permanent action and cannot be undone.",
+        "Do not delete an account if it is actively linked to the Link Account Module or Fees Configuration."
+    ],
+    "notes": [
+        "If you want to stop using an account temporarily without deleting its records, consider deactivating it instead."
+    ],
+    "faq": [
+        {
+            "question": "Can I delete a bank account?",
+            "answer": "Yes, you can delete accounts that are no longer required."
+        },
+        {
+            "question": "Who can delete a bank account?",
+            "answer": "School master Admin and Authorized Staff with deletion permissions."
+        },
+        {
+            "question": "What happens if I delete a bank account?",
+            "answer": "The account is permanently removed from the system."
+        },
+        {
+            "question": "Can I recover a deleted bank account?",
+            "answer": "No, deletion is permanent. If you need it again, you must recreate it."
+        },
+        {
+            "question": "Should I delete an account if I want to stop using it temporarily?",
+            "answer": "No, it is recommended to deactivate the account instead of deleting it to preserve records."
+        },
+        {
+            "question": "Will I lose past transaction data if I delete an account?",
+            "answer": "Deleting an account may impact modules dependent on it. Check system restrictions before deleting."
+        },
+        {
+            "question": "Can I delete the default bank account?",
+            "answer": "You may need to set another account as the default before the system allows you to delete the current one."
+        },
+        {
+            "question": "Where is the delete option located?",
+            "answer": "It is available within the Bank Account Management list or account details view."
+        },
+        {
+            "question": "Why is the delete button disabled?",
+            "answer": "The account might be linked to active fee configurations or you lack permissions."
+        },
+        {
+            "question": "Can a teacher delete a bank account?",
+            "answer": "No, only School master Admin and Authorized Staff have this privilege."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot delete the bank account.",
+            "solution": "Check if the account is set as default or linked in the Link Account Module. Assign a new default account first."
+        },
+        {
+            "issue": "Delete option is not visible.",
+            "solution": "Verify that your user profile has permission to delete bank accounts."
+        }
+    ],
+    "related_actions": [
+        "Deactivate Bank Account",
+        "Set Default Bank Account"
+    ]
+}

@@ -1,0 +1,170 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.calendar.month_navigation",
+    "module": "Canteen Menu",
+    "feature": "Calendar View",
+    "action": "Navigate Canteen Menu Month",
+    "summary": "Navigate between available months to view monthly canteen menus.",
+    "purpose": "Allows users to switch between months and view the canteen menu for different working days.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Admin Staff",
+        "Student",
+        "Parent"
+    ],
+    "pre_conditions": [
+        "The user must have access to the Canteen Menu module.",
+        "The academic year must be configured.",
+        "Menu data should be available for selected months."
+    ],
+    "navigation_rules": [
+        {
+            "condition": "Available Academic Year Month",
+            "result": "User can navigate and view the selected month menu."
+        },
+        {
+            "condition": "Outside Academic Year",
+            "result": "Month navigation should not be available."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Canteen Menu Calendar",
+            "description": "Navigate to the monthly canteen menu calendar."
+        },
+        {
+            "step": 2,
+            "title": "Select Month Navigation",
+            "description": "Use previous or next month navigation controls."
+        },
+        {
+            "step": 3,
+            "title": "Load Selected Month",
+            "description": "The system loads the selected month's calendar."
+        },
+        {
+            "step": 4,
+            "title": "View Monthly Menu",
+            "description": "Review daily menus for working days of the selected month."
+        },
+        {
+            "step": 5,
+            "title": "Verify Month Data",
+            "description": "Confirm that menu information is displayed correctly."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Selected Month",
+            "description": "Displays the currently selected month."
+        },
+        {
+            "field": "Calendar Dates",
+            "description": "Displays all dates for the selected month."
+        },
+        {
+            "field": "Daily Menu Items",
+            "description": "Displays menu items assigned to working days."
+        },
+        {
+            "field": "Non-Working Days",
+            "description": "Displays non-working days as N/A."
+        }
+    ],
+    "validation": [
+        "Previous month navigation should work correctly.",
+        "Next month navigation should work correctly.",
+        "Selected month should load successfully.",
+        "Menu data should match selected month.",
+        "Users should only access allowed academic year months.",
+        "Students and parents should have view-only access."
+    ],
+    "warnings": [
+        "Users cannot navigate outside configured academic year limits.",
+        "Months without menu data may display empty calendar dates.",
+        "Month navigation does not modify menu records.",
+        "Students and parents cannot edit menus while navigating."
+    ],
+    "notes": [
+        "Canteen Menu supports month-wise calendar navigation.",
+        "Students and parents can navigate months within the academic year.",
+        "School users can manage menus according to permissions.",
+        "Selected month determines displayed daily menu information.",
+        "Navigation only changes the view and does not update data."
+    ],
+    "faq": [
+        {
+            "question": "What is Navigate Canteen Menu Month?",
+            "answer": "It allows users to move between months and view monthly menus."
+        },
+        {
+            "question": "Who can navigate menu months?",
+            "answer": "School users, students, and parents can navigate available months according to access rules."
+        },
+        {
+            "question": "Can users view previous months?",
+            "answer": "Yes, within the configured academic year."
+        },
+        {
+            "question": "Can users view future months?",
+            "answer": "Yes, if the month is within the available academic year."
+        },
+        {
+            "question": "Can students edit menu while changing months?",
+            "answer": "No. Students have read-only access."
+        },
+        {
+            "question": "Can parents modify menus?",
+            "answer": "No. Parents can only view menus."
+        },
+        {
+            "question": "Why can't I move to another month?",
+            "answer": "Verify academic year configuration and access rules."
+        },
+        {
+            "question": "Does changing month update menu data?",
+            "answer": "No. It only changes the calendar view."
+        },
+        {
+            "question": "Why is selected month empty?",
+            "answer": "Verify whether menus are assigned for that month."
+        },
+        {
+            "question": "Are non-working days displayed after month navigation?",
+            "answer": "Yes. Non-working days are marked as N/A."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Month navigation buttons are not working.",
+            "solution": "Verify calendar loading and academic year configuration."
+        },
+        {
+            "issue": "Selected month data is not displayed.",
+            "solution": "Verify menu availability for that month."
+        },
+        {
+            "issue": "User can navigate outside academic year.",
+            "solution": "Verify month navigation restrictions."
+        },
+        {
+            "issue": "Student cannot view another month.",
+            "solution": "Verify student menu access configuration."
+        },
+        {
+            "issue": "Parent cannot navigate months.",
+            "solution": "Verify parent academic year access."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "View Working Day Menu",
+        "Add Canteen Menu",
+        "Edit Canteen Menu",
+        "Student View Canteen Menu",
+        "Parent View Canteen Menu"
+    ]
+}

@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.curriculum_coverage.view",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner Information",
+    "action": "View Curriculum Coverage",
+    "summary": "View overall curriculum progress based on completed Chapters, Topics, and Sub Topics tracked through lectures.",
+    "purpose": "Allows schools and teachers to measure syllabus completion progress by analyzing completed topic data and comparing it with the planned curriculum structure.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "Subject Index must be assigned for the selected subject.",
+        "Lecture completion data must exist in the system.",
+        "Completed Chapters, Topics, and Sub Topics data must be available.",
+        "The selected academic structure must be valid.",
+        "A Teacher can view curriculum coverage only for the standards and subjects assigned to them.",
+        "A Class Teacher can view curriculum coverage only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access curriculum progress information."
+        },
+        {
+            "step": 2,
+            "title": "Select Academic Filters",
+            "description": "Select Standard, Division, Subject, and Teacher filters to view the required curriculum coverage."
+        },
+        {
+            "step": 3,
+            "title": "Open Curriculum Coverage",
+            "description": "Access curriculum coverage information generated from completed lecture topics."
+        },
+        {
+            "step": 4,
+            "title": "Review Completed Curriculum",
+            "description": "View completed Chapters, Topics, and Sub Topics covered through lectures."
+        },
+        {
+            "step": 5,
+            "title": "Analyze Curriculum Progress",
+            "description": "Compare completed topics with the planned curriculum to understand syllabus completion progress."
+        }
+    ],
+    "validation": [
+        "Subject Index must be available for curriculum comparison.",
+        "Lecture completion records must exist.",
+        "Completed topic information must be linked with lectures.",
+        "The user must have permission to view curriculum coverage.",
+        "Only authorized academic data should be displayed."
+    ],
+    "warnings": [
+        "Curriculum coverage depends on accurate topic completion updates.",
+        "Incorrect completion records may affect syllabus progress information.",
+        "Coverage information changes when lecture completion data is updated.",
+        "Users should verify topic completion before making academic decisions."
+    ],
+    "notes": [
+        "Curriculum Coverage is measured using completed Chapters, Topics, and Sub Topics.",
+        "Completed topic data is linked with lectures.",
+        "Teacher lecture completion updates contribute to curriculum coverage.",
+        "Curriculum progress is connected with Lecture Planner, Logbook, and Syllabus Tracking.",
+        "Student and Parent Syllabus Tracking depends on accurate curriculum completion data.",
+        "Curriculum Coverage helps schools monitor syllabus completion progress."
+    ],
+    "faq": [
+        {
+            "question": "What is Curriculum Coverage?",
+            "answer": "Curriculum Coverage shows how much of the planned syllabus has been completed based on lecture completion data."
+        },
+        {
+            "question": "How is Curriculum Coverage calculated?",
+            "answer": "Curriculum Coverage is measured using completed Chapters, Topics, and Sub Topics compared with the planned curriculum."
+        },
+        {
+            "question": "Why is Curriculum Coverage important?",
+            "answer": "It helps schools and teachers monitor syllabus completion and teaching progress."
+        },
+        {
+            "question": "Where does Curriculum Coverage data come from?",
+            "answer": "Coverage data comes from completed topic information linked with lectures."
+        },
+        {
+            "question": "Does completing a lecture update Curriculum Coverage?",
+            "answer": "Yes. Completed lecture topics contribute to curriculum coverage progress."
+        },
+        {
+            "question": "Can Teachers view all curriculum coverage data?",
+            "answer": "No. Teachers can view curriculum coverage only for assigned standards and subjects."
+        },
+        {
+            "question": "Does Curriculum Coverage update Student Syllabus Tracking?",
+            "answer": "Yes. Completed syllabus information is reflected through Student and Parent Syllabus Tracking."
+        },
+        {
+            "question": "Why is Curriculum Coverage incorrect?",
+            "answer": "Verify that lecture completion and topic updates are recorded correctly."
+        },
+        {
+            "question": "Is Curriculum Coverage connected with Logbook?",
+            "answer": "Yes. Teacher Logbook activities and lecture completion information support curriculum tracking."
+        },
+        {
+            "question": "What happens after completing topics?",
+            "answer": "Completed topics contribute to curriculum coverage and syllabus progress tracking."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Curriculum Coverage is not displayed.",
+            "solution": "Verify that Subject Index and lecture completion data are available."
+        },
+        {
+            "issue": "Coverage information is incorrect.",
+            "solution": "Review completed topic records and update incorrect completion details."
+        },
+        {
+            "issue": "Completed topics are not counted.",
+            "solution": "Verify that lecture completion was submitted successfully."
+        },
+        {
+            "issue": "Teacher cannot view curriculum coverage.",
+            "solution": "Verify teacher assignment and Lecture Planner permissions."
+        },
+        {
+            "issue": "Student syllabus progress is not updated.",
+            "solution": "Verify that curriculum completion data is saved and synchronized."
+        }
+    ],
+    "related_actions": [
+        "View Subject Index Coverage",
+        "View Topic Completion Tracking",
+        "Update Topic Completion Status",
+        "View Full Subject Index",
+        "View Logbook",
+        "View Syllabus Tracking"
+    ]
+}

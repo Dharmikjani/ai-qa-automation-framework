@@ -1,0 +1,159 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.dynamic_fields.view",
+  "module": "Certificate Management",
+  "feature": "Dynamic Certificate Fields",
+  "action": "View Dynamic Certificate Fields",
+  "summary": "View the dynamically generated certificate fields based on the selected Certificate Type and understand how certificate forms are configured.",
+  "purpose": "Allows authorized users to understand how certificate forms are dynamically generated from certificate templates configured by the Super Admin and what information is required before generating a certificate.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate certificates.",
+    "The Certificate Management module must be accessible.",
+    "At least one active certificate template must be configured by the Super Admin.",
+    "A Certificate Type must be selected.",
+    "A School master Admin can view dynamic certificate fields across the school.",
+    "An Authorized Admin Staff member can view dynamic certificate fields according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate Management",
+      "description": "Navigate to the Certificate Management module."
+    },
+    {
+      "step": 2,
+      "title": "Open Generate Certificate",
+      "description": "Open the certificate generation page."
+    },
+    {
+      "step": 3,
+      "title": "Select Certificate Type",
+      "description": "Choose the required Certificate Type from the available list."
+    },
+    {
+      "step": 4,
+      "title": "View Dynamic Fields",
+      "description": "The system automatically loads the certificate fields configured for the selected certificate template."
+    },
+    {
+      "step": 5,
+      "title": "Review Certificate Information",
+      "description": "Review all displayed fields before entering certificate details."
+    }
+  ],
+  "validation": [
+    "A Certificate Type must be selected before dynamic fields are displayed.",
+    "The selected certificate template must exist.",
+    "Dynamic fields should match the configured certificate template.",
+    "Only configured fields are displayed for the selected certificate type."
+  ],
+  "warnings": [
+    "Different certificate types may display different fields.",
+    "Dynamic fields are controlled by the configured certificate template.",
+    "Only fields configured by the Super Admin are displayed.",
+    "Changing the Certificate Type reloads the certificate fields."
+  ],
+  "notes": [
+    "Certificate fields are generated dynamically from the certificate template.",
+    "Different certificate types may contain different field combinations.",
+    "Supported field types include Text Fields, Date Fields, and Yes/No (Boolean) switches.",
+    "Examples of dynamic fields include Leaving Date, Conduct, Reason for Leaving, Place, Issue Date, Character Certificate, and Eligible for Promotion.",
+    "Any additional custom fields configured by the Super Admin are also displayed automatically."
+  ],
+  "faq": [
+    {
+      "question": "What are Dynamic Certificate Fields?",
+      "answer": "They are certificate fields automatically generated from the selected certificate template."
+    },
+    {
+      "question": "Who configures Dynamic Certificate Fields?",
+      "answer": "Dynamic Certificate Fields are configured by the Super Admin through the certificate template."
+    },
+    {
+      "question": "Why do different certificate types display different fields?",
+      "answer": "Each certificate type has its own template with different configured fields."
+    },
+    {
+      "question": "When are Dynamic Certificate Fields displayed?",
+      "answer": "They are displayed immediately after selecting a Certificate Type."
+    },
+    {
+      "question": "Can I manually add new certificate fields?",
+      "answer": "No. Certificate fields are controlled by the certificate template configured by the Super Admin."
+    },
+    {
+      "question": "What types of fields are supported?",
+      "answer": "Text Fields, Date Fields, and Yes/No (Boolean) switches are supported."
+    },
+    {
+      "question": "Can custom fields be displayed?",
+      "answer": "Yes. Any custom fields configured by the Super Admin are displayed automatically."
+    },
+    {
+      "question": "Will every certificate type display the same fields?",
+      "answer": "No. The displayed fields depend on the selected certificate template."
+    },
+    {
+      "question": "What are some examples of Dynamic Certificate Fields?",
+      "answer": "Leaving Date, Conduct, Reason for Leaving, Place, Issue Date, Character Certificate, and Eligible for Promotion."
+    },
+    {
+      "question": "Does selecting another Certificate Type change the displayed fields?",
+      "answer": "Yes. The system reloads the fields according to the newly selected certificate template."
+    },
+    {
+      "question": "Can School Master Admin view all dynamic certificate fields?",
+      "answer": "Yes. School Master Admin can view dynamic certificate fields for all configured certificate templates."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Dynamic Certificate Fields?",
+      "answer": "Yes. Authorized Admin Staff can view Dynamic Certificate Fields according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Dynamic Certificate Fields?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Are Dynamic Certificate Fields mandatory?",
+      "answer": "Only the fields configured as mandatory by the Super Admin are required."
+    },
+    {
+      "question": "Do Dynamic Certificate Fields affect certificate generation?",
+      "answer": "Yes. The information entered into these fields is used while generating the certificate."
+    },
+    {
+      "question": "Can the certificate be generated without loading Dynamic Certificate Fields?",
+      "answer": "No. A Certificate Type must be selected so the system can load the appropriate certificate template."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Dynamic Certificate Fields are not displayed.",
+      "solution": "Verify that a Certificate Type has been selected."
+    },
+    {
+      "issue": "Expected fields are missing.",
+      "solution": "Check whether those fields are configured in the selected certificate template."
+    },
+    {
+      "issue": "Different fields are displayed after changing the Certificate Type.",
+      "solution": "This is expected because each certificate type has its own configured template."
+    },
+    {
+      "issue": "Unable to view Dynamic Certificate Fields.",
+      "solution": "Verify that your account has permission to access Certificate Management."
+    },
+    {
+      "issue": "Custom fields are not displayed.",
+      "solution": "Ensure that the Super Admin has configured the required custom fields in the certificate template."
+    }
+  ],
+  "related_actions": [
+    "Generate Individual Certificate",
+    "Generate Bulk Certificates",
+    "Validate Dynamic Certificate Fields",
+    "View Eligible Students for Certificate Generation",
+    "View Certificate History"
+  ]
+}

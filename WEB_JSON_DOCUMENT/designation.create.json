@@ -1,0 +1,199 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.create",
+    "module": "Designation",
+    "feature": "Designation Management",
+    "action": "Add Designation",
+    "summary": "Create a new custom designation for a selected user type and designation category.",
+    "purpose": "Allows authorized users to define custom designations based on school requirements.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "User must have Add Designations permission.",
+        "Selected school/institute must be available.",
+        "Required designation information must be provided."
+    ],
+    "permission_required": {
+        "permission": "Add Designations",
+        "description": "Allows users to create new custom designations."
+    },
+    "required_information": [
+        {
+            "field": "User Type",
+            "required": true,
+            "description": "Defines which user category the designation belongs to.",
+            "available_values": [
+                "Teacher",
+                "Student",
+                "School Admin",
+                "Parents"
+            ]
+        },
+        {
+            "field": "Designation Category",
+            "required": true,
+            "description": "Defines the category under which the designation will be created.",
+            "available_values": [
+                "Teaching Staff",
+                "Non-Teaching Staff",
+                "Management Staff",
+                "Student Category",
+                "Parents Category"
+            ]
+        },
+        {
+            "field": "Designation Name",
+            "required": true,
+            "description": "Defines the custom designation name.",
+            "examples": [
+                "Principal",
+                "Coordinator",
+                "Professor",
+                "Accountant",
+                "Librarian"
+            ]
+        }
+    ],
+    "designation_rules": [
+        {
+            "condition": "Custom Designation Creation",
+            "result": "Designation is added under the selected User Type and Category."
+        },
+        {
+            "condition": "Master Designation",
+            "result": "System-created master designations are not created through this action."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "Navigate to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Validate Add Permission",
+            "description": "System checks Add Designations permission."
+        },
+        {
+            "step": 3,
+            "title": "Select User Type",
+            "description": "Select the user category for the new designation."
+        },
+        {
+            "step": 4,
+            "title": "Select Designation Category",
+            "description": "Select the category where the designation will be created."
+        },
+        {
+            "step": 5,
+            "title": "Enter Designation Name",
+            "description": "Enter the required custom designation name."
+        },
+        {
+            "step": 6,
+            "title": "Submit Designation",
+            "description": "Save the new designation."
+        },
+        {
+            "step": 7,
+            "title": "Verify Designation List",
+            "description": "Confirm the designation appears under the selected user type and category."
+        }
+    ],
+    "validation": [
+        "Only users with Add Designations permission can create designations.",
+        "User Type is required.",
+        "Designation Category is required.",
+        "Designation Name is required.",
+        "Designation should be added under the correct group.",
+        "Created designation should appear in the designation list."
+    ],
+    "warnings": [
+        "Users without Add Designations permission cannot create designations.",
+        "Master designations are system-controlled and cannot be created or modified through this action.",
+        "Duplicate designation names should be handled according to system validation.",
+        "Designation should be created under the correct user type and category."
+    ],
+    "notes": [
+        "Add Designation creates only custom designations.",
+        "Created designations are available for the selected school/institute.",
+        "Designation grouping depends on selected User Type and Category.",
+        "Access is controlled through role-based permissions.",
+        "New designations are reflected across the institute."
+    ],
+    "faq": [
+        {
+            "question": "What is Add Designation?",
+            "answer": "It allows authorized users to create custom designations."
+        },
+        {
+            "question": "Who can add a new designation?",
+            "answer": "Users with Add Designations permission can create new designations."
+        },
+        {
+            "question": "Can a user add a designation without Add Designations permission?",
+            "answer": "No, users without Add Designations permission cannot create new designations."
+        },
+        {
+            "question": "Which fields are required while creating a designation?",
+            "answer": "User Type, Designation Category, and Designation Name are required."
+        },
+        {
+            "question": "Which user types are supported while adding designations?",
+            "answer": "Teacher, Student, School Admin, and Parents user types are supported."
+        },
+        {
+            "question": "Can users create master designations?",
+            "answer": "No, master designations are provided by the system."
+        },
+        {
+            "question": "Where does the new designation appear after creation?",
+            "answer": "The designation appears under the selected User Type and Designation Category."
+        },
+        {
+            "question": "Can students create designations?",
+            "answer": "Designation creation depends on Add Designations permission."
+        },
+        {
+            "question": "Can users create designations for another school/institute?",
+            "answer": "No, designation data is managed based on the selected school/institute."
+        },
+        {
+            "question": "Why can't I create a designation?",
+            "answer": "Verify Add Designations permission and required field values."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Designation option is not visible.",
+            "solution": "Verify Add Designations permission."
+        },
+        {
+            "issue": "Designation cannot be saved.",
+            "solution": "Verify required fields and designation validation rules."
+        },
+        {
+            "issue": "Designation appears under wrong category.",
+            "solution": "Verify selected User Type and Designation Category."
+        },
+        {
+            "issue": "Created designation is not visible.",
+            "solution": "Refresh the designation list and verify school/institute selection."
+        },
+        {
+            "issue": "Unauthorized user can add designation.",
+            "solution": "Review role-based permission configuration."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Expand / Collapse Designation Group",
+        "Edit Designation",
+        "Delete Designation",
+        "Designation Permission Based Access"
+    ]
+}

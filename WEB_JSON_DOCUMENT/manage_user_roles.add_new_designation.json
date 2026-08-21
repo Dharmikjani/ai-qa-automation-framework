@@ -1,0 +1,251 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.add_new_designation",
+    "module": "Manage User Roles",
+    "feature": "Designation Management",
+    "action": "Add New Designation",
+    "summary": "Allows authorized administrators to create custom designations for different user types.",
+    "purpose": "Provides schools/institutes the ability to define custom user responsibilities and make them available for future role assignment.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with Designation Add Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Designation Add Permission.",
+        "Institute configuration must be available.",
+        "User Type and Designation Category options must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Designation Add Permission Available",
+            "result": "User can create new designations."
+        },
+        {
+            "condition": "Designation Add Permission Not Available",
+            "result": "Add Designation access is restricted."
+        }
+    ],
+    "designation_form_fields": [
+        {
+            "field": "User Type",
+            "required": true,
+            "description": "Defines which user category the designation belongs to.",
+            "source": "System-defined enums",
+            "examples": [
+                "Teacher",
+                "Student",
+                "Institute Admin",
+                "Parent"
+            ]
+        },
+        {
+            "field": "Designation Category",
+            "required": true,
+            "description": "Defines the category/group under which designation is created.",
+            "source": "System-defined enums"
+        },
+        {
+            "field": "Designation Name",
+            "required": true,
+            "description": "Custom designation name entered by administrator.",
+            "examples": [
+                "Subject Coordinator",
+                "Academic Coordinator",
+                "Class Teacher"
+            ]
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage User Roles",
+            "description": "Administrator opens the Manage User Roles module."
+        },
+        {
+            "step": 2,
+            "title": "Click Add New Designation",
+            "description": "Administrator opens the Add Designation form."
+        },
+        {
+            "step": 3,
+            "title": "Select User Type",
+            "description": "Administrator selects the user category for designation."
+        },
+        {
+            "step": 4,
+            "title": "Select Designation Category",
+            "description": "Administrator selects designation grouping category."
+        },
+        {
+            "step": 5,
+            "title": "Enter Designation Name",
+            "description": "Administrator enters custom designation name."
+        },
+        {
+            "step": 6,
+            "title": "Submit Designation",
+            "description": "Administrator submits designation creation request."
+        },
+        {
+            "step": 7,
+            "title": "Create Designation",
+            "description": "System validates and creates the designation."
+        }
+    ],
+    "designation_creation_flow": [
+        {
+            "action": "Select User Type",
+            "result": "Designation becomes linked with selected user category."
+        },
+        {
+            "action": "Select Category",
+            "result": "Designation is grouped under selected category."
+        },
+        {
+            "action": "Enter Name",
+            "result": "Custom designation information is prepared."
+        },
+        {
+            "action": "Submit",
+            "result": "Designation is created successfully."
+        }
+    ],
+    "after_creation": [
+        {
+            "result": "Designation Availability",
+            "description": "Created designation becomes available for selected User Type."
+        },
+        {
+            "result": "Assignment Availability",
+            "description": "Designation appears in designation dropdown during user assignment."
+        }
+    ],
+    "designation_rules": [
+        {
+            "rule": "User Type Mapping",
+            "description": "Designation is available only for configured User Type."
+        },
+        {
+            "rule": "Category Mapping",
+            "description": "Designation belongs to selected designation category."
+        },
+        {
+            "rule": "Institute Specific",
+            "description": "Created designation belongs to respective school/institute."
+        }
+    ],
+    "approval_workflow": {
+        "supported": true,
+        "description": "Designation creation may require approval based on institute settings.",
+        "flow": [
+            {
+                "step": 1,
+                "action": "Administrator creates designation",
+                "result": "System checks approval requirement."
+            },
+            {
+                "step": 2,
+                "action": "Approval Required",
+                "result": "Request is sent for approval."
+            },
+            {
+                "step": 3,
+                "action": "Approval Completed",
+                "result": "Designation becomes available."
+            }
+        ]
+    },
+    "validation": [
+        "User must have Designation Add Permission.",
+        "User Type is required.",
+        "Designation Category is required.",
+        "Designation Name is required.",
+        "Designation should be created only for selected User Type.",
+        "Duplicate designation validation should be applied."
+    ],
+    "warnings": [
+        "Unauthorized users cannot create designations.",
+        "Designation should not be available for incorrect User Type.",
+        "Duplicate designation names should be prevented.",
+        "Approval-required designations should not be activated before approval."
+    ],
+    "notes": [
+        "Custom designations help institutes define their own responsibilities.",
+        "Created designations become available for future user assignments.",
+        "Designation creation does not directly change user permissions.",
+        "Role and designation are managed separately.",
+        "Designation availability depends on User Type configuration."
+    ],
+    "faq": [
+        {
+            "question": "What is Add New Designation?",
+            "answer": "It allows institutes to create custom designations for users."
+        },
+        {
+            "question": "Who can add new designations?",
+            "answer": "Only users with Designation Add Permission can create designations."
+        },
+        {
+            "question": "Which fields are required to create designation?",
+            "answer": "User Type, Designation Category, and Designation Name are required."
+        },
+        {
+            "question": "Can a designation be created for any user type?",
+            "answer": "Yes, but it will only be available for the selected User Type."
+        },
+        {
+            "question": "Where are created designations used?",
+            "answer": "Created designations appear during user designation assignment."
+        },
+        {
+            "question": "Can students create designations?",
+            "answer": "No, designation creation depends on assigned permissions."
+        },
+        {
+            "question": "Can duplicate designations be created?",
+            "answer": "Duplicate designation validation should prevent duplicate entries."
+        },
+        {
+            "question": "Does creating designation change user permissions?",
+            "answer": "No, permissions are controlled through roles."
+        },
+        {
+            "question": "Can designation creation require approval?",
+            "answer": "Yes, if approval workflow is enabled."
+        },
+        {
+            "question": "Why is created designation not visible?",
+            "answer": "Verify approval status, User Type mapping, and designation configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Designation option is not visible.",
+            "solution": "Verify Designation Add Permission."
+        },
+        {
+            "issue": "Designation creation failed.",
+            "solution": "Verify required fields and designation configuration."
+        },
+        {
+            "issue": "Designation not available during assignment.",
+            "solution": "Verify User Type mapping and approval status."
+        },
+        {
+            "issue": "Duplicate designation error.",
+            "solution": "Use a unique designation name."
+        },
+        {
+            "issue": "Approval request not created.",
+            "solution": "Verify approval workflow configuration."
+        }
+    ],
+    "related_actions": [
+        "Assign Designation",
+        "View User Role List",
+        "Designation Permission Based Access",
+        "Approval Based Designation Update",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

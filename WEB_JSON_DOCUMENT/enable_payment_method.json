@@ -1,0 +1,109 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.enable_payment_method",
+    "module": "Fee Configuration",
+    "feature": "Payment Method Configuration",
+    "action": "Enable Payment Method",
+    "summary": "Enable a specific payment method to make it available for fee collection.",
+    "purpose": "Allows administrators to control which payment options (Cash, Cheque, UPI, PDC) are accepted during student fee collection.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to modify Fee Configuration settings."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Fee Configuration",
+            "description": "Navigate to the Fee Configuration module."
+        },
+        {
+            "step": 2,
+            "title": "Locate Payment Methods",
+            "description": "Go to the Payment Method Configuration section."
+        },
+        {
+            "step": 3,
+            "title": "Enable Method",
+            "description": "Select the desired payment method (e.g., Cash, Cheque, UPI, or PDC) and enable it."
+        },
+        {
+            "step": 4,
+            "title": "Map Bank Account (If applicable)",
+            "description": "If Cheque, UPI, or PDC is enabled, map an active School Bank Account to it."
+        },
+        {
+            "step": 5,
+            "title": "Save Settings",
+            "description": "Save the configuration to apply the changes across the system."
+        }
+    ],
+    "validation": [
+        "If Cheque, UPI, or PDC is enabled, a linked active School Bank Account must be selected.",
+        "Cash does not require a Bank Account selection."
+    ],
+    "warnings": [
+        "Only active School Bank Accounts are available for selection when mapping a payment method."
+    ],
+    "notes": [
+        "Enabled payment methods are automatically displayed as options in the Link Fees And Account Module and Fees Collection Module."
+    ],
+    "faq": [
+        {
+            "question": "Which payment methods can I enable?",
+            "answer": "You can enable Cash, Cheque, UPI, and PDC (Post-Dated Cheque)."
+        },
+        {
+            "question": "Do I need to select a bank account if I enable Cash?",
+            "answer": "No, Bank Account selection is not displayed for Cash."
+        },
+        {
+            "question": "Can I enable UPI without linking a bank account?",
+            "answer": "No, Bank Account selection is mandatory for UPI."
+        },
+        {
+            "question": "Who can enable payment methods?",
+            "answer": "School master Admin and Authorized Staff with the required permissions."
+        },
+        {
+            "question": "Where are the enabled payment methods used?",
+            "answer": "They are used in the Link Fees And Account Module and the Fees Collection Module."
+        },
+        {
+            "question": "Why is a bank account not showing when enabling a method?",
+            "answer": "Only active School Bank Accounts are available for linking."
+        },
+        {
+            "question": "Can I enable multiple payment methods at once?",
+            "answer": "Yes, you can configure and enable multiple payment methods."
+        },
+        {
+            "question": "What happens after I enable a payment method?",
+            "answer": "It becomes available as a payment option during fee collection."
+        },
+        {
+            "question": "Is setting up PDC different from Cheque?",
+            "answer": "Both require a mandatory Bank Account selection."
+        },
+        {
+            "question": "What happens if I try to save a Cheque method without a bank account?",
+            "answer": "The system will prevent you from saving, as a bank account is mandatory."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot enable payment method; bank account dropdown is empty.",
+            "solution": "Verify that there is at least one active bank account in the Bank Account Module."
+        },
+        {
+            "issue": "Settings cannot be saved.",
+            "solution": "Ensure all required bank accounts are mapped for the enabled methods."
+        }
+    ],
+    "related_actions": [
+        "Disable Payment Method",
+        "Configure Multiple Payment Methods"
+    ]
+}

@@ -1,0 +1,129 @@
+{
+    "application": "WEB_APP",
+    "code": "setup.academic_transition.academic_year_management",
+    "module": "Academic Transition",
+    "feature": "Academic Year Management",
+    "action": "Manage Academic Year Dates",
+    "summary": "Set the actual start and end dates for the academic year per standard.",
+    "purpose": "To define the operational date bounds for each standard. This ensures that users cannot select dates outside the valid academic year anywhere else in the application.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have administrative setup permissions.",
+        "The academic year must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Module",
+            "description": "Go to Setup → Academic Transition → Academic Year Management."
+        },
+        {
+            "step": 2,
+            "title": "View Standards",
+            "description": "Review the list of School/Institute entities, along with the Board, Standard, and assigned academic year dates."
+        },
+        {
+            "step": 3,
+            "title": "Edit Dates",
+            "description": "Click the Edit (pencil) icon next to the standard whose dates you want to update."
+        },
+        {
+            "step": 4,
+            "title": "Set Start and End Date",
+            "description": "Choose the new start date and end date for that standard."
+        },
+        {
+            "step": 5,
+            "title": "Save Changes",
+            "description": "Save the changes so they are enforced globally."
+        }
+    ],
+    "validation": [
+        "The end date must come after the start date.",
+        "The configured dates enforce date selection limits across all other modules in the application."
+    ],
+    "warnings": [
+        "Changing these dates mid-year can affect scheduling, fee structures, and attendance tracking in other modules."
+    ],
+    "notes": [
+        "If you see a date picker in another module missing dates, it is likely because it is restricted by the Academic Year Management bounds."
+    ],
+    "faq": [
+        {
+            "question": "What is the Academic Year Management module used for?",
+            "answer": "It is used to define the exact start and end dates of the academic year for every standard."
+        },
+        {
+            "question": "How do I access this module?",
+            "answer": "You can access it by going to Setup, then Academic Transition, and clicking on Academic Year Management."
+        },
+        {
+            "question": "How do I change the start or end date for a standard?",
+            "answer": "Click the Edit (pencil) icon next to the standard's record, update the dates, and save."
+        },
+        {
+            "question": "Does this date affect other parts of the system?",
+            "answer": "Yes, these dates are applied globally. Whenever a module asks for a Start or End Date, you can only pick dates within this range."
+        },
+        {
+            "question": "Why can't I select a specific date in another module?",
+            "answer": "The date is probably outside the academic year range defined for that standard in the Academic Year Management module."
+        },
+        {
+            "question": "Can different standards have different academic year dates?",
+            "answer": "Yes, each standard is listed separately and can have its own unique start and end dates."
+        },
+        {
+            "question": "Can I edit the dates after the academic year has already started?",
+            "answer": "Yes, but be careful as this may impact other modules like attendance and fees."
+        },
+        {
+            "question": "What happens if I set the end date before the start date?",
+            "answer": "The system will prevent you from saving an invalid date range."
+        },
+        {
+            "question": "Is there a way to bulk update the dates for all standards?",
+            "answer": "You currently need to edit them per standard or per configuration block as provided in the list."
+        },
+        {
+            "question": "Do I need to do this every year?",
+            "answer": "Yes, you should verify and set these dates during your annual academic transition process."
+        },
+        {
+            "question": "I am a Student. Can I manage academic year dates?",
+            "answer": "No, Students do not have access to manage academic year dates."
+        },
+        {
+            "question": "I am a Parent. Can I manage academic year dates?",
+            "answer": "No, Parents do not have access to manage academic year dates."
+        },
+        {
+            "question": "I am a Teacher. Can I manage academic year dates?",
+            "answer": "No, Teachers do not have access to manage academic year dates."
+        },
+        {
+            "question": "I am a Class teacher. Can I manage academic year dates?",
+            "answer": "No, Class teachers do not have access to manage academic year dates."
+        },
+        {
+            "question": "I am a School master Admin. Can I manage academic year dates?",
+            "answer": "Yes, School master Admins have access to manage academic year dates."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I manage academic year dates?",
+            "answer": "Yes, Authorized Admin Staffs have access to manage academic year dates."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I am getting a date out of bounds error in another module.",
+            "solution": "Check this module to ensure the academic year bounds are correctly set to include your desired date."
+        }
+    ],
+    "related_actions": [
+        "Clone to Next Year"
+    ]
+}

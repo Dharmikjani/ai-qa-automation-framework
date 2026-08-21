@@ -1,0 +1,159 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.eligible_students.search",
+  "module": "Certificate Management",
+  "feature": "Generate Certificates",
+  "action": "Search Eligible Students",
+  "summary": "Search eligible students available for certificate generation using the provided search functionality.",
+  "purpose": "Allows authorized users to quickly locate eligible students for certificate generation, reducing manual effort when working with large student lists.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate certificates.",
+    "The Certificate Management module must be accessible.",
+    "Eligible student records must exist in the system.",
+    "The Generate Certificates page must be opened.",
+    "A School master Admin can search eligible students across the school.",
+    "An Authorized Admin Staff member can search eligible students according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate Management",
+      "description": "Navigate to the Certificate Management module."
+    },
+    {
+      "step": 2,
+      "title": "Open Generate Certificates",
+      "description": "Open the Generate Certificates page."
+    },
+    {
+      "step": 3,
+      "title": "Locate Search Box",
+      "description": "Find the search field available above the eligible student list."
+    },
+    {
+      "step": 4,
+      "title": "Enter Search Keyword",
+      "description": "Enter the required student information or keyword in the search field."
+    },
+    {
+      "step": 5,
+      "title": "Review Search Results",
+      "description": "The system displays matching eligible students based on the entered search criteria."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access certificate generation.",
+    "Only eligible students are included in search results.",
+    "Search results should match the entered keyword.",
+    "Displayed student records should reflect the latest system data."
+  ],
+  "warnings": [
+    "Only eligible students are searchable.",
+    "Search results depend on the entered keyword.",
+    "Students who are not eligible for certificate generation will not appear.",
+    "Verify the selected student before proceeding with certificate generation."
+  ],
+  "notes": [
+    "Search functionality helps locate eligible students quickly.",
+    "Search is available only within the eligible student list.",
+    "Search results update automatically based on the entered keyword.",
+    "Users can further narrow results using available filters.",
+    "Searching students does not generate certificates."
+  ],
+  "faq": [
+    {
+      "question": "What is Search Eligible Students?",
+      "answer": "It allows users to quickly locate eligible students available for certificate generation."
+    },
+    {
+      "question": "Who can search eligible students?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can search eligible students."
+    },
+    {
+      "question": "Where is the search option available?",
+      "answer": "The search option is available on the Generate Certificates page."
+    },
+    {
+      "question": "Can I search all students?",
+      "answer": "No. Only students eligible for certificate generation are searchable."
+    },
+    {
+      "question": "Does searching generate certificates?",
+      "answer": "No. Searching only helps locate eligible students."
+    },
+    {
+      "question": "Can I search before selecting a certificate type?",
+      "answer": "Yes. Students can be searched before proceeding with certificate generation."
+    },
+    {
+      "question": "Why is my student not appearing in search results?",
+      "answer": "The student may not be eligible for certificate generation or may not match the entered keyword."
+    },
+    {
+      "question": "Can I search multiple students simultaneously?",
+      "answer": "Search displays all matching eligible students for the entered keyword."
+    },
+    {
+      "question": "Does search work together with filters?",
+      "answer": "Yes. Search can be used along with available filters to narrow down results."
+    },
+    {
+      "question": "Does the search update automatically?",
+      "answer": "Yes. Matching results are displayed based on the entered search keyword."
+    },
+    {
+      "question": "Can School Master Admin search all eligible students?",
+      "answer": "Yes. School Master Admin can search eligible students across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff search eligible students?",
+      "answer": "Yes. Authorized Admin Staff can search eligible students according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers search eligible students?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Does searching change student records?",
+      "answer": "No. Search is a read-only operation."
+    },
+    {
+      "question": "Can I generate certificates directly after searching?",
+      "answer": "Yes. Once the required students are located, they can be selected for certificate generation."
+    },
+    {
+      "question": "What happens if no matching student is found?",
+      "answer": "The system displays no matching results until a valid search keyword is entered."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Search returns no results.",
+      "solution": "Verify the entered keyword and confirm that matching eligible students exist."
+    },
+    {
+      "issue": "Unable to access the search option.",
+      "solution": "Verify that you have permission to access the Generate Certificates page."
+    },
+    {
+      "issue": "Student is missing from search results.",
+      "solution": "Ensure the student is eligible for certificate generation."
+    },
+    {
+      "issue": "Search results appear incorrect.",
+      "solution": "Refresh the page and perform the search again."
+    },
+    {
+      "issue": "Search is not responding.",
+      "solution": "Reload the Generate Certificates page and try again."
+    }
+  ],
+  "related_actions": [
+    "View Eligible Students for Certificate Generation",
+    "Filter Eligible Students",
+    "Generate Certificate",
+    "Generate Bulk Certificates",
+    "View Certificate History"
+  ]
+}

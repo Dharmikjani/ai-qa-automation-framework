@@ -1,0 +1,173 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.institute_wise.data.view",
+    "module": "Designation",
+    "feature": "Institute-wise Designation Management",
+    "action": "View Institute-wise Designation Data",
+    "summary": "Display designation data based on the selected institute/school.",
+    "purpose": "Allows authorized users to view designations separately for each institute and ensures institute-wise designation data isolation.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "User must have View Designations permission.",
+        "Selected institute/school must be available.",
+        "Designation data must exist for the selected institute."
+    ],
+    "permission_required": {
+        "permission": "View Designations",
+        "description": "Allows users to view institute-wise designation records."
+    },
+    "institute_data_rules": [
+        {
+            "rule": "Institute Data Isolation",
+            "description": "Users can view designation data only for the selected institute/school."
+        },
+        {
+            "rule": "Custom Designation Ownership",
+            "description": "Custom designations belong to the institute where they were created."
+        },
+        {
+            "rule": "Master Designation Availability",
+            "description": "System master designations are available according to system rules."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "Navigate to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Validate View Permission",
+            "description": "System checks View Designations permission."
+        },
+        {
+            "step": 3,
+            "title": "Select Institute/School",
+            "description": "Select the required institute for designation viewing."
+        },
+        {
+            "step": 4,
+            "title": "Load Designation Data",
+            "description": "System retrieves designation records for the selected institute."
+        },
+        {
+            "step": 5,
+            "title": "Display Designations",
+            "description": "Designations are displayed grouped by user type and category."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Institute/School",
+            "description": "Displays the selected institute associated with designation data."
+        },
+        {
+            "field": "User Type",
+            "description": "Displays designation grouping based on user type."
+        },
+        {
+            "field": "Designation Category",
+            "description": "Displays designation category grouping."
+        },
+        {
+            "field": "Designation Name",
+            "description": "Displays available designations for the institute."
+        }
+    ],
+    "validation": [
+        "Only users with View Designations permission can access designation data.",
+        "Designation records should match the selected institute.",
+        "Custom designations should not appear across other institutes.",
+        "User type grouping should display correctly.",
+        "Category grouping should display correctly."
+    ],
+    "warnings": [
+        "Users without View Designations permission cannot view institute designation data.",
+        "Designation data from one institute should not be visible in another institute.",
+        "Incorrect institute selection may display unexpected designation records."
+    ],
+    "notes": [
+        "Designation data is managed separately for each institute.",
+        "Custom designations belong only to their created institute.",
+        "Master designations follow system availability rules.",
+        "Institute-wise separation maintains data security.",
+        "Access is controlled through role-based permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is View Institute-wise Designation Data?",
+            "answer": "It displays designation records based on the selected institute/school."
+        },
+        {
+            "question": "Who can view institute-wise designation data?",
+            "answer": "Users with View Designations permission can view institute designation data."
+        },
+        {
+            "question": "Can a user view institute designation data without View Designations permission?",
+            "answer": "No, users without View Designations permission cannot access designation records."
+        },
+        {
+            "question": "Is designation data separated by institute?",
+            "answer": "Yes, each institute manages its own designation data."
+        },
+        {
+            "question": "Can one institute view another institute's custom designations?",
+            "answer": "No, custom designation data is restricted to its own institute."
+        },
+        {
+            "question": "Are master designations available for all institutes?",
+            "answer": "Yes, system-provided master designations are available according to system rules."
+        },
+        {
+            "question": "Does changing institute change designation data?",
+            "answer": "Yes, the system loads designation data for the selected institute."
+        },
+        {
+            "question": "Can users edit institute designation data from this view?",
+            "answer": "Editing requires Update Designations permission."
+        },
+        {
+            "question": "Can users delete institute designation data from this view?",
+            "answer": "Deleting requires Delete Designations permission."
+        },
+        {
+            "question": "Why can't I see institute designation data?",
+            "answer": "Verify institute selection, View Designations permission, and available designation records."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Designation data is not displayed.",
+            "solution": "Verify selected institute and designation records."
+        },
+        {
+            "issue": "User cannot access institute designation data.",
+            "solution": "Verify View Designations permission."
+        },
+        {
+            "issue": "Designation from another institute is visible.",
+            "solution": "Verify institute-wise data isolation rules."
+        },
+        {
+            "issue": "Custom designation is missing.",
+            "solution": "Verify the designation belongs to the selected institute."
+        },
+        {
+            "issue": "Wrong user type or category grouping displayed.",
+            "solution": "Verify designation mapping configuration."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Add Designation",
+        "Edit Designation",
+        "Delete Designation",
+        "Designation Permission Based Access",
+        "Designation Change Impact Analysis"
+    ]
+}

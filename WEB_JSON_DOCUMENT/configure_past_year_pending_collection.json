@@ -1,0 +1,100 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.past_year_pending",
+    "module": "Fee Configuration",
+    "feature": "Past Year Pending Collection Configuration",
+    "action": "Configure Past Year Pending Collection",
+    "summary": "Configure how outstanding fees from previous academic years are collected, including accepted payment methods and settlement accounts.",
+    "purpose": "Ensures that past-year dues are collected seamlessly using specific payment methods and deposited into a designated bank account.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to modify Fee Configuration."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Past Year Configuration",
+            "description": "Access the Past Year Pending Collection Configuration section."
+        },
+        {
+            "step": 2,
+            "title": "Configure Payment Methods",
+            "description": "Define the accepted payment methods (Cash, Cheque, UPI, PDC) for past year fees."
+        },
+        {
+            "step": 3,
+            "title": "Link Settlement Bank Account",
+            "description": "If non-cash methods are selected, link an active settlement bank account."
+        },
+        {
+            "step": 4,
+            "title": "Update Configuration",
+            "description": "Save and update the configuration."
+        }
+    ],
+    "validation": [
+        "If only Cash is selected, the Bank Account field is hidden.",
+        "If Cheque, UPI, or PDC is selected, Bank Account selection becomes mandatory."
+    ],
+    "warnings": [
+        "Incorrect bank mapping here will lead to past-year fee settlements being deposited incorrectly."
+    ],
+    "notes": [
+        "These settings are exclusively used while collecting outstanding fees from previous academic years."
+    ],
+    "faq": [
+        {
+            "question": "What is the Past Year Pending Collection Configuration?",
+            "answer": "It defines how outstanding fees from previous years are collected and settled."
+        },
+        {
+            "question": "Can I accept only Cash for past year fees?",
+            "answer": "Yes, you can configure it to only accept Cash."
+        },
+        {
+            "question": "If I select only Cash for past year fees, do I need a bank account?",
+            "answer": "No, if only Cash is selected, the Bank Account field is hidden."
+        },
+        {
+            "question": "What happens if I enable Cheque for past year fees?",
+            "answer": "Bank Account selection becomes mandatory for settlement."
+        },
+        {
+            "question": "Who can update this configuration?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Does this affect current year fee collection?",
+            "answer": "No, this configuration strictly applies to past year pending collections."
+        },
+        {
+            "question": "Can I use a different bank account for past year fees than current fees?",
+            "answer": "Yes, you can link a specific settlement bank account just for past year fees."
+        },
+        {
+            "question": "Where is this configuration used?",
+            "answer": "It is used by the Fees Collection Module when collecting past year outstanding amounts."
+        },
+        {
+            "question": "Can I update the settings later?",
+            "answer": "Yes, you can update the Past Year Pending Collection Configuration at any time."
+        },
+        {
+            "question": "Are inactive accounts available for settlement?",
+            "answer": "No, only active school bank accounts can be linked."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot save past year configuration.",
+            "solution": "Ensure a settlement bank account is selected if UPI, Cheque, or PDC are enabled."
+        }
+    ],
+    "related_actions": [
+        "Enable Payment Method",
+        "Link Bank Account"
+    ]
+}

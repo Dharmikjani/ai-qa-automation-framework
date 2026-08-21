@@ -1,0 +1,124 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.room.bulk_generate",
+    "module": "Classroom",
+    "feature": "Bulk Room Generation",
+    "action": "Bulk Room Generation",
+    "summary": "Create multiple classrooms in a single operation by automatically generating sequential room numbers.",
+    "purpose": "Reduces manual effort during the initial school setup or infrastructure expansion by automatically generating up to 99 classrooms at once.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage the classroom configuration."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Bulk Create Floors & Classrooms",
+            "description": "Navigate to the Classroom module and select the Bulk Create or setup screen."
+        },
+        {
+            "step": 2,
+            "title": "Enter Starting Room Number",
+            "description": "Specify the starting room number for sequential generation."
+        },
+        {
+            "step": 3,
+            "title": "Enter Number of Rooms",
+            "description": "Specify the total number of classrooms to be created (up to 99)."
+        },
+        {
+            "step": 4,
+            "title": "Click Generate",
+            "description": "Click the generate button to create classroom list entries."
+        },
+        {
+            "step": 5,
+            "title": "Review and Customize",
+            "description": "Review the automatically generated sequential list and customize room names, capacity, or types."
+        },
+        {
+            "step": 6,
+            "title": "Save Generated Rooms",
+            "description": "Click the Save or Submit button to store all classrooms in the database."
+        }
+    ],
+    "validation": [
+        "The bulk room limit is up to 99 classrooms at a time.",
+        "Starting Room Number must be a valid number.",
+        "Generated room numbers must not conflict with existing classroom numbers."
+    ],
+    "warnings": [
+        "Incorrect starting room numbers may result in unwanted sequential values.",
+        "Verify the editable classroom list before saving to prevent incorrect details from being stored."
+    ],
+    "notes": [
+        "Provides an editable classroom list immediately after generation for customizations.",
+        "If no room name is provided, the system assigns the default: Room [Room Number]."
+    ],
+    "faq": [
+        {
+            "question": "What is Bulk Room Generation?",
+            "answer": "It is a feature that allows administrators to generate multiple sequential classrooms in a single setup step."
+        },
+        {
+            "question": "How many classrooms can I generate at once?",
+            "answer": "You can generate up to 99 classrooms in a single bulk operation."
+        },
+        {
+            "question": "What is the default name for generated classrooms?",
+            "answer": "If no name is provided, the system automatically assigns the default format: Room [Room Number]."
+        },
+        {
+            "question": "Can I edit classroom details after generation?",
+            "answer": "Yes. An editable list is shown immediately, allowing users to customize details before saving."
+        },
+        {
+            "question": "Who can use Bulk Room Generation?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with the required permissions."
+        },
+        {
+            "question": "Does it overwrite existing classrooms?",
+            "answer": "No, it appends new classrooms. If a conflict occurs, the system will highlight the duplicate room numbers."
+        },
+        {
+            "question": "Can I change the room types of bulk generated rooms?",
+            "answer": "Yes, you can edit room types from the generated list before saving, or edit them later."
+        },
+        {
+            "question": "Does it automatically assign classrooms to a floor?",
+            "answer": "Yes, you configure the bulk room settings per floor during the setup."
+        },
+        {
+            "question": "What happens if I enter a starting room number like 101?",
+            "answer": "The system will generate classrooms starting from 101, 102, 103, and so on, based on the count specified."
+        },
+        {
+            "question": "Can I cancel the bulk generation?",
+            "answer": "Yes, you can exit or cancel the setup screen before clicking the final save button."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Bulk generation limits exceeded.",
+            "solution": "Ensure you are generating 99 or fewer classrooms in a single bulk operation."
+        },
+        {
+            "issue": "Sequential generation is incorrect.",
+            "solution": "Verify that your starting room number is a valid positive integer."
+        },
+        {
+            "issue": "Duplicate classroom number conflict.",
+            "solution": "Check existing classroom list and adjust the starting room number accordingly."
+        }
+    ],
+    "related_actions": [
+        "Bulk Create Floors & Classrooms",
+        "Edit Floor & Classrooms",
+        "View Floor & Classroom List"
+    ]
+}

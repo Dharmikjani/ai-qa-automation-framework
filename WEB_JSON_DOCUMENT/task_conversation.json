@@ -1,0 +1,124 @@
+{
+    "application": "WEB_APP",
+    "code": "task.conversation",
+    "module": "Task Management",
+    "feature": "Task Conversation",
+    "action": "Task Conversation",
+    "summary": "Communicate with task collaborators through an internal chat.",
+    "purpose": "To centralize all task-related communication and maintain a clear history of discussions.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff",
+        "Teacher"
+    ],
+    "pre_conditions": [
+        "You must be the assigned user, a collaborator, or an admin to access the conversation."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Task",
+            "description": "Navigate to the details page of the specific task."
+        },
+        {
+            "step": 2,
+            "title": "Find Conversation Section",
+            "description": "Scroll to the conversation area within the task details."
+        },
+        {
+            "step": 3,
+            "title": "Post Message",
+            "description": "Type and post a new message to communicate with others."
+        },
+        {
+            "step": 4,
+            "title": "Manage Messages",
+            "description": "You can reply to messages, or edit and delete your own messages as needed."
+        }
+    ],
+    "validation": [
+        "Users can only edit or delete their own messages."
+    ],
+    "warnings": [
+        "Deleted messages cannot be recovered."
+    ],
+    "notes": [
+        "All communication is maintained within the specific task, not mixed with other tasks."
+    ],
+    "faq": [
+        {
+            "question": "What is the task conversation section for?",
+            "answer": "It is an internal chat space to discuss and coordinate work on a specific task."
+        },
+        {
+            "question": "Who can see the conversation?",
+            "answer": "The assigned user, all collaborators, and administrators."
+        },
+        {
+            "question": "Can I post a new message?",
+            "answer": "Yes, you can post messages directly in the conversation area."
+        },
+        {
+            "question": "Can I reply to someone else's message?",
+            "answer": "Yes, you can reply to messages to keep the discussion organized."
+        },
+        {
+            "question": "I made a typo, can I edit my message?",
+            "answer": "Yes, you can edit any message that you have posted."
+        },
+        {
+            "question": "Can I delete a message?",
+            "answer": "Yes, you can delete your own messages if you no longer need them there."
+        },
+        {
+            "question": "Can I edit or delete someone else's message?",
+            "answer": "No, you can only manage messages that you created yourself."
+        },
+        {
+            "question": "Is this chat connected to my email?",
+            "answer": "No, all task-related communication is maintained entirely within the system."
+        },
+        {
+            "question": "Can people outside the school see this?",
+            "answer": "No, only assigned staff and admins have access."
+        },
+        {
+            "question": "Does the chat close when the task is completed?",
+            "answer": "The history is saved, but further active discussion is usually moved to new tasks."
+        },
+        {
+            "question": "I am a Student. Can I task conversation?",
+            "answer": "No, Students do not have access to task conversation."
+        },
+        {
+            "question": "I am a Parent. Can I task conversation?",
+            "answer": "No, Parents do not have access to task conversation."
+        },
+        {
+            "question": "I am a Teacher. Can I task conversation?",
+            "answer": "Yes, Teachers have access to task conversation."
+        },
+        {
+            "question": "I am a Class teacher. Can I task conversation?",
+            "answer": "Yes, Class teachers have access to task conversation."
+        },
+        {
+            "question": "I am a School master Admin. Can I task conversation?",
+            "answer": "Yes, School master Admins have access to task conversation."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I task conversation?",
+            "answer": "Yes, Authorized Admin Staffs have access to task conversation."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I cannot edit a message.",
+            "solution": "Ensure that the message was posted by you, as you cannot edit others' messages."
+        }
+    ],
+    "related_actions": [
+        "View Task Details",
+        "Create Task"
+    ]
+}

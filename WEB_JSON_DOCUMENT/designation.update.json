@@ -1,0 +1,176 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.update",
+    "module": "Designation",
+    "feature": "Designation Management",
+    "action": "Edit Designation",
+    "summary": "Update existing custom designation information including designation name, user type, and designation category.",
+    "purpose": "Allows authorized users to modify custom designations based on school/institute requirements.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "User must have Update Designations permission.",
+        "Selected designation must exist.",
+        "Selected designation must be a custom designation."
+    ],
+    "permission_required": {
+        "permission": "Update Designations",
+        "description": "Allows users to update existing custom designations."
+    },
+    "editable_information": [
+        {
+            "field": "Designation Name",
+            "description": "Allows updating the designation name."
+        },
+        {
+            "field": "Assigned User Type",
+            "description": "Allows changing the user type assigned to the designation."
+        },
+        {
+            "field": "Designation Category",
+            "description": "Allows changing the designation category."
+        }
+    ],
+    "designation_rules": [
+        {
+            "condition": "Custom Designation",
+            "result": "Designation information can be updated based on permission."
+        },
+        {
+            "condition": "Master Designation",
+            "result": "System-created master designations cannot be edited."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "Navigate to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Validate Update Permission",
+            "description": "System checks Update Designations permission."
+        },
+        {
+            "step": 3,
+            "title": "Select Custom Designation",
+            "description": "Select the designation that needs to be updated."
+        },
+        {
+            "step": 4,
+            "title": "Open Edit Designation",
+            "description": "Open the designation edit form."
+        },
+        {
+            "step": 5,
+            "title": "Update Information",
+            "description": "Modify designation name, user type, or category."
+        },
+        {
+            "step": 6,
+            "title": "Save Changes",
+            "description": "Submit updated designation information."
+        },
+        {
+            "step": 7,
+            "title": "Verify Designation List",
+            "description": "Confirm updated details are reflected in the designation list."
+        }
+    ],
+    "validation": [
+        "Only users with Update Designations permission can edit designations.",
+        "Selected designation must be available.",
+        "Master designations cannot be edited.",
+        "Updated designation name should be saved successfully.",
+        "Updated user type and category should reflect correctly.",
+        "Changes should appear in the designation list."
+    ],
+    "warnings": [
+        "Users without Update Designations permission cannot edit designations.",
+        "Master designations are protected and cannot be modified.",
+        "Changing user type or category may affect designation grouping.",
+        "Incorrect updates may impact designation organization."
+    ],
+    "notes": [
+        "Edit Designation applies only to custom designations.",
+        "System-created master designations remain unchanged.",
+        "Updated designations are reflected across the school/institute.",
+        "Access is controlled through role-based permissions.",
+        "Changes affect designation grouping in the designation list."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Designation?",
+            "answer": "It allows authorized users to update existing custom designation information."
+        },
+        {
+            "question": "Who can edit a designation?",
+            "answer": "Users with Update Designations permission can edit custom designations."
+        },
+        {
+            "question": "Can a user edit a designation without Update Designations permission?",
+            "answer": "No, users without Update Designations permission cannot modify designations."
+        },
+        {
+            "question": "Which designation details can be updated?",
+            "answer": "Designation Name, Assigned User Type, and Designation Category can be updated."
+        },
+        {
+            "question": "Can master designations be edited?",
+            "answer": "No, system-created master designations cannot be edited."
+        },
+        {
+            "question": "Can users change the user type of a designation?",
+            "answer": "Yes, if they have Update Designations permission and the designation is custom."
+        },
+        {
+            "question": "Can users change the category of a designation?",
+            "answer": "Yes, custom designation categories can be updated."
+        },
+        {
+            "question": "Does editing update the designation list?",
+            "answer": "Yes, updated information is reflected in the designation list."
+        },
+        {
+            "question": "Can students edit designations?",
+            "answer": "Designation editing depends on Update Designations permission."
+        },
+        {
+            "question": "Why can't I edit a designation?",
+            "answer": "Verify Update Designations permission and confirm the designation is not a master designation."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit option is not visible.",
+            "solution": "Verify Update Designations permission."
+        },
+        {
+            "issue": "Designation cannot be updated.",
+            "solution": "Verify selected designation is custom and not a master designation."
+        },
+        {
+            "issue": "Updated designation is not displayed.",
+            "solution": "Refresh the designation list and verify saved changes."
+        },
+        {
+            "issue": "Wrong category or user type displayed after update.",
+            "solution": "Verify updated designation mapping."
+        },
+        {
+            "issue": "Unauthorized user can edit designations.",
+            "solution": "Review role-based permission configuration."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Add Designation",
+        "Delete Designation",
+        "View Master Designations",
+        "Designation Permission Based Access"
+    ]
+}

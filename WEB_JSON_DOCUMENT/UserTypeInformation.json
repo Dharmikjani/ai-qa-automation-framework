@@ -1,0 +1,133 @@
+{
+  "application": "WEB_APP",
+  "code": "staff_report.user_type_information.view",
+  "module": "Staff Report",
+  "feature": "User Type Information",
+  "action": "View User Type Information",
+  "summary": "View the supported User Types available in the Staff Report and understand how report filters change based on the selected User Type.",
+  "purpose": "Allows users to understand the available User Types and the corresponding report filters, ensuring the correct report is generated for teaching or administrative staff.",
+  "who_can_use": ["School master Admin", "Authorized Staff"],
+  "pre_conditions": [
+    "The user must have permission to access Staff Reports.",
+    "The Staff Report module must be available.",
+    "The User Type options must be configured in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Staff Report",
+      "description": "Navigate to the Reports section and open the Staff Report page."
+    },
+    {
+      "step": 2,
+      "title": "Locate User Type",
+      "description": "Find the User Type filter available on the report page."
+    },
+    {
+      "step": 3,
+      "title": "Select a User Type",
+      "description": "Choose either Teacher or Admin Staff."
+    },
+    {
+      "step": 4,
+      "title": "Review Available Filters",
+      "description": "Observe the report filters displayed for the selected User Type."
+    },
+    {
+      "step": 5,
+      "title": "Understand Filter Behavior",
+      "description": "Verify that academic hierarchy filters are available only for Teachers and hidden for Admin Staff."
+    }
+  ],
+  "validation": [
+    "Only Teacher and Admin Staff are supported User Types.",
+    "Academic hierarchy filters are displayed only when Teacher is selected.",
+    "Academic hierarchy filters are hidden when Admin Staff is selected.",
+    "The selected User Type determines the available report filters."
+  ],
+  "warnings": [
+    "Selecting the incorrect User Type may display inappropriate report filters.",
+    "Academic hierarchy filters are not applicable to Admin Staff.",
+    "Verify the selected User Type before generating the report."
+  ],
+  "notes": [
+    "The Staff Report supports two User Types: Teacher and Admin Staff.",
+    "Teacher reports display Section, Stream, Standard, and Division filters.",
+    "Admin Staff reports hide academic hierarchy filters because they are not applicable.",
+    "Changing the User Type updates the available report filters automatically."
+  ],
+  "faq": [
+    {
+      "question": "What User Types are available in Staff Report?",
+      "answer": "The Staff Report supports Teacher and Admin Staff."
+    },
+    {
+      "question": "Why do I need to select a User Type?",
+      "answer": "The selected User Type determines which report filters are available."
+    },
+    {
+      "question": "What happens when I select Teacher?",
+      "answer": "Academic hierarchy filters such as Section, Stream, Standard, and Division become available."
+    },
+    {
+      "question": "What happens when I select Admin Staff?",
+      "answer": "Academic hierarchy filters are hidden because they are not applicable."
+    },
+    {
+      "question": "Why can't I see Section or Standard filters?",
+      "answer": "These filters are available only when Teacher is selected as the User Type."
+    },
+    {
+      "question": "Can I generate reports for both Teachers and Admin Staff?",
+      "answer": "Yes. Select the appropriate User Type before generating the report."
+    },
+    {
+      "question": "Does changing the User Type affect the report?",
+      "answer": "Yes. The available filters and generated report depend on the selected User Type."
+    },
+    {
+      "question": "Can I select both User Types at the same time?",
+      "answer": "No. Only one User Type can be selected while generating a report."
+    },
+    {
+      "question": "Will changing the User Type clear my previous filters?",
+      "answer": "The available filters are updated according to the selected User Type."
+    },
+    {
+      "question": "Why are academic filters hidden for Admin Staff?",
+      "answer": "Academic hierarchy filters are not applicable to administrative staff."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Academic hierarchy filters are not displayed.",
+      "solution": "Verify that Teacher is selected as the User Type."
+    },
+    {
+      "issue": "Section, Stream, Standard, or Division filters are missing.",
+      "solution": "These filters are available only for Teacher reports."
+    },
+    {
+      "issue": "Unable to change the User Type.",
+      "solution": "Refresh the Staff Report page and verify your access permissions."
+    },
+    {
+      "issue": "Incorrect filters are displayed.",
+      "solution": "Verify the selected User Type and select it again if necessary."
+    },
+    {
+      "issue": "Unable to access User Type information.",
+      "solution": "Ensure your account has permission to access the Staff Report module."
+    }
+  ],
+  "related_actions": [
+    "Generate Staff Report",
+    "View Staff Report",
+    "Filter Staff Report",
+    "Reset Staff Report Filters",
+    "Sort Staff Report",
+    "Export Staff Report",
+    "View Staff Status Information",
+    "View Staff Report Details"
+  ]
+}

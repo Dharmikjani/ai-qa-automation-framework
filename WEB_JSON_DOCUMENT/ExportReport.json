@@ -1,0 +1,125 @@
+{
+  "application": "WEB_APP",
+  "code": "reports.export",
+  "module": "Reports",
+  "feature": "Export Report",
+  "action": "Export Report",
+  "summary": "Export the generated report as a PDF using the currently applied report filters.",
+  "purpose": "Allows authorized users to download a PDF copy of the generated report for printing, sharing, record keeping, and further analysis.",
+  "who_can_use": ["School master Admin", "Authorized Staff", "Fee Collector"],
+  "pre_conditions": [
+    "The user must have permission to export reports.",
+    "The required report must be generated.",
+    "Report data must be available for export."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Reports Module",
+      "description": "Navigate to the Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Generate Report",
+      "description": "Apply the required filters and click Generate Report to display the desired records."
+    },
+    {
+      "step": 3,
+      "title": "Review Report",
+      "description": "Verify that the displayed report contains the required information."
+    },
+    {
+      "step": 4,
+      "title": "Click Export",
+      "description": "Click the Export Report button available on the report screen."
+    },
+    {
+      "step": 5,
+      "title": "Generate PDF",
+      "description": "The system generates the report in PDF format using the currently displayed filtered data."
+    },
+    {
+      "step": 6,
+      "title": "Download Report",
+      "description": "Save the generated PDF report to the local device."
+    }
+  ],
+  "validation": [
+    "The user must have permission to export reports.",
+    "A report must be generated before exporting.",
+    "The exported PDF contains only the currently displayed filtered records.",
+    "Report data must be available before export."
+  ],
+  "warnings": [
+    "Only users with export permission can download reports.",
+    "The exported PDF contains the same filtered data displayed in the report.",
+    "Verify the applied filters before exporting the report."
+  ],
+  "notes": [
+    "Reports are exported only in PDF format.",
+    "Exporting a report does not modify any report data.",
+    "The generated PDF reflects the latest report generated on the screen."
+  ],
+  "faq": [
+    {
+      "question": "What is Export Report?",
+      "answer": "It allows users to download the generated report as a PDF document."
+    },
+    {
+      "question": "Who can export reports?",
+      "answer": "School Master Admins, Authorized Staff, and Fee Collectors with export permission."
+    },
+    {
+      "question": "Which report formats are supported?",
+      "answer": "Reports can be exported in PDF format."
+    },
+    {
+      "question": "Do I need to generate the report before exporting?",
+      "answer": "Yes. A report must be generated before it can be exported."
+    },
+    {
+      "question": "Will the exported report include applied filters?",
+      "answer": "Yes. The PDF contains the same filtered data displayed in the report."
+    },
+    {
+      "question": "Can I export the Fee Collection Report?",
+      "answer": "Yes. The Fee Collection Report can be exported as a PDF."
+    },
+    {
+      "question": "Can I export the Pending Till Today Report?",
+      "answer": "Yes. The Pending Till Today Report can also be exported as a PDF."
+    },
+    {
+      "question": "Does exporting change report data?",
+      "answer": "No. Exporting is a read-only operation."
+    },
+    {
+      "question": "Can I export reports multiple times?",
+      "answer": "Yes. Reports can be exported multiple times whenever required."
+    },
+    {
+      "question": "What happens after clicking Export?",
+      "answer": "The system generates and downloads a PDF containing the currently displayed report data."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "The Export button is not visible.",
+      "solution": "Verify that your account has permission to export reports."
+    },
+    {
+      "issue": "The PDF is not generated.",
+      "solution": "Ensure the report has been generated and contains data before exporting."
+    },
+    {
+      "issue": "The exported report contains incorrect records.",
+      "solution": "Review the applied filters, regenerate the report, and export it again."
+    }
+  ],
+  "related_actions": [
+    "View Fee Collection Report",
+    "View Pending Till Today Report",
+    "Generate Report",
+    "Reset Report Filters"
+  ]
+}

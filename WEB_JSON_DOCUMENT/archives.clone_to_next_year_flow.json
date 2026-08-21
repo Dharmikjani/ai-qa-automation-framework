@@ -1,0 +1,292 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.clone_to_next_year_flow",
+    "module": "Archives",
+    "feature": "Academic Year Migration",
+    "action": "Clone To Next Year Flow",
+    "summary": "Defines the complete workflow for cloning academic data from the current academic year to the target academic year.",
+    "purpose": "Prepares academic structure and student mapping data required for the next academic year transition.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with Clone Data Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Clone Data Permission.",
+        "Target academic year must exist.",
+        "Required source academic data must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Clone Data Permission Available",
+            "result": "User can execute Clone To Next Year process."
+        },
+        {
+            "condition": "Clone Data Permission Not Available",
+            "result": "Clone operation is restricted."
+        }
+    ],
+    "overview": {
+        "description": "Clone To Next Year copies selected academic data from one academic year to another.",
+        "main_usage": [
+            "Academic year transition",
+            "Student migration preparation",
+            "Academic structure creation"
+        ]
+    },
+    "clone_flow_steps": [
+        {
+            "step": 1,
+            "title": "Select Target Academic Year",
+            "description": "Administrator selects the academic year where data needs to be cloned."
+        },
+        {
+            "step": 2,
+            "title": "Select Data To Clone",
+            "description": "Administrator selects required data categories for cloning."
+        },
+        {
+            "step": 3,
+            "title": "Configure Clone Selection",
+            "description": "Each data item can be selected as Yes or No."
+        },
+        {
+            "step": 4,
+            "title": "Execute Clone Data",
+            "description": "System starts cloning selected data into target academic year."
+        },
+        {
+            "step": 5,
+            "title": "Prepare Academic Mapping",
+            "description": "Student-related academic mapping data is prepared."
+        },
+        {
+            "step": 6,
+            "title": "Complete Clone Process",
+            "description": "Cloned data becomes available for new academic year processing."
+        }
+    ],
+    "target_academic_year_selection": {
+        "purpose": "Defines destination academic year for cloned records.",
+        "validation": [
+            "Target year must be configured.",
+            "Target year should be different from source year.",
+            "User must have access to selected institute."
+        ]
+    },
+    "clone_data_selection": {
+        "description": "Administrator decides which data should be copied.",
+        "available_options": [
+            {
+                "data": "Working Days",
+                "selection": [
+                    "Yes",
+                    "No"
+                ],
+                "purpose": "Copies academic calendar information."
+            },
+            {
+                "data": "Batches",
+                "selection": [
+                    "Yes",
+                    "No"
+                ],
+                "purpose": "Copies batch/division structure."
+            },
+            {
+                "data": "Subjects",
+                "selection": [
+                    "Yes",
+                    "No"
+                ],
+                "purpose": "Copies subject configuration."
+            },
+            {
+                "data": "User Institute Meta",
+                "selection": [
+                    "Yes",
+                    "No"
+                ],
+                "purpose": "Copies user academic mapping information."
+            },
+            {
+                "data": "Additional Details",
+                "selection": [
+                    "Yes",
+                    "No"
+                ],
+                "purpose": "Copies supporting academic information."
+            }
+        ]
+    },
+    "clone_execution_behavior": [
+        {
+            "condition": "Data Selection = Yes",
+            "result": "Selected data is cloned to target academic year."
+        },
+        {
+            "condition": "Data Selection = No",
+            "result": "Selected data is skipped during cloning."
+        }
+    ],
+    "user_institute_meta_clone": {
+        "importance": "High",
+        "description": "Stores academic mapping information required for student movement.",
+        "used_for": [
+            "Student academic placement",
+            "Archive processing",
+            "New year conversion"
+        ]
+    },
+    "clone_completion_flow": [
+        {
+            "step": "Clone Successful",
+            "result": "Selected academic data is available in target year."
+        },
+        {
+            "step": "Student Mapping Prepared",
+            "result": "Students can be processed through Archives."
+        },
+        {
+            "step": "Convert Into New Year",
+            "result": "Cloned academic data becomes active for new academic year."
+        }
+    ],
+    "integration_with_archives": {
+        "description": "Archives manages students whose academic placement requires completion after cloning.",
+        "flow": [
+            "Clone academic data.",
+            "Generate student academic mapping.",
+            "View archive students.",
+            "Move students to target structure."
+        ]
+    },
+    "loading_behavior": [
+        {
+            "condition": "Clone Processing",
+            "result": [
+                "Display processing indicator.",
+                "Prevent duplicate clone execution."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Clone Data Available",
+            "result": [
+                "Display no data available message.",
+                "Prevent clone execution."
+            ]
+        }
+    ],
+    "validation": [
+        "Target academic year must be valid.",
+        "Selected clone options should execute correctly.",
+        "Only selected data should be cloned.",
+        "Cloned records should belong to target academic year.",
+        "User Institute Meta should maintain correct mapping."
+    ],
+    "error_handling": [
+        {
+            "error": "Clone Failed",
+            "behavior": "Display clone failure message."
+        },
+        {
+            "error": "Invalid Target Year",
+            "behavior": "Request valid academic year selection."
+        },
+        {
+            "error": "Permission Error",
+            "behavior": "Restrict clone operation."
+        },
+        {
+            "error": "Data Dependency Failure",
+            "behavior": "Stop cloning and display dependency error."
+        }
+    ],
+    "warnings": [
+        "Incorrect clone selection may affect next academic year setup.",
+        "User Institute Meta should be cloned for student movement.",
+        "Clone process should complete before student conversion.",
+        "Large data cloning may require processing time."
+    ],
+    "notes": [
+        "Clone To Next Year prepares data for academic transition.",
+        "Archives depends on cloned student mapping information.",
+        "Administrator controls which data is copied.",
+        "Clone does not directly activate students.",
+        "Conversion completes the transition process."
+    ],
+    "faq": [
+        {
+            "question": "What is Clone To Next Year?",
+            "answer": "It copies selected academic data into the next academic year."
+        },
+        {
+            "question": "Who can execute cloning?",
+            "answer": "Users with Clone Data Permission can execute cloning."
+        },
+        {
+            "question": "What data can be cloned?",
+            "answer": "Working Days, Batches, Subjects, User Institute Meta, and Additional Details can be cloned."
+        },
+        {
+            "question": "Why is User Institute Meta important?",
+            "answer": "It maintains student academic mapping required for movement."
+        },
+        {
+            "question": "Does cloning activate students?",
+            "answer": "No, students require further academic conversion and movement."
+        },
+        {
+            "question": "Can selected data be skipped?",
+            "answer": "Yes, users can select Yes or No for each clone option."
+        },
+        {
+            "question": "What happens after successful cloning?",
+            "answer": "Data becomes available for new academic year processing."
+        },
+        {
+            "question": "Is Archives connected with cloning?",
+            "answer": "Yes, Archives handles pending student placement after cloning."
+        },
+        {
+            "question": "Why did cloning fail?",
+            "answer": "Verify permissions, target year, and data dependencies."
+        },
+        {
+            "question": "Can previous year data be changed by cloning?",
+            "answer": "No, cloning creates data for the target academic year."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Clone button is unavailable.",
+            "solution": "Verify Clone Data Permission."
+        },
+        {
+            "issue": "Target academic year is missing.",
+            "solution": "Verify academic year configuration."
+        },
+        {
+            "issue": "Student mapping is not prepared.",
+            "solution": "Verify User Institute Meta cloning."
+        },
+        {
+            "issue": "Some data was not cloned.",
+            "solution": "Verify clone option selection."
+        },
+        {
+            "issue": "Archive students are not available after cloning.",
+            "solution": "Verify conversion and academic mapping process."
+        }
+    ],
+    "related_actions": [
+        "Connection With Clone To Next Year",
+        "Convert Into New Year",
+        "Student Archive Flow",
+        "Move Student To New Academic Structure",
+        "Archives Change Impact Analysis"
+    ]
+}

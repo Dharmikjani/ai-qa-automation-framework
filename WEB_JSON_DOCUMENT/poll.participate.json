@@ -1,0 +1,139 @@
+{
+    "application": "WEB_APP",
+    "code": "poll.participate",
+    "module": "Poll Management",
+    "feature": "Poll Participation",
+    "action": "Participate in Poll",
+    "summary": "Cast a vote in an active poll by selecting allowed options before it expires.",
+    "purpose": "Allows targeted users (teachers, staff, students, parents) to submit their preferences and contribute to poll statistics.",
+    "who_can_use": [
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Student",
+        "Parent"
+    ],
+    "pre_conditions": [
+        "The poll must be in Running status (not expired).",
+        "The user must belong to the targeted User Types, Standards, or Batches."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Poll Details",
+            "description": "Locate the running poll in the list and click to open its details."
+        },
+        {
+            "step": 2,
+            "title": "View Options",
+            "description": "Review the poll question, description, and available options."
+        },
+        {
+            "step": 3,
+            "title": "Select Option(s)",
+            "description": "Select one or more options. The number of options chosen must not exceed the Maximum Selection Limit."
+        },
+        {
+            "step": 4,
+            "title": "Modify Choices if Needed",
+            "description": "Change selected options if you want to alter your choices before submitting."
+        },
+        {
+            "step": 5,
+            "title": "Submit Vote",
+            "description": "Click the Submit Vote button to record your choices."
+        }
+    ],
+    "validation": [
+        "The poll must not be expired.",
+        "Number of selected options must not exceed the Maximum Selection Limit.",
+        "A user can vote only once per poll unless the system permits revisions after submission."
+    ],
+    "warnings": [
+        "Ensure choices are reviewed carefully. Once submitted, your vote is recorded and may not be editable.",
+        "Voting is disabled automatically once the expiry date and time are reached."
+    ],
+    "notes": [
+        "After submission, the vote is recorded successfully in the database."
+    ],
+    "faq": [
+        {
+            "question": "Who can participate in a poll?",
+            "answer": "Teachers, Class Teachers, Authorized Staff, Students, and Parents who are assigned to the poll."
+        },
+        {
+            "question": "How do I cast my vote?",
+            "answer": "Open the poll details, select your option(s), and click the Submit Vote button."
+        },
+        {
+            "question": "Can I select multiple options?",
+            "answer": "Yes, you can select multiple options up to the configured Maximum Selection Limit."
+        },
+        {
+            "question": "Can I change my choices before submitting?",
+            "answer": "Yes. You can select and deselect options as needed before clicking the submit button."
+        },
+        {
+            "question": "Can I edit my vote after submission?",
+            "answer": "No. Once submitted, your vote is finalized and recorded successfully."
+        },
+        {
+            "question": "What happens if a poll expires?",
+            "answer": "Voting is disabled. The system prevents selections and hides the submit button."
+        },
+        {
+            "question": "How do I know if a poll is still running?",
+            "answer": "Running polls display under the Running tab, and they show the active time remaining before expiration."
+        },
+        {
+            "question": "What is the Maximum Selection Limit?",
+            "answer": "It is the maximum number of options you can select for that specific poll."
+        },
+        {
+            "question": "Why can't I select more options?",
+            "answer": "You have reached the Maximum Selection Limit set by the poll creator."
+        },
+        {
+            "question": "Why is the Submit Vote button disabled?",
+            "answer": "Verify that you have selected at least one option and that the poll has not expired."
+        },
+        {
+            "question": "Can Parents vote on behalf of students?",
+            "answer": "No, Parents and Students have separate accounts and cast votes independently based on who the poll targets."
+        },
+        {
+            "question": "Does my vote remain anonymous?",
+            "answer": "The system configures anonymity based on school settings. Check the poll details page for notes."
+        },
+        {
+            "question": "Where can I see the options selected by others?",
+            "answer": "You can view overall results percentage distributions if you have permission."
+        },
+        {
+            "question": "Can I vote from a mobile device?",
+            "answer": "Yes, the Web App supports poll participation across all responsive layouts."
+        },
+        {
+            "question": "How do I verify that my vote was recorded?",
+            "answer": "The system displays a success message once your vote is successfully submitted."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Submit button is not appearing.",
+            "solution": "Check if the poll has expired. If it has, voting is closed."
+        },
+        {
+            "issue": "Cannot select options.",
+            "solution": "Verify that you are logged in and that you are designated as a participant for this poll."
+        },
+        {
+            "issue": "Error message when submitting vote.",
+            "solution": "Ensure your network is active and refresh the page to try again."
+        }
+    ],
+    "related_actions": [
+        "View Poll List",
+        "View Poll Results"
+    ]
+}

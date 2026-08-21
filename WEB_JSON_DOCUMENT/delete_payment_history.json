@@ -1,0 +1,119 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_payment_history.delete",
+    "module": "Fees Payment History",
+    "feature": "Payment History Management",
+    "action": "Delete Payment History",
+    "summary": "Delete a payment history entry to handle invalid entries, errors, or failed payment instruments.",
+    "purpose": "Enables administrators and authorized staff to mark invalid transactions as deleted, automatically reversing the paid amounts and updating the student's pending balance.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the DELETE_COLLECTED_FEE permission.",
+        "The transaction record must currently be active (not already deleted)."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Click Delete Icon",
+            "description": "Navigate to the Fees Payment History page and click the 'Delete' (Trash) icon on the specific transaction row."
+        },
+        {
+            "step": 2,
+            "title": "Confirm Deletion",
+            "description": "Confirm the deletion action in the confirmation dialog that appears."
+        },
+        {
+            "step": 3,
+            "title": "Verify Rollback",
+            "description": "The transaction status changes to DELETED. The system reverses the paid amounts, instantly increasing the student's pending/outstanding balance by the deleted amount."
+        }
+    ],
+    "validation": [
+        "Once a transaction is marked as DELETED, it cannot be edited, cleared, or restored."
+    ],
+    "warnings": [
+        "Deleting a transaction will immediately increase the student's outstanding fees by the amount deleted. Ensure this action is warranted."
+    ],
+    "notes": [
+        "Deleting a transaction is permanent and recorded in the audit logs."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin delete payment history?",
+            "answer": "Yes, School master Admin can delete payment history."
+        },
+        {
+            "question": "Can Teacher delete payment history?",
+            "answer": "No, Teacher cannot delete payment history."
+        },
+        {
+            "question": "Can Class Teacher delete payment history?",
+            "answer": "No, Class Teacher cannot delete payment history."
+        },
+        {
+            "question": "Can Authorized Staff delete payment history?",
+            "answer": "Yes, Authorized Staff with required permissions can delete payment history."
+        },
+        {
+            "question": "Can Students delete payment history?",
+            "answer": "No, Students cannot delete payment history."
+        },
+        {
+            "question": "Can Parents delete payment history?",
+            "answer": "No, Parents cannot delete payment history."
+        },
+        {
+            "question": "What is the impact of deleting a payment record?",
+            "answer": "The transaction status changes to DELETED, the paid amount is reverted, and the student's outstanding balance increases by the deleted amount."
+        },
+        {
+            "question": "Can a deleted payment record be recovered?",
+            "answer": "No, deletion is permanent. If done in error, the fee must be collected again through the Fees Collection module."
+        },
+        {
+            "question": "Does deleting a payment affect accounting reports?",
+            "answer": "Yes, it reverses the collected funds from the financial records and increases outstanding dues."
+        },
+        {
+            "question": "Is there a confirmation prompt before deletion?",
+            "answer": "Yes, a deletion dialog will appear asking you to confirm the action to avoid accidental deletions."
+        },
+        {
+            "question": "What permission is required for staff to delete payment history?",
+            "answer": "Authorized staff need the DELETE_COLLECTED_FEE permission assigned to their role."
+        },
+        {
+            "question": "Where do I find the delete option?",
+            "answer": "The delete (Trash) icon is located in the action column of each transaction row."
+        },
+        {
+            "question": "Can parents see that a transaction was deleted?",
+            "answer": "The transaction is removed or shown as deleted in the portals, and the outstanding balance will reflect the reverted amount."
+        },
+        {
+            "question": "Are there audit logs kept for deleted payments?",
+            "answer": "Yes, the system tracks and logs the user who deleted the transaction along with the timestamp."
+        },
+        {
+            "question": "Can I delete a pending/uncleared payment?",
+            "answer": "Yes, pending instruments like uncleared cheques or pending UPI transactions can be deleted if they fail or are invalid."
+        },
+        {
+            "question": "What happens to the invoice associated with a deleted payment?",
+            "answer": "The invoice is invalidated and marked as deleted, reversing all allocations."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is not clickable or hidden.",
+            "solution": "Verify that your account has the DELETE_COLLECTED_FEE permission. If you have the permission, check if the transaction is already in a DELETED state."
+        }
+    ],
+    "related_actions": [
+        "View Payment History List",
+        "Edit Payment History"
+    ]
+}

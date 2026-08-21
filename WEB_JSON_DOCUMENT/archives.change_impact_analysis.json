@@ -1,0 +1,297 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.change_impact_analysis",
+    "module": "Archives",
+    "feature": "Change Management",
+    "action": "Archives Change Impact Analysis",
+    "summary": "Defines the areas that must be verified when changes are made to the Archives module.",
+    "purpose": "Ensures any modification in Archives does not negatively impact student migration, academic transition, import workflows, and related modules.",
+    "who_can_use": [
+        "Developers",
+        "QA Engineers",
+        "Product Managers",
+        "System Administrators"
+    ],
+    "overview": {
+        "description": "Change Impact Analysis identifies affected features, integrations, and workflows when Archives functionality is modified.",
+        "main_goal": [
+            "Prevent migration issues.",
+            "Maintain student data consistency.",
+            "Verify academic transition workflows.",
+            "Ensure permission security."
+        ]
+    },
+    "impact_areas": [
+        {
+            "area": "Archive Student Listing",
+            "impact": [
+                "Archive record visibility.",
+                "Student filtering.",
+                "Pagination and sorting.",
+                "Archive status display."
+            ],
+            "verification": [
+                "Verify archived students load correctly.",
+                "Verify institute-wise data isolation.",
+                "Verify academic year filtering."
+            ]
+        },
+        {
+            "area": "Academic Year Selection",
+            "impact": [
+                "Current year selection.",
+                "Previous year selection.",
+                "Target year selection."
+            ],
+            "verification": [
+                "Verify academic year dropdown.",
+                "Verify correct records load for selected year."
+            ]
+        },
+        {
+            "area": "Archive Filters",
+            "impact": [
+                "Board filter.",
+                "Medium filter.",
+                "Standard filter.",
+                "Batch/Division filter."
+            ],
+            "verification": [
+                "Verify dependent filter loading.",
+                "Verify filtered records accuracy."
+            ]
+        },
+        {
+            "area": "Student Archive Flow",
+            "impact": [
+                "Student archive creation.",
+                "Draft status handling.",
+                "Pending academic mapping."
+            ],
+            "verification": [
+                "Verify students enter archive correctly.",
+                "Verify archive status management."
+            ]
+        },
+        {
+            "area": "Clone To Next Year Integration",
+            "impact": [
+                "Clone data selection.",
+                "User Institute Meta cloning.",
+                "Academic mapping preparation."
+            ],
+            "verification": [
+                "Verify clone execution.",
+                "Verify required data availability.",
+                "Verify archive workflow after cloning."
+            ]
+        },
+        {
+            "area": "Convert Into New Year",
+            "impact": [
+                "Academic year activation.",
+                "Cloned data conversion.",
+                "Student availability."
+            ],
+            "verification": [
+                "Verify conversion process.",
+                "Verify academic mapping updates."
+            ]
+        },
+        {
+            "area": "Student Movement",
+            "impact": [
+                "Student migration.",
+                "Target academic structure assignment.",
+                "Batch assignment."
+            ],
+            "verification": [
+                "Verify movement validation.",
+                "Verify User Institute Meta update.",
+                "Verify student activation."
+            ]
+        },
+        {
+            "area": "Add Student Integration",
+            "impact": [
+                "New student creation.",
+                "Imported student handling.",
+                "Archive processing."
+            ],
+            "verification": [
+                "Verify student import workflow.",
+                "Verify pending students appear in Archives."
+            ]
+        },
+        {
+            "area": "Government Data Import",
+            "impact": [
+                "UDISE import.",
+                "SS Gujarat import.",
+                "External student data processing."
+            ],
+            "verification": [
+                "Verify data validation.",
+                "Verify duplicate handling.",
+                "Verify archive movement."
+            ]
+        },
+        {
+            "area": "Permission Based Access",
+            "impact": [
+                "Archive visibility.",
+                "Student movement permission.",
+                "Import permission.",
+                "Migration permissions."
+            ],
+            "verification": [
+                "Verify role-based access.",
+                "Verify restricted actions.",
+                "Verify backend permission validation."
+            ]
+        }
+    ],
+    "dependent_modules": [
+        {
+            "module": "Student Management",
+            "impact": "Student creation and academic mapping."
+        },
+        {
+            "module": "Clone To Next Year",
+            "impact": "Academic data preparation."
+        },
+        {
+            "module": "Academic Year Management",
+            "impact": "Year transition workflow."
+        },
+        {
+            "module": "User Institute Meta",
+            "impact": "Student academic relationship mapping."
+        },
+        {
+            "module": "Role & Permission Management",
+            "impact": "Access control."
+        }
+    ],
+    "testing_checklist": [
+        "Archive student list loading",
+        "Academic year filtering",
+        "Board filtering",
+        "Medium filtering",
+        "Standard filtering",
+        "Batch filtering",
+        "Student detail viewing",
+        "Student archive flow",
+        "Clone To Next Year integration",
+        "User Institute Meta cloning",
+        "Convert Into New Year process",
+        "Student movement flow",
+        "Target academic structure validation",
+        "Add Student integration",
+        "UDISE import flow",
+        "SS Gujarat import flow",
+        "Duplicate student validation",
+        "Permission validation",
+        "Error handling",
+        "Loading states",
+        "Empty states"
+    ],
+    "regression_impact": [
+        {
+            "change": "Archive Listing Changes",
+            "affected_features": [
+                "Filters",
+                "Student Details",
+                "Pagination"
+            ]
+        },
+        {
+            "change": "Academic Mapping Changes",
+            "affected_features": [
+                "Student Movement",
+                "Clone Flow",
+                "Conversion"
+            ]
+        },
+        {
+            "change": "Permission Changes",
+            "affected_features": [
+                "Archive Access",
+                "Import",
+                "Movement"
+            ]
+        },
+        {
+            "change": "Student Import Changes",
+            "affected_features": [
+                "Add Student",
+                "Government Import",
+                "Archive Processing"
+            ]
+        }
+    ],
+    "risk_areas": [
+        "Incorrect student academic placement.",
+        "Loss of student migration data.",
+        "Duplicate student creation.",
+        "Unauthorized archive access.",
+        "Incorrect academic year mapping.",
+        "Incomplete conversion process."
+    ],
+    "validation_rules": [
+        "Existing student records should remain unchanged.",
+        "Archive workflow should remain consistent.",
+        "Migration actions should maintain data integrity.",
+        "Permission restrictions should continue working.",
+        "Academic mapping should remain accurate."
+    ],
+    "notes": [
+        "Archives is a critical academic migration module.",
+        "Any changes should be tested with academic transition scenarios.",
+        "Student movement and mapping require high regression coverage.",
+        "Integration testing is required with related modules.",
+        "Permission changes require security validation."
+    ],
+    "faq": [
+        {
+            "question": "What is Archives Change Impact Analysis?",
+            "answer": "It identifies features and modules affected by Archives changes."
+        },
+        {
+            "question": "Why is impact analysis required?",
+            "answer": "Because Archives affects student migration and academic transition workflows."
+        },
+        {
+            "question": "Which modules are affected by Archives changes?",
+            "answer": "Student Management, Clone To Next Year, Academic Year Management, and Permission modules are affected."
+        },
+        {
+            "question": "What should be tested after Archives changes?",
+            "answer": "Archive listing, filters, movement, imports, permissions, and migration flows should be tested."
+        },
+        {
+            "question": "Can Archives changes affect student data?",
+            "answer": "Yes, incorrect changes may affect academic mapping and migration."
+        },
+        {
+            "question": "Why is User Institute Meta important?",
+            "answer": "It maintains student academic mapping information."
+        },
+        {
+            "question": "Should permission changes be tested?",
+            "answer": "Yes, permission validation is required for security."
+        },
+        {
+            "question": "Does Archives require regression testing?",
+            "answer": "Yes, due to multiple module dependencies."
+        },
+        {
+            "question": "What is the highest risk area?",
+            "answer": "Student movement and academic mapping changes."
+        },
+        {
+            "question": "Who uses impact analysis?",
+            "answer": "Development, QA, product, and administration teams."
+        }
+    ]
+}

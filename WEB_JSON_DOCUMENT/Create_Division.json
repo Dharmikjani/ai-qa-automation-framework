@@ -1,0 +1,194 @@
+{
+  "application": "WEB_APP",
+  "code": "division.create",
+  "module": "Manage Division / Batch",
+  "feature": "Manage Division / Batch",
+  "action": "Create Division / Batch",
+  "summary": "Create one or more divisions for selected standards under a specific Shift Type and Slot.",
+  "purpose": "Allows authorized administrators to create multiple divisions for one or more standards by selecting a Shift Type, Slot, and required division count. The system automatically generates unique division names for each standard.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to create divisions.",
+    "Standards must already exist in the system.",
+    "Active Shift Types must be configured in School Working Days & Time.",
+    "At least one Slot must exist for the selected Shift Type.",
+    "The selected Shift Type and Slot must be active.",
+    "Eligible Standards must be available for division creation."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Click Create Division",
+      "description": "Click the Create button to open the division creation screen."
+    },
+    {
+      "step": 3,
+      "title": "Select Shift Type",
+      "description": "Choose the required Shift Type such as Morning or Noon."
+    },
+    {
+      "step": 4,
+      "title": "Select Slot",
+      "description": "Select the Slot available for the selected Shift Type."
+    },
+    {
+      "step": 5,
+      "title": "Configure Division Count",
+      "description": "Select the required division count for each displayed Standard using the Division Count Selector."
+    },
+    {
+      "step": 6,
+      "title": "Review Division Configuration",
+      "description": "Verify the selected Shift Type, Slot, Standards, and Division Counts before submission."
+    },
+    {
+      "step": 7,
+      "title": "Submit",
+      "description": "Click Submit to automatically create the required divisions with unique division names."
+    }
+  ],
+  "validation": [
+    "Shift Type is mandatory.",
+    "Slot is mandatory.",
+    "A valid Division Count must be selected for each Standard.",
+    "Division Count cannot be less than the existing minimum required divisions.",
+    "Division names are generated automatically.",
+    "Division names must remain unique within each Standard.",
+    "Duplicate division names cannot be created."
+  ],
+  "warnings": [
+    "Division Count cannot be decreased below the number of existing divisions.",
+    "Only additional divisions can be created for Standards with existing divisions.",
+    "Verify the selected Shift Type and Slot before submitting.",
+    "Created divisions become part of the institute's academic structure."
+  ],
+  "notes": [
+    "Eligible Standards are displayed automatically after selecting the Shift Type and Slot.",
+    "Available Division Names such as A, B, C, and D are generated automatically by the system.",
+    "Division creation supports multiple Standards in a single operation.",
+    "Only active Shift Types and Slots are available for selection."
+  ],
+  "faq": [
+    {
+      "question": "What is Create Division?",
+      "answer": "It allows administrators to create one or more divisions for selected Standards under a specific Shift Type and Slot."
+    },
+    {
+      "question": "Who can create divisions?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can create divisions."
+    },
+    {
+      "question": "Can I create divisions for multiple Standards at once?",
+      "answer": "Yes. Multiple Standards can be configured during a single division creation process."
+    },
+    {
+      "question": "How are division names generated?",
+      "answer": "The system automatically generates unique division names such as A, B, C, and D."
+    },
+    {
+      "question": "Can I manually enter the division name?",
+      "answer": "No. Division names are generated automatically by the system."
+    },
+    {
+      "question": "Why can't I reduce the Division Count?",
+      "answer": "The system does not allow reducing the Division Count below the number of existing divisions."
+    },
+    {
+      "question": "What happens after selecting a Shift Type?",
+      "answer": "The Slot list is automatically populated with slots available for the selected Shift Type."
+    },
+    {
+      "question": "Can duplicate division names be created?",
+      "answer": "No. Division names are automatically generated and remain unique within each Standard."
+    },
+    {
+      "question": "What happens after clicking Submit?",
+      "answer": "The required divisions are created automatically and assigned unique division names."
+    },
+    {
+      "question": "Why can't I see my Standard?",
+      "answer": "Only eligible Standards associated with the selected Shift Type and Slot are displayed."
+    },
+    {
+      "question": "Can School Master Admin create a Division / Batch?",
+      "answer": "Yes. School Master Admin can create a Division / Batch."
+    },
+    {
+      "question": "Can Authorized Admin Staff create a Division / Batch?",
+      "answer": "Yes. Authorized Admin Staff can create a Division / Batch if they have the required permission."
+    },
+    {
+      "question": "Can Teacher create a Division / Batch?",
+      "answer": "No. Teachers cannot create a Division / Batch."
+    },
+    {
+      "question": "Can Class Teacher create a Division / Batch?",
+      "answer": "No. Class Teachers cannot create a Division / Batch."
+    },
+    {
+      "question": "Can Student create a Division / Batch?",
+      "answer": "No. Students cannot create a Division / Batch."
+    },
+    {
+      "question": "Can Parent create a Division / Batch?",
+      "answer": "No. Parents cannot create a Division / Batch."
+    },
+    {
+      "question": "Can I create Division / Batch for multiple Standards at the same time?",
+      "answer": "Yes. Multiple Standards can be configured during a single Division / Batch creation process."
+    },
+    {
+      "question": "Can I manually enter the Division / Batch name?",
+      "answer": "No. Division / Batch names are generated automatically by the system."
+    },
+    {
+      "question": "Can I reduce the Division Count below the existing number of divisions?",
+      "answer": "No. The Division Count cannot be reduced below the number of existing divisions."
+    },
+    {
+      "question": "Can duplicate Division / Batch names be created?",
+      "answer": "No. Division / Batch names are automatically generated and remain unique within each Standard."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Shift Type is not available.",
+      "solution": "Verify that active Shift Types are configured in School Working Days & Time."
+    },
+    {
+      "issue": "Slot list is empty.",
+      "solution": "Ensure that Slots exist for the selected Shift Type."
+    },
+    {
+      "issue": "Unable to create divisions.",
+      "solution": "Verify that all mandatory fields are completed and valid Division Counts are selected."
+    },
+    {
+      "issue": "Division Count cannot be reduced.",
+      "solution": "Existing divisions cannot be removed through the Division Count selector."
+    },
+    {
+      "issue": "Standard is not displayed.",
+      "solution": "Verify that the Standard is eligible for the selected Shift Type and Slot."
+    }
+  ],
+  "related_actions": [
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

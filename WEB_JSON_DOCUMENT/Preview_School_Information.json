@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.preview.view",
+  "module": "Complete School Information",
+  "feature": "School Information Preview",
+  "action": "Preview School Information",
+  "summary": "Preview the complete school profile before publishing or saving the latest information.",
+  "purpose": "Allows users to review all configured school information, including profile details, infrastructure, trust information, principal details, teachers, administrative staff, and other configured sections in a single read-only preview before finalizing changes.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to preview School Information.",
+    "The school profile must already exist.",
+    "At least one section of School Information must be available.",
+    "A School master Admin can preview the complete School Information.",
+    "An Authorized Admin Staff member can preview School Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Click Preview",
+      "description": "Select the Preview School Information option."
+    },
+    {
+      "step": 3,
+      "title": "Load School Information",
+      "description": "The system loads all available school profile sections into a preview page."
+    },
+    {
+      "step": 4,
+      "title": "Review School Profile",
+      "description": "Review all available information including school profile, academic details, trust information, trustees, principal, teachers, administrative staff, building information, co-infrastructure, gallery, banners, and other configured sections."
+    },
+    {
+      "step": 5,
+      "title": "Verify Information",
+      "description": "Confirm that all displayed information is accurate and complete."
+    },
+    {
+      "step": 6,
+      "title": "Close Preview",
+      "description": "Close the preview or return to editing if additional changes are required."
+    }
+  ],
+  "validation": [
+    "The user must have permission to preview School Information.",
+    "The school profile must exist.",
+    "The preview should display the latest saved information.",
+    "Previewing School Information does not modify any records."
+  ],
+  "warnings": [
+    "Preview School Information is displayed in read-only mode.",
+    "No information can be edited directly from the preview screen.",
+    "Unsaved changes may not appear in the preview depending on system configuration.",
+    "Previewing School Information does not publish or save any changes."
+  ],
+  "notes": [
+    "The preview displays the latest available school information.",
+    "Only configured sections are displayed in the preview.",
+    "Preview helps users verify information before publishing or completing the school profile.",
+    "Only authorized users can access the School Information Preview.",
+    "Previewing is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Preview School Information?",
+      "answer": "It allows authorized users to review the complete school profile before publishing or finalizing the information."
+    },
+    {
+      "question": "Who can preview School Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can preview School Information."
+    },
+    {
+      "question": "What information is displayed in the preview?",
+      "answer": "The preview displays all configured school information, including profile details, academic information, trust information, trustees, principal, teachers, administrative staff, building information, co-infrastructure, gallery, banners, and other available sections."
+    },
+    {
+      "question": "Can I edit information from the preview page?",
+      "answer": "No. The preview page is available in read-only mode."
+    },
+    {
+      "question": "Does the preview display the latest saved information?",
+      "answer": "Yes. The preview displays the latest available saved information."
+    },
+    {
+      "question": "Can I review all school sections together?",
+      "answer": "Yes. The preview combines all configured school profile sections into a single view."
+    },
+    {
+      "question": "Does previewing save my changes?",
+      "answer": "No. Previewing School Information does not save or publish any changes."
+    },
+    {
+      "question": "Can I return to editing after previewing?",
+      "answer": "Yes. Users can close the preview and continue editing if required."
+    },
+    {
+      "question": "Why are some sections missing in the preview?",
+      "answer": "Only configured and available school information is displayed."
+    },
+    {
+      "question": "Can I print the School Information Preview?",
+      "answer": "The availability of print functionality depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin preview complete School Information?",
+      "answer": "Yes. School Master Admin can preview the complete school profile."
+    },
+    {
+      "question": "Can Authorized Admin Staff preview School Information?",
+      "answer": "Yes. Authorized Admin Staff can preview School Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers preview School Information?",
+      "answer": "No. Teachers do not have permission to access the School Information Preview."
+    },
+    {
+      "question": "Can Students preview School Information?",
+      "answer": "No. Students do not have permission to access the School Information Preview."
+    },
+    {
+      "question": "Can Parents preview School Information?",
+      "answer": "No. Parents do not have permission to access the School Information Preview."
+    },
+    {
+      "question": "What happens after previewing School Information?",
+      "answer": "Users can verify the displayed information and either return to editing or proceed with the next configured workflow."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "School Information Preview is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to preview School Information."
+    },
+    {
+      "issue": "Some school sections are missing.",
+      "solution": "Only configured and available school information is displayed in the preview."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page or save the latest changes before opening the preview."
+    },
+    {
+      "issue": "Unable to access School Information Preview.",
+      "solution": "Verify that your account has permission to preview School Information."
+    },
+    {
+      "issue": "Latest updates are not visible in the preview.",
+      "solution": "Ensure that the latest changes have been successfully saved before opening the preview."
+    }
+  ],
+  "related_actions": [
+    "View Complete School Information",
+    "View School Information",
+    "Edit School Information",
+    "View Profile Completion Progress",
+    "Publish School Information",
+    "View School Profile"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.bulk.delete",
+    "module": "Exam Management",
+    "feature": "Bulk Exam Management",
+    "action": "Delete Bulk Exam",
+    "summary": "Delete an existing bulk examination that is no longer required.",
+    "purpose": "Allows authorized users to permanently remove a bulk examination and its associated records from the system when it is no longer needed or was created by mistake.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to delete bulk exams.",
+        "The bulk exam must already exist.",
+        "The bulk exam must be eligible for deletion according to the system rules.",
+        "The user should verify that deleting the exam will not impact ongoing examination activities.",
+        "A Teacher can delete bulk exams only for the standards assigned to them.",
+        "A Class teacher can delete bulk exams only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Bulk Exam Management",
+            "description": "Navigate to the Exam Management module and open the Bulk Exam Management screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Bulk Exam",
+            "description": "Find the bulk exam you want to delete from the available list."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Click the Delete icon or button corresponding to the selected bulk exam."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Deletion",
+            "description": "Review the confirmation message and confirm that you want to permanently delete the bulk exam."
+        },
+        {
+            "step": 5,
+            "title": "Delete the Bulk Exam",
+            "description": "The system permanently removes the selected bulk exam from the system after confirmation."
+        }
+    ],
+    "validation": [
+        "The bulk exam must exist before it can be deleted.",
+        "The user must have permission to delete bulk exams.",
+        "Only bulk exams that satisfy the system's deletion rules can be removed.",
+        "User confirmation is required before permanent deletion."
+    ],
+    "warnings": [
+        "Deleting a bulk exam is a permanent action and cannot be undone.",
+        "The deleted bulk exam will no longer be available for any associated standards.",
+        "Deleting a bulk exam may affect related exam schedules, subjects, and result management.",
+        "Verify that the selected bulk exam is no longer required before confirming deletion."
+    ],
+    "notes": [
+        "Only authorized users can delete bulk exams.",
+        "The system may prevent deletion if the exam is already being used in other examination processes.",
+        "Deletion permanently removes the bulk exam from the system.",
+        "Review all associated examination activities before deleting a bulk exam."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Bulk Exam?",
+            "answer": "Delete Bulk Exam allows authorized users to permanently remove an existing bulk examination from the system."
+        },
+        {
+            "question": "Who can delete a bulk exam?",
+            "answer": "Only users with the required exam management permissions can delete bulk exams."
+        },
+        {
+            "question": "Is deleting a bulk exam permanent?",
+            "answer": "Yes. Once a bulk exam is deleted, it cannot be recovered through the application."
+        },
+        {
+            "question": "Will I be asked for confirmation before deleting?",
+            "answer": "Yes. The system displays a confirmation dialog before permanently deleting the bulk exam."
+        },
+        {
+            "question": "Can I delete a bulk exam that is already being used?",
+            "answer": "It depends on the system rules. The application may prevent deletion if the exam is linked to other examination activities."
+        },
+        {
+            "question": "Will deleting a bulk exam remove it for all associated standards?",
+            "answer": "Yes. The bulk exam is removed for every standard associated with it."
+        },
+        {
+            "question": "Can I restore a deleted bulk exam?",
+            "answer": "No. A deleted bulk exam cannot be restored unless it is created again."
+        },
+        {
+            "question": "Why can't I see the Delete button?",
+            "answer": "The Delete option may be hidden because you do not have sufficient permissions or the exam cannot be deleted due to system restrictions."
+        },
+        {
+            "question": "What should I verify before deleting a bulk exam?",
+            "answer": "Ensure the bulk exam is no longer required and that deleting it will not affect ongoing examination activities."
+        },
+        {
+            "question": "What should I do if I accidentally delete a bulk exam?",
+            "answer": "Since deletion is permanent, you must create the bulk exam again if it is still required."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Delete button is not visible.",
+            "solution": "Verify that you have permission to delete bulk exams and that the exam is eligible for deletion."
+        },
+        {
+            "issue": "The system does not allow the bulk exam to be deleted.",
+            "solution": "Check whether the bulk exam is associated with other examination activities or restricted by system rules."
+        },
+        {
+            "issue": "Nothing happens after confirming deletion.",
+            "solution": "Refresh the page and verify whether the bulk exam still exists. If the issue continues, contact the system administrator."
+        },
+        {
+            "issue": "The wrong bulk exam was deleted.",
+            "solution": "Deleted bulk exams cannot be restored. Create a new bulk exam with the required details."
+        },
+        {
+            "issue": "An access denied message appears while deleting.",
+            "solution": "Verify that your account has the required permission to delete bulk exams."
+        }
+    ],
+    "related_actions": [
+        "Create Bulk Exam",
+        "View Bulk Exam",
+        "Edit Bulk Exam",
+        "Schedule Exam Timetable",
+        "Add Subjects to Exam"
+    ]
+}

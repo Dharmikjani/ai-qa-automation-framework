@@ -1,0 +1,173 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.academic_information.edit",
+  "module": "School Profile",
+  "feature": "Academic Information",
+  "action": "Edit Academic Information",
+  "summary": "Update the school's academic structure by selecting Standards and assigning Subjects based on the configured Board of Education and Medium of Instruction.",
+  "purpose": "Allows authorized users to maintain the school's academic structure by selecting applicable Standards and assigning Subjects from the active academic hierarchy configured in the Entity Master Module.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to edit Academic Information.",
+    "The school's Basic Information must be saved successfully.",
+    "The Board of Education and Medium of Instruction must already be configured.",
+    "Active Standards and Subjects must exist in the Entity Master Module.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Academic Information",
+      "description": "Select the Academic Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Edit",
+      "description": "Click the Edit option to modify the academic configuration."
+    },
+    {
+      "step": 4,
+      "title": "Select Standards",
+      "description": "Choose the Standards that should be available for the school."
+    },
+    {
+      "step": 5,
+      "title": "Select Subjects",
+      "description": "Assign the required Subjects for each selected Standard."
+    },
+    {
+      "step": 6,
+      "title": "Review Academic Configuration",
+      "description": "Verify the selected Standards and Subjects before saving."
+    },
+    {
+      "step": 7,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the Academic Information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit Academic Information.",
+    "The Board of Education and Medium of Instruction must already be configured.",
+    "At least one Standard must be selected.",
+    "Each selected Standard should have the required Subjects assigned.",
+    "Only active Standards and Subjects from the Entity Master Module can be selected."
+  ],
+  "warnings": [
+    "Board of Education and Medium of Instruction cannot be modified from this screen.",
+    "Only Standards and Subjects mapped to the configured Board and Medium are available.",
+    "Changes to Academic Information may affect academic activities throughout the system.",
+    "Review the selected Standards and Subjects carefully before saving."
+  ],
+  "notes": [
+    "Academic Information is maintained using the academic hierarchy configured in the Entity Master Module.",
+    "Only active Standards and Subjects are available for selection.",
+    "Board of Education and Medium of Instruction remain read-only after configuration.",
+    "Changes become effective after the updated Academic Information is saved.",
+    "Only authorized users can modify the school's Academic Information."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Academic Information?",
+      "answer": "It allows authorized users to update the school's academic structure by selecting Standards and assigning Subjects."
+    },
+    {
+      "question": "Who can edit Academic Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can edit Academic Information."
+    },
+    {
+      "question": "What can be edited in Academic Information?",
+      "answer": "Users can select Standards and assign Subjects for the school."
+    },
+    {
+      "question": "Can I change the Board of Education from this screen?",
+      "answer": "No. The Board of Education becomes read-only after configuration."
+    },
+    {
+      "question": "Can I change the Medium of Instruction?",
+      "answer": "No. The Medium of Instruction becomes read-only after configuration."
+    },
+    {
+      "question": "Where do the available Standards come from?",
+      "answer": "Standards are loaded from the active academic hierarchy configured in the Entity Master Module."
+    },
+    {
+      "question": "Where do the available Subjects come from?",
+      "answer": "Subjects are loaded based on the selected Standards from the active academic hierarchy."
+    },
+    {
+      "question": "Is selecting at least one Standard mandatory?",
+      "answer": "Yes. At least one Standard must be selected before saving."
+    },
+    {
+      "question": "Can I remove previously selected Standards?",
+      "answer": "Yes. Authorized users can update the selected Standards before saving."
+    },
+    {
+      "question": "When do the changes become effective?",
+      "answer": "The updated Academic Information becomes effective after it is successfully saved."
+    },
+    {
+      "question": "Can School Master Admin edit Academic Information?",
+      "answer": "Yes. School Master Admin has full permission to edit Academic Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit Academic Information?",
+      "answer": "Yes. Authorized Admin Staff can edit Academic Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers edit Academic Information?",
+      "answer": "No. Teachers have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Students edit Academic Information?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents edit Academic Information?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "Why can't I see some Standards or Subjects?",
+      "answer": "Only active Standards and Subjects mapped to the configured Board and Medium are available for selection."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save Academic Information.",
+      "solution": "Verify that at least one Standard is selected and all required Subjects are assigned."
+    },
+    {
+      "issue": "Standards are not displayed.",
+      "solution": "Verify that active Standards exist in the Entity Master Module for the configured Board and Medium."
+    },
+    {
+      "issue": "Subjects are missing.",
+      "solution": "Ensure that active Subjects are mapped to the selected Standards."
+    },
+    {
+      "issue": "Board of Education or Medium of Instruction cannot be edited.",
+      "solution": "This is expected because both fields become read-only after configuration."
+    },
+    {
+      "issue": "Changes are not visible.",
+      "solution": "Refresh the School Profile after successfully saving the updated Academic Information."
+    }
+  ],
+  "related_actions": [
+    "View Academic Information",
+    "Configure Board of Education",
+    "Configure Medium of Instruction",
+    "View Board Configuration Status",
+    "Select Standards",
+    "Add Subject to Standard",
+    "Select Subjects"
+  ]
+}

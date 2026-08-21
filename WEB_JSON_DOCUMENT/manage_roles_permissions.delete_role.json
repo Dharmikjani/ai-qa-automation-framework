@@ -1,0 +1,244 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.delete_role",
+    "module": "Manage Roles & Permissions",
+    "feature": "Role Management",
+    "action": "Delete Role",
+    "summary": "Allows authorized users to remove custom roles from the system after confirmation.",
+    "purpose": "Provides controlled removal of unnecessary custom roles while protecting system default roles.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Permission Delete Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Permission Delete Permission.",
+        "Role must exist.",
+        "Selected role must be eligible for deletion."
+    ],
+    "access_rules": [
+        {
+            "condition": "Permission Delete Permission Available",
+            "result": "User can delete custom roles."
+        },
+        {
+            "condition": "Permission Delete Permission Not Available",
+            "result": "Delete action is restricted."
+        },
+        {
+            "condition": "Default Role Selected",
+            "result": "Role deletion is not allowed."
+        }
+    ],
+    "deletable_role_types": [
+        {
+            "type": "Custom Role",
+            "status": "Deletable",
+            "description": "Administrator-created roles can be removed."
+        },
+        {
+            "type": "Default Role",
+            "status": "Protected",
+            "description": "System-created roles cannot be deleted."
+        }
+    ],
+    "delete_role_flow": [
+        {
+            "step": 1,
+            "title": "Select Custom Role",
+            "description": "User selects a custom role from the role list."
+        },
+        {
+            "step": 2,
+            "title": "Click Delete",
+            "description": "User clicks delete role action."
+        },
+        {
+            "step": 3,
+            "title": "Display Confirmation Popup",
+            "description": "System displays confirmation dialog before deletion."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Deletion",
+            "description": "User confirms role deletion."
+        },
+        {
+            "step": 5,
+            "title": "Validate Request",
+            "description": "System validates permission and role eligibility."
+        },
+        {
+            "step": 6,
+            "title": "Delete Role",
+            "description": "System removes the selected custom role."
+        },
+        {
+            "step": 7,
+            "title": "Refresh Role List",
+            "description": "Deleted role is removed from role selection panel."
+        }
+    ],
+    "confirmation_popup": {
+        "purpose": "Prevents accidental role deletion.",
+        "display_information": [
+            "Role Name",
+            "Deletion Warning",
+            "Confirm Action",
+            "Cancel Action"
+        ]
+    },
+    "deletion_behavior": [
+        {
+            "condition": "Deletion Confirmed",
+            "result": [
+                "Role is removed successfully.",
+                "Role list is refreshed.",
+                "Deleted role is no longer available."
+            ]
+        },
+        {
+            "condition": "Deletion Cancelled",
+            "result": [
+                "Role remains unchanged.",
+                "User returns to role management screen."
+            ]
+        }
+    ],
+    "role_assignment_impact": [
+        {
+            "scenario": "Role Assigned To Users",
+            "behavior": [
+                "System should validate assigned users.",
+                "Role deletion should follow configured business rules."
+            ]
+        },
+        {
+            "scenario": "Role Not Assigned",
+            "behavior": [
+                "Role can be removed after confirmation."
+            ]
+        }
+    ],
+    "validation": [
+        "User must have Permission Delete Permission.",
+        "Only custom roles can be deleted.",
+        "Default roles must remain protected.",
+        "Confirmation must be completed before deletion.",
+        "Deleted role should not appear in role list."
+    ],
+    "security_rules": [
+        "Unauthorized users cannot delete roles.",
+        "Default system roles cannot be removed.",
+        "Deletion actions should be audited.",
+        "Role deletion should not remove unrelated permission records."
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Deletion Processing",
+            "result": [
+                "Display loading state.",
+                "Prevent duplicate delete requests."
+            ]
+        }
+    ],
+    "error_handling": [
+        {
+            "error": "Delete Permission Missing",
+            "behavior": "Display permission validation error."
+        },
+        {
+            "error": "Role Deletion Failed",
+            "behavior": "Display deletion failure message."
+        },
+        {
+            "error": "Protected Role Deletion Attempt",
+            "behavior": "Display default role protection message."
+        }
+    ],
+    "warnings": [
+        "Deleting roles can affect users assigned to that role.",
+        "Default roles should never be deleted.",
+        "Deletion should be performed only after verification.",
+        "Role removal may change user access availability."
+    ],
+    "notes": [
+        "Delete Role is available only for custom roles.",
+        "Confirmation is required before permanent deletion.",
+        "Role deletion should follow permission-based access.",
+        "Default role protection prevents system access issues.",
+        "Impact on assigned users should be considered before deletion."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Role?",
+            "answer": "It allows authorized users to remove custom roles from the system."
+        },
+        {
+            "question": "Who can delete roles?",
+            "answer": "Users with Permission Delete Permission can delete custom roles."
+        },
+        {
+            "question": "Can default roles be deleted?",
+            "answer": "No, default system roles cannot be deleted."
+        },
+        {
+            "question": "Is confirmation required before deletion?",
+            "answer": "Yes, a confirmation popup is displayed before deletion."
+        },
+        {
+            "question": "What happens after deleting a role?",
+            "answer": "The role is removed and the role list is refreshed."
+        },
+        {
+            "question": "Can a user delete roles without permission?",
+            "answer": "No, permission validation blocks unauthorized deletion."
+        },
+        {
+            "question": "What happens if deletion is cancelled?",
+            "answer": "The role remains unchanged."
+        },
+        {
+            "question": "Can deleting a role affect users?",
+            "answer": "Yes, users assigned to that role may lose access based on system rules."
+        },
+        {
+            "question": "Why is delete option unavailable?",
+            "answer": "Verify delete permission and role type."
+        },
+        {
+            "question": "Why did role deletion fail?",
+            "answer": "Verify permission access, role status, and system availability."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is not visible.",
+            "solution": "Verify Permission Delete Permission."
+        },
+        {
+            "issue": "Default role cannot be deleted.",
+            "solution": "Default roles are protected by system rules."
+        },
+        {
+            "issue": "Role deletion failed.",
+            "solution": "Verify role status and deletion permissions."
+        },
+        {
+            "issue": "Deleted role still appears.",
+            "solution": "Refresh role list and verify deletion completion."
+        },
+        {
+            "issue": "Users are affected after role deletion.",
+            "solution": "Review role assignment and migration rules."
+        }
+    ],
+    "related_actions": [
+        "Add New Role",
+        "Edit Role Permissions",
+        "Reset Default Roles",
+        "Role Selection Panel",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

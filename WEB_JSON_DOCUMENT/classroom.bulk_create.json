@@ -1,0 +1,125 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.bulk_create",
+    "module": "Classroom",
+    "feature": "Bulk Creation",
+    "action": "Bulk Create Floors & Classrooms",
+    "summary": "Configure multiple floors and classrooms simultaneously during initial setup or school expansion.",
+    "purpose": "Enables administrators to set up the school floor plan and auto-generate rooms in one operation, minimizing repetitive manual data entry.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage the classroom configuration."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Setup Screen",
+            "description": "Navigate to the Classroom module and open the Bulk Create floors & classrooms screen."
+        },
+        {
+            "step": 2,
+            "title": "Define Number of Floors",
+            "description": "If no floor configuration exists, enter the total number of floors."
+        },
+        {
+            "step": 3,
+            "title": "Add or Configure Floors",
+            "description": "Click 'Add Floor' to add floors dynamically. Enter Floor Name, Number of Classrooms, and Starting Room Number for each floor."
+        },
+        {
+            "step": 4,
+            "title": "Generate Classroom Entries",
+            "description": "The system automatically generates classroom entries with sequential room numbers for each floor."
+        },
+        {
+            "step": 5,
+            "title": "Customize Generated Details",
+            "description": "Update Room Name, Student Capacity, or Room Type in the generated list before saving."
+        },
+        {
+            "step": 6,
+            "title": "Save Bulk Setup",
+            "description": "Click the Save or Submit button to write floors and classrooms to the database."
+        }
+    ],
+    "validation": [
+        "Floor Name is required.",
+        "Number of Classrooms is required.",
+        "Starting Room Number is required.",
+        "Bulk room creation limit of up to 99 classrooms per floor/operation applies.",
+        "Duplicate floor names or duplicate room numbers are not allowed."
+    ],
+    "warnings": [
+        "Ensure starting room numbers for each floor do not overlap.",
+        "Bulk generation can impact planners and timetables if incorrect sequential ranges are saved."
+    ],
+    "notes": [
+        "Provides an editable classroom list immediately after generation, allowing users to customize room information before saving."
+    ],
+    "faq": [
+        {
+            "question": "What is Bulk Create Floors & Classrooms?",
+            "answer": "It is a setup wizard to create the entire school infrastructure (floors and classrooms) at once."
+        },
+        {
+            "question": "When should I use this feature?",
+            "answer": "During initial school setup or when the school expands its floor and room capacity."
+        },
+        {
+            "question": "Can I add floors dynamically?",
+            "answer": "Yes, clicking the 'Add Floor' button adds a new floor entry to the setup form."
+        },
+        {
+            "question": "How are classroom numbers determined?",
+            "answer": "The system auto-generates them sequentially starting from the Starting Room Number provided."
+        },
+        {
+            "question": "Can I customize student capacity for each room?",
+            "answer": "Yes, after generation, you can edit room names and student capacity before clicking save."
+        },
+        {
+            "question": "Who has access to this action?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "What happens if a floor name is duplicate?",
+            "answer": "Validation will fail and you will be prompted to enter unique floor names."
+        },
+        {
+            "question": "Is there a limit to rooms generated at once?",
+            "answer": "Yes, up to 99 classrooms can be bulk created in a single operation."
+        },
+        {
+            "question": "What if no floor configuration exists?",
+            "answer": "You must first define the total number of floors before generating rooms."
+        },
+        {
+            "question": "Can I exit without saving?",
+            "answer": "Yes, exiting the screen before saving will discard the generated list."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Floor button is disabled.",
+            "solution": "Verify that your account has administrator privileges and that you are in create/edit mode."
+        },
+        {
+            "issue": "Save button is not active.",
+            "solution": "Ensure all required fields (Floor Name, Number of Rooms, Starting Room Number) are completed and valid."
+        },
+        {
+            "issue": "Duplicate room number error.",
+            "solution": "Change the starting room number of the conflicting floor to avoid number overlaps."
+        }
+    ],
+    "related_actions": [
+        "View Floor & Classroom List",
+        "Edit Floor & Classrooms",
+        "Delete Floor"
+    ]
+}

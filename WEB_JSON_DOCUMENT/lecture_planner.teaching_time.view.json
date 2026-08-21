@@ -1,0 +1,143 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.teaching_time.view",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner Information",
+    "action": "View Teaching Time",
+    "summary": "View the teaching time allocated and recorded for lecture topics based on the Subject Index and lecture planning information.",
+    "purpose": "Allows teachers and authorized users to monitor the time spent or planned for covering curriculum topics and maintain accurate teaching progress records.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The lecture must exist in the Lecture Planner.",
+        "Subject Index must be assigned to the lecture.",
+        "Teaching Time information must be available for the selected lecture topics.",
+        "The user must have access to the selected class and subject.",
+        "A Teacher can view teaching time only for the standards and subjects assigned to them.",
+        "A Class Teacher can view teaching time only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access lecture and topic information."
+        },
+        {
+            "step": 2,
+            "title": "Select Required Lecture",
+            "description": "Open the lecture for which teaching time information needs to be viewed."
+        },
+        {
+            "step": 3,
+            "title": "Open Lecture Content",
+            "description": "View the lecture content linked with the assigned Subject Index."
+        },
+        {
+            "step": 4,
+            "title": "View Teaching Time",
+            "description": "Review the teaching time information associated with Chapters, Topics, and Sub Topics."
+        },
+        {
+            "step": 5,
+            "title": "Analyze Teaching Progress",
+            "description": "Compare teaching time information with topic completion and curriculum coverage progress."
+        }
+    ],
+    "validation": [
+        "The selected lecture must exist.",
+        "Subject Index must be assigned to the lecture.",
+        "Teaching Time data must be available.",
+        "The user must have permission to view lecture information.",
+        "Only authorized academic data should be displayed."
+    ],
+    "warnings": [
+        "Teaching Time information depends on Subject Index and lecture planning data.",
+        "Incorrect teaching time configuration may affect lecture progress analysis.",
+        "Users should verify teaching time details before evaluating curriculum progress.",
+        "Teaching Time visibility depends on user permissions."
+    ],
+    "notes": [
+        "Teaching Time is displayed as part of lecture content tracking.",
+        "Teaching Time is linked with Chapters, Topics, and Sub Topics from the Subject Index.",
+        "Teaching Time helps teachers plan and monitor curriculum delivery.",
+        "Lecture Planner uses Teaching Time information along with topic completion tracking.",
+        "Teaching Time information supports Logbook and syllabus progress monitoring."
+    ],
+    "faq": [
+        {
+            "question": "What is View Teaching Time?",
+            "answer": "View Teaching Time allows users to see the time allocated or recorded for covering lecture topics."
+        },
+        {
+            "question": "Where does Teaching Time come from?",
+            "answer": "Teaching Time information is linked with lecture content and Subject Index topics."
+        },
+        {
+            "question": "Why is Teaching Time used?",
+            "answer": "Teaching Time helps teachers monitor topic delivery and curriculum progress."
+        },
+        {
+            "question": "What information is connected with Teaching Time?",
+            "answer": "Teaching Time is connected with Chapters, Topics, Sub Topics, and lecture content."
+        },
+        {
+            "question": "Who can view Teaching Time?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can view Teaching Time."
+        },
+        {
+            "question": "Can Teachers view all Teaching Time records?",
+            "answer": "No. Teachers can view Teaching Time only for assigned standards and subjects."
+        },
+        {
+            "question": "Does Teaching Time affect curriculum coverage?",
+            "answer": "Teaching Time helps analyze teaching progress along with completed topic information."
+        },
+        {
+            "question": "Is Teaching Time connected with Logbook?",
+            "answer": "Yes. Teaching Time supports teaching activity records maintained through Logbook."
+        },
+        {
+            "question": "Why is Teaching Time not visible?",
+            "answer": "Verify that Subject Index, lecture content, and teaching time information are available."
+        },
+        {
+            "question": "Does Teaching Time update student syllabus tracking?",
+            "answer": "Teaching Time supports lecture progress tracking, while syllabus visibility depends on completed topic updates."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Teaching Time is not displayed.",
+            "solution": "Verify that the lecture has assigned Subject Index content with available teaching time information."
+        },
+        {
+            "issue": "Incorrect teaching time is displayed.",
+            "solution": "Review Subject Index and lecture content configuration."
+        },
+        {
+            "issue": "Teacher cannot view teaching time.",
+            "solution": "Verify teacher assignment and Lecture Planner permissions."
+        },
+        {
+            "issue": "Teaching progress is not matching expected values.",
+            "solution": "Verify lecture completion and topic tracking information."
+        },
+        {
+            "issue": "Unable to access teaching time details.",
+            "solution": "Verify that the user has permission to access Lecture Planner information."
+        }
+    ],
+    "related_actions": [
+        "View Lecture Content",
+        "View Topic Completion Tracking",
+        "View Subject Index Coverage",
+        "View Curriculum Coverage",
+        "View Logbook",
+        "View Syllabus Tracking"
+    ]
+}

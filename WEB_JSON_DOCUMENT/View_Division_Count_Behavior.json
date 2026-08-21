@@ -1,0 +1,179 @@
+{
+  "application": "WEB_APP",
+  "code": "division.count_behavior.view",
+  "module": "Manage Division",
+  "feature": "Division Configuration",
+  "action": "View Division Count Behavior",
+  "summary": "View how the Division Count Selector behaves based on the existing divisions configured for each Standard.",
+  "purpose": "Allows authorized users to understand how the Division Count Selector works, including how existing divisions are handled, how additional divisions can be created, and why the count cannot be reduced below the existing number of divisions.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to create or manage divisions.",
+    "Standards must already exist in the system.",
+    "A valid Shift Type and Slot must be selected.",
+    "The selected Standards must be eligible for division configuration."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Select Shift Type and Slot",
+      "description": "Choose the required Shift Type and Slot to display the applicable Standards."
+    },
+    {
+      "step": 3,
+      "title": "Review Division Count",
+      "description": "View the existing division count displayed for each Standard."
+    },
+    {
+      "step": 4,
+      "title": "Adjust Division Count",
+      "description": "Increase the Division Count if additional divisions are required."
+    },
+    {
+      "step": 5,
+      "title": "Submit Configuration",
+      "description": "Submit the configuration to create the additional divisions."
+    }
+  ],
+  "validation": [
+    "When no divisions exist for a Standard, the Division Count starts from 0.",
+    "The Division Count displays the current number of existing divisions.",
+    "The Division Count cannot be reduced below the existing number of divisions.",
+    "Users can only increase the Division Count to create additional divisions."
+  ],
+  "warnings": [
+    "Existing divisions cannot be removed by decreasing the Division Count.",
+    "Increasing the Division Count creates additional divisions.",
+    "Verify the required division count before submitting the configuration.",
+    "The system preserves all existing divisions."
+  ],
+  "notes": [
+    "The Division Count Selector behaves dynamically based on the existing divisions for each Standard.",
+    "Standards without existing divisions begin with a Division Count of 0.",
+    "After divisions are created, the selector displays the current number of existing divisions.",
+    "The feature is designed to prevent accidental removal of existing divisions."
+  ],
+  "faq": [
+    {
+      "question": "What is Division Count Behavior?",
+      "answer": "It defines how the Division Count Selector behaves based on the existing divisions for each Standard."
+    },
+    {
+      "question": "Why does the Division Count start from 0?",
+      "answer": "The count starts from 0 when no divisions have been created for the selected Standard."
+    },
+    {
+      "question": "Why does the Division Count display 3 instead of 0?",
+      "answer": "The selector displays the current number of existing divisions for that Standard."
+    },
+    {
+      "question": "Can I decrease the Division Count?",
+      "answer": "No. The system does not allow decreasing the Division Count below the number of existing divisions."
+    },
+    {
+      "question": "Can I increase the Division Count?",
+      "answer": "Yes. Increasing the count creates additional divisions for the selected Standard."
+    },
+    {
+      "question": "Will existing divisions be deleted if I reduce the count?",
+      "answer": "No. Existing divisions cannot be removed using the Division Count Selector."
+    },
+    {
+      "question": "Why can't I reduce the Division Count?",
+      "answer": "The system prevents reducing the count to preserve existing academic records associated with the divisions."
+    },
+    {
+      "question": "What happens after increasing the Division Count?",
+      "answer": "The system creates additional divisions and assigns unique division names automatically."
+    },
+    {
+      "question": "Does the Division Count affect existing divisions?",
+      "answer": "No. Existing divisions remain unchanged. Only additional divisions are created when the count is increased."
+    },
+    {
+      "question": "Can every Standard have a different Division Count?",
+      "answer": "Yes. Each Standard has its own Division Count Selector and can be configured independently."
+    },
+    {
+      "question": "Can School Master Admin view Division Count Behavior?",
+      "answer": "Yes. School Master Admin can view Division Count Behavior."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Division Count Behavior?",
+      "answer": "Yes. Authorized Admin Staff can view Division Count Behavior if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view Division Count Behavior?",
+      "answer": "No. Teachers cannot view Division Count Behavior."
+    },
+    {
+      "question": "Can Class Teacher view Division Count Behavior?",
+      "answer": "No. Class Teachers cannot view Division Count Behavior."
+    },
+    {
+      "question": "Can Student view Division Count Behavior?",
+      "answer": "No. Students cannot view Division Count Behavior."
+    },
+    {
+      "question": "Can Parent view Division Count Behavior?",
+      "answer": "No. Parents cannot view Division Count Behavior."
+    },
+    {
+      "question": "Can I increase the Division Count?",
+      "answer": "Yes. Increasing the Division Count creates additional divisions for the selected Standard."
+    },
+    {
+      "question": "Can I decrease the Division Count below the existing number of divisions?",
+      "answer": "No. The system does not allow decreasing the Division Count below the existing number of divisions."
+    },
+    {
+      "question": "Can every Standard have a different Division Count?",
+      "answer": "Yes. Each Standard has its own Division Count Selector and can be configured independently."
+    },
+    {
+      "question": "Can I remove existing Divisions by reducing the Division Count?",
+      "answer": "No. Existing Divisions are preserved. Only additional Divisions can be created by increasing the Division Count."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to reduce the Division Count.",
+      "solution": "This is expected behavior because the system does not allow reducing the count below the existing number of divisions."
+    },
+    {
+      "issue": "Division Count starts from an unexpected value.",
+      "solution": "The displayed value represents the current number of existing divisions for the selected Standard."
+    },
+    {
+      "issue": "New divisions are not created after increasing the count.",
+      "solution": "Verify that the updated Division Count has been submitted successfully."
+    },
+    {
+      "issue": "Division Count cannot be modified.",
+      "solution": "Verify that you have permission to manage divisions and that the selected Standard is eligible."
+    },
+    {
+      "issue": "Existing divisions are still displayed.",
+      "solution": "This is expected because the system preserves all previously created divisions."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

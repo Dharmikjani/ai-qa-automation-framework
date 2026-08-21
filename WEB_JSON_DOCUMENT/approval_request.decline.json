@@ -1,0 +1,158 @@
+{
+  "application": "WEB_APP",
+  "code": "approval_request.decline",
+  "module": "Approval Request",
+  "feature": "Approval Request Management",
+  "action": "Decline Request",
+  "summary": "Reject a pending approval request, preventing the proposed changes from being published live, with the option to provide feedback to the requester.",
+  "purpose": "Allows administrators to reject requests that do not meet quality standards, contain errors, or are not appropriate for publication, ensuring that only valid and approved content is published while maintaining content integrity and security.",
+  "who_can_use": [
+    "School master Admin",
+    "Institute Admin",
+    "Authorized Administrators with decline permissions"
+  ],
+  "pre_conditions": [
+    "The user must have administrator or decline permissions.",
+    "The approval request must exist and be in Pending status.",
+    "The user must have permission to decline requests for the specific module.",
+    "Decline must be enabled for the module in Setup → Roles & Permissions.",
+    "The request data must be accessible for review."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Approval Request Page",
+      "description": "Navigate to the Approval Request page to view all pending requests."
+    },
+    {
+      "step": 2,
+      "title": "Review Pending Requests",
+      "description": "Browse through the list of pending requests displayed as cards with request details."
+    },
+    {
+      "step": 3,
+      "title": "Select Request to Decline",
+      "description": "Identify the specific approval request that needs to be rejected."
+    },
+    {
+      "step": 4,
+      "title": "Review Request Details",
+      "description": "Examine the proposed changes carefully to determine if they should be rejected."
+    },
+    {
+      "step": 5,
+      "title": "Provide Reason (Optional)",
+      "description": "Add a comment or reason for declining the request to help the requester understand the rejection."
+    },
+    {
+      "step": 6,
+      "title": "Click Decline Button",
+      "description": "Click the Decline button on the request card to reject the proposed changes."
+    },
+    {
+      "step": 7,
+      "title": "Confirmation",
+      "description": "The system updates the request status to Declined. The changes are not published."
+    }
+  ],
+  "validation": [
+    "The user must have decline permissions for the specific module.",
+    "The request must be in Pending status.",
+    "The request must exist and be accessible.",
+    "The user cannot decline a request that has already been approved or declined.",
+    "Decline must be enabled for the module in Setup → Roles & Permissions.",
+    "The declining user must have proper authentication and authorization."
+  ],
+  "warnings": [
+    "Declining a request permanently rejects the proposed changes and prevents publication.",
+    "Verify the request details carefully before declining to avoid rejecting valid content.",
+    "Consider using Edit & Approve instead of Decline if only minor corrections are needed.",
+    "Declined requests require the submitter to resubmit if the changes are still required.",
+    "Provide clear reasons for declining to help requesters understand and correct issues.",
+    "Incorrect decline decisions may delay important content updates."
+  ],
+  "notes": [
+    "Declined requests remain visible in the Approval Request page with a Declined status.",
+    "Requesters are notified that their request has been declined.",
+    "Declined requests can be resubmitted after the submitter makes the necessary corrections.",
+    "Administrators cannot undo a decline decision; the request must be resubmitted.",
+    "Declining a request does not delete the request; it changes the status to Declined.",
+    "The decline reason (if provided) is visible to the requester for guidance.",
+    "Declined requests are not counted as approved content and do not go live."
+  ],
+  "faq": [
+    {
+      "question": "What is Decline Request?",
+      "answer": "Decline Request allows administrators to reject a pending approval request, preventing the proposed changes from being published."
+    },
+    {
+      "question": "Who can decline a request?",
+      "answer": "School Master Admins, Institute Admins, and Authorized Administrators with decline permissions can decline requests."
+    },
+    {
+      "question": "What happens when I decline a request?",
+      "answer": "The request status changes to Declined, and the proposed changes are not published."
+    },
+    {
+      "question": "Can I undo a declined request?",
+      "answer": "No. Declined requests cannot be undone. The requester must resubmit with corrections."
+    },
+    {
+      "question": "Will the requester be notified?",
+      "answer": "Yes. Requesters receive notification that their request has been declined."
+    },
+    {
+      "question": "Can I provide a reason for declining?",
+      "answer": "Yes. Adding a comment or reason for the decline is recommended to help the requester understand the rejection."
+    },
+    {
+      "question": "Can the requester resubmit a declined request?",
+      "answer": "Yes. The requester can make corrections and resubmit the request for approval."
+    },
+    {
+      "question": "What if I decline a request by mistake?",
+      "answer": "Ask the requester to resubmit the request with the correct information. The decline cannot be undone."
+    },
+    {
+      "question": "Can I decline requests for all modules?",
+      "answer": "You can decline requests for modules where you have decline permissions configured in Setup → Roles & Permissions."
+    },
+    {
+      "question": "Why can't I decline a request?",
+      "answer": "Verify that you have decline permissions for the specific module and that the request is in Pending status."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Decline button is disabled or not visible.",
+      "solution": "Verify that you have decline permissions for the specific module. Contact the system administrator if permissions are missing."
+    },
+    {
+      "issue": "Unable to decline a request.",
+      "solution": "Ensure the request is in Pending status. Check that Decline is enabled in Setup → Roles & Permissions."
+    },
+    {
+      "issue": "Request still appears as Pending after declining.",
+      "solution": "Refresh the Approval Request page. If the issue persists, check the system logs for processing errors."
+    },
+    {
+      "issue": "Access denied while declining.",
+      "solution": "Contact the system administrator to verify your user permissions and role assignments."
+    },
+    {
+      "issue": "Decline reason is not saving.",
+      "solution": "Ensure the reason text does not contain invalid characters and is within the allowed length limit."
+    },
+    {
+      "issue": "Requester is not notified about the decline.",
+      "solution": "Check system notification settings and verify that decline notifications are enabled."
+    }
+  ],
+  "related_actions": [
+    "Approve Request",
+    "Edit & Approve Request",
+    "View Approval Request Visibility",
+    "View Module Information",
+    "Approval Request Change Impact Analysis"
+  ]
+}

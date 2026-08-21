@@ -1,0 +1,172 @@
+{
+  "application": "WEB_APP",
+  "code": "division.shift_type_information.view",
+  "module": "Manage Division",
+  "feature": "Shift & Slot Information",
+  "action": "View Shift Type Information",
+  "summary": "View the available Shift Types used while creating and managing divisions within the institute.",
+  "purpose": "Allows authorized users to understand the available Shift Types, their source, and how they are used during division creation and management.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to access the Manage Division module.",
+    "School Working Days & Time must be configured.",
+    "At least one active Shift Type must exist in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Open Shift Type Selection",
+      "description": "Locate the Shift Type dropdown available while creating or managing divisions."
+    },
+    {
+      "step": 3,
+      "title": "View Available Shift Types",
+      "description": "Review the list of active Shift Types displayed in the dropdown."
+    },
+    {
+      "step": 4,
+      "title": "Select a Shift Type",
+      "description": "Choose the required Shift Type to continue division creation or management."
+    }
+  ],
+  "validation": [
+    "Only active Shift Types are displayed.",
+    "Shift Types are loaded from the School Working Days & Time configuration.",
+    "A Shift Type must be selected before choosing a Slot.",
+    "Only valid Shift Types can be selected."
+  ],
+  "warnings": [
+    "Inactive Shift Types are not displayed.",
+    "Changing the Shift Type refreshes the available Slot list.",
+    "Verify the selected Shift Type before creating or updating divisions."
+  ],
+  "notes": [
+    "Shift Types are maintained in the School Working Days & Time configuration.",
+    "Examples of Shift Types include Morning and Noon.",
+    "Only active Shift Types are available for selection.",
+    "The selected Shift Type determines the available Slots."
+  ],
+  "faq": [
+    {
+      "question": "What is Shift Type Information?",
+      "answer": "It provides information about the available Shift Types used while creating and managing divisions."
+    },
+    {
+      "question": "Where do the Shift Types come from?",
+      "answer": "Shift Types are loaded from the School Working Days & Time configuration."
+    },
+    {
+      "question": "Which Shift Types are available?",
+      "answer": "Examples include Morning and Noon, depending on the active configuration."
+    },
+    {
+      "question": "Why can't I see my Shift Type?",
+      "answer": "Only active Shift Types configured in School Working Days & Time are displayed."
+    },
+    {
+      "question": "Is Shift Type mandatory?",
+      "answer": "Yes. A Shift Type must be selected before choosing a Slot and creating divisions."
+    },
+    {
+      "question": "Can I change the Shift Type while editing a division?",
+      "answer": "Yes. Authorized users can update the Shift Type, and the Slot list is refreshed automatically."
+    },
+    {
+      "question": "Does changing the Shift Type affect available Slots?",
+      "answer": "Yes. Only Slots belonging to the selected Shift Type are displayed."
+    },
+    {
+      "question": "Can inactive Shift Types be selected?",
+      "answer": "No. Only active Shift Types are available for selection."
+    },
+    {
+      "question": "Does the selected Shift Type affect the dashboard?",
+      "answer": "Yes. Only divisions belonging to the selected Shift Type are displayed on the dashboard."
+    },
+    {
+      "question": "Can new Shift Types be added from this module?",
+      "answer": "No. Shift Types are managed through the School Working Days & Time configuration."
+    },
+    {
+      "question": "Can School Master Admin view Shift Type Information?",
+      "answer": "Yes. School Master Admin can view Shift Type Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Shift Type Information?",
+      "answer": "Yes. Authorized Admin Staff can view Shift Type Information if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view Shift Type Information?",
+      "answer": "No. Teachers cannot view Shift Type Information."
+    },
+    {
+      "question": "Can Class Teacher view Shift Type Information?",
+      "answer": "No. Class Teachers cannot view Shift Type Information."
+    },
+    {
+      "question": "Can Student view Shift Type Information?",
+      "answer": "No. Students cannot view Shift Type Information."
+    },
+    {
+      "question": "Can Parent view Shift Type Information?",
+      "answer": "No. Parents cannot view Shift Type Information."
+    },
+    {
+      "question": "Can I view all available Shift Types?",
+      "answer": "Yes. All active Shift Types configured in School Working Days & Time are available for viewing."
+    },
+    {
+      "question": "Can I select an inactive Shift Type?",
+      "answer": "No. Only active Shift Types can be selected."
+    },
+    {
+      "question": "Can I change the Shift Type while editing a Division?",
+      "answer": "Yes. Authorized users can change the Shift Type, and the Slot list is refreshed automatically."
+    },
+    {
+      "question": "Can I create a new Shift Type from the Manage Division module?",
+      "answer": "No. Shift Types are managed through the School Working Days & Time configuration."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Shift Type dropdown is empty.",
+      "solution": "Verify that active Shift Types are configured in School Working Days & Time."
+    },
+    {
+      "issue": "Required Shift Type is not displayed.",
+      "solution": "Ensure the Shift Type is active in the School Working Days & Time configuration."
+    },
+    {
+      "issue": "Unable to select a Shift Type.",
+      "solution": "Refresh the page and verify your access permissions."
+    },
+    {
+      "issue": "Slots are not displayed after selecting a Shift Type.",
+      "solution": "Verify that Slots have been configured for the selected Shift Type."
+    },
+    {
+      "issue": "Unable to access Shift Type information.",
+      "solution": "Contact the system administrator to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

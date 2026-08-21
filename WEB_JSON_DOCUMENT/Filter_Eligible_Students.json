@@ -1,0 +1,161 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.eligible_students.filter",
+  "module": "Certificate Management",
+  "feature": "Generate Certificates",
+  "action": "Filter Eligible Students",
+  "summary": "Filter eligible students by Standard and Division to quickly locate students for certificate generation.",
+  "purpose": "Allows authorized users to narrow the eligible student list using Standard and Division filters, making certificate generation faster and more efficient.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate certificates.",
+    "The Certificate Management module must be accessible.",
+    "Eligible student records must exist in the system.",
+    "Standards and Divisions must already be configured.",
+    "The Generate Certificates page must be opened.",
+    "A School master Admin can filter eligible students across the school.",
+    "An Authorized Admin Staff member can filter eligible students according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate Management",
+      "description": "Navigate to the Certificate Management module."
+    },
+    {
+      "step": 2,
+      "title": "Open Generate Certificates",
+      "description": "Open the Generate Certificates page."
+    },
+    {
+      "step": 3,
+      "title": "Select Standard",
+      "description": "Choose the required Standard from the available filter options."
+    },
+    {
+      "step": 4,
+      "title": "Select Division",
+      "description": "Choose the required Division for the selected Standard."
+    },
+    {
+      "step": 5,
+      "title": "View Filtered Students",
+      "description": "The system automatically displays eligible students matching the selected Standard and Division."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access certificate generation.",
+    "Only eligible students should be displayed after applying filters.",
+    "The selected Standard and Division must exist in the system.",
+    "Filtered results should reflect the latest student records."
+  ],
+  "warnings": [
+    "Filtering displays only eligible students matching the selected criteria.",
+    "Students outside the selected Standard or Division will not appear.",
+    "Verify the selected Standard and Division before generating certificates.",
+    "Changing filters refreshes the displayed student list."
+  ],
+  "notes": [
+    "Eligible students can be filtered by Standard and Division.",
+    "Filtering simplifies certificate generation for large student lists.",
+    "Filtered results update automatically after selecting filter values.",
+    "Filters can be combined with the Search option for faster student selection.",
+    "Filtering students does not generate certificates."
+  ],
+  "faq": [
+    {
+      "question": "What is Filter Eligible Students?",
+      "answer": "It allows users to display eligible students based on the selected Standard and Division."
+    },
+    {
+      "question": "Who can filter eligible students?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can filter eligible students."
+    },
+    {
+      "question": "Which filters are available?",
+      "answer": "Students can be filtered by Standard and Division."
+    },
+    {
+      "question": "Can I filter students before generating certificates?",
+      "answer": "Yes. Students can be filtered before selecting them for certificate generation."
+    },
+    {
+      "question": "Will filtering generate certificates automatically?",
+      "answer": "No. Filtering only displays matching eligible students."
+    },
+    {
+      "question": "Can I combine filters with Search?",
+      "answer": "Yes. Search and filters can be used together to quickly locate students."
+    },
+    {
+      "question": "Why can't I see any students after filtering?",
+      "answer": "There may be no eligible students matching the selected Standard and Division."
+    },
+    {
+      "question": "Can I change the filter anytime?",
+      "answer": "Yes. Filters can be changed at any time before certificate generation."
+    },
+    {
+      "question": "Do filters update automatically?",
+      "answer": "Yes. The student list updates automatically based on the selected filters."
+    },
+    {
+      "question": "Can I clear the filters?",
+      "answer": "Yes. Removing the selected filters displays all eligible students again."
+    },
+    {
+      "question": "Can School Master Admin filter all eligible students?",
+      "answer": "Yes. School Master Admin can filter eligible students across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff filter eligible students?",
+      "answer": "Yes. Authorized Admin Staff can filter eligible students according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers filter eligible students?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Does filtering modify student information?",
+      "answer": "No. Filtering is a read-only operation and does not modify any student records."
+    },
+    {
+      "question": "Can I generate certificates after filtering students?",
+      "answer": "Yes. Once the required students are displayed, they can be selected for certificate generation."
+    },
+    {
+      "question": "What happens if no students match the selected filters?",
+      "answer": "The system displays an empty result until matching eligible students are available."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No students are displayed after applying filters.",
+      "solution": "Verify that eligible students exist for the selected Standard and Division."
+    },
+    {
+      "issue": "The selected Division is unavailable.",
+      "solution": "Confirm that the selected Standard contains active Divisions."
+    },
+    {
+      "issue": "Unable to apply filters.",
+      "solution": "Refresh the Generate Certificates page and try again."
+    },
+    {
+      "issue": "Filtered results appear incorrect.",
+      "solution": "Verify the selected filter values and refresh the page."
+    },
+    {
+      "issue": "Access denied while filtering students.",
+      "solution": "Verify that your account has permission to access Certificate Management."
+    }
+  ],
+  "related_actions": [
+    "View Eligible Students for Certificate Generation",
+    "Search Eligible Students",
+    "Generate Certificate",
+    "Generate Bulk Certificates",
+    "View Certificate Dashboard",
+    "View Certificate History"
+  ]
+}

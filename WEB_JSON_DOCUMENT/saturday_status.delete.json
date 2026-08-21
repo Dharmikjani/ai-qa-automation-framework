@@ -1,0 +1,129 @@
+{
+    "application": "WEB_APP",
+    "code": "saturday_status.delete",
+    "module": "Saturday Status",
+    "feature": "Saturday configuration",
+    "action": "Delete Saturday Status",
+    "summary": "Permanently remove an existing Saturday Status configuration from the system.",
+    "purpose": "Allows administrators and staff to remove Saturday week-off rules, reverting all affected Saturdays back to normal working days.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the required permissions to delete Saturday status.",
+        "The configuration record to be deleted must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Configuration",
+            "description": "Find the Saturday Status record in the list page."
+        },
+        {
+            "step": 2,
+            "title": "Click Delete",
+            "description": "Click the Delete icon or button next to the selected configuration card."
+        },
+        {
+            "step": 3,
+            "title": "Confirm Deletion",
+            "description": "Click Confirm in the deletion confirmation dialog to permanently remove the record."
+        }
+    ],
+    "validation": [
+        "The configuration must exist.",
+        "User confirmation must be received.",
+        "The user must have permission to delete Saturday Status."
+    ],
+    "warnings": [
+        "Deleting a configuration is permanent and cannot be undone.",
+        "Once deleted, the selected Saturdays instantly return to normal working days on user calendars."
+    ],
+    "notes": [
+        "Removing Saturday Status configurations immediately cleans up schedule highlight states in Upcoming Schedules."
+    ],
+    "faq": [
+        {
+            "question": "Can I recover a deleted Saturday Status?",
+            "answer": "No. Once deleted, the Saturday Status configuration is permanently removed."
+        },
+        {
+            "question": "Who can delete Saturday configurations?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Can Students or Parents delete configurations?",
+            "answer": "No. Students and Parents do not have administrative access."
+        },
+        {
+            "question": "Is confirmation required before deletion?",
+            "answer": "Yes. The system displays a confirmation dialog before completing the deletion."
+        },
+        {
+            "question": "What happens if I delete a Saturday Status configuration?",
+            "answer": "All Saturdays previously marked as Week Off revert to normal working days on the dashboards of affected users."
+        },
+        {
+            "question": "Why is the delete button missing?",
+            "answer": "Ensure your account has delete permission for Saturday Status configurations."
+        },
+        {
+            "question": "Will teachers see that a Saturday is now a working day?",
+            "answer": "Yes, their Upcoming Schedules will update dynamically, showing the Saturday in its normal state instead of Red."
+        },
+        {
+            "question": "Can I bulk delete Saturday Statuses?",
+            "answer": "Typically, configurations must be deleted individually unless a bulk operation tool is active."
+        },
+        {
+            "question": "Does deleting a Saturday Status delete shift slot schedules?",
+            "answer": "No, it only removes the Saturday week-off rules. General shift slot configurations remain unaffected."
+        },
+        {
+            "question": "What happens if I click cancel in the confirmation dialog?",
+            "answer": "The deletion is cancelled, and the Saturday Status rule remains active."
+        },
+        {
+            "question": "Does this action contact the server?",
+            "answer": "Yes, it invokes a backend API to delete the Saturday Status record."
+        },
+        {
+            "question": "Can Class Teachers delete configurations?",
+            "answer": "Yes, if they have delete privileges for Saturday Status in their role parameters."
+        },
+        {
+            "question": "Does deleting a Saturday status clear calendar holidays?",
+            "answer": "No, regular holiday schedules are managed separately and remain active."
+        },
+        {
+            "question": "Will the deleted card disappear from the list immediately?",
+            "answer": "Yes, the UI updates and removes the card upon successful deletion."
+        },
+        {
+            "question": "Can I recreate the configuration after deletion?",
+            "answer": "Yes, you can configure the same shift, slot, user type, and standard combination again whenever needed."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is non-responsive.",
+            "solution": "Check your network connection, refresh the browser page, and try again."
+        },
+        {
+            "issue": "Saturdays are still highlighted in Red after deletion.",
+            "solution": "Ask affected users to refresh their dashboards to sync calendar updates."
+        },
+        {
+            "issue": "Access denied error on delete confirmation.",
+            "solution": "Contact your school admin to verify your delete privileges for Saturday Status."
+        }
+    ],
+    "related_actions": [
+        "Create Saturday Status",
+        "Edit Saturday Status",
+        "View Saturday Status"
+    ]
+}

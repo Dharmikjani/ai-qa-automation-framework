@@ -1,0 +1,273 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.otp_verification",
+    "module": "Manage Roles & Permissions",
+    "feature": "Security Verification",
+    "action": "OTP Verification",
+    "summary": "Provides OTP-based verification for sensitive role management operations such as resetting roles.",
+    "purpose": "Ensures additional security before executing high-impact permission configuration changes.",
+    "who_can_use": [
+        "Super Admin Users",
+        "Users with Master Admin Access"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Sensitive action must be initiated.",
+        "Registered email must be available.",
+        "OTP service must be active."
+    ],
+    "protected_actions": [
+        {
+            "action": "Reset Default Roles",
+            "verification_required": true
+        },
+        {
+            "action": "Reset Single Role",
+            "verification_required": true
+        }
+    ],
+    "access_rules": [
+        {
+            "condition": "Sensitive Action Triggered",
+            "result": "OTP verification process starts."
+        },
+        {
+            "condition": "OTP Verification Successful",
+            "result": "Requested reset action is executed."
+        },
+        {
+            "condition": "OTP Verification Failed",
+            "result": "Sensitive action is cancelled."
+        }
+    ],
+    "otp_flow": [
+        {
+            "step": 1,
+            "title": "Request Sensitive Action",
+            "description": "User initiates role reset operation."
+        },
+        {
+            "step": 2,
+            "title": "Generate OTP",
+            "description": "System generates a secure OTP."
+        },
+        {
+            "step": 3,
+            "title": "Send OTP",
+            "description": "OTP is sent to the logged-in user's registered email."
+        },
+        {
+            "step": 4,
+            "title": "Open OTP Modal",
+            "description": "System displays OTP input screen."
+        },
+        {
+            "step": 5,
+            "title": "Enter OTP",
+            "description": "User enters received 6-digit OTP."
+        },
+        {
+            "step": 6,
+            "title": "Validate OTP",
+            "description": "System verifies OTP correctness and validity."
+        },
+        {
+            "step": 7,
+            "title": "Complete Action",
+            "description": "After successful verification, reset operation is executed."
+        }
+    ],
+    "otp_configuration": {
+        "otp_type": "Numeric OTP",
+        "length": "6-digit",
+        "delivery_method": "Registered Email",
+        "validity": "Limited Time",
+        "single_use": true
+    },
+    "otp_modal": {
+        "display_fields": [
+            {
+                "field": "OTP Input",
+                "description": "Allows user to enter received OTP."
+            },
+            {
+                "field": "Verify Button",
+                "description": "Submits OTP for validation."
+            },
+            {
+                "field": "Resend OTP",
+                "description": "Allows requesting a new OTP after allowed interval."
+            }
+        ]
+    },
+    "otp_validation_rules": [
+        {
+            "rule": "OTP Required",
+            "description": "User must enter OTP before verification."
+        },
+        {
+            "rule": "OTP Length Validation",
+            "description": "OTP must contain 6 digits."
+        },
+        {
+            "rule": "OTP Expiry Validation",
+            "description": "Expired OTP should not be accepted."
+        },
+        {
+            "rule": "OTP Ownership Validation",
+            "description": "OTP must belong to the logged-in user."
+        },
+        {
+            "rule": "Single Usage Validation",
+            "description": "OTP cannot be reused."
+        }
+    ],
+    "verification_result": [
+        {
+            "condition": "OTP Valid",
+            "result": [
+                "Verification successful.",
+                "Requested sensitive action continues."
+            ]
+        },
+        {
+            "condition": "OTP Invalid",
+            "result": [
+                "Display validation error.",
+                "Action remains incomplete."
+            ]
+        },
+        {
+            "condition": "OTP Expired",
+            "result": [
+                "Display expiry message.",
+                "Allow requesting new OTP."
+            ]
+        }
+    ],
+    "security_rules": [
+        "OTP verification is mandatory for protected actions.",
+        "OTP should be sent only to registered user email.",
+        "OTP should expire after configured duration.",
+        "OTP attempts should be monitored.",
+        "Successful verification should be logged."
+    ],
+    "error_handling": [
+        {
+            "error": "Invalid OTP",
+            "behavior": "Display incorrect OTP message."
+        },
+        {
+            "error": "Expired OTP",
+            "behavior": "Allow resend OTP."
+        },
+        {
+            "error": "OTP Delivery Failure",
+            "behavior": "Display OTP sending error."
+        },
+        {
+            "error": "Verification Service Failure",
+            "behavior": "Prevent sensitive action execution."
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "OTP Verification Processing",
+            "result": [
+                "Display verification loader.",
+                "Prevent duplicate submissions."
+            ]
+        }
+    ],
+    "validation": [
+        "OTP must be required for sensitive operations.",
+        "OTP should be validated before role reset.",
+        "Invalid OTP should not execute action.",
+        "Expired OTP should not be accepted.",
+        "Successful verification should continue requested operation."
+    ],
+    "warnings": [
+        "OTP sharing can compromise account security.",
+        "Sensitive actions should never bypass OTP verification.",
+        "Multiple failed attempts may require security restrictions.",
+        "OTP should not be stored permanently."
+    ],
+    "notes": [
+        "OTP verification protects role permission reset operations.",
+        "Only logged-in user's registered email receives OTP.",
+        "Verification is required before executing reset actions.",
+        "OTP does not modify permissions directly.",
+        "After successful verification, the requested action proceeds."
+    ],
+    "faq": [
+        {
+            "question": "Why is OTP verification required?",
+            "answer": "OTP verification protects sensitive role permission reset operations."
+        },
+        {
+            "question": "Where is OTP sent?",
+            "answer": "OTP is sent to the logged-in user's registered email."
+        },
+        {
+            "question": "How many digits does OTP contain?",
+            "answer": "OTP contains 6 digits."
+        },
+        {
+            "question": "Which actions require OTP?",
+            "answer": "Reset Default Roles and Reset Single Role require OTP verification."
+        },
+        {
+            "question": "Can reset happen without OTP?",
+            "answer": "No, OTP verification is mandatory."
+        },
+        {
+            "question": "What happens if OTP is incorrect?",
+            "answer": "The system displays an error and does not execute the action."
+        },
+        {
+            "question": "What happens if OTP expires?",
+            "answer": "User must request a new OTP."
+        },
+        {
+            "question": "Can OTP be reused?",
+            "answer": "No, OTP is single-use."
+        },
+        {
+            "question": "Why did OTP verification fail?",
+            "answer": "Verify OTP value, expiry time, and registered email."
+        },
+        {
+            "question": "Does OTP verification update permissions?",
+            "answer": "No, it only authorizes the requested reset action."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "OTP is not received.",
+            "solution": "Verify registered email and OTP service status."
+        },
+        {
+            "issue": "OTP verification failed.",
+            "solution": "Enter valid non-expired OTP."
+        },
+        {
+            "issue": "Resend OTP is unavailable.",
+            "solution": "Wait for resend interval or verify OTP service."
+        },
+        {
+            "issue": "Reset action did not continue after OTP.",
+            "solution": "Verify reset operation status."
+        },
+        {
+            "issue": "Unauthorized OTP access attempt detected.",
+            "solution": "Review user authentication and security logs."
+        }
+    ],
+    "related_actions": [
+        "Reset Default Roles",
+        "Reset Single Role",
+        "Edit Role Permissions",
+        "Permission Validation",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,128 @@
+{
+    "application": "WEB_APP",
+    "code": "board_ranker.edit",
+    "module": "Past Year Records",
+    "feature": "Board Rankers",
+    "action": "Edit Board Ranker",
+    "summary": "Edit and update an existing Board Ranker's profile details including their photograph, name, rank, and percentage.",
+    "purpose": "Enables administrators and staff to correct or update board ranker information for standard 10, standard 12 Science, or standard 12 General.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The board ranker record must already exist.",
+        "The corresponding academic year must be in Edit Mode."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Ranker to Edit",
+            "description": "Locate the Board Rankers list under the correct standard and click the Edit icon next to the student's name."
+        },
+        {
+            "step": 2,
+            "title": "Modify Details",
+            "description": "Update the Student Name, Board Rank, Board Percentage, or upload a new Photograph."
+        },
+        {
+            "step": 3,
+            "title": "Save Ranker Details",
+            "description": "Click the Update/Save button to confirm and save the changes."
+        }
+    ],
+    "validation": [
+        "Updated Student Name is required.",
+        "Updated Board Rank is required and must be a positive integer.",
+        "Updated Board Percentage is required and must be a valid number between 0.00% and 100.00%."
+    ],
+    "warnings": [
+        "Replacing a photograph will permanently delete the previous image file from the system."
+    ],
+    "notes": [
+        "Changes will be reflected immediately in the Board Rankers list within the accordion."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin edit Board Rankers?",
+            "answer": "Yes, School master Admin can edit Board Rankers."
+        },
+        {
+            "question": "Can Teacher edit Board Rankers?",
+            "answer": "Yes, Teacher can edit Board Rankers."
+        },
+        {
+            "question": "Can Class Teacher edit Board Rankers?",
+            "answer": "Yes, Class Teacher can edit Board Rankers."
+        },
+        {
+            "question": "Can Authorized Staff edit Board Rankers?",
+            "answer": "Yes, Authorized Staff can edit Board Rankers."
+        },
+        {
+            "question": "Can Students edit Board Rankers?",
+            "answer": "No, Students cannot edit Board Rankers."
+        },
+        {
+            "question": "Can Parents edit Board Rankers?",
+            "answer": "No, Parents cannot edit Board Rankers."
+        },
+        {
+            "question": "How can I edit a Board Ranker's details?",
+            "answer": "Put the academic year accordion into Edit Mode, locate the Board Ranker list, and click the Edit icon next to the ranker."
+        },
+        {
+            "question": "Can I replace a Board Ranker's photograph?",
+            "answer": "Yes, you can upload a new photograph during the editing process, which will replace the old one."
+        },
+        {
+            "question": "Will changes to a Board Ranker update the academic performance statistics?",
+            "answer": "No, Board Ranker records are managed separately from the standard's overall academic performance records."
+        },
+        {
+            "question": "What happens if I enter an invalid percentage?",
+            "answer": "The system will show a validation error, and you won't be able to save the changes until it is corrected."
+        },
+        {
+            "question": "Can I move a Board Ranker from Standard 10 to Standard 12 during edit?",
+            "answer": "No, you cannot move a ranker between standards. You must delete the entry from Standard 10 and add a new one under Standard 12."
+        },
+        {
+            "question": "Are edited Board Ranker details saved immediately?",
+            "answer": "No, edited ranker details are staged and saved to the database only when the main academic year record is saved."
+        },
+        {
+            "question": "Can I edit multiple Board Rankers before saving?",
+            "answer": "Yes, you can edit multiple rankers in the list before hitting the main Save button on the accordion."
+        },
+        {
+            "question": "Can I edit a Board Ranker's details when the accordion is in read-only mode?",
+            "answer": "No, the edit buttons for Board Rankers are only accessible once the academic year accordion is unlocked in Edit Mode."
+        },
+        {
+            "question": "What is the recommended size for the student photograph when editing?",
+            "answer": "Passport-size dimensions are recommended, and the file size should be within the specified upload limits (typically under 2MB)."
+        },
+        {
+            "question": "Will the edited details automatically update the public website integration?",
+            "answer": "Yes, if your portal is integrated with a public website, the updated details will synchronize automatically."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit icon is missing next to the ranker.",
+            "solution": "Verify that you have clicked the main 'Edit' button of the academic year accordion to enable edit mode."
+        },
+        {
+            "issue": "Updated photograph is not showing up.",
+            "solution": "Refresh your browser page, or clear the browser cache to view the updated image."
+        }
+    ],
+    "related_actions": [
+        "Add Board Ranker",
+        "Delete Board Ranker",
+        "Edit Past Year Records"
+    ]
+}

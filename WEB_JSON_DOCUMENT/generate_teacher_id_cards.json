@@ -1,0 +1,124 @@
+{
+    "application": "WEB_APP",
+    "code": "id.card.generate_teacher",
+    "module": "ID Card",
+    "feature": "ID Card Generation",
+    "action": "Generate Teacher ID Cards",
+    "summary": "Generate ID cards in PDF format for staff members based on selected teachers or mapping.",
+    "purpose": "Provides a streamlined way to create official identification for teaching staff.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "A teacher ID card template must be selected and saved.",
+        "Teachers must be registered in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select User Type",
+            "description": "Choose 'Teacher' as the target user type."
+        },
+        {
+            "step": 2,
+            "title": "Filter Teachers",
+            "description": "Select teachers from the available list based on batch and subject mappings if required."
+        },
+        {
+            "step": 3,
+            "title": "Generate",
+            "description": "Click the generate button to process the ID cards."
+        },
+        {
+            "step": 4,
+            "title": "Download PDF",
+            "description": "Download the generated PDF file containing the ID cards."
+        }
+    ],
+    "validation": [
+        "Only the explicitly selected teachers will be included in the PDF."
+    ],
+    "warnings": [
+        "Ensure all teacher details (e.g., qualifications, employee ID) are updated in their profiles before generating."
+    ],
+    "notes": [
+        "Teacher ID cards usually feature a different layout and color scheme than student cards for easy identification."
+    ],
+    "faq": [
+        {
+            "question": "Can I generate ID cards for non-teaching staff?",
+            "answer": "If the system classifies them under the 'Teacher' or 'Staff' list, yes. Otherwise, a separate staff module might be needed."
+        },
+        {
+            "question": "How do I select specific teachers?",
+            "answer": "You can use the filtering tools (like subject mapping) and select them from the available list."
+        },
+        {
+            "question": "In what format are the teacher ID cards generated?",
+            "answer": "They are generated as a high-quality PDF document."
+        },
+        {
+            "question": "Who has permission to generate teacher IDs?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "What if a teacher is not assigned to any batch or subject?",
+            "answer": "You should still be able to select them from the global teacher list, depending on the system's filtering."
+        },
+        {
+            "question": "Do teacher ID cards have barcodes?",
+            "answer": "If the chosen teacher template supports it, yes, it will map to their employee ID."
+        },
+        {
+            "question": "Can a teacher generate their own ID card?",
+            "answer": "No, this is an administrative function restricted to admins and authorized staff."
+        },
+        {
+            "question": "Is there a limit to how many I can generate at once?",
+            "answer": "There is no strict limit, but very large batches might take a few moments to process into a PDF."
+        },
+        {
+            "question": "Why is a teacher missing from the list?",
+            "answer": "Verify that their profile is marked as 'Active' in the staff management module."
+        },
+        {
+            "question": "I am a Student. Can I generate teacher id cards?",
+            "answer": "No, Students do not have access to generate teacher id cards."
+        },
+        {
+            "question": "I am a Parent. Can I generate teacher id cards?",
+            "answer": "No, Parents do not have access to generate teacher id cards."
+        },
+        {
+            "question": "I am a Teacher. Can I generate teacher id cards?",
+            "answer": "No, Teachers do not have access to generate teacher id cards."
+        },
+        {
+            "question": "I am a Class teacher. Can I generate teacher id cards?",
+            "answer": "No, Class teachers do not have access to generate teacher id cards."
+        },
+        {
+            "question": "I am a School master Admin. Can I generate teacher id cards?",
+            "answer": "Yes, School master Admins have access to generate teacher id cards."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I generate teacher id cards?",
+            "answer": "Yes, Authorized Admin Staffs have access to generate teacher id cards."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot find a specific teacher in the list.",
+            "solution": "Clear any active filters (like batch/subject) to view the entire active teacher list."
+        },
+        {
+            "issue": "Teacher designation is wrong on the card.",
+            "solution": "Update the teacher's profile in the staff management module and regenerate the card."
+        }
+    ],
+    "related_actions": [
+        "Select and Save Template",
+        "Generate Student ID Cards"
+    ]
+}

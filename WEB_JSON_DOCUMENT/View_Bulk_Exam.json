@@ -1,0 +1,145 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.bulk.view",
+    "module": "Exam Management",
+    "feature": "Bulk Exam Management",
+    "action": "View Bulk Exam",
+    "summary": "View the list of bulk examinations along with their details and available management actions.",
+    "purpose": "Allows authorized users to access, review, and manage existing bulk examinations created for multiple standards from a single screen.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access Bulk Exam Management.",
+        "At least one bulk exam should exist to view exam information.",
+        "The academic year should be selected if required by the system.",
+        "A Teacher can view bulk exams only for the standards assigned to them.",
+        "A Class Teacher can view bulk exams only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Exam Management module from the application's main menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Bulk Exam Management",
+            "description": "Select the Bulk Exam Management feature to view all available bulk examinations."
+        },
+        {
+            "step": 3,
+            "title": "Browse the Exam List",
+            "description": "View the list of bulk exams along with their key information such as exam title, applicable standards, exam type, and status."
+        },
+        {
+            "step": 4,
+            "title": "Search or Filter Exams",
+            "description": "Use the available search or filter options to quickly locate a specific bulk examination."
+        },
+        {
+            "step": 5,
+            "title": "Review Exam Details",
+            "description": "Select a bulk exam to review its complete information and available management options."
+        },
+        {
+            "step": 6,
+            "title": "Perform Available Actions",
+            "description": "Use the available actions such as Edit, Delete, Download Admit Card, or other related operations based on your permissions."
+        }
+    ],
+    "validation": [
+        "The user must have permission to view bulk exams.",
+        "Only authorized users can access the Bulk Exam Management screen.",
+        "Search and filter results should display only matching bulk examinations.",
+        "Available actions are displayed according to the user's assigned permissions."
+    ],
+    "warnings": [
+        "Viewing a bulk exam does not modify any examination data.",
+        "Some actions may not be available depending on the exam status.",
+        "Sensitive examination information should only be accessed by authorized users.",
+        "Available management options depend on user permissions."
+    ],
+    "notes": [
+        "The Bulk Exam Management screen acts as the central location for managing bulk examinations.",
+        "Users can search, filter, and review examination details from a single screen.",
+        "From this screen, users can access related actions such as Edit, Delete, Timetable Management, and Admit Card Download where applicable.",
+        "Displayed information may vary based on the system configuration and user permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is View Bulk Exam?",
+            "answer": "View Bulk Exam allows users to access and review all bulk examinations created within the system."
+        },
+        {
+            "question": "Who can view bulk exams?",
+            "answer": "Users with the appropriate Exam Management permissions can access the Bulk Exam Management screen."
+        },
+        {
+            "question": "What information is displayed for each bulk exam?",
+            "answer": "The system displays important exam information such as the exam title, applicable standards, exam type, status, and available actions."
+        },
+        {
+            "question": "Can I search for a specific bulk exam?",
+            "answer": "Yes. You can use the available search option to quickly locate a specific bulk examination."
+        },
+        {
+            "question": "Can I filter the list of bulk exams?",
+            "answer": "Yes. Filter options are available if supported by the application."
+        },
+        {
+            "question": "Can I edit a bulk exam from this screen?",
+            "answer": "Yes. Users with edit permission can open the Edit action directly from the Bulk Exam Management screen."
+        },
+        {
+            "question": "Can I delete a bulk exam from this screen?",
+            "answer": "Yes. Authorized users can delete eligible bulk exams using the available Delete action."
+        },
+        {
+            "question": "Can I download admit cards from the bulk exam list?",
+            "answer": "Yes. If the feature is available, users can access the Download Admit Card option from the bulk exam."
+        },
+        {
+            "question": "Why can't I see some bulk exams?",
+            "answer": "Some bulk exams may not be visible due to applied filters, academic year selection, or permission restrictions."
+        },
+        {
+            "question": "What can I do after viewing a bulk exam?",
+            "answer": "You can review exam information and perform available actions such as Edit, Delete, Download Admit Card, Timetable Management, or Result Management based on your permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "No bulk exams are displayed.",
+            "solution": "Verify that bulk exams have been created and check the selected academic year or applied filters."
+        },
+        {
+            "issue": "Unable to access the Bulk Exam Management screen.",
+            "solution": "Ensure that your account has permission to access the Exam Management module."
+        },
+        {
+            "issue": "Search does not return the expected bulk exam.",
+            "solution": "Verify the search keyword, remove active filters, and ensure the exam exists."
+        },
+        {
+            "issue": "Management actions are missing.",
+            "solution": "Available actions depend on your assigned permissions and the current status of the bulk exam."
+        },
+        {
+            "issue": "Exam details appear outdated.",
+            "solution": "Refresh the page or reopen the Bulk Exam Management screen to load the latest information."
+        }
+    ],
+    "related_actions": [
+        "Create Bulk Exam",
+        "Edit Bulk Exam",
+        "Delete Bulk Exam",
+        "Download Admit Card",
+        "Schedule Exam Timetable",
+        "Add Subjects to Exam",
+        "Add Exam Results"
+    ]
+}

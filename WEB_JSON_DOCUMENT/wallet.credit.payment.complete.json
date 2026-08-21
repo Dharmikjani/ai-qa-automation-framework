@@ -1,0 +1,223 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.credit.payment.complete",
+    "module": "KIPI Wallet",
+    "feature": "Credit Purchase",
+    "action": "Complete Credit Payment Process",
+    "summary": "Process payment for purchased KIPI Credits and update wallet balance after successful payment.",
+    "purpose": "Allows users to securely complete credit purchases through payment processing and receive purchased credits in their wallet.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Credit purchase order must be created.",
+        "Order details must be confirmed.",
+        "Payment gateway must be available."
+    ],
+    "payment_requirements": [
+        {
+            "requirement": "Valid Credit Order",
+            "description": "User must have selected credits and generated order details."
+        },
+        {
+            "requirement": "Payment Method",
+            "description": "User must select an available payment method."
+        }
+    ],
+    "order_details": [
+        {
+            "field": "Credit Quantity",
+            "description": "Displays selected credit quantity."
+        },
+        {
+            "field": "Credit Rate",
+            "description": "Displays price per credit."
+        },
+        {
+            "field": "Base Amount",
+            "description": "Displays credit purchase amount before GST."
+        },
+        {
+            "field": "GST Amount",
+            "description": "Displays applicable GST amount."
+        },
+        {
+            "field": "Final Payable Amount",
+            "description": "Displays total amount payable by the user."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Review Order Details",
+            "description": "User verifies credit quantity, pricing, GST, and payable amount."
+        },
+        {
+            "step": 2,
+            "title": "Click Continue & Pay",
+            "description": "User proceeds to the payment window."
+        },
+        {
+            "step": 3,
+            "title": "Open Payment Window",
+            "description": "System opens the payment gateway."
+        },
+        {
+            "step": 4,
+            "title": "Select Payment Method",
+            "description": "User selects preferred payment option."
+        },
+        {
+            "step": 5,
+            "title": "Complete Payment",
+            "description": "User completes the payment process."
+        },
+        {
+            "step": 6,
+            "title": "Verify Payment Status",
+            "description": "System verifies payment response."
+        },
+        {
+            "step": 7,
+            "title": "Update Wallet Balance",
+            "description": "System adds purchased credits after successful payment."
+        },
+        {
+            "step": 8,
+            "title": "Create Transaction Record",
+            "description": "System creates credit purchase transaction history."
+        },
+        {
+            "step": 9,
+            "title": "Redirect To Wallet",
+            "description": "User is redirected back to Wallet with updated balance."
+        }
+    ],
+    "payment_status_flow": [
+        {
+            "status": "Successful",
+            "result": [
+                "Credits are added to wallet.",
+                "Transaction entry is created.",
+                "Wallet balance is updated."
+            ]
+        },
+        {
+            "status": "Pending",
+            "result": [
+                "Transaction remains pending.",
+                "Credits are not added until confirmation."
+            ]
+        },
+        {
+            "status": "Failed",
+            "result": [
+                "Credits are not added.",
+                "Transaction status is marked failed."
+            ]
+        }
+    ],
+    "wallet_update_rules": [
+        {
+            "condition": "Successful Payment",
+            "result": "Purchased credits are added to user's wallet."
+        },
+        {
+            "condition": "Failed Payment",
+            "result": "Wallet balance remains unchanged."
+        }
+    ],
+    "validation": [
+        "Payment amount should match order details.",
+        "Credits should be added only after successful payment.",
+        "Transaction record should be created after successful payment.",
+        "Failed payment should not update credit balance.",
+        "User should return to wallet after completion."
+    ],
+    "warnings": [
+        "Do not add credits before payment confirmation.",
+        "Payment failure should not affect wallet balance.",
+        "Duplicate payment callbacks should not create duplicate credits.",
+        "Users cannot update wallet balance manually."
+    ],
+    "notes": [
+        "Payment completion is required for credit purchase success.",
+        "Wallet balance updates automatically after payment confirmation.",
+        "Every successful payment creates a transaction record.",
+        "Transaction status helps users track payment results.",
+        "Credit purchase history is available in Credit Transaction History."
+    ],
+    "faq": [
+        {
+            "question": "What is Complete Credit Payment Process?",
+            "answer": "It completes payment for purchased KIPI Credits and updates the wallet after successful payment."
+        },
+        {
+            "question": "When are credits added to the wallet?",
+            "answer": "Credits are added after successful payment confirmation."
+        },
+        {
+            "question": "Are credits added after failed payment?",
+            "answer": "No, failed payments do not update the wallet balance."
+        },
+        {
+            "question": "Is transaction history created after payment?",
+            "answer": "Yes, a credit purchase transaction is created after successful payment."
+        },
+        {
+            "question": "Can a user manually add credits after payment failure?",
+            "answer": "No, wallet balance is managed automatically by the system."
+        },
+        {
+            "question": "What happens if payment status is pending?",
+            "answer": "Credits are not added until payment confirmation is received."
+        },
+        {
+            "question": "Can users change the payable amount during payment?",
+            "answer": "No, payment amount is based on confirmed order details."
+        },
+        {
+            "question": "What happens after successful credit payment?",
+            "answer": "Credits are added, transaction history is created, and user is redirected to Wallet."
+        },
+        {
+            "question": "Why are credits not received after payment?",
+            "answer": "Verify payment status and transaction processing."
+        },
+        {
+            "question": "Can duplicate credits be added for one payment?",
+            "answer": "No, duplicate payment processing should be prevented."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Payment successful but credits are not added.",
+            "solution": "Verify payment confirmation and wallet transaction creation."
+        },
+        {
+            "issue": "Payment failed but transaction appears successful.",
+            "solution": "Verify payment gateway response and transaction status."
+        },
+        {
+            "issue": "Duplicate credit entry created.",
+            "solution": "Review payment callback handling."
+        },
+        {
+            "issue": "User is not redirected after payment.",
+            "solution": "Verify payment completion redirect flow."
+        },
+        {
+            "issue": "Incorrect amount charged.",
+            "solution": "Verify order details and payment calculation."
+        }
+    ],
+    "related_actions": [
+        "Buy Credits",
+        "View Credit Balance",
+        "View Credit Transaction History",
+        "Send Credits",
+        "Redeem Credits",
+        "Wallet Change Impact Analysis"
+    ]
+}

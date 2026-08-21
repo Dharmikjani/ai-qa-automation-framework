@@ -1,0 +1,143 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.teaching_aid.add",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "Add Teaching Aid Details",
+    "summary": "Add teaching aid information while completing a lecture to maintain detailed teaching activity records.",
+    "purpose": "Allows teachers and authorized users to record teaching aids used during lectures, improving teaching activity tracking and maintaining complete lecture records.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The lecture must exist in the Lecture Planner.",
+        "The teacher must be completing or updating a lecture.",
+        "The lecture completion flow must be available through Class Out.",
+        "Subject Index topics or sub-topics should be available for the selected lecture.",
+        "A Teacher can add teaching aid details only for the standards and subjects assigned to them.",
+        "A Class Teacher can add teaching aid details only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Upcoming Schedule",
+            "description": "Navigate to Upcoming Schedule and open the scheduled lecture."
+        },
+        {
+            "step": 2,
+            "title": "Complete Class Out",
+            "description": "After completing the class, select the Class Out option to open the lecture completion popup."
+        },
+        {
+            "step": 3,
+            "title": "Select Subject Index Content",
+            "description": "Select the Subject Index, Topic, and Sub Topic covered during the lecture."
+        },
+        {
+            "step": 4,
+            "title": "Enter Teaching Aid Details",
+            "description": "Add the teaching aid information used during the lecture."
+        },
+        {
+            "step": 5,
+            "title": "Submit Lecture Completion",
+            "description": "Submit the lecture completion details to save topic completion and teaching aid information."
+        }
+    ],
+    "validation": [
+        "The lecture must exist.",
+        "The user must have permission to update lecture completion details.",
+        "Selected Subject Index content must belong to the assigned lecture.",
+        "Teaching aid details must be entered according to the available fields.",
+        "Lecture completion data must be successfully submitted."
+    ],
+    "warnings": [
+        "Teaching aid details become part of lecture activity records.",
+        "Incorrect teaching aid information may affect teaching history records.",
+        "Verify selected topics and teaching aids before submitting.",
+        "Submitted lecture details may reflect in Lecture Planner and Logbook."
+    ],
+    "notes": [
+        "Teaching Aid details are added during the lecture completion Class Out flow.",
+        "Teachers select Subject Index, Topic, and Sub Topic before submitting lecture completion.",
+        "Teaching aid information helps maintain detailed daily teaching records.",
+        "Completed lecture information is reflected in Lecture Planner and Logbook.",
+        "Lecture completion data supports Student and Parent Syllabus Tracking."
+    ],
+    "faq": [
+        {
+            "question": "What is Add Teaching Aid Details?",
+            "answer": "It allows teachers to record teaching aids used during a lecture."
+        },
+        {
+            "question": "When can teaching aid details be added?",
+            "answer": "Teaching aid details can be added while completing a lecture through the Class Out flow."
+        },
+        {
+            "question": "Who can add teaching aid details?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can add teaching aid details."
+        },
+        {
+            "question": "Where is teaching aid information added?",
+            "answer": "Teaching aid information is added through the lecture completion popup after Class Out."
+        },
+        {
+            "question": "What information is selected before adding teaching aids?",
+            "answer": "Teachers select Subject Index, Topic, and Sub Topic before adding teaching aid details."
+        },
+        {
+            "question": "Does teaching aid information appear in Lecture Planner?",
+            "answer": "Yes. Submitted lecture completion information is reflected in Lecture Planner."
+        },
+        {
+            "question": "Does teaching aid information appear in Logbook?",
+            "answer": "Yes. Teaching activity details are connected with the Logbook module."
+        },
+        {
+            "question": "Does adding teaching aids update student syllabus tracking?",
+            "answer": "Lecture completion information contributes to Student and Parent Syllabus Tracking."
+        },
+        {
+            "question": "Can a teacher add teaching aids for any subject?",
+            "answer": "No. Teachers can add teaching aid details only for assigned classes and subjects."
+        },
+        {
+            "question": "Why can't I add teaching aid details?",
+            "answer": "Verify that the lecture exists, the completion flow is available, and you have required permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Teaching Aid option is not visible.",
+            "solution": "Verify that the lecture completion Class Out flow is available."
+        },
+        {
+            "issue": "Unable to submit teaching aid details.",
+            "solution": "Verify that required lecture completion information is selected and valid."
+        },
+        {
+            "issue": "Subject Index topics are not available.",
+            "solution": "Verify that Subject Index is assigned to the lecture."
+        },
+        {
+            "issue": "Teaching aid details are not reflected.",
+            "solution": "Verify that the lecture completion details were successfully submitted."
+        },
+        {
+            "issue": "Teacher cannot add teaching aids.",
+            "solution": "Verify teacher assignment and Lecture Planner permissions."
+        }
+    ],
+    "related_actions": [
+        "Update Topic Completion Status",
+        "View Lecture Content",
+        "View Lecture Schedule",
+        "View Logbook",
+        "View Syllabus Tracking",
+        "View Upcoming Schedule"
+    ]
+}

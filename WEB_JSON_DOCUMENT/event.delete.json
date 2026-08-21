@@ -1,0 +1,113 @@
+{
+    "application": "WEB_APP",
+    "code": "event.delete",
+    "module": "Event",
+    "feature": "Event Management",
+    "action": "Delete Event",
+    "summary": "Remove an existing school event from the system.",
+    "purpose": "Allows school administrators or authorized staff to cancel events and clear them from planners and calendars.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage school events.",
+        "The event to be deleted must already exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Event Module",
+            "description": "Navigate to the Event module or calendar screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Event",
+            "description": "Find the event you wish to delete from the list of scheduled events."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Click the Delete button or icon next to the selected event details."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Deletion",
+            "description": "Review the confirmation prompt and confirm that you want to permanently delete the event."
+        }
+    ],
+    "validation": [
+        "The event must exist in the database.",
+        "User confirmation must be received before deletion is processed."
+    ],
+    "warnings": [
+        "Deleting an event is a permanent action and cannot be undone.",
+        "The event will be immediately removed from all user calendars, planners, and schedules."
+    ],
+    "notes": [
+        "Verify that event removal is reflected correctly in Planners, Custom Calendars, and Upcoming Schedules for all school users."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Event?",
+            "answer": "It is a feature that allows authorized users to permanently remove an existing event."
+        },
+        {
+            "question": "Who can delete school events?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with delete permissions."
+        },
+        {
+            "question": "Can I recover a deleted event?",
+            "answer": "No, deleted events are permanently removed and must be recreated if needed."
+        },
+        {
+            "question": "Will deleting an event remove it from calendars?",
+            "answer": "Yes, it is immediately removed from the Planner, Custom Calendar, and Upcoming Schedules."
+        },
+        {
+            "question": "Is confirmation required before deleting?",
+            "answer": "Yes, the system prompts for confirmation to prevent accidental deletion."
+        },
+        {
+            "question": "What happens if I delete a recurring event?",
+            "answer": "Depending on options chosen, it can delete the single instance or the entire series."
+        },
+        {
+            "question": "Does deleting an event notify students and parents?",
+            "answer": "Yes, the system may send notifications or update feeds to alert users that the event is cancelled."
+        },
+        {
+            "question": "Why is the Delete icon not visible?",
+            "answer": "Check if your user role has the required permissions to delete events."
+        },
+        {
+            "question": "Does deleting an event affect past history?",
+            "answer": "No, it primarily removes future schedules, but past logs might be archived."
+        },
+        {
+            "question": "Can I cancel the deletion request?",
+            "answer": "Yes, clicking 'Cancel' in the confirmation prompt will keep the event active."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Nothing happens when clicking delete.",
+            "solution": "Refresh the page and check if you are still logged in with event management permissions."
+        },
+        {
+            "issue": "Deleted event is still showing on some calendars.",
+            "solution": "Clear the browser cache or refresh the page to reload calendar data from the server."
+        },
+        {
+            "issue": "API error occurs during deletion.",
+            "solution": "Verify network connection and check that the event was not already deleted by another user."
+        }
+    ],
+    "related_actions": [
+        "Create Event",
+        "Edit Event",
+        "View Event"
+    ]
+}

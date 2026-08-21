@@ -1,0 +1,154 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.results.view",
+    "module": "Exam Management",
+    "feature": "Exam Results",
+    "action": "View Exam Results",
+    "summary": "View the final examination results for students based on the selected Section, Stream, Standard, Division, and Examination, along with overall result statistics.",
+    "purpose": "Allows authorized users to review examination results, monitor overall pass and fail statistics, search students, filter results by status, and access individual student marksheets.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to view examination results.",
+        "Examination results must already be generated.",
+        "The selected examination must exist.",
+        "Student result records must be available.",
+        "The academic year must be active.",
+        "A Teacher can view exam results only for the standards assigned to them.",
+        "A Class Teacher can view exam results only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Results",
+            "description": "Navigate to the Exam Management module and open the Exam Results screen."
+        },
+        {
+            "step": 2,
+            "title": "Select Academic Details",
+            "description": "Select the Section, Stream, Standard, Division, and Examination."
+        },
+        {
+            "step": 3,
+            "title": "Load Results",
+            "description": "The system loads the examination results for the selected academic details."
+        },
+        {
+            "step": 4,
+            "title": "Review Result Dashboard",
+            "description": "View the overall result summary including Result Percentage, Total Passed Students, Passed with Grace Marks, Students Eligible for Principal Marks, and Failed Students."
+        },
+        {
+            "step": 5,
+            "title": "Review Student Result List",
+            "description": "Browse the list of students along with their examination status and summary information."
+        },
+        {
+            "step": 6,
+            "title": "Search or Filter Results",
+            "description": "Use the search option to locate a student or apply status filters to narrow the result list."
+        },
+        {
+            "step": 7,
+            "title": "Open Student Marksheet",
+            "description": "Click the View icon to open the detailed marksheet of a selected student."
+        }
+    ],
+    "validation": [
+        "Section selection is required if applicable.",
+        "Stream selection is required if applicable.",
+        "Standard must be selected.",
+        "Division must be selected.",
+        "An examination must be selected.",
+        "Only authorized users can access examination results."
+    ],
+    "warnings": [
+        "Viewing results does not modify any student records.",
+        "Verify that the correct examination has been selected before reviewing results.",
+        "Student examination information should only be accessed by authorized users.",
+        "Result statistics are based on the currently selected academic filters.",
+        "Any changes made to marks require marksheet regeneration to reflect updated results."
+    ],
+    "notes": [
+        "The dashboard displays overall examination statistics.",
+        "Students can be searched using the available search functionality.",
+        "Results can be filtered by examination status.",
+        "Individual student marksheets can be accessed directly from the result list.",
+        "Result information is displayed according to the selected academic hierarchy."
+    ],
+    "faq": [
+        {
+            "question": "What is Exam Results?",
+            "answer": "Exam Results allows users to view student examination results along with overall result statistics."
+        },
+        {
+            "question": "Who can view examination results?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can access examination results."
+        },
+        {
+            "question": "What information is displayed on the result dashboard?",
+            "answer": "The dashboard displays Result Percentage, Total Passed Students, Passed with Grace Marks, Students Eligible for Principal Marks, and Failed Students."
+        },
+        {
+            "question": "Can I search for a specific student?",
+            "answer": "Yes. The search functionality allows users to quickly locate a student in the result list."
+        },
+        {
+            "question": "Can I filter examination results?",
+            "answer": "Yes. Results can be filtered according to the available examination status options."
+        },
+        {
+            "question": "Can I view an individual student's marksheet?",
+            "answer": "Yes. Click the View icon to open the student's detailed marksheet."
+        },
+        {
+            "question": "Does viewing results modify student information?",
+            "answer": "No. Viewing examination results is a read-only operation."
+        },
+        {
+            "question": "Why can't I see any examination results?",
+            "answer": "Verify that the correct academic filters have been selected and that results have been generated."
+        },
+        {
+            "question": "Can I view students who passed with Grace Marks?",
+            "answer": "Yes. The dashboard displays the total number of students who passed using Grace Marks."
+        },
+        {
+            "question": "What should I do after reviewing examination results?",
+            "answer": "You can open individual marksheets, update Principal Marks if required, or regenerate marksheets after result updates."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "No examination results are displayed.",
+            "solution": "Verify that the correct Section, Stream, Standard, Division, and Examination have been selected and that results have been generated."
+        },
+        {
+            "issue": "The student is missing from the result list.",
+            "solution": "Check the selected academic filters and verify that the student's result has been generated."
+        },
+        {
+            "issue": "Search does not return the expected student.",
+            "solution": "Verify the search keyword and remove any active filters."
+        },
+        {
+            "issue": "The View Marksheet option is unavailable.",
+            "solution": "Ensure the student's examination result has been generated successfully."
+        },
+        {
+            "issue": "Access denied while viewing examination results.",
+            "solution": "Confirm that your account has permission to access the Exam Results module."
+        }
+    ],
+    "related_actions": [
+        "View Student Marksheet",
+        "Update Principal Marks",
+        "Regenerate Marksheet",
+        "Generate Final Exam Marksheet",
+        "Announce Result"
+    ]
+}

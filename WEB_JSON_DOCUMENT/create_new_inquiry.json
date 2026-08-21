@@ -1,0 +1,94 @@
+{
+    "application": "WEB_APP",
+    "code": "inquiry.add",
+    "module": "Inquiry",
+    "feature": "Add Inquiry",
+    "action": "Create New Inquiry",
+    "summary": "Register a new student inquiry by providing the required personal, academic, and background information.",
+    "purpose": "To capture and manage admission inquiries from prospective students.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have access to the Inquiry module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Add Inquiry",
+            "description": "Navigate to the Add Inquiry feature to register a new prospective student."
+        },
+        {
+            "step": 2,
+            "title": "Enter Information",
+            "description": "Input Personal Information, Academic Information, Guardian Information, Address Information, Previous School Information, and Referral Information."
+        },
+        {
+            "step": 3,
+            "title": "Submit Information",
+            "description": "Submit all required information to successfully create the inquiry."
+        }
+    ],
+    "validation": [
+        "All required information must be submitted to successfully create the inquiry."
+    ],
+    "warnings": [
+        "Incomplete inquiries cannot be saved if required fields are missing."
+    ],
+    "notes": [
+        "Successfully created inquiries will appear in the Inquiry List."
+    ],
+    "faq": [
+        {
+            "question": "What is the Add Inquiry feature used for?",
+            "answer": "It allows users to register a new student inquiry."
+        },
+        {
+            "question": "What information must be entered to create an inquiry?",
+            "answer": "Personal Information, Academic Information, Guardian Information, Address Information, Previous School Information, and Referral Information."
+        },
+        {
+            "question": "What happens after all required information is submitted?",
+            "answer": "The inquiry is successfully created and appears in the Inquiry List."
+        },
+        {
+            "question": "Who can manage admission inquiries?",
+            "answer": "School staff."
+        },
+        {
+            "question": "I am a Student. Can I create new inquiry?",
+            "answer": "No, Students do not have access to create new inquiry."
+        },
+        {
+            "question": "I am a Parent. Can I create new inquiry?",
+            "answer": "No, Parents do not have access to create new inquiry."
+        },
+        {
+            "question": "I am a Teacher. Can I create new inquiry?",
+            "answer": "No, Teachers do not have access to create new inquiry."
+        },
+        {
+            "question": "I am a Class teacher. Can I create new inquiry?",
+            "answer": "No, Class teachers do not have access to create new inquiry."
+        },
+        {
+            "question": "I am a School master Admin. Can I create new inquiry?",
+            "answer": "Yes, School master Admins have access to create new inquiry."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I create new inquiry?",
+            "answer": "Yes, Authorized Admin Staffs have access to create new inquiry."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Inquiry is not appearing in the Inquiry List.",
+            "solution": "Ensure that all required information was successfully submitted and the inquiry was created."
+        }
+    ],
+    "related_actions": [
+        "View Inquiry Details",
+        "Update Existing Inquiry"
+    ]
+}

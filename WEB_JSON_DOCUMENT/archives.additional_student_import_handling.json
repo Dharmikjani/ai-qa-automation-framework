@@ -1,0 +1,293 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.additional_student_import_handling",
+    "module": "Archives",
+    "feature": "Student Data Integration",
+    "action": "Additional Student Import Handling",
+    "summary": "Manages additional student records imported from external sources and processes pending academic mapping through Archives.",
+    "purpose": "Ensures newly imported student records are validated, stored, and correctly placed into the academic structure.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with Student Import Permission",
+        "Users with Archive Management Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Student import permission must be available.",
+        "Import source data must be available.",
+        "Institute academic configuration must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "Student Import Permission Available",
+            "result": "User can import additional student records."
+        },
+        {
+            "condition": "Archive Management Permission Available",
+            "result": "User can process pending imported students."
+        },
+        {
+            "condition": "Permission Not Available",
+            "result": "Restricted operations are blocked."
+        }
+    ],
+    "overview": {
+        "description": "Handles additional student records imported from government datasets or other configured sources.",
+        "main_usage": [
+            "Additional student onboarding",
+            "Student data migration",
+            "Pending academic placement handling"
+        ]
+    },
+    "import_sources": [
+        {
+            "source": "UDISE",
+            "description": "Additional students imported from UDISE data."
+        },
+        {
+            "source": "SS Gujarat",
+            "description": "Additional students imported from SS Gujarat data."
+        },
+        {
+            "source": "Other Configured Sources",
+            "description": "Supports additional student datasets."
+        }
+    ],
+    "additional_import_flow": [
+        {
+            "step": 1,
+            "title": "Select Import Source",
+            "description": "Administrator selects the required student data source."
+        },
+        {
+            "step": 2,
+            "title": "Upload or Fetch Student Data",
+            "description": "System receives additional student information."
+        },
+        {
+            "step": 3,
+            "title": "Validate Student Records",
+            "description": "System validates imported student details."
+        },
+        {
+            "step": 4,
+            "title": "Check Existing Records",
+            "description": "System identifies already existing students."
+        },
+        {
+            "step": 5,
+            "title": "Create Additional Student Records",
+            "description": "Valid new students are added."
+        },
+        {
+            "step": 6,
+            "title": "Check Academic Placement",
+            "description": "System verifies academic mapping information."
+        },
+        {
+            "step": 7,
+            "title": "Move Pending Students To Archives",
+            "description": "Students without complete mapping are available in Archives."
+        }
+    ],
+    "existing_record_handling": {
+        "description": "Existing student records remain protected during additional import.",
+        "rules": [
+            "Do not overwrite existing student information.",
+            "Prevent duplicate student creation.",
+            "Add only valid new student records."
+        ]
+    },
+    "new_student_record_handling": {
+        "description": "Newly imported students are created and processed according to academic mapping availability.",
+        "scenarios": [
+            {
+                "condition": "Academic Mapping Complete",
+                "result": "Student can be assigned to academic structure."
+            },
+            {
+                "condition": "Academic Mapping Pending",
+                "result": "Student appears in Archives."
+            }
+        ]
+    },
+    "archive_processing": {
+        "description": "Archives handles imported students requiring academic placement.",
+        "flow": [
+            "Identify pending student records.",
+            "Display students in Archives.",
+            "Select target academic structure.",
+            "Move student.",
+            "Update academic mapping."
+        ]
+    },
+    "student_information_handled": [
+        {
+            "field": "Student Profile",
+            "purpose": "Stores basic student information."
+        },
+        {
+            "field": "Institute Mapping",
+            "purpose": "Links student with institute."
+        },
+        {
+            "field": "Academic Year",
+            "purpose": "Defines student academic session."
+        },
+        {
+            "field": "Board",
+            "purpose": "Defines education board."
+        },
+        {
+            "field": "Medium",
+            "purpose": "Defines language medium."
+        },
+        {
+            "field": "Standard",
+            "purpose": "Defines class/grade."
+        },
+        {
+            "field": "Batch / Division",
+            "purpose": "Defines student group placement."
+        }
+    ],
+    "validation_rules": [
+        "Imported student information should be valid.",
+        "Duplicate students should not be created.",
+        "Institute mapping should be correct.",
+        "Academic mapping should be verified.",
+        "Only pending students should enter Archives."
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Additional Import Processing",
+            "result": [
+                "Display import progress.",
+                "Prevent duplicate import requests."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Additional Students Found",
+            "result": [
+                "Display no student records message."
+            ]
+        },
+        {
+            "condition": "No Pending Archive Students",
+            "result": [
+                "Display no archive records available message."
+            ]
+        }
+    ],
+    "error_handling": [
+        {
+            "error": "Import Data Invalid",
+            "behavior": "Reject invalid student records."
+        },
+        {
+            "error": "Duplicate Student Found",
+            "behavior": "Skip duplicate records."
+        },
+        {
+            "error": "Student Creation Failed",
+            "behavior": "Display record creation error."
+        },
+        {
+            "error": "Academic Mapping Failed",
+            "behavior": "Keep student pending for archive processing."
+        }
+    ],
+    "security_rules": [
+        "Only authorized users can import student records.",
+        "Imported student data should be protected.",
+        "Student information should follow institute access rules.",
+        "Archive movement requires separate permission validation."
+    ],
+    "warnings": [
+        "Incorrect imported data can affect student records.",
+        "Verify student mapping before activation.",
+        "Large imports may require additional processing time.",
+        "Existing student records should not be modified unintentionally."
+    ],
+    "notes": [
+        "Additional Student Import supports new student onboarding.",
+        "Archives manages students requiring academic placement.",
+        "Existing students remain unchanged.",
+        "Imported students follow the same academic mapping workflow.",
+        "Student movement completes the import process."
+    ],
+    "faq": [
+        {
+            "question": "What is Additional Student Import Handling?",
+            "answer": "It manages newly imported student records from additional data sources."
+        },
+        {
+            "question": "Why are additional students moved to Archives?",
+            "answer": "Students are moved to Archives when academic mapping is incomplete."
+        },
+        {
+            "question": "Are existing students affected?",
+            "answer": "No, existing student records remain protected."
+        },
+        {
+            "question": "Which sources can provide additional students?",
+            "answer": "UDISE, SS Gujarat, and configured external sources can provide student data."
+        },
+        {
+            "question": "Can duplicate students be created?",
+            "answer": "No, duplicate validation prevents duplicate records."
+        },
+        {
+            "question": "What happens after import?",
+            "answer": "Students are assigned academically or processed through Archives."
+        },
+        {
+            "question": "Who can handle imported students?",
+            "answer": "Authorized users with required permissions can manage imports."
+        },
+        {
+            "question": "What happens if mapping is missing?",
+            "answer": "The student remains pending and is handled through Archives."
+        },
+        {
+            "question": "Does import activate students automatically?",
+            "answer": "Only students with valid academic placement can become active."
+        },
+        {
+            "question": "Why is validation required?",
+            "answer": "To maintain accurate student records and prevent duplicates."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Additional students are not imported.",
+            "solution": "Verify source data and import permission."
+        },
+        {
+            "issue": "Student appears twice.",
+            "solution": "Verify duplicate validation rules."
+        },
+        {
+            "issue": "Imported student is not visible in Archives.",
+            "solution": "Verify academic mapping status."
+        },
+        {
+            "issue": "Student cannot be activated.",
+            "solution": "Complete academic structure assignment."
+        },
+        {
+            "issue": "Import process is stuck.",
+            "solution": "Verify import service and data processing status."
+        }
+    ],
+    "related_actions": [
+        "Import From Government Data (UDISE / SS Gujarat)",
+        "Connection With Add Student Module",
+        "Student Archive Flow",
+        "Student Movement From Archives",
+        "Archives Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,207 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.transaction.status.view",
+    "module": "KIPI Wallet",
+    "feature": "Transaction Management",
+    "action": "View Transaction Status",
+    "summary": "Display the current status of wallet transactions.",
+    "purpose": "Allows users to track whether wallet transactions are successful, pending, or failed.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Transaction record must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can view status of their own wallet transactions."
+        },
+        {
+            "condition": "Transaction Belongs To Another User",
+            "result": "Transaction status access is restricted."
+        }
+    ],
+    "transaction_status_types": [
+        {
+            "status": "Successful",
+            "description": "Transaction has been completed successfully.",
+            "result": [
+                "Wallet balance is updated.",
+                "Transaction record is completed."
+            ]
+        },
+        {
+            "status": "Pending",
+            "description": "Transaction is waiting for completion or confirmation.",
+            "result": [
+                "Wallet balance is not updated until completion.",
+                "Transaction remains under processing."
+            ]
+        },
+        {
+            "status": "Failed",
+            "description": "Transaction could not be completed successfully.",
+            "result": [
+                "Wallet balance is not updated.",
+                "Transaction is marked as failed."
+            ]
+        }
+    ],
+    "supported_transactions": [
+        {
+            "transaction": "Credit Purchase",
+            "status_tracking": "Displays payment and credit addition status."
+        },
+        {
+            "transaction": "Storage Purchase",
+            "status_tracking": "Displays credit deduction and storage addition status."
+        },
+        {
+            "transaction": "Credit Transfer",
+            "status_tracking": "Displays credit transfer status."
+        },
+        {
+            "transaction": "Storage Transfer",
+            "status_tracking": "Displays storage transfer status."
+        },
+        {
+            "transaction": "Credit Redemption",
+            "status_tracking": "Displays credit redemption status."
+        },
+        {
+            "transaction": "Storage Redemption",
+            "status_tracking": "Displays storage redemption status."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Transaction History",
+            "description": "User navigates to Wallet Transaction History."
+        },
+        {
+            "step": 3,
+            "title": "Select Transaction",
+            "description": "User selects a transaction record."
+        },
+        {
+            "step": 4,
+            "title": "View Transaction Status",
+            "description": "System displays the latest transaction status."
+        }
+    ],
+    "status_update_rules": [
+        {
+            "condition": "Successful Transaction",
+            "result": "Wallet updates are completed and status is marked Successful."
+        },
+        {
+            "condition": "Processing Transaction",
+            "result": "Status remains Pending until final confirmation."
+        },
+        {
+            "condition": "Failed Transaction",
+            "result": "Status is marked Failed and wallet balance remains unchanged."
+        }
+    ],
+    "validation": [
+        "User should only view their own transaction status.",
+        "Displayed status should match transaction processing result.",
+        "Successful transactions should update wallet balances.",
+        "Failed transactions should not update balances.",
+        "Pending transactions should remain under processing until confirmation."
+    ],
+    "warnings": [
+        "Users cannot manually change transaction status.",
+        "Failed transactions should not add credits or storage.",
+        "Pending transactions should not be considered completed.",
+        "Incorrect status updates may affect wallet transparency."
+    ],
+    "notes": [
+        "Transaction status helps users track wallet activities.",
+        "Status depends on transaction processing result.",
+        "Every wallet activity maintains a transaction status.",
+        "Users can view status from Transaction History or Transaction Details.",
+        "Balance updates depend on successful transaction completion."
+    ],
+    "faq": [
+        {
+            "question": "What is View Transaction Status?",
+            "answer": "It displays the current status of wallet transactions."
+        },
+        {
+            "question": "Who can view transaction status?",
+            "answer": "Registered KIPI users can view status of their own transactions."
+        },
+        {
+            "question": "What transaction statuses are available?",
+            "answer": "Successful, Pending, and Failed statuses are available."
+        },
+        {
+            "question": "Does a pending transaction update wallet balance?",
+            "answer": "No, wallet balance updates only after successful completion."
+        },
+        {
+            "question": "Does a failed transaction update wallet balance?",
+            "answer": "No, failed transactions do not update wallet balance."
+        },
+        {
+            "question": "Can users manually change transaction status?",
+            "answer": "No, transaction status is managed automatically by the system."
+        },
+        {
+            "question": "Where can users view transaction status?",
+            "answer": "Users can view status from Transaction History and Transaction Details."
+        },
+        {
+            "question": "Can users view another user's transaction status?",
+            "answer": "No, users can only view their own transaction status."
+        },
+        {
+            "question": "Why is my transaction still pending?",
+            "answer": "The transaction is waiting for final confirmation."
+        },
+        {
+            "question": "Why is my transaction marked failed?",
+            "answer": "The transaction could not be completed successfully."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Transaction status is not updated.",
+            "solution": "Refresh transaction details and verify processing status."
+        },
+        {
+            "issue": "Successful transaction still shows pending.",
+            "solution": "Verify payment or transaction confirmation process."
+        },
+        {
+            "issue": "Failed transaction updated wallet balance.",
+            "solution": "Review wallet update and transaction handling."
+        },
+        {
+            "issue": "User can change transaction status.",
+            "solution": "Review transaction permission and access controls."
+        },
+        {
+            "issue": "Incorrect status displayed.",
+            "solution": "Verify transaction processing records."
+        }
+    ],
+    "related_actions": [
+        "View Wallet Transaction History",
+        "View Transaction Details",
+        "View Credit Transaction History",
+        "View Credit Balance",
+        "View Storage Balance",
+        "Wallet Change Impact Analysis"
+    ]
+}

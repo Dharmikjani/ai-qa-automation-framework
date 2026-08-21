@@ -1,0 +1,120 @@
+{
+    "application": "WEB_APP",
+    "code": "appointments.view_history",
+    "module": "Appointments and Appointments Desk",
+    "feature": "Dashboard View",
+    "action": "View Appointments History",
+    "summary": "See a list of old or finished meetings.",
+    "purpose": "To help you look back at your past meetings.",
+    "who_can_use": [
+        "Teacher",
+        "Class Teacher",
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have access to the Appointments dashboard."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Dashboard",
+            "description": "Go to the Appointments dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Find History",
+            "description": "Look at the 'Appointments History' section."
+        },
+        {
+            "step": 3,
+            "title": "Review Past Meetings",
+            "description": "Browse the list of your old meetings."
+        }
+    ],
+    "validation": [
+        "Only past or completed meetings are shown here."
+    ],
+    "warnings": [
+        "This list can get very long, so use the search tool to find what you need."
+    ],
+    "notes": [
+        "It shows the same details as the other sections."
+    ],
+    "faq": [
+        {
+            "question": "What is the Appointments History?",
+            "answer": "It shows a list of old or finished meetings."
+        },
+        {
+            "question": "Why use the History section?",
+            "answer": "It helps you remember and track past meetings."
+        },
+        {
+            "question": "Can a student use this?",
+            "answer": "No, students do not use this to book meetings."
+        },
+        {
+            "question": "Can a parent use this?",
+            "answer": "Yes, parents can book and manage meetings."
+        },
+        {
+            "question": "Can a teacher use this?",
+            "answer": "Yes, teachers can view and manage their meetings."
+        },
+        {
+            "question": "Can an admin use this?",
+            "answer": "Yes, admins can manage all meetings."
+        },
+        {
+            "question": "Can I edit history records?",
+            "answer": "No, you can only view them."
+        },
+        {
+            "question": "What details can I see?",
+            "answer": "You can see names, dates, times, notes, and the final status."
+        },
+        {
+            "question": "Do cancelled meetings show here?",
+            "answer": "Yes, cancelled meetings are also kept in History."
+        },
+        {
+            "question": "Can I search for an old meeting?",
+            "answer": "Yes, you can search by name to find it."
+        },
+        {
+            "question": "I am a Student. Can I view appointments history?",
+            "answer": "No, Students do not have access to view appointments history."
+        },
+        {
+            "question": "I am a Parent. Can I view appointments history?",
+            "answer": "No, Parents do not have access to view appointments history."
+        },
+        {
+            "question": "I am a Teacher. Can I view appointments history?",
+            "answer": "Yes, Teachers have access to view appointments history."
+        },
+        {
+            "question": "I am a Class teacher. Can I view appointments history?",
+            "answer": "Yes, Class teachers have access to view appointments history."
+        },
+        {
+            "question": "I am a School master Admin. Can I view appointments history?",
+            "answer": "Yes, School master Admins have access to view appointments history."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view appointments history?",
+            "answer": "Yes, Authorized Admin Staffs have access to view appointments history."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't find a recent meeting.",
+            "solution": "Check if it is still in the Confirmed list and hasn't moved yet."
+        }
+    ],
+    "related_actions": [
+        "View Appointment Requests",
+        "View Confirmed Appointments"
+    ]
+}

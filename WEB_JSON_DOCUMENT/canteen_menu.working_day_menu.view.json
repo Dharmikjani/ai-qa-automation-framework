@@ -1,0 +1,169 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.working_day_menu.view",
+    "module": "Canteen Menu",
+    "feature": "Calendar View",
+    "action": "View Working Day Menu",
+    "summary": "View daily canteen menu items assigned to working days.",
+    "purpose": "Allows users to view the canteen menu available for each working day from the monthly calendar.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Admin Staff",
+        "Student",
+        "Parent"
+    ],
+    "pre_conditions": [
+        "The user must have access to the Canteen Menu module.",
+        "The selected date must be a working day.",
+        "A menu must be assigned to the selected working day."
+    ],
+    "working_day_rules": [
+        {
+            "condition": "Working Day with Assigned Menu",
+            "result": "Daily menu items are displayed."
+        },
+        {
+            "condition": "Working Day without Menu",
+            "result": "No menu items are displayed."
+        },
+        {
+            "condition": "Non-Working Day",
+            "result": "Date is displayed as N/A and menu cannot be viewed."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Canteen Menu Calendar",
+            "description": "Navigate to the monthly canteen menu calendar."
+        },
+        {
+            "step": 2,
+            "title": "Select Working Day",
+            "description": "Select a working day from the calendar."
+        },
+        {
+            "step": 3,
+            "title": "Load Daily Menu",
+            "description": "The system retrieves menu items assigned to that date."
+        },
+        {
+            "step": 4,
+            "title": "View Menu Items",
+            "description": "Review the available canteen menu for the selected day."
+        },
+        {
+            "step": 5,
+            "title": "Verify Menu Information",
+            "description": "Confirm that displayed menu items match saved records."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Date",
+            "description": "Displays the selected working day date."
+        },
+        {
+            "field": "Day",
+            "description": "Displays the day name."
+        },
+        {
+            "field": "Daily Menu Items",
+            "description": "Displays food items assigned for the selected day."
+        }
+    ],
+    "validation": [
+        "Working day should display correctly.",
+        "Assigned menu items should load successfully.",
+        "Displayed menu should match saved menu data.",
+        "Non-working days should not allow menu viewing.",
+        "Students and parents should have read-only access."
+    ],
+    "warnings": [
+        "Only working days can have menus assigned.",
+        "Non-working days cannot be edited.",
+        "Menu visibility depends on saved menu records.",
+        "Students and parents cannot modify menu information."
+    ],
+    "notes": [
+        "Working Day Menu displays daily canteen menu information.",
+        "Menus are organized date-wise through the calendar.",
+        "The same menu can be assigned to multiple working days.",
+        "School users can manage menus based on permissions.",
+        "Students and parents can only view published menus."
+    ],
+    "faq": [
+        {
+            "question": "What is View Working Day Menu?",
+            "answer": "It displays the canteen menu assigned to a working day."
+        },
+        {
+            "question": "Who can view working day menus?",
+            "answer": "School users, students, and parents can view menus according to access rules."
+        },
+        {
+            "question": "Can non-working days have menus?",
+            "answer": "No. Non-working days are marked as N/A."
+        },
+        {
+            "question": "Can students edit working day menus?",
+            "answer": "No. Students have view-only access."
+        },
+        {
+            "question": "Can parents update menus?",
+            "answer": "No. Parents can only view menus."
+        },
+        {
+            "question": "Why is the menu missing for a working day?",
+            "answer": "Verify whether a menu has been assigned to that date."
+        },
+        {
+            "question": "Can one menu be shown on multiple days?",
+            "answer": "Yes. Multi-date menu assignment is supported."
+        },
+        {
+            "question": "Does viewing a menu modify data?",
+            "answer": "No. Viewing menus does not change records."
+        },
+        {
+            "question": "Who can add menus?",
+            "answer": "Users with required canteen menu permissions can add menus."
+        },
+        {
+            "question": "Are menu changes immediately visible?",
+            "answer": "After saving, updated menus are reflected in the calendar."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Working day menu is not displayed.",
+            "solution": "Verify that a menu is assigned to the selected date."
+        },
+        {
+            "issue": "Incorrect menu items are displayed.",
+            "solution": "Verify saved menu records."
+        },
+        {
+            "issue": "Student cannot view menu.",
+            "solution": "Verify student access and published menu availability."
+        },
+        {
+            "issue": "Parent cannot view menu.",
+            "solution": "Verify parent access configuration."
+        },
+        {
+            "issue": "Non-working day shows menu.",
+            "solution": "Verify working day calendar rules."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "Navigate Canteen Menu Month",
+        "Add Canteen Menu",
+        "Edit Canteen Menu",
+        "Student View Canteen Menu",
+        "Parent View Canteen Menu"
+    ]
+}

@@ -1,0 +1,116 @@
+{
+    "application": "WEB_APP",
+    "code": "id.card.generate_student",
+    "module": "ID Card",
+    "feature": "ID Card Generation",
+    "action": "Generate Student ID Cards",
+    "summary": "Generate ID cards in PDF format for students based on their academic standard, batch, and subjects.",
+    "purpose": "Allows the school to easily bulk-create physical or digital identification for students using the saved template.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "A student ID card template must be selected and saved.",
+        "Students must be enrolled in the selected academic structure."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select User Type",
+            "description": "Choose 'Student' as the target user type."
+        },
+        {
+            "step": 2,
+            "title": "Select Academic Structure",
+            "description": "Filter students by selecting the appropriate Standard, Batch, or Subjects."
+        },
+        {
+            "step": 3,
+            "title": "Generate",
+            "description": "Click the generate button to process the ID cards."
+        },
+        {
+            "step": 4,
+            "title": "Download PDF",
+            "description": "Download the generated PDF file containing the ID cards."
+        }
+    ],
+    "validation": [
+        "Only students matching the selected criteria will be included in the PDF."
+    ],
+    "warnings": [
+        "Generating ID cards for an entire school at once may take some time depending on the system load."
+    ],
+    "notes": [
+        "The generated PDF is formatted for standard printing."
+    ],
+    "faq": [
+        {
+            "question": "In what format are the ID cards generated?",
+            "answer": "They are generated as a high-quality PDF document."
+        },
+        {
+            "question": "What happens if a student is missing a photo?",
+            "answer": "The ID card will be generated with a blank space or a default placeholder avatar."
+        },
+        {
+            "question": "Who can generate student ID cards?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Can I print the PDF directly?",
+            "answer": "Yes, you can print the downloaded PDF directly to your ID card printer."
+        },
+        {
+            "question": "Does it cost extra to generate cards multiple times?",
+            "answer": "No, you can generate the digital PDF as many times as needed at no extra software cost."
+        },
+        {
+            "question": "How are the cards ordered in the PDF?",
+            "answer": "Typically, they are ordered alphabetically or by roll number based on the selected batch."
+        },
+        {
+            "question": "Can I generate ID cards for past batches?",
+            "answer": "Yes, if the historical academic structure and student records are still active."
+        },
+        {
+            "question": "I am a Student. Can I generate student id cards?",
+            "answer": "No, Students do not have access to generate student id cards."
+        },
+        {
+            "question": "I am a Parent. Can I generate student id cards?",
+            "answer": "No, Parents do not have access to generate student id cards."
+        },
+        {
+            "question": "I am a Teacher. Can I generate student id cards?",
+            "answer": "No, Teachers do not have access to generate student id cards."
+        },
+        {
+            "question": "I am a Class teacher. Can I generate student id cards?",
+            "answer": "No, Class teachers do not have access to generate student id cards."
+        },
+        {
+            "question": "I am a School master Admin. Can I generate student id cards?",
+            "answer": "Yes, School master Admins have access to generate student id cards."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I generate student id cards?",
+            "answer": "Yes, Authorized Admin Staffs have access to generate student id cards."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The generated PDF is empty.",
+            "solution": "Ensure that students exist in the selected Standard/Batch combination."
+        },
+        {
+            "issue": "Student photos are not appearing on the cards.",
+            "solution": "Verify that photos have been uploaded to the students' profiles in the Student Management module."
+        }
+    ],
+    "related_actions": [
+        "Select and Save Template",
+        "Generate Teacher ID Cards"
+    ]
+}

@@ -1,0 +1,264 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.reset_single_role",
+    "module": "Manage Roles & Permissions",
+    "feature": "Default Role Management",
+    "action": "Reset Single Role",
+    "summary": "Allows authorized users to restore a selected role back to its default permission configuration.",
+    "purpose": "Provides a controlled way to restore permissions for an individual role without affecting other roles.",
+    "who_can_use": [
+        "Super Admin Users",
+        "Users with Master Admin Access"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Master Admin Access.",
+        "Selected role must exist.",
+        "Default configuration for selected role must be available.",
+        "OTP verification service must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Master Admin Access Available",
+            "result": "User can reset selected role."
+        },
+        {
+            "condition": "Master Admin Access Not Available",
+            "result": "Reset single role action is restricted."
+        }
+    ],
+    "reset_scope": {
+        "type": "Single Role",
+        "description": "Only selected role permissions are restored.",
+        "affected_roles": [
+            "Selected role only"
+        ],
+        "unaffected_roles": [
+            "Other default roles",
+            "Custom roles"
+        ]
+    },
+    "reset_single_role_flow": [
+        {
+            "step": 1,
+            "title": "Select Role",
+            "description": "User selects a role from the role selection panel."
+        },
+        {
+            "step": 2,
+            "title": "Click Reset Default Role",
+            "description": "User selects reset option for selected role."
+        },
+        {
+            "step": 3,
+            "title": "Start OTP Verification",
+            "description": "System sends OTP to registered email."
+        },
+        {
+            "step": 4,
+            "title": "Open OTP Modal",
+            "description": "System displays OTP verification screen."
+        },
+        {
+            "step": 5,
+            "title": "Enter OTP",
+            "description": "User enters 6-digit OTP."
+        },
+        {
+            "step": 6,
+            "title": "Verify OTP",
+            "description": "System validates entered OTP."
+        },
+        {
+            "step": 7,
+            "title": "Restore Selected Role",
+            "description": "System restores selected role permissions."
+        },
+        {
+            "step": 8,
+            "title": "Refresh Permission View",
+            "description": "Updated role permissions are displayed."
+        }
+    ],
+    "otp_verification": {
+        "purpose": "Protects sensitive role permission reset operations.",
+        "delivery_method": "Registered email",
+        "otp_length": "6-digit",
+        "required": true,
+        "validation_rules": [
+            "OTP must be valid.",
+            "OTP must not be expired.",
+            "OTP must belong to logged-in user."
+        ]
+    },
+    "reset_behavior": [
+        {
+            "condition": "OTP Verification Successful",
+            "result": [
+                "Selected role permissions are restored.",
+                "Module permissions are reset.",
+                "Feature permissions are reset.",
+                "Action permissions are reset."
+            ]
+        },
+        {
+            "condition": "OTP Verification Failed",
+            "result": [
+                "Reset operation is cancelled.",
+                "Existing role permissions remain unchanged."
+            ]
+        }
+    ],
+    "affected_permissions": [
+        {
+            "level": "Module",
+            "action": "Restores default module access."
+        },
+        {
+            "level": "Feature",
+            "action": "Restores default feature availability."
+        },
+        {
+            "level": "Action",
+            "action": "Restores default allowed actions."
+        }
+    ],
+    "role_protection_rules": [
+        {
+            "rule": "Default Configuration Restore",
+            "description": "Selected role is restored according to system default settings."
+        },
+        {
+            "rule": "No Role Deletion",
+            "description": "Reset does not remove the role."
+        },
+        {
+            "rule": "No Custom Role Impact",
+            "description": "Other custom roles are not affected."
+        }
+    ],
+    "validation": [
+        "Only Master Admin users can reset roles.",
+        "OTP verification is mandatory.",
+        "Selected role must exist.",
+        "Default role configuration must be available.",
+        "Reset should update only selected role permissions."
+    ],
+    "security_rules": [
+        "Sensitive reset actions require additional verification.",
+        "Unauthorized users cannot restore role permissions.",
+        "Reset activity should be logged.",
+        "Role access changes should be audited."
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Reset Processing",
+            "result": [
+                "Display loading indicator.",
+                "Prevent duplicate reset requests."
+            ]
+        }
+    ],
+    "error_handling": [
+        {
+            "error": "OTP Invalid",
+            "behavior": "Display OTP validation error."
+        },
+        {
+            "error": "OTP Expired",
+            "behavior": "Allow requesting a new OTP."
+        },
+        {
+            "error": "Role Reset Failed",
+            "behavior": "Display error message and keep existing permissions."
+        },
+        {
+            "error": "Role Configuration Missing",
+            "behavior": "Display default configuration unavailable message."
+        }
+    ],
+    "warnings": [
+        "Resetting a role can change access for users assigned to that role.",
+        "Verify role selection before confirmation.",
+        "Permission changes may affect module visibility and actions.",
+        "Reset should be performed only when required."
+    ],
+    "notes": [
+        "Reset Single Role affects only the selected role.",
+        "It does not delete the role.",
+        "OTP verification protects sensitive permission changes.",
+        "Custom roles remain unaffected.",
+        "Role permissions are restored from default configuration."
+    ],
+    "faq": [
+        {
+            "question": "What is Reset Single Role?",
+            "answer": "It restores one selected role back to its default permission configuration."
+        },
+        {
+            "question": "Who can reset a single role?",
+            "answer": "Users with Master Admin Access can reset a role."
+        },
+        {
+            "question": "Is OTP required for single role reset?",
+            "answer": "Yes, OTP verification is required."
+        },
+        {
+            "question": "Where is OTP sent?",
+            "answer": "OTP is sent to the registered email of the logged-in user."
+        },
+        {
+            "question": "Does reset delete the role?",
+            "answer": "No, reset only restores permissions."
+        },
+        {
+            "question": "Are other roles affected?",
+            "answer": "No, only the selected role is updated."
+        },
+        {
+            "question": "Are custom roles affected?",
+            "answer": "No, custom roles remain unchanged."
+        },
+        {
+            "question": "What happens after reset?",
+            "answer": "The selected role receives default module, feature, and action permissions."
+        },
+        {
+            "question": "Why is reset option unavailable?",
+            "answer": "Verify Master Admin Access and role availability."
+        },
+        {
+            "question": "Why did role reset fail?",
+            "answer": "Verify OTP, role configuration, and system availability."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Reset Default Role option is missing.",
+            "solution": "Verify Master Admin Access."
+        },
+        {
+            "issue": "OTP is not received.",
+            "solution": "Verify registered email and OTP service."
+        },
+        {
+            "issue": "Role reset failed.",
+            "solution": "Verify role configuration and reset service."
+        },
+        {
+            "issue": "Permissions are not restored.",
+            "solution": "Verify default role permission configuration."
+        },
+        {
+            "issue": "Unexpected access changes after reset.",
+            "solution": "Review selected role and assigned users."
+        }
+    ],
+    "related_actions": [
+        "Reset Default Roles",
+        "OTP Verification",
+        "View Role Permissions",
+        "Edit Role Permissions",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

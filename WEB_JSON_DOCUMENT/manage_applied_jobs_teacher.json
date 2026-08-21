@@ -1,0 +1,118 @@
+{
+    "application": "WEB_APP",
+    "code": "job_application.teacher.manage",
+    "module": "Job Applications",
+    "feature": "Teacher Job Application Management",
+    "action": "Manage Applied Jobs (Teacher)",
+    "summary": "View, search, edit, or delete submitted job applications from the teacher profile header menu.",
+    "purpose": "Enables teachers and class teachers to keep track of their job submissions, modify application details, or retract applications if needed.",
+    "who_can_use": [
+        "Teacher",
+        "Class teacher"
+    ],
+    "pre_conditions": [
+        "The teacher must be logged in and have active submitted job applications."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Applied Jobs",
+            "description": "Click on the header profile menu in the teacher landing dashboard and select 'Job Application List' or 'Applied Jobs'."
+        },
+        {
+            "step": 2,
+            "title": "Search/View Application",
+            "description": "Use the search bar to locate specific applications by school name, or click the view icon to review details."
+        },
+        {
+            "step": 3,
+            "title": "Edit or Delete Application",
+            "description": "Click the Edit icon to update details, or click the Delete/Trash icon to delete the application."
+        }
+    ],
+    "validation": [
+        "Deleting an application immediately removes it from both the teacher's list and the school's Applied Teachers list."
+    ],
+    "warnings": [
+        "Deleting an application means the school will no longer see it on their Applied Teachers list. This action is permanent."
+    ],
+    "notes": [
+        "The search bar supports locating entries in the list using the school/teacher details."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin manage a teacher's applied jobs list?",
+            "answer": "No, this list is private to the teacher's own dashboard header menu."
+        },
+        {
+            "question": "Can Teacher manage their applied jobs?",
+            "answer": "Yes, teachers can view, search, edit, or delete their job applications."
+        },
+        {
+            "question": "Can Class Teacher manage teacher applied jobs?",
+            "answer": "Yes, class teachers can manage their own applied jobs from their header profile menu."
+        },
+        {
+            "question": "Can Authorized Staff manage a teacher's applied jobs?",
+            "answer": "No, only the applicant teacher can manage their personal application entries."
+        },
+        {
+            "question": "Can Students manage applied jobs?",
+            "answer": "No, Students cannot access teacher job application lists."
+        },
+        {
+            "question": "Can Parents manage applied jobs?",
+            "answer": "No, Parents cannot access teacher job application lists."
+        },
+        {
+            "question": "What happens if a teacher deletes an application from this list?",
+            "answer": "When a teacher deletes an application, that application will no longer be visible to the corresponding school."
+        },
+        {
+            "question": "Where is the Job Application List option located for teachers?",
+            "answer": "It is located under the header profile menu on the teacher's landing dashboard."
+        },
+        {
+            "question": "Can I search my application history?",
+            "answer": "Yes, you can search for your applications by school or name in the list search bar."
+        },
+        {
+            "question": "What changes when a teacher edits an application?",
+            "answer": "The modified details (such as updated qualifications or experience) are updated instantly on the school's view."
+        },
+        {
+            "question": "Can I view the status of my applications from this list?",
+            "answer": "Yes, you can check the active status of each job application here."
+        },
+        {
+            "question": "Can I edit an application after the school has viewed it?",
+            "answer": "Yes, you can edit your details at any point until the application is finalized or deleted."
+        },
+        {
+            "question": "Will deleting a job application send an email to the school?",
+            "answer": "No email is sent, but the application is immediately removed from their recruitment dashboard."
+        },
+        {
+            "question": "How do I access details of a submitted application?",
+            "answer": "Click the View icon on the application row to open the complete details modal."
+        },
+        {
+            "question": "Are deleted teacher applications kept in archives?",
+            "answer": "No, once deleted by the teacher, they are permanently removed from the active lists."
+        },
+        {
+            "question": "What happens if I apply to the same school again after deleting?",
+            "answer": "You will need to submit a completely new application form since the old record was deleted."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit application button is not working.",
+            "solution": "Verify if the school has already locked or processed the application. If not, refresh your browser and try again."
+        }
+    ],
+    "related_actions": [
+        "Apply for Job",
+        "View and Filter Job Applications"
+    ]
+}

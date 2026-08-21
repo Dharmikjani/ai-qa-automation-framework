@@ -1,0 +1,177 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.menu.create",
+    "module": "Canteen Menu",
+    "feature": "Menu Management",
+    "action": "Add Canteen Menu",
+    "summary": "Create and assign a canteen menu to one or multiple working dates.",
+    "purpose": "Allows authorized school users to create daily canteen menus and publish them on the monthly calendar.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to add canteen menus.",
+        "The selected dates must be working days.",
+        "The user must have access to the Canteen Menu module.",
+        "Menu items must be provided before saving."
+    ],
+    "required_information": [
+        {
+            "field": "Selected Dates",
+            "required": true,
+            "description": "One or multiple working dates where the menu will be assigned."
+        },
+        {
+            "field": "Menu Items",
+            "required": true,
+            "description": "Daily canteen food items to be displayed."
+        }
+    ],
+    "menu_assignment_rules": [
+        {
+            "condition": "Single Working Date Selected",
+            "result": "Menu is assigned to the selected date."
+        },
+        {
+            "condition": "Multiple Working Dates Selected",
+            "result": "Same menu is assigned to all selected dates."
+        },
+        {
+            "condition": "Non-Working Date Selected",
+            "result": "Date cannot be selected for menu assignment."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Canteen Menu Module",
+            "description": "Navigate to the Canteen Menu management section."
+        },
+        {
+            "step": 2,
+            "title": "Select Add Menu Option",
+            "description": "Open the create canteen menu form."
+        },
+        {
+            "step": 3,
+            "title": "Select Working Dates",
+            "description": "Choose one or multiple working dates from the calendar."
+        },
+        {
+            "step": 4,
+            "title": "Enter Menu Items",
+            "description": "Add daily canteen menu details."
+        },
+        {
+            "step": 5,
+            "title": "Validate Menu Information",
+            "description": "The system validates selected dates and menu details."
+        },
+        {
+            "step": 6,
+            "title": "Save Canteen Menu",
+            "description": "Save the menu assignment."
+        },
+        {
+            "step": 7,
+            "title": "Display Menu on Calendar",
+            "description": "The saved menu appears on selected working dates."
+        }
+    ],
+    "validation": [
+        "At least one working date must be selected.",
+        "Non-working dates cannot be selected.",
+        "Menu items are required.",
+        "Selected dates should save successfully.",
+        "Saved menu should appear on the calendar.",
+        "Same menu should display on all selected dates."
+    ],
+    "warnings": [
+        "Users cannot assign menus to non-working days.",
+        "Students and parents cannot add menus.",
+        "Incorrect date selection may assign menus to wrong days.",
+        "Menu visibility depends on saved menu records."
+    ],
+    "notes": [
+        "Authorized school users can create canteen menus.",
+        "The system supports assigning one menu to multiple dates.",
+        "After saving, menus are displayed on the monthly calendar.",
+        "Students and parents can only view published menus.",
+        "Menu creation follows permission-based access."
+    ],
+    "faq": [
+        {
+            "question": "What is Add Canteen Menu?",
+            "answer": "It allows school users to create and assign daily canteen menus."
+        },
+        {
+            "question": "Who can add canteen menus?",
+            "answer": "Users with required canteen menu permission can add menus."
+        },
+        {
+            "question": "Can one menu be assigned to multiple dates?",
+            "answer": "Yes. Multiple working dates can be selected."
+        },
+        {
+            "question": "Can menus be assigned on holidays?",
+            "answer": "No. Non-working days cannot be selected."
+        },
+        {
+            "question": "What information is required?",
+            "answer": "Selected dates and menu items are required."
+        },
+        {
+            "question": "Where is the added menu displayed?",
+            "answer": "The menu is displayed on the monthly calendar."
+        },
+        {
+            "question": "Can Student add daily canteen menus?",
+            "answer": "No, Student cannot access the Canteen Menu management actions."
+        },
+        {
+            "question": "Can Parent add daily canteen menus?",
+            "answer": "No, Parent cannot access the Canteen Menu management actions."
+        },
+        {
+            "question": "Can the same menu be reused?",
+            "answer": "Yes. The same menu can be assigned to multiple working days."
+        },
+        {
+            "question": "Why can't I save a menu?",
+            "answer": "Verify permissions, selected dates, and menu item details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Menu option is not visible.",
+            "solution": "Verify canteen menu add permission."
+        },
+        {
+            "issue": "Menu cannot be saved.",
+            "solution": "Verify selected dates and menu items."
+        },
+        {
+            "issue": "Non-working day cannot be selected.",
+            "solution": "Only working days support menu assignment."
+        },
+        {
+            "issue": "Menu is not visible after saving.",
+            "solution": "Refresh calendar and verify selected dates."
+        },
+        {
+            "issue": "Menu appears on incorrect dates.",
+            "solution": "Verify selected date assignment."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "View Working Day Menu",
+        "Edit Canteen Menu",
+        "Multi-Date Menu Assignment",
+        "Student View Canteen Menu",
+        "Parent View Canteen Menu"
+    ]
+}

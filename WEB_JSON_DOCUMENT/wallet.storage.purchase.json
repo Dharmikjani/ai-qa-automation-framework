@@ -1,0 +1,234 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.storage.purchase",
+    "module": "KIPI Wallet",
+    "feature": "Storage Management",
+    "action": "Buy Storage",
+    "summary": "Allows users to purchase additional KIPI Cloud Storage capacity using available purchase plans or custom storage amounts.",
+    "purpose": "Provides users the ability to increase their cloud storage capacity when additional storage is required.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "User must have sufficient credits for storage purchase.",
+        "Storage purchase plans or custom storage option must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can initiate storage purchase."
+        },
+        {
+            "condition": "Insufficient Credits",
+            "result": "Storage purchase cannot be completed."
+        }
+    ],
+    "purchase_options": [
+        {
+            "option": "Predefined Storage Plans",
+            "description": "User can select available storage packages."
+        },
+        {
+            "option": "Custom Storage Amount",
+            "description": "User can enter required storage capacity manually."
+        }
+    ],
+    "required_information": [
+        {
+            "field": "Storage Quantity",
+            "required": true,
+            "description": "Required storage capacity to purchase."
+        },
+        {
+            "field": "Storage Plan",
+            "required": false,
+            "description": "Selected predefined storage package."
+        }
+    ],
+    "custom_storage_calculation": [
+        {
+            "step": "Enter Storage Amount",
+            "description": "User enters required GB value."
+        },
+        {
+            "step": "Calculate Storage Cost",
+            "description": "System displays rate per GB."
+        },
+        {
+            "step": "Calculate Required Credits",
+            "description": "System calculates total credits required for storage purchase."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Section",
+            "description": "User navigates to Storage actions."
+        },
+        {
+            "step": 3,
+            "title": "Click Buy Storage",
+            "description": "User selects the Buy Storage option."
+        },
+        {
+            "step": 4,
+            "title": "Open Storage Purchase Drawer",
+            "description": "System opens storage purchase drawer."
+        },
+        {
+            "step": 5,
+            "title": "Select Storage Option",
+            "description": "User selects predefined storage plan or enters custom storage amount."
+        },
+        {
+            "step": 6,
+            "title": "Calculate Required Credits",
+            "description": "System calculates required credits based on selected storage."
+        },
+        {
+            "step": 7,
+            "title": "Submit Purchase Request",
+            "description": "User submits storage purchase request."
+        },
+        {
+            "step": 8,
+            "title": "Open Order Details",
+            "description": "System displays storage order information."
+        },
+        {
+            "step": 9,
+            "title": "Continue Payment",
+            "description": "User proceeds with storage purchase completion."
+        }
+    ],
+    "order_details": [
+        {
+            "field": "Storage Quantity",
+            "description": "Displays selected storage capacity."
+        },
+        {
+            "field": "Required Credits",
+            "description": "Displays credits required for purchase."
+        },
+        {
+            "field": "Final Amount",
+            "description": "Displays final purchase amount if applicable."
+        }
+    ],
+    "payment_rules": [
+        {
+            "condition": "Sufficient Credits Available",
+            "result": "Credits are deducted and storage is added."
+        },
+        {
+            "condition": "Insufficient Credits",
+            "result": "Purchase request fails."
+        }
+    ],
+    "success_flow": [
+        "Required credits are deducted from wallet.",
+        "Storage capacity is added to user's account.",
+        "Storage transaction entry is created.",
+        "Updated storage balance is displayed."
+    ],
+    "validation": [
+        "User must be logged in.",
+        "Storage quantity must be valid.",
+        "User must have sufficient credits.",
+        "Credits should be deducted only after successful purchase.",
+        "Storage capacity should update after successful transaction.",
+        "Transaction history should be created."
+    ],
+    "warnings": [
+        "Storage should not be added if credit deduction fails.",
+        "Users cannot purchase storage for another user's account.",
+        "Insufficient credits prevent storage purchase.",
+        "Duplicate storage purchase transactions should be prevented."
+    ],
+    "notes": [
+        "Buy Storage increases user's KIPI Cloud Storage capacity.",
+        "Storage can be purchased through available plans or custom amounts.",
+        "Credits are used as payment for storage purchase.",
+        "Successful purchases update storage balance automatically.",
+        "Storage purchase activity is recorded in transaction history."
+    ],
+    "faq": [
+        {
+            "question": "What is Buy Storage?",
+            "answer": "It allows users to purchase additional KIPI Cloud Storage capacity."
+        },
+        {
+            "question": "Who can buy storage?",
+            "answer": "Registered KIPI users can purchase storage for their own account."
+        },
+        {
+            "question": "Can users buy storage without login?",
+            "answer": "No, users must be logged in to purchase storage."
+        },
+        {
+            "question": "Can users select custom storage amounts?",
+            "answer": "Yes, users can enter custom GB values if the option is available."
+        },
+        {
+            "question": "How is custom storage cost calculated?",
+            "answer": "The system calculates cost based on storage quantity and rate per GB."
+        },
+        {
+            "question": "What happens after successful storage purchase?",
+            "answer": "Credits are deducted and storage capacity is added to the wallet."
+        },
+        {
+            "question": "Can users purchase storage without enough credits?",
+            "answer": "No, storage purchase requires sufficient credits."
+        },
+        {
+            "question": "Is transaction history created after storage purchase?",
+            "answer": "Yes, a storage purchase transaction is created."
+        },
+        {
+            "question": "Can users purchase storage for another user?",
+            "answer": "No, storage is added only to the purchaser's account."
+        },
+        {
+            "question": "Why is storage not added after purchase?",
+            "answer": "Verify credit deduction and storage transaction completion."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Buy Storage option is not available.",
+            "solution": "Verify Wallet access and storage purchase availability."
+        },
+        {
+            "issue": "Storage purchase failed due to insufficient credits.",
+            "solution": "Purchase or redeem credits before buying storage."
+        },
+        {
+            "issue": "Credits deducted but storage not added.",
+            "solution": "Verify storage transaction processing."
+        },
+        {
+            "issue": "Incorrect required credits displayed.",
+            "solution": "Verify storage rate and quantity calculation."
+        },
+        {
+            "issue": "Duplicate storage added.",
+            "solution": "Verify purchase transaction handling."
+        }
+    ],
+    "related_actions": [
+        "View Storage Balance",
+        "View Storage Usage Limit",
+        "Complete Storage Purchase Process",
+        "Send Storage",
+        "Redeem Storage",
+        "Wallet Change Impact Analysis"
+    ]
+}

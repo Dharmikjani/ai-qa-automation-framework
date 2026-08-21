@@ -1,0 +1,168 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.gallery.view",
+  "module": "School Profile",
+  "feature": "Photo Gallery",
+  "action": "View Photo Gallery",
+  "summary": "View the school's Photo Gallery, including uploaded images and photo albums, from the School Profile.",
+  "purpose": "Allows users to browse the school's Photo Gallery to view campus photographs, events, activities, facilities, and other images shared by the school.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to view the Photo Gallery.",
+    "The school profile must already exist.",
+    "The Photo Gallery should contain uploaded images or albums.",
+    "A School master Admin can view the complete Photo Gallery.",
+    "An Authorized Admin Staff member can view the Photo Gallery according to their assigned permissions.",
+    "Teachers can view the School Photo Gallery.",
+    "Students can view the School Photo Gallery.",
+    "Parents can view the School Photo Gallery."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Photo Gallery",
+      "description": "Select the Photo Gallery section."
+    },
+    {
+      "step": 3,
+      "title": "Browse Gallery",
+      "description": "View the available photo albums and uploaded images."
+    },
+    {
+      "step": 4,
+      "title": "Open Album",
+      "description": "Select a photo album to view its images."
+    },
+    {
+      "step": 5,
+      "title": "View Images",
+      "description": "Browse the images available in the selected album or gallery."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view the Photo Gallery.",
+    "The School Profile must exist.",
+    "Only uploaded gallery images and albums should be displayed.",
+    "The displayed gallery should reflect the latest uploaded images."
+  ],
+  "warnings": [
+    "Viewing the Photo Gallery does not modify gallery content.",
+    "Some albums may appear empty if no images have been uploaded.",
+    "Only users with gallery management permissions can upload or delete images.",
+    "Gallery content displayed depends on the images uploaded by authorized users."
+  ],
+  "notes": [
+    "The Photo Gallery displays school events, activities, campus, facilities, and other shared images.",
+    "Users can browse photo albums and uploaded images.",
+    "Viewing the Photo Gallery is a read-only operation.",
+    "Gallery content is updated automatically after new images are uploaded.",
+    "Only authorized users can manage gallery images and albums."
+  ],
+  "faq": [
+    {
+      "question": "What is the Photo Gallery?",
+      "answer": "The Photo Gallery displays school images organized into albums for users to browse."
+    },
+    {
+      "question": "Who can view the Photo Gallery?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view the Photo Gallery."
+    },
+    {
+      "question": "What can I view in the Photo Gallery?",
+      "answer": "You can view uploaded school images, photo albums, events, activities, campus, and facility photographs."
+    },
+    {
+      "question": "Can I open photo albums?",
+      "answer": "Yes. Users can open available photo albums and browse their images."
+    },
+    {
+      "question": "Can I zoom or browse multiple images?",
+      "answer": "Yes. Users can browse the images available within the gallery or album."
+    },
+    {
+      "question": "Does viewing the gallery change any information?",
+      "answer": "No. Viewing the Photo Gallery is a read-only operation."
+    },
+    {
+      "question": "Why are some albums empty?",
+      "answer": "Some albums may not yet contain uploaded images."
+    },
+    {
+      "question": "Why can't I see recently uploaded images?",
+      "answer": "Refresh the Photo Gallery to load the latest uploaded images."
+    },
+    {
+      "question": "Can I upload images from this screen?",
+      "answer": "No. Uploading images requires gallery management permissions."
+    },
+    {
+      "question": "Can I delete gallery images while viewing them?",
+      "answer": "No. Only authorized users with gallery management permissions can delete images."
+    },
+    {
+      "question": "Can School Master Admin view the Photo Gallery?",
+      "answer": "Yes. School Master Admin can view the complete School Photo Gallery."
+    },
+    {
+      "question": "Can Authorized Admin Staff view the Photo Gallery?",
+      "answer": "Yes. Authorized Admin Staff can view the Photo Gallery according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view the Photo Gallery?",
+      "answer": "Yes. Teachers have view access to the School Photo Gallery."
+    },
+    {
+      "question": "Can Students view the Photo Gallery?",
+      "answer": "Yes. Students have view-only access to the School Photo Gallery."
+    },
+    {
+      "question": "Can Parents view the Photo Gallery?",
+      "answer": "Yes. Parents have view-only access to the School Photo Gallery."
+    },
+    {
+      "question": "Can Students or Parents edit gallery images?",
+      "answer": "No. Students and Parents have view-only access and cannot modify gallery content."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Photo Gallery is not visible.",
+      "solution": "Verify that you have permission to access the School Profile and Photo Gallery."
+    },
+    {
+      "issue": "No images are displayed.",
+      "solution": "The gallery may not contain uploaded images or albums."
+    },
+    {
+      "issue": "Recently uploaded images are missing.",
+      "solution": "Refresh the Photo Gallery to display the latest uploaded images."
+    },
+    {
+      "issue": "Unable to open a photo album.",
+      "solution": "Verify that the selected album contains uploaded images."
+    },
+    {
+      "issue": "Access denied while opening the Photo Gallery.",
+      "solution": "Contact the School Master Admin to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "Upload Gallery Images",
+    "Create Photo Album",
+    "Delete Gallery Images",
+    "Manage Album Content",
+    "View School Profile"
+  ]
+}

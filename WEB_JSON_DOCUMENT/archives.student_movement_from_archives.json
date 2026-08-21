@@ -1,0 +1,284 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.student_movement_from_archives",
+    "module": "Archives",
+    "feature": "Student Migration",
+    "action": "Student Movement From Archives",
+    "summary": "Allows authorized users to move archived students into the required academic structure for the selected academic year.",
+    "purpose": "Completes student academic transition by assigning archived students to the correct board, medium, standard, and batch.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with Move Students Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Move Students Permission.",
+        "Archive student records must exist.",
+        "Target academic year must be available.",
+        "Academic structure configuration must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "Move Students Permission Available",
+            "result": "User can move archived students."
+        },
+        {
+            "condition": "Move Students Permission Not Available",
+            "result": "Student movement action is restricted."
+        }
+    ],
+    "overview": {
+        "description": "Moves archived student records from pending archive state into the required academic structure.",
+        "main_usage": [
+            "Academic year transition",
+            "Student migration",
+            "Student placement completion"
+        ]
+    },
+    "movement_source": {
+        "description": "Defines the current academic placement of archived students.",
+        "source_information": [
+            "Current Academic Year",
+            "Current Board",
+            "Current Medium",
+            "Current Standard",
+            "Current Batch / Division"
+        ]
+    },
+    "movement_target": {
+        "description": "Defines the new academic placement where students will be moved.",
+        "required_information": [
+            "Target Academic Year",
+            "Target Board",
+            "Target Medium",
+            "Target Standard",
+            "Target Batch / Division"
+        ]
+    },
+    "student_movement_flow": [
+        {
+            "step": 1,
+            "title": "Open Archive Student List",
+            "description": "User opens archived student records."
+        },
+        {
+            "step": 2,
+            "title": "Select Archived Students",
+            "description": "User selects one or multiple students for movement."
+        },
+        {
+            "step": 3,
+            "title": "Select Target Academic Structure",
+            "description": "User selects destination academic year and structure."
+        },
+        {
+            "step": 4,
+            "title": "Validate Movement Data",
+            "description": "System validates target mapping information."
+        },
+        {
+            "step": 5,
+            "title": "Move Students",
+            "description": "System updates student academic placement."
+        },
+        {
+            "step": 6,
+            "title": "Update Mapping Information",
+            "description": "System updates User Institute Meta and academic mapping."
+        },
+        {
+            "step": 7,
+            "title": "Complete Student Activation",
+            "description": "Students become available in the target academic structure."
+        }
+    ],
+    "student_selection": {
+        "selection_type": [
+            "Single Student",
+            "Multiple Students"
+        ],
+        "validation": [
+            "Only archive students can be selected.",
+            "Selected students should belong to the same institute.",
+            "Selected records should have valid archive status."
+        ]
+    },
+    "academic_structure_mapping": {
+        "updated_information": [
+            {
+                "field": "User Institute Meta",
+                "purpose": "Updates student institute academic mapping."
+            },
+            {
+                "field": "Academic Mapping",
+                "purpose": "Assigns student to target academic structure."
+            },
+            {
+                "field": "Batch Assignment",
+                "purpose": "Assigns student to target batch/division."
+            }
+        ]
+    },
+    "movement_rules": [
+        {
+            "rule": "Target Structure Required",
+            "description": "Board, medium, standard, and batch must be selected before movement."
+        },
+        {
+            "rule": "Valid Academic Year",
+            "description": "Target academic year must be configured."
+        },
+        {
+            "rule": "Archive Status Required",
+            "description": "Only archived students can be moved."
+        }
+    ],
+    "integration_with_clone_process": {
+        "description": "Student movement depends on academic data prepared through cloning and conversion.",
+        "dependencies": [
+            "Clone To Next Year",
+            "User Institute Meta",
+            "Convert Into New Year"
+        ]
+    },
+    "loading_behavior": [
+        {
+            "condition": "Student Movement Processing",
+            "result": [
+                "Display movement progress.",
+                "Prevent duplicate movement requests."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Students Selected",
+            "result": [
+                "Display selection required message.",
+                "Prevent movement execution."
+            ]
+        },
+        {
+            "condition": "No Archive Students Available",
+            "result": [
+                "Display no archive records message."
+            ]
+        }
+    ],
+    "error_handling": [
+        {
+            "error": "Invalid Target Academic Structure",
+            "behavior": "Display validation error."
+        },
+        {
+            "error": "Student Movement Failed",
+            "behavior": "Keep archive record unchanged and display error."
+        },
+        {
+            "error": "Mapping Update Failed",
+            "behavior": "Prevent incomplete student activation."
+        },
+        {
+            "error": "Permission Error",
+            "behavior": "Restrict movement operation."
+        }
+    ],
+    "validation": [
+        "Only authorized users can move students.",
+        "Target academic structure must be valid.",
+        "Student mapping should update successfully.",
+        "Archive status should change after successful movement.",
+        "Student should become available in target year."
+    ],
+    "security_rules": [
+        "Student migration actions require permission validation.",
+        "Only institute-authorized users can move students.",
+        "Movement changes should be logged.",
+        "Incomplete movement should not activate records."
+    ],
+    "warnings": [
+        "Incorrect target selection can place students in wrong classes.",
+        "Student movement affects academic records.",
+        "Verify batch and standard before completion.",
+        "Bulk movement should be performed carefully."
+    ],
+    "notes": [
+        "Student Movement completes archive processing.",
+        "Students can be moved individually or in bulk.",
+        "Movement updates academic mapping information.",
+        "Successful movement removes pending archive status.",
+        "Clone and conversion processes should be completed before movement."
+    ],
+    "faq": [
+        {
+            "question": "What is Student Movement From Archives?",
+            "answer": "It moves archived students into the required academic structure."
+        },
+        {
+            "question": "Who can move archived students?",
+            "answer": "Users with Move Students Permission can move students."
+        },
+        {
+            "question": "Can multiple students be moved together?",
+            "answer": "Yes, multiple archived students can be selected and moved."
+        },
+        {
+            "question": "Which information is required for movement?",
+            "answer": "Target academic year, board, medium, standard, and batch are required."
+        },
+        {
+            "question": "What happens after successful movement?",
+            "answer": "Student academic mapping is updated and the student becomes available in the new structure."
+        },
+        {
+            "question": "Does movement delete archive data?",
+            "answer": "No, it updates the student's academic placement status."
+        },
+        {
+            "question": "Why can a student not be moved?",
+            "answer": "Verify permissions, archive status, and target academic mapping."
+        },
+        {
+            "question": "Is User Institute Meta updated during movement?",
+            "answer": "Yes, User Institute Meta is updated with new academic mapping."
+        },
+        {
+            "question": "Can unauthorized users move students?",
+            "answer": "No, movement is permission controlled."
+        },
+        {
+            "question": "Why is academic structure validation required?",
+            "answer": "To ensure students are placed in the correct academic location."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Move button is unavailable.",
+            "solution": "Verify Move Students Permission."
+        },
+        {
+            "issue": "Student movement failed.",
+            "solution": "Verify target academic structure and mapping data."
+        },
+        {
+            "issue": "Student is still visible in Archives.",
+            "solution": "Verify movement completion and archive status update."
+        },
+        {
+            "issue": "Wrong batch assigned after movement.",
+            "solution": "Verify target batch selection."
+        },
+        {
+            "issue": "Student mapping is incomplete.",
+            "solution": "Verify User Institute Meta update."
+        }
+    ],
+    "related_actions": [
+        "Student Archive Flow",
+        "Convert Into New Year",
+        "View Archive Student Details",
+        "Move Student To New Academic Structure",
+        "Archives Change Impact Analysis"
+    ]
+}

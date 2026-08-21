@@ -1,0 +1,102 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.penalty_and_fine",
+    "module": "Fee Configuration",
+    "feature": "Penalty & Fine Configuration",
+    "action": "Configure Penalty and Fine Amount",
+    "summary": "Configure late payment penalties (daily) and fixed fine amounts applicable during fee collection.",
+    "purpose": "Allows administrators to automate the calculation and collection of late fees or fines for overdue student payments.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to modify Fee Configuration settings."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Penalty Configuration",
+            "description": "Navigate to the Penalty & Fine Configuration section."
+        },
+        {
+            "step": 2,
+            "title": "Configure Daily Penalty",
+            "description": "Set the Penalty Amount Per Day that accrues on overdue fees."
+        },
+        {
+            "step": 3,
+            "title": "Configure Fine Amount",
+            "description": "Set the flat Fine Amount applicable."
+        },
+        {
+            "step": 4,
+            "title": "Update Settings",
+            "description": "Save to update the Penalty Settings globally."
+        }
+    ],
+    "validation": [
+        "Values must be valid numerical amounts."
+    ],
+    "warnings": [
+        "Updating penalty amounts will affect ongoing fee collections for overdue students."
+    ],
+    "notes": [
+        "Once configured, the penalty and fine are automatically calculated, reflected, and collected during Student Fee Collection."
+    ],
+    "faq": [
+        {
+            "question": "What is the Penalty & Fine Configuration?",
+            "answer": "It defines the amounts charged to students for late fee payments."
+        },
+        {
+            "question": "What is the difference between Penalty and Fine?",
+            "answer": "Penalty is typically a daily accrued amount, while Fine is a fixed flat amount."
+        },
+        {
+            "question": "Who can configure these amounts?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Are these applied automatically?",
+            "answer": "Yes, they are automatically reflected during Student Fee Collection for overdue fees."
+        },
+        {
+            "question": "Can I set the daily penalty to zero?",
+            "answer": "Yes, you can configure it as zero if no daily penalty is required."
+        },
+        {
+            "question": "Does updating the fine affect past collections?",
+            "answer": "No, it only affects current and future overdue calculations."
+        },
+        {
+            "question": "Where does the collected penalty go?",
+            "answer": "It is settled into the linked bank account along with the primary fee."
+        },
+        {
+            "question": "Can teachers waive the penalty?",
+            "answer": "This depends on user permissions in the Fees Collection Module, but the configuration itself is centralized."
+        },
+        {
+            "question": "When does the daily penalty start calculating?",
+            "answer": "It typically starts calculating from the configured due date of the fee."
+        },
+        {
+            "question": "How do parents know about the fine?",
+            "answer": "It is displayed as part of the fee payment process and on receipts."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Penalty not calculating correctly.",
+            "solution": "Verify the 'Penalty Amount Per Day' configuration and ensure the fee's due date has passed."
+        },
+        {
+            "issue": "Cannot save fine amount.",
+            "solution": "Ensure a valid numeric value is entered."
+        }
+    ],
+    "related_actions": [
+        "Enable Payment Method"
+    ]
+}

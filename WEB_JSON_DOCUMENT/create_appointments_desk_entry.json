@@ -1,0 +1,128 @@
+{
+    "application": "WEB_APP",
+    "code": "appointments.desk.create",
+    "module": "Appointments and Appointments Desk",
+    "feature": "Create / Schedule a New Appointment",
+    "action": "Create Appointments Desk Entry",
+    "summary": "Book a meeting using the Appointments Desk.",
+    "purpose": "To let admins book meetings for others.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have access to the Appointments Desk."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Appointments",
+            "description": "Go to the Appointments page."
+        },
+        {
+            "step": 2,
+            "title": "Find the Desk Form",
+            "description": "Scroll down to the 'Appointments Desk' form."
+        },
+        {
+            "step": 3,
+            "title": "Enter People",
+            "description": "Enter who the meeting is with, and who asked for it (Appointer)."
+        },
+        {
+            "step": 4,
+            "title": "Pick a Time",
+            "description": "Choose the date and time for the meeting."
+        },
+        {
+            "step": 5,
+            "title": "Save",
+            "description": "Add a note and submit the form."
+        }
+    ],
+    "validation": [
+        "You must fill in all required fields."
+    ],
+    "warnings": [
+        "Make sure the Appointer field is correct."
+    ],
+    "notes": [
+        "Desk meetings have an 'Appointer' field, normal meetings do not."
+    ],
+    "faq": [
+        {
+            "question": "Can a student use the Appointments Desk?",
+            "answer": "No, students do not have access."
+        },
+        {
+            "question": "Can a parent use the Appointments Desk?",
+            "answer": "No, it is only for admins. Parents use the standard page."
+        },
+        {
+            "question": "Can a teacher use the Appointments Desk?",
+            "answer": "No, teachers use the standard page."
+        },
+        {
+            "question": "Can an admin use the Appointments Desk?",
+            "answer": "Yes, admins can use it to manage all meetings."
+        },
+        {
+            "question": "Where is the form?",
+            "answer": "It is at the bottom of the page."
+        },
+        {
+            "question": "What's different about the Desk form?",
+            "answer": "It has an extra 'Appointer' field."
+        },
+        {
+            "question": "What fields do I need?",
+            "answer": "Appointment with, Appointer, Date, Time, and Note."
+        },
+        {
+            "question": "Can I search for desk meetings?",
+            "answer": "Yes, you can search and filter them on the dashboard."
+        },
+        {
+            "question": "Does the dashboard show the Appointer?",
+            "answer": "Yes, it shows their name and contact info."
+        },
+        {
+            "question": "How do guest meetings work?",
+            "answer": "Admins can make a QR code for guests to request a meeting."
+        },
+        {
+            "question": "I am a Student. Can I create appointments desk entry?",
+            "answer": "No, Students do not have access to create appointments desk entry."
+        },
+        {
+            "question": "I am a Parent. Can I create appointments desk entry?",
+            "answer": "No, Parents do not have access to create appointments desk entry."
+        },
+        {
+            "question": "I am a Teacher. Can I create appointments desk entry?",
+            "answer": "No, Teachers do not have access to create appointments desk entry."
+        },
+        {
+            "question": "I am a Class teacher. Can I create appointments desk entry?",
+            "answer": "No, Class teachers do not have access to create appointments desk entry."
+        },
+        {
+            "question": "I am a School master Admin. Can I create appointments desk entry?",
+            "answer": "Yes, School master Admins have access to create appointments desk entry."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I create appointments desk entry?",
+            "answer": "Yes, Authorized Admin Staffs have access to create appointments desk entry."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't find the Appointer field.",
+            "solution": "Make sure you are using the Desk form, not the normal form."
+        }
+    ],
+    "related_actions": [
+        "Create Appointment",
+        "View Appointment Requests"
+    ]
+}

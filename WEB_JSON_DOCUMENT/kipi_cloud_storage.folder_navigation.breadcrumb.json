@@ -1,0 +1,150 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.folder_navigation.breadcrumb",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Dashboard",
+    "action": "Navigate Storage Breadcrumb Folder Hierarchy",
+    "summary": "Navigate through folder hierarchy using breadcrumbs to move between current and parent storage locations.",
+    "purpose": "Allows users to easily understand their current folder location and navigate between accessible folders within KIPI Cloud Storage.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to the selected storage location.",
+        "Folder hierarchy must contain accessible parent and child folders.",
+        "The user must open a folder from Storage Dashboard or search results.",
+        "A Teacher can navigate only within accessible personal storage or assigned institute storage areas.",
+        "Authorized Staff can navigate only within assigned institute storage areas.",
+        "School master Admin can navigate storage folders according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Folder",
+            "description": "Open a folder from Storage Dashboard to navigate inside the folder hierarchy."
+        },
+        {
+            "step": 3,
+            "title": "View Breadcrumb Navigation",
+            "description": "The system displays the current folder path using breadcrumbs."
+        },
+        {
+            "step": 4,
+            "title": "Select Parent Folder from Breadcrumb",
+            "description": "Click any parent folder in the breadcrumb path to navigate back."
+        },
+        {
+            "step": 5,
+            "title": "Load Selected Folder Location",
+            "description": "The system displays files and folders available inside the selected location."
+        },
+        {
+            "step": 6,
+            "title": "Continue Folder Navigation",
+            "description": "Navigate through available folders according to assigned storage permissions."
+        }
+    ],
+    "validation": [
+        "Breadcrumb path must display the correct folder hierarchy.",
+        "Users must only navigate through accessible folders.",
+        "Restricted folders must not be visible in breadcrumb navigation.",
+        "Selected breadcrumb location must load successfully.",
+        "Folder navigation must maintain storage permission rules."
+    ],
+    "warnings": [
+        "Breadcrumb navigation does not provide additional storage access.",
+        "Users cannot navigate into restricted folders.",
+        "Folder visibility depends on assigned storage permissions.",
+        "Changing folder location does not modify files or folders."
+    ],
+    "notes": [
+        "Breadcrumb navigation helps users understand their current storage location.",
+        "Users can move between parent and child folders using breadcrumbs.",
+        "Folder hierarchy navigation works for Personal Storage and Institute Storage.",
+        "Teacher Personal Storage remains isolated from other users.",
+        "Institute Storage navigation follows role-based permissions.",
+        "Available folder actions depend on assigned permissions.",
+        "Breadcrumb navigation improves folder organization and usability."
+    ],
+    "faq": [
+        {
+            "question": "What is Navigate Storage Breadcrumb Folder Hierarchy?",
+            "answer": "It allows users to move between folders using the displayed breadcrumb path."
+        },
+        {
+            "question": "Why are breadcrumbs used in KIPI Cloud Storage?",
+            "answer": "Breadcrumbs help users understand their current folder location and quickly return to parent folders."
+        },
+        {
+            "question": "Who can use breadcrumb navigation?",
+            "answer": "Users with KIPI Cloud Storage access can navigate folders according to their permissions."
+        },
+        {
+            "question": "Can teachers navigate all storage folders?",
+            "answer": "No. Teachers can navigate only accessible personal storage and assigned institute storage areas."
+        },
+        {
+            "question": "Can Authorized Staff access all institute folders?",
+            "answer": "No. Authorized Staff can navigate only assigned storage areas."
+        },
+        {
+            "question": "Can School Admin navigate all storage folders?",
+            "answer": "Yes, according to full storage access permissions."
+        },
+        {
+            "question": "Does breadcrumb navigation move files?",
+            "answer": "No. Breadcrumb navigation only changes the folder view."
+        },
+        {
+            "question": "Does breadcrumb navigation change permissions?",
+            "answer": "No. Permissions remain controlled by storage access rules."
+        },
+        {
+            "question": "Can users directly open restricted parent folders?",
+            "answer": "No. Restricted folders are not accessible without permission."
+        },
+        {
+            "question": "Why can't I navigate to a folder?",
+            "answer": "Verify folder access permissions and storage availability."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Breadcrumb path is not displayed.",
+            "solution": "Refresh the storage view and verify folder navigation loading."
+        },
+        {
+            "issue": "Parent folder cannot be opened.",
+            "solution": "Verify that the user has access permission for the parent folder."
+        },
+        {
+            "issue": "Incorrect folder path is displayed.",
+            "solution": "Refresh storage hierarchy and verify folder structure."
+        },
+        {
+            "issue": "Restricted folders appear in navigation.",
+            "solution": "Review storage permission configuration."
+        },
+        {
+            "issue": "Folder content is not loading after navigation.",
+            "solution": "Verify storage availability and refresh the page."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "Search Storage",
+        "View Storage Grid View",
+        "View Storage List View",
+        "Create New Folder",
+        "Move Folder",
+        "Move File"
+    ]
+}

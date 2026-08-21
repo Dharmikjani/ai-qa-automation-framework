@@ -1,0 +1,161 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.history.storage",
+  "module": "Certificate Management",
+  "feature": "Certificate Generation",
+  "action": "Certificate Storage in History",
+  "summary": "Understand how the system automatically stores every generated certificate in Certificate History for future reference.",
+  "purpose": "Allows authorized users to understand how generated certificates are permanently stored after successful certificate generation, making them available for viewing, searching, filtering, downloading, and regeneration at any time.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate and view certificates.",
+    "The Certificate Management module must be accessible.",
+    "Certificate generation must complete successfully.",
+    "The generated certificate record must be created successfully.",
+    "A School master Admin can access stored certificate history across the school.",
+    "An Authorized Admin Staff member can access stored certificate history according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Generate Certificate",
+      "description": "Complete the certificate generation process by providing all required certificate information."
+    },
+    {
+      "step": 2,
+      "title": "Certificate Generated",
+      "description": "The system successfully generates the certificate."
+    },
+    {
+      "step": 3,
+      "title": "Store Certificate Record",
+      "description": "The system automatically saves the generated certificate in Certificate History."
+    },
+    {
+      "step": 4,
+      "title": "Access Certificate History",
+      "description": "Open the Certificate History page to view the stored certificate record."
+    },
+    {
+      "step": 5,
+      "title": "Reuse Certificate",
+      "description": "Users can search, filter, open, download, or regenerate the stored certificate whenever required."
+    }
+  ],
+  "validation": [
+    "Only successfully generated certificates are stored in Certificate History.",
+    "The stored certificate information should match the generated certificate.",
+    "Certificate History should retain generated certificate records for future reference.",
+    "Only authorized users can access stored certificate records."
+  ],
+  "warnings": [
+    "Certificate records are stored only after successful certificate generation.",
+    "Unsuccessful certificate generation will not create a history record.",
+    "Certificate History should not be modified manually.",
+    "Only authorized users should access stored certificate records."
+  ],
+  "notes": [
+    "Every successfully generated certificate is automatically stored in Certificate History.",
+    "Stored certificates remain available for future reference.",
+    "Certificate History allows users to search, filter, and reopen previously generated certificates.",
+    "Stored certificates can be regenerated as PDF whenever required.",
+    "Certificate storage is performed automatically by the system without any additional user action."
+  ],
+  "faq": [
+    {
+      "question": "What is Certificate Storage in History?",
+      "answer": "It is the automatic process of saving every generated certificate in Certificate History."
+    },
+    {
+      "question": "When is a certificate stored in Certificate History?",
+      "answer": "Immediately after the certificate is generated successfully."
+    },
+    {
+      "question": "Is storing the certificate automatic?",
+      "answer": "Yes. The system automatically stores every successfully generated certificate."
+    },
+    {
+      "question": "Do I need to save the certificate manually?",
+      "answer": "No. Certificate storage is handled automatically by the system."
+    },
+    {
+      "question": "Can I access stored certificates later?",
+      "answer": "Yes. Stored certificates remain available in Certificate History."
+    },
+    {
+      "question": "Can stored certificates be searched?",
+      "answer": "Yes. Certificate History provides search functionality."
+    },
+    {
+      "question": "Can stored certificates be filtered?",
+      "answer": "Yes. Certificate History supports filtering certificate records."
+    },
+    {
+      "question": "Can I reopen a stored certificate?",
+      "answer": "Yes. Previously generated certificates can be reopened directly from Certificate History."
+    },
+    {
+      "question": "Can I regenerate a stored certificate?",
+      "answer": "Yes. Stored certificates can be regenerated and opened as PDFs."
+    },
+    {
+      "question": "What happens if certificate generation fails?",
+      "answer": "The certificate is not stored in Certificate History because generation was not completed successfully."
+    },
+    {
+      "question": "Can School Master Admin access all stored certificates?",
+      "answer": "Yes. School Master Admin can access certificate records across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff access stored certificates?",
+      "answer": "Yes. Authorized Admin Staff can access stored certificate records according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers access stored certificates?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Does opening a stored certificate create another history record?",
+      "answer": "No. Opening a stored certificate simply retrieves the existing record."
+    },
+    {
+      "question": "Can stored certificates be downloaded?",
+      "answer": "Yes. Stored certificates can be opened as PDFs and downloaded."
+    },
+    {
+      "question": "Why can't I find my generated certificate in Certificate History?",
+      "answer": "Verify that certificate generation completed successfully and refresh the Certificate History page."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Generated certificate is not visible in Certificate History.",
+      "solution": "Verify that certificate generation completed successfully and refresh the Certificate History page."
+    },
+    {
+      "issue": "Certificate record is missing.",
+      "solution": "Ensure the certificate was generated successfully before checking Certificate History."
+    },
+    {
+      "issue": "Unable to access stored certificates.",
+      "solution": "Verify that your account has permission to access Certificate History."
+    },
+    {
+      "issue": "Stored certificate cannot be opened.",
+      "solution": "Verify that the certificate record exists and try opening it again."
+    },
+    {
+      "issue": "Certificate History does not display recent records.",
+      "solution": "Refresh the page and verify that the certificate generation process completed successfully."
+    }
+  ],
+  "related_actions": [
+    "Generate Individual Certificate",
+    "Generate Bulk Certificates",
+    "Certificate PDF Generation",
+    "View Certificate History",
+    "Search Certificate History",
+    "Filter Certificate History",
+    "Open Generated Certificate"
+  ]
+}

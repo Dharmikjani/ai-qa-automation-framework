@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.sub_topic.complete",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "Mark Sub Topic as Completed",
+    "summary": "Mark lecture sub-topics as completed to maintain detailed topic-level progress tracking.",
+    "purpose": "Allows teachers and authorized users to record completion of individual sub-topics covered during lectures, improving syllabus progress and curriculum coverage tracking.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The lecture must already exist in the Lecture Planner.",
+        "Sub Topics must be available under the Subject Index assigned to the lecture.",
+        "The selected lecture must contain the required topic and sub-topic information.",
+        "A Teacher can mark sub-topics as completed only for the standards and subjects assigned to them.",
+        "A Class Teacher can mark sub-topics as completed only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access lecture topic information."
+        },
+        {
+            "step": 2,
+            "title": "Select Lecture",
+            "description": "Open the lecture for which sub-topic completion needs to be updated."
+        },
+        {
+            "step": 3,
+            "title": "Open Edit Topics",
+            "description": "Select the Edit Topics option to update completion details."
+        },
+        {
+            "step": 4,
+            "title": "Select Sub Topic",
+            "description": "Choose the sub-topic that has been completed during the lecture."
+        },
+        {
+            "step": 5,
+            "title": "Mark Sub Topic Completed",
+            "description": "Update the selected sub-topic status as Completed."
+        },
+        {
+            "step": 6,
+            "title": "Save Completion Status",
+            "description": "Save the updated sub-topic completion information."
+        }
+    ],
+    "validation": [
+        "The selected lecture must exist.",
+        "The sub-topic must belong to the Subject Index assigned to the lecture.",
+        "The sub-topic completion status must be valid.",
+        "The user must have permission to update sub-topic completion.",
+        "Completed sub-topic data must be linked with the respective lecture."
+    ],
+    "warnings": [
+        "Sub-topic completion updates affect detailed curriculum progress tracking.",
+        "Incorrect completion updates may impact syllabus coverage reports.",
+        "Verify the completed sub-topic before saving changes.",
+        "Only authorized users should update sub-topic completion information."
+    ],
+    "notes": [
+        "Sub-topic completion is linked with the respective lecture.",
+        "Completed sub-topics help measure detailed curriculum coverage.",
+        "Sub-topic tracking provides deeper visibility into syllabus progress.",
+        "Lecture Planner tracks completed Chapters, Topics, and Sub Topics.",
+        "Sub-topic completion data supports Syllabus Tracking and Logbook-related progress monitoring."
+    ],
+    "faq": [
+        {
+            "question": "What is Mark Sub Topic as Completed?",
+            "answer": "It allows users to mark individual sub-topics as completed after they are covered in a lecture."
+        },
+        {
+            "question": "Who can mark sub-topics as completed?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can mark sub-topics as completed."
+        },
+        {
+            "question": "Where do sub-topics come from?",
+            "answer": "Sub-topics are displayed from the Subject Index assigned to the lecture."
+        },
+        {
+            "question": "Why should sub-topics be marked as completed?",
+            "answer": "Completed sub-topics help maintain detailed syllabus progress and curriculum coverage tracking."
+        },
+        {
+            "question": "Can Teachers mark any sub-topic as completed?",
+            "answer": "No. Teachers can update sub-topic completion only for their assigned standards and subjects."
+        },
+        {
+            "question": "Does sub-topic completion update syllabus tracking?",
+            "answer": "Yes. Completed sub-topics contribute to syllabus and curriculum coverage tracking."
+        },
+        {
+            "question": "Can I update sub-topic completion later?",
+            "answer": "Yes. Authorized users can update completion status when required."
+        },
+        {
+            "question": "What happens after marking a sub-topic completed?",
+            "answer": "The completed sub-topic is linked with the lecture and reflected in completion tracking."
+        },
+        {
+            "question": "Is sub-topic completion connected with Logbook?",
+            "answer": "Yes. Sub-topic completion supports teaching progress records maintained through connected modules."
+        },
+        {
+            "question": "Why can't I mark a sub-topic as completed?",
+            "answer": "Verify that the sub-topic exists, the lecture has Subject Index data, and you have the required permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Sub-topic is not available.",
+            "solution": "Verify that the Subject Index assigned to the lecture contains the required sub-topic."
+        },
+        {
+            "issue": "Unable to save sub-topic completion.",
+            "solution": "Verify that the lecture and sub-topic information are valid."
+        },
+        {
+            "issue": "Completed sub-topic is not reflected.",
+            "solution": "Refresh the Lecture Planner and verify that the update was saved successfully."
+        },
+        {
+            "issue": "Teacher cannot update sub-topic completion.",
+            "solution": "Verify that the teacher has access to the assigned standards and subjects."
+        },
+        {
+            "issue": "Access denied while updating sub-topic status.",
+            "solution": "Verify user permissions for the Lecture Planner module."
+        }
+    ],
+    "related_actions": [
+        "Edit Lecture Topics",
+        "Mark Topic as Completed",
+        "Update Topic Completion Status",
+        "View Topic Completion Tracking",
+        "View Syllabus Tracking",
+        "View Logbook"
+    ]
+}

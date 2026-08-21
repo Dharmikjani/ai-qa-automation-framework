@@ -1,0 +1,170 @@
+{
+  "application": "WEB_APP",
+  "code": "student_report.view",
+  "module": "Student Report",
+  "feature": "Student Report",
+  "action": "View Student Report",
+  "summary": "View the generated student report in a tabular format containing detailed information about students across the school.",
+  "purpose": "Allows authorized users to review the generated student report, verify student information, and analyze student records for academic and administrative purposes.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view student reports.",
+    "Student records must exist in the system.",
+    "The report must be generated before it can be viewed.",
+    "The user must have access to the selected report data."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Student Report",
+      "description": "Navigate to the Reports section and open the Student Report page."
+    },
+    {
+      "step": 2,
+      "title": "Generate Report",
+      "description": "Apply the required filters and click Generate Report to retrieve student records."
+    },
+    {
+      "step": 3,
+      "title": "View Report",
+      "description": "Review the generated report displayed in the report table."
+    },
+    {
+      "step": 4,
+      "title": "Review Student Information",
+      "description": "Verify the displayed student details including academic information, contact information, admission details, and other available fields."
+    }
+  ],
+  "validation": [
+    "The report must be generated before viewing.",
+    "Only authorized users can access student reports.",
+    "The displayed data must match the selected report filters.",
+    "Only available student records are displayed."
+  ],
+  "warnings": [
+    "The displayed report depends on the selected filters.",
+    "If no matching student records exist, the report may be empty.",
+    "Verify the applied filters before reviewing the report.",
+    "Sensitive student information should be accessed only by authorized users."
+  ],
+  "notes": [
+    "The report is displayed in a tabular format.",
+    "The displayed report supports sorting, pagination, and PDF export.",
+    "Only records matching the selected filters are displayed.",
+    "The report displays different student categories based on the selected Student Type."
+  ],
+  "faq": [
+    {
+      "question": "What is View Student Report?",
+      "answer": "It allows users to view the generated student report in a tabular format."
+    },
+    {
+      "question": "Who can view the Student Report?",
+      "answer": "School Master Admins and Authorized Staff with the required permissions can view the report."
+    },
+    {
+      "question": "Do I need to generate the report before viewing it?",
+      "answer": "Yes. The report must be generated before the data can be viewed."
+    },
+    {
+      "question": "What information is displayed in the report?",
+      "answer": "The report displays student information such as Student Name, Standard (Division), Roll Number, GR Number, Gender, Religion, Student Status, Email Address, Mobile Number, Date of Birth, Aadhaar Number, and Admission Date."
+    },
+    {
+      "question": "Can I view Inquiry Students?",
+      "answer": "Yes. Select Inquiry Students as the Student Type before generating the report."
+    },
+    {
+      "question": "Will the report display all student records?",
+      "answer": "Only student records matching the selected filters are displayed."
+    },
+    {
+      "question": "Can I sort the displayed report?",
+      "answer": "Yes. The generated report supports sorting."
+    },
+    {
+      "question": "Can I navigate through multiple pages?",
+      "answer": "Yes. The report supports pagination for large datasets."
+    },
+    {
+      "question": "Can I export the displayed report?",
+      "answer": "Yes. Users with the required permission can export the report as a PDF."
+    },
+    {
+      "question": "Why is no data displayed in the report?",
+      "answer": "Verify that the selected filters match existing student records and regenerate the report."
+    },
+    {
+      "question": "Can School Master Admin view the Student Report?",
+      "answer": "Yes. School Master Admin can view the Student Report."
+    },
+    {
+      "question": "Can Authorized Admin Staff view the Student Report?",
+      "answer": "Yes. Authorized Admin Staff can view the Student Report if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view the Student Report?",
+      "answer": "No. Teachers cannot view the Student Report."
+    },
+    {
+      "question": "Can Class Teacher view the Student Report?",
+      "answer": "No. Class Teachers cannot view the Student Report."
+    },
+    {
+      "question": "Can Student view the Student Report?",
+      "answer": "No. Students cannot view the Student Report."
+    },
+    {
+      "question": "Can Parent view the Student Report?",
+      "answer": "No. Parents cannot view the Student Report."
+    },
+    {
+      "question": "Can I view the Student Report without generating it?",
+      "answer": "No. The Student Report must be generated before it can be viewed."
+    },
+    {
+      "question": "Can I view Inquiry Student records in the Student Report?",
+      "answer": "Yes. Select Inquiry Students as the Student Type before generating the report."
+    },
+    {
+      "question": "Can I sort and paginate the Student Report?",
+      "answer": "Yes. The Student Report supports sorting and pagination."
+    },
+    {
+      "question": "Can I export the displayed Student Report?",
+      "answer": "Yes. Users with the required permission can export the displayed Student Report as a PDF."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "The report is empty.",
+      "solution": "Verify the selected filters and ensure matching student records exist."
+    },
+    {
+      "issue": "Unable to view the report.",
+      "solution": "Ensure the report has been generated and your account has the required permissions."
+    },
+    {
+      "issue": "Some student records are missing.",
+      "solution": "Review the applied filters and regenerate the report."
+    },
+    {
+      "issue": "The displayed information appears incorrect.",
+      "solution": "Verify the selected filters and refresh the report."
+    },
+    {
+      "issue": "Access denied while viewing the report.",
+      "solution": "Contact the system administrator to verify your report access permissions."
+    }
+  ],
+  "related_actions": [
+    "Generate Student Report",
+    "Filter Student Report",
+    "Reset Student Report Filters",
+    "Sort Student Report",
+    "Export Student Report",
+    "View Student Type Information",
+    "View Inquiry Student Admission Filters",
+    "View Student Report Details"
+  ]
+}

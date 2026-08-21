@@ -1,0 +1,222 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.credit.transaction_history.view",
+    "module": "KIPI Wallet",
+    "feature": "Credit Management",
+    "action": "View Credit Transaction History",
+    "summary": "Display all credit-related wallet transactions performed by the user.",
+    "purpose": "Allows users to track credit purchases, usage, transfers, redemptions, and deductions from their wallet.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Credit transaction records must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can view their own credit transaction history."
+        },
+        {
+            "condition": "User Not Logged In",
+            "result": "Credit transaction history access is restricted."
+        }
+    ],
+    "transaction_information": [
+        {
+            "field": "Transaction Date",
+            "description": "Displays the date and time of the credit transaction."
+        },
+        {
+            "field": "Transaction Type",
+            "description": "Displays the type of credit activity."
+        },
+        {
+            "field": "Description",
+            "description": "Displays transaction details."
+        },
+        {
+            "field": "Credit Amount",
+            "description": "Displays credits added to the wallet."
+        },
+        {
+            "field": "Debit Amount",
+            "description": "Displays credits deducted from the wallet."
+        },
+        {
+            "field": "Transaction Status",
+            "description": "Displays the current transaction status."
+        },
+        {
+            "field": "Available Balance",
+            "description": "Displays wallet balance after the transaction."
+        }
+    ],
+    "credit_transaction_types": [
+        {
+            "type": "Credit Purchase",
+            "description": "Credits added after successful credit purchase."
+        },
+        {
+            "type": "Credit Transfer",
+            "description": "Credits sent to another registered KIPI user."
+        },
+        {
+            "type": "Credit Redemption",
+            "description": "Credits received through redeem code."
+        },
+        {
+            "type": "Storage Purchase Deduction",
+            "description": "Credits deducted when purchasing storage."
+        },
+        {
+            "type": "Credit Usage",
+            "description": "Credits consumed for supported wallet activities."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from the Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Navigate to Credit History",
+            "description": "User opens the Credit Transaction History section."
+        },
+        {
+            "step": 3,
+            "title": "Load Transactions",
+            "description": "System retrieves user's credit transaction records."
+        },
+        {
+            "step": 4,
+            "title": "Display Transaction Table",
+            "description": "System displays all credit-related transactions."
+        },
+        {
+            "step": 5,
+            "title": "Review Credit Activity",
+            "description": "User reviews credit additions, deductions, and transfers."
+        }
+    ],
+    "transaction_tracking": [
+        {
+            "activity": "Purchased Credits",
+            "tracking": "Displays purchased credit quantity and transaction details."
+        },
+        {
+            "activity": "Used Credits",
+            "tracking": "Displays where credits were deducted."
+        },
+        {
+            "activity": "Sent Credits",
+            "tracking": "Displays transferred credit transactions."
+        },
+        {
+            "activity": "Redeemed Credits",
+            "tracking": "Displays redeemed credit transactions."
+        },
+        {
+            "activity": "Storage Purchase",
+            "tracking": "Displays credits deducted for storage purchase."
+        }
+    ],
+    "validation": [
+        "User should only view their own credit transactions.",
+        "Transaction records should display correctly.",
+        "Credit amount should be shown correctly.",
+        "Debit amount should be shown correctly.",
+        "Transaction status should display correctly.",
+        "Available balance should match transaction calculation."
+    ],
+    "warnings": [
+        "Users cannot access another user's transaction history.",
+        "Failed transactions should not update wallet balance.",
+        "Transaction records should not be manually modified.",
+        "Incorrect transaction data may affect wallet tracking."
+    ],
+    "notes": [
+        "Credit History provides complete credit activity tracking.",
+        "Transactions are managed user-wise.",
+        "Every successful credit operation creates a transaction record.",
+        "History helps users understand credit usage and balance changes.",
+        "Transaction details are maintained for wallet transparency."
+    ],
+    "faq": [
+        {
+            "question": "What is Credit Transaction History?",
+            "answer": "It displays all credit-related wallet transactions performed by the user."
+        },
+        {
+            "question": "Who can view Credit Transaction History?",
+            "answer": "Registered KIPI users can view their own credit transaction history."
+        },
+        {
+            "question": "Can a user view another user's credit transactions?",
+            "answer": "No, users can only view their own transaction history."
+        },
+        {
+            "question": "What transactions are displayed in Credit History?",
+            "answer": "Credit purchases, credit transfers, credit redemptions, and credit deductions are displayed."
+        },
+        {
+            "question": "Does storage purchase appear in Credit History?",
+            "answer": "Yes, credits deducted for storage purchases are displayed."
+        },
+        {
+            "question": "What information is available in a credit transaction?",
+            "answer": "Transaction date, type, description, credit amount, debit amount, status, and balance are displayed."
+        },
+        {
+            "question": "Are failed transactions displayed?",
+            "answer": "Yes, transaction status can display failed transactions if applicable."
+        },
+        {
+            "question": "Can users modify transaction history?",
+            "answer": "No, transaction records cannot be manually modified by users."
+        },
+        {
+            "question": "Why is my transaction missing?",
+            "answer": "Verify transaction completion status and wallet transaction availability."
+        },
+        {
+            "question": "Does every successful credit operation create history?",
+            "answer": "Yes, successful credit operations create transaction records."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Credit transaction history is not loading.",
+            "solution": "Verify wallet service availability and user login status."
+        },
+        {
+            "issue": "Transaction amount is incorrect.",
+            "solution": "Verify transaction calculation and wallet update records."
+        },
+        {
+            "issue": "Balance after transaction is incorrect.",
+            "solution": "Verify credit addition or deduction records."
+        },
+        {
+            "issue": "User can view another user's transactions.",
+            "solution": "Review user-wise wallet data access restrictions."
+        },
+        {
+            "issue": "Successful transaction is missing from history.",
+            "solution": "Verify transaction creation process."
+        }
+    ],
+    "related_actions": [
+        "View Wallet Dashboard",
+        "View Credit Balance",
+        "Buy Credits",
+        "Send Credits",
+        "Redeem Credits",
+        "View Transaction Details",
+        "Wallet Change Impact Analysis"
+    ]
+}

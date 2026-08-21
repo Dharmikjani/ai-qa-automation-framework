@@ -1,0 +1,169 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.principal.signature.update",
+  "module": "Complete School Information",
+  "feature": "Principal Information",
+  "action": "Update Principal Signature",
+  "summary": "Replace or update the existing digital signature of the school's Principal.",
+  "purpose": "Allows authorized users to update the Principal's digital signature so that the latest signature is used on official school documents, certificates, reports, and other system-generated documents where applicable.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Principal Information.",
+    "The school profile must already exist.",
+    "A Principal must already be assigned.",
+    "An existing Principal Signature must already be available.",
+    "A new signature image file must be available for upload.",
+    "A School master Admin can update the Principal Signature.",
+    "An Authorized Admin Staff member can update the Principal Signature according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Principal Information",
+      "description": "Navigate to the Principal Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Update Signature",
+      "description": "Select the Update Principal Signature option."
+    },
+    {
+      "step": 4,
+      "title": "Select New Signature",
+      "description": "Choose the updated Principal signature image from your device."
+    },
+    {
+      "step": 5,
+      "title": "Review Signature",
+      "description": "Verify that the selected signature image is correct before updating."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Update to replace the existing Principal Signature."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Principal Information.",
+    "A Principal must already be assigned.",
+    "An existing Principal Signature must already exist.",
+    "A new signature image must be selected before updating.",
+    "The selected file must be in a supported image format.",
+    "The updated signature should be saved successfully."
+  ],
+  "warnings": [
+    "Updating the Principal Signature permanently replaces the existing signature.",
+    "Verify the selected signature image before updating.",
+    "Only supported image formats should be uploaded.",
+    "The updated signature may immediately appear on newly generated official documents."
+  ],
+  "notes": [
+    "The updated signature is associated with the currently assigned Principal.",
+    "Only authorized users can update the Principal Signature.",
+    "Previously generated documents may continue to display the old signature depending on system configuration.",
+    "Newly generated documents use the latest uploaded Principal Signature.",
+    "Updating the signature does not modify other Principal Information."
+  ],
+  "faq": [
+    {
+      "question": "What is Update Principal Signature?",
+      "answer": "It allows authorized users to replace the existing digital signature of the school's Principal."
+    },
+    {
+      "question": "Who can update the Principal Signature?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can update the Principal Signature."
+    },
+    {
+      "question": "Can I replace the existing Principal Signature?",
+      "answer": "Yes. Updating the signature replaces the existing Principal Signature."
+    },
+    {
+      "question": "Is an existing signature required before updating?",
+      "answer": "Yes. A Principal Signature should already exist before it can be updated."
+    },
+    {
+      "question": "Can I review the new signature before updating?",
+      "answer": "Yes. Users should verify the selected signature image before saving."
+    },
+    {
+      "question": "When does the updated signature become active?",
+      "answer": "The updated signature becomes active immediately after it is successfully saved."
+    },
+    {
+      "question": "Will previously generated documents change automatically?",
+      "answer": "Previously generated documents may continue to display the old signature depending on the system configuration."
+    },
+    {
+      "question": "Where is the updated signature used?",
+      "answer": "The updated signature is used on newly generated official documents, certificates, reports, and other configured documents."
+    },
+    {
+      "question": "Can I update the signature multiple times?",
+      "answer": "Yes. Authorized users can update the Principal Signature whenever required."
+    },
+    {
+      "question": "Does updating the signature modify Principal Information?",
+      "answer": "No. Only the Principal's signature is updated."
+    },
+    {
+      "question": "Can School Master Admin update the Principal Signature?",
+      "answer": "Yes. School Master Admin has full permission to update the Principal Signature."
+    },
+    {
+      "question": "Can Authorized Admin Staff update the Principal Signature?",
+      "answer": "Yes. Authorized Admin Staff can update the Principal Signature according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers update the Principal Signature?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students update the Principal Signature?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents update the Principal Signature?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after updating the Principal Signature?",
+      "answer": "The updated signature becomes the active Principal Signature and is used wherever the system requires it."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to update the Principal Signature.",
+      "solution": "Verify that a valid signature image has been selected and that you have permission to manage Principal Information."
+    },
+    {
+      "issue": "Update Signature option is not available.",
+      "solution": "Verify that your account has permission to manage Principal Information."
+    },
+    {
+      "issue": "Updated signature is not displayed.",
+      "solution": "Refresh the page after successfully saving the updated signature."
+    },
+    {
+      "issue": "Access denied while updating the Principal Signature.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "The selected signature file cannot be uploaded.",
+      "solution": "Ensure that the selected file is in a supported image format and try again."
+    }
+  ],
+  "related_actions": [
+    "Upload Principal Signature",
+    "Assign Principal",
+    "Change Principal",
+    "View Principal Information",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

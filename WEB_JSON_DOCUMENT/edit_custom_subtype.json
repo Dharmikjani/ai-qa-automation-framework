@@ -1,0 +1,107 @@
+{
+    "application": "WEB_APP",
+    "code": "type.management.edit_subtype",
+    "module": "Type Management",
+    "feature": "Subtype Management",
+    "action": "Edit Custom Subtype",
+    "summary": "Edit the details of an existing custom subtype.",
+    "purpose": "Allows administrators to update the naming or configuration of custom subtypes.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "User must have permission to access Type Management.",
+        "The subtype to be edited must be a Custom Subtype."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Type Management",
+            "description": "Open the Type Management module."
+        },
+        {
+            "step": 2,
+            "title": "Select a Type",
+            "description": "Locate the default type containing the custom subtype you wish to edit."
+        },
+        {
+            "step": 3,
+            "title": "Edit Subtype",
+            "description": "Select the custom subtype and edit its details."
+        },
+        {
+            "step": 4,
+            "title": "Save Changes",
+            "description": "Save the updated information."
+        }
+    ],
+    "validation": [
+        "Only custom subtypes can be edited."
+    ],
+    "warnings": [
+        "Default subtypes cannot be edited.",
+        "Editing a subtype's name will reflect across all modules where it is currently used."
+    ],
+    "notes": [
+        "Ensure that the new name remains relevant to its original purpose to avoid confusion in historical records."
+    ],
+    "faq": [
+        {
+            "question": "Can I edit a default subtype?",
+            "answer": "No, default subtypes are created by the Super Admin and cannot be edited."
+        },
+        {
+            "question": "Can I edit a custom subtype?",
+            "answer": "Yes, custom subtypes created by the school can be edited."
+        },
+        {
+            "question": "Who can edit a custom subtype?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Does editing a subtype change its name everywhere?",
+            "answer": "Yes, the updated name will appear in all related modules where it is selected."
+        },
+        {
+            "question": "Can I move a custom subtype to a different Type?",
+            "answer": "Generally no, you should delete it and recreate it under the correct Type if a mistake was made."
+        },
+        {
+            "question": "Will editing a subtype break existing records?",
+            "answer": "No, it just updates the display name for those records."
+        },
+        {
+            "question": "Why is the edit button disabled?",
+            "answer": "You might be trying to edit a default subtype, which is restricted."
+        },
+        {
+            "question": "Can teachers edit subtypes?",
+            "answer": "No, this requires administrative permissions."
+        },
+        {
+            "question": "Is there a limit on how many times I can edit a subtype?",
+            "answer": "No, there is no limit."
+        },
+        {
+            "question": "Do I have to deactivate a subtype to edit it?",
+            "answer": "No, you can edit active custom subtypes."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot edit a subtype.",
+            "solution": "Check if the subtype is a default system subtype, which cannot be edited."
+        },
+        {
+            "issue": "Changes are not reflecting in other modules.",
+            "solution": "Clear cache and refresh the related module's page."
+        }
+    ],
+    "related_actions": [
+        "Create Custom Subtype",
+        "Delete Custom Subtype"
+    ]
+}

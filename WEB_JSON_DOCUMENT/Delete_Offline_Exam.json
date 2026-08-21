@@ -1,0 +1,149 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.offline.delete",
+    "module": "Exam Management",
+    "feature": "Offline Exam",
+    "action": "Delete Offline Exam",
+    "summary": "Delete an existing offline examination that is no longer required or was created incorrectly.",
+    "purpose": "Allows authorized users to permanently remove an offline examination before it is completed, ensuring incorrect or unnecessary examination records can be cleaned up from the system.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to delete offline examinations.",
+        "The offline examination must already exist.",
+        "The examination must not be completed.",
+        "The examination must satisfy the application's deletion rules.",
+        "The user should verify that the examination is no longer required.",
+        "A Teacher can delete offline examinations only for the standards assigned to them.",
+        "A Class Teacher can delete offline examinations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Academic section and open the Exam Management module."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Offline Examination",
+            "description": "Find the offline examination that needs to be deleted."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Click the Delete icon corresponding to the selected offline examination."
+        },
+        {
+            "step": 4,
+            "title": "Review Confirmation",
+            "description": "Verify that the correct examination has been selected for deletion."
+        },
+        {
+            "step": 5,
+            "title": "Confirm Deletion",
+            "description": "Click Confirm or Delete to permanently remove the offline examination."
+        },
+        {
+            "step": 6,
+            "title": "Offline Examination Removed",
+            "description": "The system permanently deletes the selected offline examination from the application."
+        }
+    ],
+    "validation": [
+        "The offline examination must exist.",
+        "The user must have permission to delete offline examinations.",
+        "The examination must not be completed.",
+        "User confirmation is required before deletion.",
+        "The examination must satisfy the application's deletion rules.",
+        "Only authorized users can delete offline examinations."
+    ],
+    "warnings": [
+        "Deleting an offline examination is a permanent action.",
+        "Completed examinations cannot be deleted.",
+        "Deleting an examination removes its schedule and associated information.",
+        "Verify the selected examination carefully before confirming deletion.",
+        "A deleted examination must be created again if it is required in the future."
+    ],
+    "notes": [
+        "Only examinations that are eligible for deletion can be removed.",
+        "Deleted examinations cannot be restored through the application.",
+        "The system may restrict deletion depending on the examination status.",
+        "Deleting an examination removes it from future examination activities.",
+        "Only authorized users can perform this action."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Offline Exam?",
+            "answer": "It allows authorized users to permanently remove an offline examination from the system."
+        },
+        {
+            "question": "Who can delete an offline examination?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can delete offline examinations."
+        },
+        {
+            "question": "Can I delete a completed offline examination?",
+            "answer": "No. Completed examinations cannot be deleted."
+        },
+        {
+            "question": "Will I receive a confirmation before deletion?",
+            "answer": "Yes. The system displays a confirmation dialog before permanently deleting the examination."
+        },
+        {
+            "question": "Is deleting an offline examination permanent?",
+            "answer": "Yes. Once deleted, the examination cannot be recovered through the application."
+        },
+        {
+            "question": "Can I restore a deleted offline examination?",
+            "answer": "No. A new examination must be created if it is required again."
+        },
+        {
+            "question": "Will deleting an examination remove its schedule?",
+            "answer": "Yes. The examination schedule and related examination information are removed."
+        },
+        {
+            "question": "Why can't I see the Delete option?",
+            "answer": "The Delete option may not be available because of insufficient permissions or examination restrictions."
+        },
+        {
+            "question": "Can I delete an examination after students have attended it?",
+            "answer": "No. Once the examination is completed, it cannot be deleted."
+        },
+        {
+            "question": "What should I verify before deleting an offline examination?",
+            "answer": "Verify that the correct examination has been selected and that it is no longer required."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Delete button is not visible.",
+            "solution": "Verify that your account has permission to delete offline examinations."
+        },
+        {
+            "issue": "Unable to delete the examination.",
+            "solution": "Ensure the examination is eligible for deletion and has not been completed."
+        },
+        {
+            "issue": "The examination still appears after deletion.",
+            "solution": "Refresh the Exam Management screen to load the latest examination data."
+        },
+        {
+            "issue": "Access denied while deleting the examination.",
+            "solution": "Confirm that your account has the required permission to delete offline examinations."
+        },
+        {
+            "issue": "The wrong examination was deleted.",
+            "solution": "The deleted examination cannot be restored. Create a new offline examination with the required details."
+        }
+    ],
+    "related_actions": [
+        "Create Offline Exam",
+        "Edit Offline Exam",
+        "Add Offline Exam Result",
+        "View Exam Results",
+        "Generate Final Exam Marksheet"
+    ]
+}

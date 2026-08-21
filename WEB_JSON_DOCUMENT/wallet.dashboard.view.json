@@ -1,0 +1,210 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.dashboard.view",
+    "module": "KIPI Wallet",
+    "feature": "Wallet Dashboard",
+    "action": "View Wallet Dashboard",
+    "summary": "Display user's KIPI Credits, KIPI Cloud Storage, wallet actions, and transaction overview from a single dashboard.",
+    "purpose": "Allows users to monitor and manage their wallet balance, storage capacity, and wallet activities.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to the Wallet section from Profile Menu.",
+        "Wallet account must be available for the user."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can access their own Wallet Dashboard."
+        },
+        {
+            "condition": "User Not Logged In",
+            "result": "Wallet access is restricted."
+        }
+    ],
+    "wallet_dashboard_sections": [
+        {
+            "section": "Credit Balance",
+            "description": "Displays available KIPI Credits."
+        },
+        {
+            "section": "Storage Balance",
+            "description": "Displays available KIPI Cloud Storage information."
+        },
+        {
+            "section": "Credit History / Transaction History",
+            "description": "Displays wallet transaction records."
+        },
+        {
+            "section": "Wallet Actions",
+            "description": "Provides available wallet operations."
+        }
+    ],
+    "available_actions": [
+        {
+            "action": "Buy Credits",
+            "description": "Allows users to purchase additional KIPI Credits."
+        },
+        {
+            "action": "Send Credits",
+            "description": "Allows users to transfer credits to another registered KIPI user."
+        },
+        {
+            "action": "Redeem Credits",
+            "description": "Allows users to redeem received credit codes."
+        },
+        {
+            "action": "Buy Storage",
+            "description": "Allows users to purchase additional KIPI Cloud Storage."
+        },
+        {
+            "action": "Send Storage",
+            "description": "Allows users to transfer storage capacity to another user."
+        },
+        {
+            "action": "Redeem Storage",
+            "description": "Allows users to redeem received storage codes."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Profile Menu",
+            "description": "User opens the profile menu."
+        },
+        {
+            "step": 2,
+            "title": "Select Wallet",
+            "description": "User clicks on the Wallet option."
+        },
+        {
+            "step": 3,
+            "title": "Load Wallet Dashboard",
+            "description": "System retrieves user wallet information."
+        },
+        {
+            "step": 4,
+            "title": "Display Wallet Information",
+            "description": "System displays credit balance, storage balance, and transaction information."
+        },
+        {
+            "step": 5,
+            "title": "Perform Wallet Actions",
+            "description": "User can perform available wallet operations."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Credit Balance",
+            "description": "Displays available KIPI Credits."
+        },
+        {
+            "field": "Storage Balance",
+            "description": "Displays available KIPI Cloud Storage."
+        },
+        {
+            "field": "Transaction History",
+            "description": "Displays credit and storage related transactions."
+        },
+        {
+            "field": "Wallet Actions",
+            "description": "Displays available wallet operations."
+        }
+    ],
+    "validation": [
+        "User should only see their own wallet information.",
+        "Credit balance should display correctly.",
+        "Storage balance should display correctly.",
+        "Transaction history should belong to the logged-in user.",
+        "Wallet actions should be available based on wallet conditions."
+    ],
+    "warnings": [
+        "Users cannot access another user's wallet information.",
+        "Wallet balance should update only after successful transactions.",
+        "Transaction records should not be modified manually.",
+        "Unauthorized wallet access should be restricted."
+    ],
+    "notes": [
+        "Wallet information is managed user-wise.",
+        "Users can manage only their own credits, storage, and transactions.",
+        "Wallet balance updates automatically after successful operations.",
+        "Transaction history provides complete wallet activity tracking.",
+        "Wallet is accessed from the Profile Menu."
+    ],
+    "faq": [
+        {
+            "question": "What is View Wallet Dashboard?",
+            "answer": "It displays the user's KIPI Credits, Cloud Storage, transactions, and wallet actions in one place."
+        },
+        {
+            "question": "Who can access the Wallet Dashboard?",
+            "answer": "Registered KIPI users can access their own Wallet Dashboard."
+        },
+        {
+            "question": "Can a user view another user's wallet?",
+            "answer": "No, users can only access their own wallet information."
+        },
+        {
+            "question": "Where can users open Wallet?",
+            "answer": "Users can access Wallet from the Profile Menu."
+        },
+        {
+            "question": "What information is displayed on Wallet Dashboard?",
+            "answer": "Credit Balance, Storage Balance, Transaction History, and Wallet Actions are displayed."
+        },
+        {
+            "question": "Can users manage credits from Wallet Dashboard?",
+            "answer": "Yes, users can perform available credit actions such as buying, sending, and redeeming credits."
+        },
+        {
+            "question": "Can users manage storage from Wallet Dashboard?",
+            "answer": "Yes, users can buy, send, and redeem storage based on availability."
+        },
+        {
+            "question": "Does wallet balance update automatically?",
+            "answer": "Yes, wallet balance updates after successful transactions."
+        },
+        {
+            "question": "Why can't I access Wallet Dashboard?",
+            "answer": "Verify user login status and wallet availability."
+        },
+        {
+            "question": "Are wallet transactions managed user-wise?",
+            "answer": "Yes, each user's wallet transactions are managed separately."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Wallet option is not visible.",
+            "solution": "Verify user login status and Wallet availability."
+        },
+        {
+            "issue": "Incorrect wallet balance displayed.",
+            "solution": "Refresh wallet data and verify latest successful transactions."
+        },
+        {
+            "issue": "Transaction history is not loading.",
+            "solution": "Verify wallet service availability."
+        },
+        {
+            "issue": "User can view another user's wallet.",
+            "solution": "Review user-wise wallet access restrictions."
+        },
+        {
+            "issue": "Wallet actions are unavailable.",
+            "solution": "Verify wallet conditions and transaction eligibility."
+        }
+    ],
+    "related_actions": [
+        "View Credit Balance",
+        "View Storage Balance",
+        "View Credit Transaction History",
+        "Buy Credits",
+        "Buy Storage",
+        "Send Credits",
+        "Send Storage",
+        "Wallet Change Impact Analysis"
+    ]
+}

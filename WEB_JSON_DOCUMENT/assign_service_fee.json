@@ -1,0 +1,120 @@
+{
+    "application": "WEB_APP",
+    "code": "assign_service_fees.activate",
+    "module": "Assign Service Fees",
+    "feature": "Service Fee Management",
+    "action": "Assign / Activate Service Fee",
+    "summary": "Activate an optional or custom service fee (such as transport or library services) for an individual student starting from a specified date.",
+    "purpose": "Enables administrators and authorized staff to allocate specific, non-required service fees to individual students, updating their future outstanding dues list.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the FEESMANA.ACTION.SERVICEF.ACTIVE_INACTIVE permission.",
+        "The target service fee type must be selected from the dropdown."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Service Fee Type",
+            "description": "Choose the target service fee type from the 'Service Fee Type' dropdown at the top of the panel."
+        },
+        {
+            "step": 2,
+            "title": "Toggle Switch ON",
+            "description": "Locate the student in the list and toggle the action switch in the table to ON."
+        },
+        {
+            "step": 3,
+            "title": "Set Start Date & Confirm",
+            "description": "In the pop-up modal dialog, select the Start Date using the date picker and click Confirm to call upsertServiceFee and set status to ACTIVE."
+        }
+    ],
+    "validation": [
+        "A valid Start Date must be specified when activating a service fee.",
+        "Only optional service fee types (non-required in fees listing) can be assigned."
+    ],
+    "warnings": [
+        "Activating a service fee will cause the student to incur charges starting from the selected Start Date. Ensure the date is accurate."
+    ],
+    "notes": [
+        "Active service fees appear automatically on future fee collections and outstanding dues lists."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin assign/activate service fees?",
+            "answer": "Yes, School master Admin can assign/activate service fees."
+        },
+        {
+            "question": "Can Teacher assign/activate service fees?",
+            "answer": "No, Teacher cannot assign/activate service fees."
+        },
+        {
+            "question": "Can Class Teacher assign/activate service fees?",
+            "answer": "No, Class Teacher cannot assign/activate service fees."
+        },
+        {
+            "question": "Can Authorized Staff assign/activate service fees?",
+            "answer": "Yes, Authorized Staff with required permissions (FEESMANA.ACTION.SERVICEF.ACTIVE_INACTIVE) can assign/activate service fees."
+        },
+        {
+            "question": "Can Students assign/activate service fees?",
+            "answer": "No, Students cannot assign/activate service fees."
+        },
+        {
+            "question": "Can Parents assign/activate service fees?",
+            "answer": "No, Parents cannot assign/activate service fees."
+        },
+        {
+            "question": "What happens when a service fee is activated for a student?",
+            "answer": "The student starts incurring charges for the service on the selected Start Date, and future collections will list the service fee in their dues."
+        },
+        {
+            "question": "Which fees are displayed in the Service Fee Type dropdown?",
+            "answer": "The dropdown lists only the optional fee types that are marked as non-required in the master fees configuration listing."
+        },
+        {
+            "question": "Can parents view active services assigned to their children?",
+            "answer": "Yes, parents can view active services assigned to them and pay the associated fees in their dedicated fee details module."
+        },
+        {
+            "question": "What permission is required to activate or deactivate a service fee?",
+            "answer": "Users need the FEESMANA.ACTION.SERVICEF.ACTIVE_INACTIVE permission."
+        },
+        {
+            "question": "Can I activate a service fee without specifying a Start Date?",
+            "answer": "No, a popup modal dialog will prompt you to select a Start Date using the date picker before confirmation."
+        },
+        {
+            "question": "Does activating a service fee affect historical payments?",
+            "answer": "No, it only affects future outstanding dues and new collections starting from the specified Start Date."
+        },
+        {
+            "question": "How can I search for a student in the assignment list?",
+            "answer": "You can search by Student Name, ID, or GR Number using the search input at the top of the page."
+        },
+        {
+            "question": "Can I filter students by grade or class division?",
+            "answer": "Yes, you can use the Standard and Division/Batch dropdown filters to narrow down the student list."
+        },
+        {
+            "question": "What does the Reset button do?",
+            "answer": "The Reset button clears all active search query inputs and dropdown filters, returning the student list to the default view."
+        },
+        {
+            "question": "Is the status updated immediately in the database?",
+            "answer": "Yes, clicking confirm calls upsertServiceFee to update the student's service fee status to ACTIVE instantly."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The toggle switch remains disabled.",
+            "solution": "Ensure that you have first selected a service fee type from the 'Service Fee Type' dropdown at the top of the panel."
+        }
+    ],
+    "related_actions": [
+        "Deactivate Service Fee",
+        "View Student Service Fee List"
+    ]
+}

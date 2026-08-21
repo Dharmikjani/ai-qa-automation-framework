@@ -1,0 +1,221 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.storage.usage_limit.view",
+    "module": "KIPI Wallet",
+    "feature": "Storage Management",
+    "action": "View Storage Usage Limit",
+    "summary": "Display the user's storage capacity limit and current storage usage availability.",
+    "purpose": "Allows users to understand their available cloud storage capacity and manage file uploads based on storage limits.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have available KIPI Cloud Storage.",
+        "Storage information must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can view their own storage usage limit."
+        },
+        {
+            "condition": "User Not Logged In",
+            "result": "Storage usage information access is restricted."
+        }
+    ],
+    "storage_limit_information": [
+        {
+            "field": "Total Storage Capacity",
+            "description": "Displays total storage available in the user's account."
+        },
+        {
+            "field": "Used Storage",
+            "description": "Displays storage already consumed by uploaded files."
+        },
+        {
+            "field": "Remaining Storage",
+            "description": "Displays available storage capacity for additional uploads."
+        },
+        {
+            "field": "Storage Usage Percentage",
+            "description": "Displays current storage consumption compared to total capacity."
+        }
+    ],
+    "storage_usage_rules": [
+        {
+            "condition": "File Upload Within Limit",
+            "result": "User can upload supported files."
+        },
+        {
+            "condition": "Storage Capacity Reached",
+            "result": "Additional file uploads are restricted."
+        },
+        {
+            "condition": "Additional Storage Purchased",
+            "result": "Storage limit increases after successful purchase."
+        }
+    ],
+    "supported_storage_usage": [
+        {
+            "file_type": "Images",
+            "description": "Uploaded images consume available storage."
+        },
+        {
+            "file_type": "PDF Documents",
+            "description": "Uploaded PDF files consume available storage."
+        },
+        {
+            "file_type": "Videos",
+            "description": "Uploaded videos consume available storage."
+        },
+        {
+            "file_type": "Other Supported Files",
+            "description": "Supported uploaded files consume available storage."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Section",
+            "description": "User navigates to Storage information."
+        },
+        {
+            "step": 3,
+            "title": "Load Storage Usage",
+            "description": "System retrieves total, used, and remaining storage."
+        },
+        {
+            "step": 4,
+            "title": "Display Storage Limit",
+            "description": "System displays current storage capacity and usage details."
+        },
+        {
+            "step": 5,
+            "title": "Manage Storage",
+            "description": "User can purchase additional storage when required."
+        }
+    ],
+    "storage_limit_calculation": [
+        {
+            "calculation": "Remaining Storage",
+            "formula": "Total Storage - Used Storage",
+            "description": "Available storage capacity for new uploads."
+        }
+    ],
+    "storage_limit_actions": [
+        {
+            "action": "Upload Files",
+            "condition": "Available storage must be greater than uploaded file size."
+        },
+        {
+            "action": "Buy Storage",
+            "condition": "Available when storage capacity is insufficient."
+        },
+        {
+            "action": "Send Storage",
+            "condition": "Available based on user's storage balance."
+        },
+        {
+            "action": "Redeem Storage",
+            "condition": "Available when valid storage redeem code is provided."
+        }
+    ],
+    "validation": [
+        "User should only view their own storage limit.",
+        "Used storage should match actual file usage.",
+        "Remaining storage should calculate correctly.",
+        "Upload restriction should apply when storage is full.",
+        "Additional storage should update the limit after successful purchase."
+    ],
+    "warnings": [
+        "Users cannot upload files beyond available storage capacity.",
+        "Users cannot manually increase storage limits.",
+        "Storage limit should not exceed purchased capacity.",
+        "Incorrect storage calculation may affect file uploads."
+    ],
+    "notes": [
+        "Storage usage depends on purchased storage capacity.",
+        "Users can upload supported files within available storage limits.",
+        "When storage capacity reaches the limit, additional storage purchase is required.",
+        "Storage usage updates automatically after file operations.",
+        "Storage balance and usage are managed user-wise."
+    ],
+    "faq": [
+        {
+            "question": "What is View Storage Usage Limit?",
+            "answer": "It displays the user's total storage capacity, used storage, and remaining storage."
+        },
+        {
+            "question": "Who can view Storage Usage Limit?",
+            "answer": "Registered KIPI users can view their own storage usage information."
+        },
+        {
+            "question": "Can a user view another user's storage limit?",
+            "answer": "No, users can only view their own storage information."
+        },
+        {
+            "question": "What happens when storage capacity is reached?",
+            "answer": "Users cannot upload additional files until extra storage is purchased."
+        },
+        {
+            "question": "Which files affect storage usage?",
+            "answer": "Images, PDFs, videos, and other supported files affect storage usage."
+        },
+        {
+            "question": "How is remaining storage calculated?",
+            "answer": "Remaining storage is calculated by subtracting used storage from total storage capacity."
+        },
+        {
+            "question": "Does buying storage increase the limit?",
+            "answer": "Yes, successful storage purchases increase available storage capacity."
+        },
+        {
+            "question": "Can users manually change storage limits?",
+            "answer": "No, storage limits are managed automatically by the system."
+        },
+        {
+            "question": "Why can't I upload a file?",
+            "answer": "Verify available storage capacity and purchase additional storage if required."
+        },
+        {
+            "question": "Does deleting files free storage space?",
+            "answer": "Yes, deleting files reduces used storage and increases available storage."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Storage usage is incorrect.",
+            "solution": "Verify uploaded files and storage calculation."
+        },
+        {
+            "issue": "Upload blocked despite available storage.",
+            "solution": "Verify file size validation and storage calculation."
+        },
+        {
+            "issue": "Purchased storage is not added.",
+            "solution": "Verify successful storage purchase transaction."
+        },
+        {
+            "issue": "Remaining storage is not updated.",
+            "solution": "Refresh storage information and verify latest file operations."
+        },
+        {
+            "issue": "User can access another user's storage limit.",
+            "solution": "Review user-wise storage access control."
+        }
+    ],
+    "related_actions": [
+        "View Storage Balance",
+        "Buy Storage",
+        "Send Storage",
+        "Redeem Storage",
+        "View Wallet Dashboard",
+        "Wallet Change Impact Analysis"
+    ]
+}

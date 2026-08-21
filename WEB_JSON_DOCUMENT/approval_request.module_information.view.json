@@ -1,0 +1,161 @@
+{
+  "application": "WEB_APP",
+  "code": "approval_request.module_information.view",
+  "module": "Approval Request",
+  "feature": "Approval Request Information",
+  "action": "View Module Information",
+  "summary": "View detailed information about the modules supported by the Approval Request system, including Banners (BANNERMA), Photo Albums (PHOTOGAL), and Designations (DESIGNATION), and understand how each module handles approval workflows.",
+  "purpose": "Allows administrators and users to understand which modules require approval, how each module's approval process works, what content can be edited during approval, and how approval permissions are configured, ensuring clarity and efficiency in the content approval workflow.",
+  "who_can_use": [
+    "School master Admin",
+    "Institute Admin",
+    "Staff Members",
+    "Teachers",
+    "Authorized Users"
+  ],
+  "pre_conditions": [
+    "The user must have permission to view approval request and module information.",
+    "At least one of the supported modules (BANNERMA, PHOTOGAL, DESIGNATION) must be active.",
+    "The modules must be properly configured in the system.",
+    "Approval settings must be configured in Setup → Roles & Permissions.",
+    "A Teacher can view module information only for the standards assigned to them.",
+    "A Class Teacher can view module information only for the division/batches they are assigned to."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Approval Request Page",
+      "description": "Navigate to the Approval Request page to access module information."
+    },
+    {
+      "step": 2,
+      "title": "Review Supported Modules",
+      "description": "View the list of modules requiring approval: Banners (BANNERMA), Photo Albums (PHOTOGAL), and Designations (DESIGNATION)."
+    },
+    {
+      "step": 3,
+      "title": "Understand Banner Approval (BANNERMA)",
+      "description": "Learn how Banner approvals work, what fields are editable, and how approvals affect banner visibility."
+    },
+    {
+      "step": 4,
+      "title": "Understand Photo Album Approval (PHOTOGAL)",
+      "description": "Learn how Photo Album approvals work, what fields are editable, and how approvals affect album visibility."
+    },
+    {
+      "step": 5,
+      "title": "Understand Designation Approval (DESIGNATION)",
+      "description": "Learn how Designation approvals work, what fields are editable, and how approvals affect designation assignments."
+    },
+    {
+      "step": 6,
+      "title": "Review Approval Permissions",
+      "description": "Understand how approval permissions are configured in Setup → Roles & Permissions per module."
+    },
+    {
+      "step": 7,
+      "title": "Understand Approval Workflow",
+      "description": "Learn the complete approval workflow from request submission to final approval, edit & approve, or decline."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view approval request and module information.",
+    "The modules must be properly configured and active.",
+    "Approval settings must be configured in the system.",
+    "The module information must be up to date with current configuration.",
+    "Users must have appropriate roles to access specific module information."
+  ],
+  "warnings": [
+    "Module approval settings are configured in Setup → Roles & Permissions.",
+    "Changes to approval settings affect all future requests.",
+    "Not all modules require approval; only BANNERMA, PHOTOGAL, and DESIGNATION are currently supported.",
+    "Editable fields vary by module type during Edit & Approve.",
+    "Approval permissions are module-specific; users may have permissions for some modules but not others.",
+    "Verify module configuration before submitting or approving requests."
+  ],
+  "notes": [
+    "BANNERMA (Banners): Promotional or announcement images displayed at top of portal screens. Editable fields: Banner Image (JPG, PNG, WEBP, up to 2MB), Link URL, Status (Active/Inactive).",
+    "PHOTOGAL (Photo Albums): Event photo albums and picture collections. Editable fields: Album Name, Album Date, Add Photos, Delete Individual Photos, Status (Active/Inactive).",
+    "DESIGNATION (Designations): Official titles assigned to staff or students. Editable fields: User Type (Teacher, Student, Institute Admin, Parents), Designation Category (Teaching Staff, Non-Teaching Staff, Management Staff, Student Category, Parents Category), Designation Title.",
+    "Approval permissions are configured per module in Setup → Roles & Permissions.",
+    "Users can have different approval permissions for different modules.",
+    "The approval workflow ensures quality control before content publication.",
+    "Edit & Approve allows administrators to make corrections during approval.",
+    "Declined requests require resubmission with corrections."
+  ],
+  "faq": [
+    {
+      "question": "What modules are supported by Approval Request?",
+      "answer": "The Approval Request system supports three modules: Banners (BANNERMA), Photo Albums (PHOTOGAL), and Designations (DESIGNATION)."
+    },
+    {
+      "question": "What is BANNERMA?",
+      "answer": "BANNERMA is the Banner module where promotional or announcement images are displayed at the top of portal screens."
+    },
+    {
+      "question": "What can be edited in Banners during approval?",
+      "answer": "Administrators can upload a new image (JPG, PNG, WEBP up to 2MB), change the Link URL, and toggle Active/Inactive status."
+    },
+    {
+      "question": "What is PHOTOGAL?",
+      "answer": "PHOTOGAL is the Photo Gallery module where event photo albums and picture collections are managed."
+    },
+    {
+      "question": "What can be edited in Photo Albums during approval?",
+      "answer": "Administrators can edit Album Name, change Album Date, add new photos, delete individual photos, and toggle Active/Inactive status."
+    },
+    {
+      "question": "What is DESIGNATION?",
+      "answer": "DESIGNATION is the Designations module where official titles assigned to staff or students are managed."
+    },
+    {
+      "question": "What can be edited in Designations during approval?",
+      "answer": "Administrators can select User Type, Designation Category, and modify Designation Title."
+    },
+    {
+      "question": "How do approval permissions work?",
+      "answer": "Approval permissions are configured in Setup → Roles & Permissions per module. Users can have different permissions for different modules."
+    },
+    {
+      "question": "Can I approve all module types?",
+      "answer": "You can approve requests for modules where you have been granted approval permissions in Setup → Roles & Permissions."
+    },
+    {
+      "question": "What happens if I don't have approval permissions for a module?",
+      "answer": "You will not see the Approve or Edit & Approve options for that module. Contact the system administrator to request permissions."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Module information is not loading.",
+      "solution": "Refresh the page. Verify that the modules are properly configured and active in the system."
+    },
+    {
+      "issue": "Approval permissions are not visible.",
+      "solution": "Contact the system administrator to verify that roles and permissions are properly configured in Setup → Roles & Permissions."
+    },
+    {
+      "issue": "Unable to see all modules.",
+      "solution": "Verify that your user account has permission to access all module information. Some modules may be restricted."
+    },
+    {
+      "issue": "Edit options are not available for a module.",
+      "solution": "Check your permissions for that specific module. Edit options are only available for modules where you have edit & approve permissions."
+    },
+    {
+      "issue": "Module configuration appears incorrect.",
+      "solution": "Contact the system administrator to verify that the module settings are correctly configured."
+    },
+    {
+      "issue": "Approval workflow is not working as expected.",
+      "solution": "Review the approval configuration in Setup → Roles & Permissions. Ensure all required settings are properly configured."
+    }
+  ],
+  "related_actions": [
+    "Approve Request",
+    "Edit & Approve Request",
+    "Decline Request",
+    "View Approval Request Visibility",
+    "Approval Request Change Impact Analysis"
+  ]
+}

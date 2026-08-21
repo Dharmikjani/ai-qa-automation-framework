@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.trustee.correspondent.mark",
+  "module": "Complete School Information",
+  "feature": "Trustee Information",
+  "action": "Mark Trustee as Trust/Body Correspondent",
+  "summary": "Mark an existing trustee as the Trust/Body Correspondent for the school.",
+  "purpose": "Allows authorized users to designate an existing trustee as the Trust/Body Correspondent so that the selected trustee becomes the official correspondent representing the school's trust or governing body.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Trustee Information.",
+    "The school profile must already exist.",
+    "At least one trustee record must already exist.",
+    "A School master Admin can manage the complete Trustee Information.",
+    "An Authorized Admin Staff member can manage the Trustee Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trustee Information",
+      "description": "Select the Trustee Information section."
+    },
+    {
+      "step": 3,
+      "title": "Select Trustee",
+      "description": "Choose the trustee who should be designated as the Trust/Body Correspondent."
+    },
+    {
+      "step": 4,
+      "title": "Mark as Trust/Body Correspondent",
+      "description": "Select the option to mark the trustee as the Trust/Body Correspondent."
+    },
+    {
+      "step": 5,
+      "title": "Review Selection",
+      "description": "Verify the selected trustee before confirming the designation."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to assign the trustee as the Trust/Body Correspondent."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Trustee Information.",
+    "The selected trustee record must exist.",
+    "A valid trustee must be selected before assignment.",
+    "The designation should be saved successfully."
+  ],
+  "warnings": [
+    "Assigning a trustee as the Trust/Body Correspondent updates the school's official correspondent information.",
+    "Verify the selected trustee before saving.",
+    "Only authorized users can assign the Trust/Body Correspondent.",
+    "Changes become effective after they are successfully saved."
+  ],
+  "notes": [
+    "Only existing trustee records can be designated as the Trust/Body Correspondent.",
+    "The assigned correspondent information is reflected throughout the Complete School Information module.",
+    "Only authorized users can manage the correspondent designation.",
+    "The designation can be changed later if required.",
+    "The latest saved designation is displayed throughout the application."
+  ],
+  "faq": [
+    {
+      "question": "What is Mark Trustee as Trust/Body Correspondent?",
+      "answer": "It allows authorized users to designate an existing trustee as the school's Trust/Body Correspondent."
+    },
+    {
+      "question": "Who can assign the Trust/Body Correspondent?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can assign the Trust/Body Correspondent."
+    },
+    {
+      "question": "Can any trustee be selected?",
+      "answer": "Yes. Any existing trustee can be designated as the Trust/Body Correspondent."
+    },
+    {
+      "question": "Is selecting a trustee mandatory?",
+      "answer": "Yes. A trustee must be selected before assigning the designation."
+    },
+    {
+      "question": "Can I change the Trust/Body Correspondent later?",
+      "answer": "Yes. Authorized users can change the designated correspondent whenever required."
+    },
+    {
+      "question": "Does this create a new trustee?",
+      "answer": "No. It only assigns the Trust/Body Correspondent designation to an existing trustee."
+    },
+    {
+      "question": "When does the designation become effective?",
+      "answer": "The designation becomes effective immediately after it is successfully saved."
+    },
+    {
+      "question": "Does assigning the correspondent modify other trustee information?",
+      "answer": "No. Only the correspondent designation is updated."
+    },
+    {
+      "question": "Can I remove the designation later?",
+      "answer": "Yes. Authorized users can update or change the designation if required."
+    },
+    {
+      "question": "Does this affect Complete School Information?",
+      "answer": "Yes. The designated Trust/Body Correspondent is reflected in the Complete School Information module."
+    },
+    {
+      "question": "Can School Master Admin assign the Trust/Body Correspondent?",
+      "answer": "Yes. School Master Admin has full permission to assign the Trust/Body Correspondent."
+    },
+    {
+      "question": "Can Authorized Admin Staff assign the Trust/Body Correspondent?",
+      "answer": "Yes. Authorized Admin Staff can assign the Trust/Body Correspondent according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers assign the Trust/Body Correspondent?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students assign the Trust/Body Correspondent?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents assign the Trust/Body Correspondent?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after assigning the Trust/Body Correspondent?",
+      "answer": "The selected trustee becomes the designated Trust/Body Correspondent and the updated information is displayed throughout the application."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to assign the Trust/Body Correspondent.",
+      "solution": "Verify that a valid trustee has been selected and that you have permission to manage Trustee Information."
+    },
+    {
+      "issue": "Assignment option is not available.",
+      "solution": "Verify that your account has permission to manage Trustee Information."
+    },
+    {
+      "issue": "Updated correspondent information is not displayed.",
+      "solution": "Refresh the page after successfully saving the changes."
+    },
+    {
+      "issue": "Access denied while assigning the Trust/Body Correspondent.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Selected trustee cannot be assigned.",
+      "solution": "Ensure that the trustee record exists and is available for designation."
+    }
+  ],
+  "related_actions": [
+    "View Trust/Body Correspondent Information",
+    "View Trustee Information",
+    "Add Trustee",
+    "Edit Trustee",
+    "Delete Trustee",
+    "View Complete School Information"
+  ]
+}

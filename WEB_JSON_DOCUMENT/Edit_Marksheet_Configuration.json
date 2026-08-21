@@ -1,0 +1,155 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.marksheet.configuration.edit",
+    "module": "Exam Management",
+    "feature": "Marksheet Configuration",
+    "action": "Edit Marksheet Configuration",
+    "summary": "Modify an existing marksheet configuration by updating its details, exam weightage, assessment types, or marksheet arrangement.",
+    "purpose": "Allows authorized users to update an existing marksheet configuration to accommodate changes in examination policies, assessment methods, or marksheet structure before generating final marksheets.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit marksheet configurations.",
+        "The marksheet configuration must already exist.",
+        "The selected standard must be available.",
+        "The configuration must be eligible for editing according to the system rules.",
+        "The related examinations and subjects must exist.",
+        "A Teacher can edit marksheet configurations only for the standards assigned to them.",
+        "A Class Teacher can edit marksheet configurations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Marksheet Configuration",
+            "description": "Navigate to the Exam Management module and open the Marksheet Configuration screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Configuration",
+            "description": "Find the marksheet configuration that needs to be updated."
+        },
+        {
+            "step": 3,
+            "title": "Click Edit",
+            "description": "Click the Edit icon corresponding to the selected marksheet configuration."
+        },
+        {
+            "step": 4,
+            "title": "Update Configuration Details",
+            "description": "Modify the configuration title, assessment types, exam weightage, or any other editable information."
+        },
+        {
+            "step": 5,
+            "title": "Update Marksheet Arrangement",
+            "description": "Modify subject totals, passing marks, applicable exam types, or remove subjects if required."
+        },
+        {
+            "step": 6,
+            "title": "Review the Changes",
+            "description": "Verify all updated configuration details before saving."
+        },
+        {
+            "step": 7,
+            "title": "Save Changes",
+            "description": "Click Update or Save to apply the modifications to the marksheet configuration."
+        }
+    ],
+    "validation": [
+        "The marksheet configuration must exist.",
+        "Configuration Title cannot be empty.",
+        "At least one assessment type must be selected.",
+        "Each selected examination must have a valid weightage.",
+        "Passing Marks cannot exceed the Marksheet Total.",
+        "Required subject details must be completed.",
+        "Only authorized users can edit marksheet configurations."
+    ],
+    "warnings": [
+        "Changes to the configuration may affect future marksheet generation.",
+        "Review examination weightage before saving.",
+        "Incorrect subject configuration may produce inaccurate final results.",
+        "Previously generated marksheets are generally unaffected unless regenerated.",
+        "Verify all configuration changes before updating."
+    ],
+    "notes": [
+        "The configuration can be updated multiple times while editing is permitted.",
+        "Assessment types, examination weightage, and marksheet arrangement can all be modified.",
+        "Updated configurations are used for future marksheet generation.",
+        "User permissions determine whether editing is allowed.",
+        "Changes should be completed before generating final examination marksheets."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Marksheet Configuration?",
+            "answer": "It allows authorized users to modify an existing marksheet configuration."
+        },
+        {
+            "question": "Who can edit a marksheet configuration?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can edit marksheet configurations."
+        },
+        {
+            "question": "Can I change the configuration title?",
+            "answer": "Yes. The configuration title can be updated while editing."
+        },
+        {
+            "question": "Can I modify examination weightage?",
+            "answer": "Yes. Examination weightage percentages can be updated if required."
+        },
+        {
+            "question": "Can I change the assessment types?",
+            "answer": "Yes. Assessment types can be modified according to the institution's examination policy."
+        },
+        {
+            "question": "Can I update the marksheet arrangement?",
+            "answer": "Yes. Subject totals, passing marks, exam types, and subject selection can all be modified."
+        },
+        {
+            "question": "Will editing affect existing generated marksheets?",
+            "answer": "Existing generated marksheets are generally unaffected unless they are regenerated using the updated configuration."
+        },
+        {
+            "question": "Can I remove subjects while editing?",
+            "answer": "Yes. Subjects can be removed from the marksheet configuration if required."
+        },
+        {
+            "question": "Can I edit the configuration after generating marksheets?",
+            "answer": "Yes, if permitted by the application. However, regenerated marksheets may reflect the updated configuration."
+        },
+        {
+            "question": "What happens after saving the updated configuration?",
+            "answer": "The latest configuration becomes available for future final marksheet generation."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Edit button is not visible.",
+            "solution": "Verify that your account has permission to edit marksheet configurations."
+        },
+        {
+            "issue": "Unable to save the updated configuration.",
+            "solution": "Ensure all mandatory fields are completed and validation rules are satisfied."
+        },
+        {
+            "issue": "Weightage validation fails.",
+            "solution": "Review the configured examination percentages and correct any invalid values."
+        },
+        {
+            "issue": "Subject configuration validation fails.",
+            "solution": "Ensure every subject has valid Marksheet Total, Passing Marks, and Exam Type values."
+        },
+        {
+            "issue": "The updated configuration is not reflected during marksheet generation.",
+            "solution": "Verify that the latest configuration was saved successfully and regenerate the marksheet if necessary."
+        }
+    ],
+    "related_actions": [
+        "Create Marksheet Configuration",
+        "Configure Exam Weightage",
+        "Configure Marksheet Arrangement",
+        "Delete Marksheet Configuration",
+        "Generate Final Exam Marksheet"
+    ]
+}

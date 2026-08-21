@@ -1,0 +1,151 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.bulk.file_selection",
+    "module": "KIPI Cloud Storage",
+    "feature": "Bulk Actions",
+    "action": "Bulk Select Storage Files",
+    "summary": "Select multiple files or folders together in KIPI Cloud Storage to perform bulk actions.",
+    "purpose": "Allows users to select multiple storage items at once and perform supported bulk operations efficiently based on assigned permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to the storage location containing the files or folders.",
+        "Bulk selection functionality must be available.",
+        "The user must have required permissions for available bulk actions.",
+        "A Teacher can select files or folders only from accessible personal storage or assigned institute storage areas.",
+        "Authorized Staff can select files or folders only from assigned institute storage areas.",
+        "School master Admin can select files and folders according to full storage access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Location",
+            "description": "Navigate to the folder containing files or folders that need to be selected."
+        },
+        {
+            "step": 3,
+            "title": "Enable Selection Mode",
+            "description": "Select the option to enable multiple item selection."
+        },
+        {
+            "step": 4,
+            "title": "Select Multiple Files/Folders",
+            "description": "Choose multiple files or folders from the storage list or grid view."
+        },
+        {
+            "step": 5,
+            "title": "Review Selected Items",
+            "description": "Verify selected files and folders before performing bulk actions."
+        },
+        {
+            "step": 6,
+            "title": "Perform Bulk Action",
+            "description": "Execute available bulk actions such as Move or Delete according to permissions."
+        }
+    ],
+    "validation": [
+        "Selected items must belong to accessible storage areas.",
+        "User must have permission for the selected bulk action.",
+        "Only supported files and folders should be selectable.",
+        "Selected item count should be displayed correctly.",
+        "Bulk actions must follow storage permission rules."
+    ],
+    "warnings": [
+        "Bulk actions may affect multiple files or folders simultaneously.",
+        "Users should review selected items before performing bulk operations.",
+        "Delete bulk action may permanently remove selected files or folders.",
+        "Users cannot select restricted storage content.",
+        "Bulk selection does not provide additional access permissions."
+    ],
+    "notes": [
+        "Bulk selection helps users manage multiple storage items efficiently.",
+        "Users can select multiple files or folders together.",
+        "Selected item count is displayed while performing bulk actions.",
+        "Available bulk actions include Move and Delete.",
+        "Bulk actions depend on assigned storage permissions.",
+        "Teacher Personal Storage and Institute Storage follow separate access rules.",
+        "School Admin can perform bulk actions according to full storage control permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Bulk Select Storage Files?",
+            "answer": "It allows users to select multiple files or folders together for performing bulk actions."
+        },
+        {
+            "question": "Who can use bulk selection?",
+            "answer": "School Admin, Teachers, and Authorized Staff can use bulk selection according to storage permissions."
+        },
+        {
+            "question": "Can teachers select files from all storage areas?",
+            "answer": "No. Teachers can select only files and folders from accessible storage areas."
+        },
+        {
+            "question": "Can multiple files and folders be selected together?",
+            "answer": "Yes. Users can select multiple files and folders at the same time."
+        },
+        {
+            "question": "What bulk actions are available?",
+            "answer": "Available bulk actions include Move and Delete based on assigned permissions."
+        },
+        {
+            "question": "Does selecting files change file permissions?",
+            "answer": "No. Selection only prepares files for available actions."
+        },
+        {
+            "question": "Can restricted files be selected?",
+            "answer": "No. Users can select only files and folders they have access to."
+        },
+        {
+            "question": "Is selected item count displayed?",
+            "answer": "Yes. The selected item count is displayed during bulk operations."
+        },
+        {
+            "question": "Can School Admin select all storage files?",
+            "answer": "School Admin can select files according to full storage access permissions."
+        },
+        {
+            "question": "Why can't I select multiple files?",
+            "answer": "Verify bulk selection availability and storage permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Bulk selection option is not visible.",
+            "solution": "Verify that the user has access to KIPI Cloud Storage and bulk actions are enabled."
+        },
+        {
+            "issue": "Some files cannot be selected.",
+            "solution": "Verify that the user has access permission for those files or folders."
+        },
+        {
+            "issue": "Bulk action is unavailable after selection.",
+            "solution": "Verify required permissions for Move or Delete actions."
+        },
+        {
+            "issue": "Incorrect item count is displayed.",
+            "solution": "Refresh storage view and reselect files or folders."
+        },
+        {
+            "issue": "Bulk operation fails.",
+            "solution": "Verify item permissions and storage availability."
+        }
+    ],
+    "related_actions": [
+        "Move Institute Storage File",
+        "Delete Institute Storage File",
+        "Move Personal Files/Folders",
+        "Delete Personal Files/Folders",
+        "View Storage Grid View",
+        "View Storage List View",
+        "View Storage Dashboard"
+    ]
+}

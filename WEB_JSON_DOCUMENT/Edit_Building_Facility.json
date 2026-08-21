@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.building.facility.edit",
+  "module": "Complete School Information",
+  "feature": "Building Information",
+  "action": "Edit Building Facility",
+  "summary": "Update the details of an existing building facility associated with the school.",
+  "purpose": "Allows authorized users to modify the information of existing building facilities so that accurate infrastructure details are maintained throughout the Complete School Information module.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Building Information.",
+    "The school profile must already exist.",
+    "At least one building facility must already exist.",
+    "A School master Admin can manage the complete Building Information.",
+    "An Authorized Admin Staff member can manage the Building Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Building Information",
+      "description": "Select the Building Information section."
+    },
+    {
+      "step": 3,
+      "title": "Open Building Facilities",
+      "description": "Navigate to the Building Facilities section."
+    },
+    {
+      "step": 4,
+      "title": "Select Facility",
+      "description": "Choose the building facility that needs to be updated."
+    },
+    {
+      "step": 5,
+      "title": "Edit Facility Details",
+      "description": "Modify the required facility information."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the building facility."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Building Information.",
+    "The selected building facility must exist.",
+    "Required facility information must be completed before saving.",
+    "The updated information must be valid."
+  ],
+  "warnings": [
+    "Updating facility information affects the school's infrastructure records.",
+    "Review the updated facility information carefully before saving.",
+    "Only authorized users can edit building facilities.",
+    "Changes become effective after they are successfully saved."
+  ],
+  "notes": [
+    "Building facility information can be updated whenever required.",
+    "The latest saved facility information is displayed throughout the application.",
+    "Only authorized users can edit building facilities.",
+    "Changes are reflected immediately after saving.",
+    "Updating facility information may affect the school's profile completion progress."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Building Facility?",
+      "answer": "It allows authorized users to update the information of an existing building facility."
+    },
+    {
+      "question": "Who can edit building facilities?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can edit building facilities."
+    },
+    {
+      "question": "What information can be updated?",
+      "answer": "Users can update the configured details of an existing building facility."
+    },
+    {
+      "question": "Can I edit any building facility?",
+      "answer": "Yes. Authorized users can edit any existing building facility."
+    },
+    {
+      "question": "Can I review the changes before saving?",
+      "answer": "Yes. Users should review the updated facility information before saving."
+    },
+    {
+      "question": "When do the changes become visible?",
+      "answer": "The updated facility information becomes available immediately after it is successfully saved."
+    },
+    {
+      "question": "Can I cancel the changes before saving?",
+      "answer": "Yes. Users can discard unsaved changes before saving."
+    },
+    {
+      "question": "Does editing a facility affect Profile Completion?",
+      "answer": "Yes. Updating building information may affect the school's profile completion progress."
+    },
+    {
+      "question": "Does editing a facility affect other modules?",
+      "answer": "Yes. Updated facility information is reflected wherever Building Information is displayed."
+    },
+    {
+      "question": "Why can't I edit a facility?",
+      "answer": "Verify that the facility exists and that you have permission to edit Building Information."
+    },
+    {
+      "question": "Can School Master Admin edit building facilities?",
+      "answer": "Yes. School Master Admin has full permission to edit building facilities."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit building facilities?",
+      "answer": "Yes. Authorized Admin Staff can edit building facilities according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers edit building facilities?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students edit building facilities?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents edit building facilities?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after a building facility is updated?",
+      "answer": "The updated facility information is saved and displayed throughout the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save the building facility.",
+      "solution": "Verify that all required fields have been completed with valid information."
+    },
+    {
+      "issue": "Edit Facility option is not available.",
+      "solution": "Verify that your account has permission to manage Building Information."
+    },
+    {
+      "issue": "Updated facility information is not displayed.",
+      "solution": "Refresh the page after successfully saving the changes."
+    },
+    {
+      "issue": "Access denied while editing a facility.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some facility information cannot be updated.",
+      "solution": "Ensure that all mandatory fields contain valid information before submitting."
+    }
+  ],
+  "related_actions": [
+    "View Building Information",
+    "Add Building Facility",
+    "Delete Building Facility",
+    "Edit Building Information",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

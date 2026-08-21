@@ -1,0 +1,143 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_collection.clear_cheque",
+    "module": "Fees Collection",
+    "feature": "Edit Fees Collection",
+    "action": "Clear Pending Cheques",
+    "summary": "Clear pending cheques or PDC cheque payment instruments to complete the transaction.",
+    "purpose": "Enables administrators to finalize pending cheque payments, updating student ledgers and outstanding balances.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have cheque clearance permissions.",
+        "A cheque or PDC transaction must exist in the student ledger with a status of Pending."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Pending Instrument",
+            "description": "Find the student's transaction history or invoice log and locate the target cheque/PDC transaction marked as Pending."
+        },
+        {
+            "step": 2,
+            "title": "Mark as Cleared",
+            "description": "Click the 'Mark as Cleared' option to verify that the cheque has been deposited and successfully cleared by the bank."
+        },
+        {
+            "step": 3,
+            "title": "Complete Transaction",
+            "description": "Submit clearance. The system changes the status to Completed, updates the ledger, and reduces the outstanding balance immediately."
+        }
+    ],
+    "validation": [
+        "Only Cheque and PDC Cheque transactions with a Pending status can be cleared."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Collection module, verify dependent modules: User Management (Student Profile), Fees Configuration, Offers & Discounts, and Accounting / Ledger Invoices."
+    ],
+    "notes": [
+        "Outstanding fee balances remain unchanged for the student until the cheque clearance action is performed."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin clear pending cheques?",
+            "answer": "Yes, School master Admin can clear pending cheques."
+        },
+        {
+            "question": "Can Teacher clear pending cheques?",
+            "answer": "No, Teacher cannot clear pending cheques."
+        },
+        {
+            "question": "Can Class Teacher clear pending cheques?",
+            "answer": "No, Class Teacher cannot clear pending cheques."
+        },
+        {
+            "question": "Can Authorized Staff clear pending cheques?",
+            "answer": "Yes, Authorized Staff with clearance permissions can clear pending cheques."
+        },
+        {
+            "question": "Can Students clear pending cheques?",
+            "answer": "No, Students cannot clear pending cheques."
+        },
+        {
+            "question": "Can Parents clear pending cheques?",
+            "answer": "No, Parents cannot clear pending cheques."
+        },
+        {
+            "question": "Why are cheque payments marked as Pending initially?",
+            "answer": "Cheques and PDC cheques require bank clearance; the system holds them as Pending so that the student's outstanding balance remains unchanged until the funds are confirmed."
+        },
+        {
+            "question": "What happens when an administrator clicks 'Mark as Cleared'?",
+            "answer": "The transaction status transitions to Completed, the ledger is updated, and the student's outstanding balance is reduced."
+        },
+        {
+            "question": "What payment types start with a Pending status?",
+            "answer": "Cheque and PDC (Post-Dated Cheque) payment types are initially set as Pending."
+        },
+        {
+            "question": "Which payment types are Completed immediately without clearance?",
+            "answer": "Cash and UPI payments bypass the Pending state and are marked Completed immediately."
+        },
+        {
+            "question": "Can I reject or bounce a pending cheque?",
+            "answer": "If the cheque bounces, you can use the system to bounce or cancel the instrument (reverting the status or logging a charge), though this action covers the successful clearance path."
+        },
+        {
+            "question": "Does clearing a cheque generate a new payment receipt?",
+            "answer": "No, the receipt is generated when the payment is initially collected, but the invoice status updates to Completed after clearance."
+        },
+        {
+            "question": "How do parents see the status of their cheque payments?",
+            "answer": "Parents can view the transaction list. A pending cheque will show a Pending tag, which switches to Completed once cleared by the school."
+        },
+        {
+            "question": "What changes must be verified in User Management if Fees Collection is modified?",
+            "answer": "Verify Standard, Division, GR Number, Roll Number, and Parent details in the Student Profile."
+        },
+        {
+            "question": "What changes must be verified in Fees Configuration if Fees Collection is modified?",
+            "answer": "Verify Payment Methods, Late Fee calculations, and Deposit Bank Accounts."
+        },
+        {
+            "question": "What changes must be verified in Offers & Discounts if Fees Collection is modified?",
+            "answer": "Verify applied Offers, Discounts, and fee calculations."
+        },
+        {
+            "question": "What changes must be verified in Accounting/Ledger Invoices if Fees Collection is modified?",
+            "answer": "Verify payment entries, ledger updates, and invoice generation."
+        },
+        {
+            "question": "Is the ledger update automatic after clearance?",
+            "answer": "Yes, clicking 'Mark as Cleared' immediately updates the student ledger and accounting balances."
+        },
+        {
+            "question": "Can a cleared cheque be set back to pending?",
+            "answer": "No, once a cheque is marked as Completed, its status is finalized."
+        },
+        {
+            "question": "How are Post-Dated Cheques (PDC) handled?",
+            "answer": "PDCs are entered into the system as Pending and are held in the list until their due date, after which they can be marked as Cleared."
+        },
+        {
+            "question": "What is the instrument status of cash payments?",
+            "answer": "Cash payments are marked as Completed immediately upon submission, with no clearance step required."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Mark as Cleared button is not responsive.",
+            "solution": "Verify your internet connection and check if you have the required Admin Staff clearance permissions."
+        },
+        {
+            "issue": "A cheque was cleared but the student's remaining balance is still the same.",
+            "solution": "Refresh the page or clear the application cache to synchronize the updated ledger calculation."
+        }
+    ],
+    "related_actions": [
+        "View Fees Collection List",
+        "Collect Payments"
+    ]
+}

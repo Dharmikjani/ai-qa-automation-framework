@@ -1,0 +1,163 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.banner.content.view",
+  "module": "School Profile",
+  "feature": "Banner Preview",
+  "action": "View Promotional Content",
+  "summary": "View the promotional content displayed through the school's active banners in the School Profile.",
+  "purpose": "Allows users to view promotional information published by the school through active banners, helping them stay informed about announcements, achievements, events, admissions, and other important highlights.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to view the School Profile.",
+    "The school profile must already exist.",
+    "At least one active promotional banner should be available.",
+    "A School master Admin can view the complete promotional content.",
+    "An Authorized Admin Staff member can view promotional content according to their assigned permissions.",
+    "Teachers can view promotional content.",
+    "Students can view promotional content.",
+    "Parents can view promotional content."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Banner Preview",
+      "description": "Navigate to the Banner Preview section."
+    },
+    {
+      "step": 3,
+      "title": "Select Promotional Banner",
+      "description": "Choose an available active promotional banner."
+    },
+    {
+      "step": 4,
+      "title": "View Promotional Content",
+      "description": "Review the information, images, and promotional details displayed within the selected banner."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view promotional content.",
+    "Only active promotional content should be displayed.",
+    "The displayed promotional content should reflect the latest saved configuration.",
+    "Viewing promotional content does not modify any information."
+  ],
+  "warnings": [
+    "Only active promotional content is displayed.",
+    "Promotional Content is available in read-only mode.",
+    "Inactive promotional banners are not displayed.",
+    "Viewing promotional content does not modify banner information."
+  ],
+  "notes": [
+    "Promotional content is displayed through active banners.",
+    "The displayed content may include announcements, achievements, admissions, events, and school highlights.",
+    "Only active promotional banners are visible.",
+    "Promotional content is updated automatically after banner changes.",
+    "Viewing promotional content is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Promotional Content?",
+      "answer": "Promotional Content displays information published through the school's active banners."
+    },
+    {
+      "question": "Who can view Promotional Content?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Promotional Content."
+    },
+    {
+      "question": "Where is Promotional Content displayed?",
+      "answer": "Promotional Content is displayed within the Banner Preview section of the School Profile."
+    },
+    {
+      "question": "What kind of information is displayed?",
+      "answer": "The content may include school announcements, achievements, events, admissions, and other promotional information."
+    },
+    {
+      "question": "Can I view multiple promotional banners?",
+      "answer": "Yes. Users can browse all active promotional banners."
+    },
+    {
+      "question": "Can I edit Promotional Content?",
+      "answer": "No. Promotional Content is available in read-only mode."
+    },
+    {
+      "question": "Why can't I see any Promotional Content?",
+      "answer": "No active promotional banners may have been configured."
+    },
+    {
+      "question": "Does Promotional Content update automatically?",
+      "answer": "Yes. The displayed content reflects the latest active banner configuration."
+    },
+    {
+      "question": "Does viewing Promotional Content change any information?",
+      "answer": "No. Viewing Promotional Content does not modify any school information."
+    },
+    {
+      "question": "Can inactive promotional content be viewed?",
+      "answer": "No. Only active promotional content is displayed."
+    },
+    {
+      "question": "Can School Master Admin view Promotional Content?",
+      "answer": "Yes. School Master Admin can view all promotional content."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Promotional Content?",
+      "answer": "Yes. Authorized Admin Staff can view promotional content according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Promotional Content?",
+      "answer": "Yes. Teachers have view access to promotional content."
+    },
+    {
+      "question": "Can Students view Promotional Content?",
+      "answer": "Yes. Students have view-only access to promotional content."
+    },
+    {
+      "question": "Can Parents view Promotional Content?",
+      "answer": "Yes. Parents have view-only access to promotional content."
+    },
+    {
+      "question": "Where can I find the latest school announcements?",
+      "answer": "The latest announcements published through active banners are available in the Promotional Content section."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Promotional Content is not displayed.",
+      "solution": "Verify that active promotional banners have been configured."
+    },
+    {
+      "issue": "No promotional information is available.",
+      "solution": "Ensure that at least one active banner contains promotional content."
+    },
+    {
+      "issue": "Displayed content appears outdated.",
+      "solution": "Refresh the page to load the latest promotional content."
+    },
+    {
+      "issue": "Unable to access Promotional Content.",
+      "solution": "Verify that your account has permission to access the School Profile."
+    },
+    {
+      "issue": "Expected promotional banner is missing.",
+      "solution": "Verify that the banner is active and available for display."
+    }
+  ],
+  "related_actions": [
+    "View Banner Preview",
+    "View Active Banners",
+    "View School Profile",
+    "View Basic Information",
+    "View Photo Gallery"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.transaction_history.view",
+    "module": "KIPI Wallet",
+    "feature": "Transaction Management",
+    "action": "View Wallet Transaction History",
+    "summary": "Display all credit and storage related wallet activities performed by the user.",
+    "purpose": "Allows users to track complete wallet transactions including purchases, transfers, redemptions, and balance changes.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Transaction records must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can view their own wallet transaction history."
+        },
+        {
+            "condition": "User Not Logged In",
+            "result": "Wallet transaction access is restricted."
+        }
+    ],
+    "transaction_categories": [
+        {
+            "category": "Credit Transactions",
+            "description": "Displays all credit-related wallet activities."
+        },
+        {
+            "category": "Storage Transactions",
+            "description": "Displays all storage-related wallet activities."
+        }
+    ],
+    "transaction_types": [
+        {
+            "type": "Credit Purchase",
+            "description": "Credits added after successful credit purchase."
+        },
+        {
+            "type": "Storage Purchase",
+            "description": "Storage added after successful storage purchase."
+        },
+        {
+            "type": "Credit Transfer",
+            "description": "Credits sent to another registered user."
+        },
+        {
+            "type": "Storage Transfer",
+            "description": "Storage sent to another registered user."
+        },
+        {
+            "type": "Credit Redemption",
+            "description": "Credits received through redeem code."
+        },
+        {
+            "type": "Storage Redemption",
+            "description": "Storage received through redeem code."
+        }
+    ],
+    "transaction_information": [
+        {
+            "field": "Transaction ID",
+            "description": "Unique identifier of the wallet transaction."
+        },
+        {
+            "field": "Transaction Date & Time",
+            "description": "Displays when the transaction occurred."
+        },
+        {
+            "field": "Transaction Type",
+            "description": "Displays the wallet activity type."
+        },
+        {
+            "field": "Description",
+            "description": "Displays transaction details."
+        },
+        {
+            "field": "Credit Amount",
+            "description": "Displays credits added or deducted."
+        },
+        {
+            "field": "Storage Amount",
+            "description": "Displays storage capacity added or transferred."
+        },
+        {
+            "field": "Transaction Status",
+            "description": "Displays current transaction status."
+        }
+    ],
+    "transaction_status": [
+        {
+            "status": "Successful",
+            "description": "Transaction completed successfully."
+        },
+        {
+            "status": "Pending",
+            "description": "Transaction is waiting for completion."
+        },
+        {
+            "status": "Failed",
+            "description": "Transaction was not completed successfully."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Transaction History",
+            "description": "User navigates to Wallet Transaction History."
+        },
+        {
+            "step": 3,
+            "title": "Load Transactions",
+            "description": "System retrieves user's wallet transaction records."
+        },
+        {
+            "step": 4,
+            "title": "Display Transaction List",
+            "description": "System displays all wallet activities."
+        },
+        {
+            "step": 5,
+            "title": "Review Transaction Details",
+            "description": "User reviews wallet activity information."
+        }
+    ],
+    "tracking_information": [
+        {
+            "activity": "Credit Purchase",
+            "tracking": "Shows purchased credits and transaction status."
+        },
+        {
+            "activity": "Storage Purchase",
+            "tracking": "Shows purchased storage and credit deduction."
+        },
+        {
+            "activity": "Credit Transfer",
+            "tracking": "Shows sent credit transactions."
+        },
+        {
+            "activity": "Storage Transfer",
+            "tracking": "Shows sent storage transactions."
+        },
+        {
+            "activity": "Credit Redemption",
+            "tracking": "Shows redeemed credit transactions."
+        },
+        {
+            "activity": "Storage Redemption",
+            "tracking": "Shows redeemed storage transactions."
+        }
+    ],
+    "validation": [
+        "User should only view their own wallet transactions.",
+        "Transaction records should display correctly.",
+        "Transaction status should be accurate.",
+        "Credit and storage amounts should be correct.",
+        "Transaction history should include successful wallet activities."
+    ],
+    "warnings": [
+        "Users cannot access another user's transaction history.",
+        "Transaction records cannot be manually modified by users.",
+        "Failed transactions should not update wallet balances.",
+        "Incorrect transaction data may affect wallet tracking."
+    ],
+    "notes": [
+        "Wallet Transaction History provides complete wallet activity tracking.",
+        "All wallet activities are managed user-wise.",
+        "Credit and storage transactions are stored separately.",
+        "Transaction history helps users verify balance changes.",
+        "Users can open transactions to view complete details."
+    ],
+    "faq": [
+        {
+            "question": "What is Wallet Transaction History?",
+            "answer": "It displays all credit and storage activities performed by the user."
+        },
+        {
+            "question": "Who can view Wallet Transaction History?",
+            "answer": "Registered KIPI users can view their own wallet transactions."
+        },
+        {
+            "question": "Can a user view another user's transactions?",
+            "answer": "No, users can only view their own transaction history."
+        },
+        {
+            "question": "Which transactions are displayed?",
+            "answer": "Credit purchase, storage purchase, transfers, and redemptions are displayed."
+        },
+        {
+            "question": "Can users modify transaction history?",
+            "answer": "No, transaction records cannot be modified by users."
+        },
+        {
+            "question": "What transaction statuses are available?",
+            "answer": "Successful, Pending, and Failed statuses are available."
+        },
+        {
+            "question": "Does every wallet activity create a transaction?",
+            "answer": "Successful wallet activities create transaction records."
+        },
+        {
+            "question": "Can failed transactions update balance?",
+            "answer": "No, failed transactions do not update wallet balance."
+        },
+        {
+            "question": "Why is my transaction missing?",
+            "answer": "Verify transaction completion and wallet transaction processing."
+        },
+        {
+            "question": "Where can users view transaction details?",
+            "answer": "Users can open a transaction from Wallet Transaction History."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Transaction history is not loading.",
+            "solution": "Verify wallet service availability and user login status."
+        },
+        {
+            "issue": "Incorrect transaction status displayed.",
+            "solution": "Verify transaction processing status."
+        },
+        {
+            "issue": "Transaction amount is incorrect.",
+            "solution": "Verify wallet calculation and transaction records."
+        },
+        {
+            "issue": "User can access another user's history.",
+            "solution": "Review user-wise wallet access control."
+        },
+        {
+            "issue": "Successful transaction is missing.",
+            "solution": "Verify transaction creation process."
+        }
+    ],
+    "related_actions": [
+        "View Transaction Details",
+        "View Credit Transaction History",
+        "View Wallet Dashboard",
+        "Buy Credits",
+        "Buy Storage",
+        "Wallet Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,248 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.error_handling",
+    "module": "Manage User Roles",
+    "feature": "System Error Management",
+    "action": "Error Handling",
+    "summary": "Handles errors occurring during user loading, role updates, designation updates, approval requests, and permission validation.",
+    "purpose": "Provides proper error management and user-friendly messages to ensure reliable Manage User Roles operations.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with Assigned Permissions"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must access a Manage User Roles operation.",
+        "System must validate requested action."
+    ],
+    "access_rules": [
+        {
+            "condition": "Permission Available",
+            "result": "User can perform allowed actions."
+        },
+        {
+            "condition": "Permission Missing",
+            "result": "System displays permission validation error."
+        }
+    ],
+    "error_scenarios": [
+        {
+            "error": "Failed User Loading",
+            "description": "System cannot load users for selected User Type.",
+            "system_behavior": [
+                "User list is not displayed.",
+                "Error message is shown.",
+                "Retry option can be provided."
+            ]
+        },
+        {
+            "error": "Failed Role Update",
+            "description": "System cannot update user's assigned role.",
+            "system_behavior": [
+                "Role remains unchanged.",
+                "Error message is displayed.",
+                "Failure is recorded."
+            ]
+        },
+        {
+            "error": "Failed Designation Update",
+            "description": "System cannot assign or update designation.",
+            "system_behavior": [
+                "Existing designation remains unchanged.",
+                "Error message is displayed."
+            ]
+        },
+        {
+            "error": "Approval Request Failure",
+            "description": "System cannot create or process approval request.",
+            "system_behavior": [
+                "Update is not applied.",
+                "Approval error message is displayed."
+            ]
+        },
+        {
+            "error": "Permission Validation Error",
+            "description": "User attempts restricted action without permission.",
+            "system_behavior": [
+                "Action is blocked.",
+                "Permission error message is displayed."
+            ]
+        }
+    ],
+    "error_handling_flow": [
+        {
+            "step": 1,
+            "title": "User Performs Action",
+            "description": "User attempts an operation such as role update or designation assignment."
+        },
+        {
+            "step": 2,
+            "title": "Validate Request",
+            "description": "System validates permissions, data, and business rules."
+        },
+        {
+            "step": 3,
+            "title": "Process Request",
+            "description": "System performs requested operation."
+        },
+        {
+            "step": 4,
+            "title": "Handle Response",
+            "description": "System displays success or error response."
+        }
+    ],
+    "error_message_types": [
+        {
+            "type": "Permission Error",
+            "description": "User does not have required permission.",
+            "example": "You do not have permission to perform this action."
+        },
+        {
+            "type": "Validation Error",
+            "description": "Required data is missing or invalid.",
+            "example": "Please provide valid information."
+        },
+        {
+            "type": "Server Error",
+            "description": "System service failure occurs.",
+            "example": "Something went wrong. Please try again."
+        },
+        {
+            "type": "Network Error",
+            "description": "Request cannot reach server.",
+            "example": "Unable to connect. Please check your connection."
+        }
+    ],
+    "operation_wise_error_handling": [
+        {
+            "operation": "View User Role List",
+            "possible_errors": [
+                "Failed user loading",
+                "Permission validation failure"
+            ]
+        },
+        {
+            "operation": "Change User Role",
+            "possible_errors": [
+                "Invalid role selection",
+                "Role update failure",
+                "Permission failure"
+            ]
+        },
+        {
+            "operation": "Assign Designation",
+            "possible_errors": [
+                "Invalid designation",
+                "Designation update failure",
+                "Permission failure"
+            ]
+        },
+        {
+            "operation": "Add New Designation",
+            "possible_errors": [
+                "Required field validation failure",
+                "Duplicate designation",
+                "Permission failure"
+            ]
+        },
+        {
+            "operation": "Approval Workflow",
+            "possible_errors": [
+                "Approval request creation failure",
+                "Approval processing failure"
+            ]
+        }
+    ],
+    "validation": [
+        "Errors should display meaningful messages.",
+        "Failed operations should not update data.",
+        "Permission errors should block unauthorized actions.",
+        "System errors should not expose sensitive information.",
+        "User should be able to retry failed operations when applicable."
+    ],
+    "warnings": [
+        "Do not show technical error details to end users.",
+        "Do not update role or designation after failed operations.",
+        "Do not bypass permission validation during errors.",
+        "Error handling should maintain data consistency."
+    ],
+    "notes": [
+        "Error handling improves reliability of role and designation management.",
+        "All critical operations should handle failures gracefully.",
+        "Role and designation updates should be transactional.",
+        "Permission validation errors protect unauthorized access.",
+        "User-friendly messages improve administrator experience."
+    ],
+    "faq": [
+        {
+            "question": "What is Error Handling in Manage User Roles?",
+            "answer": "It manages errors during user loading, role updates, designation updates, and permission validation."
+        },
+        {
+            "question": "What happens if user loading fails?",
+            "answer": "The system displays an error message and user data is not shown."
+        },
+        {
+            "question": "What happens if role update fails?",
+            "answer": "The user's existing role remains unchanged."
+        },
+        {
+            "question": "What happens if designation update fails?",
+            "answer": "The existing designation remains unchanged."
+        },
+        {
+            "question": "Can users perform actions without permission?",
+            "answer": "No, permission validation blocks restricted actions."
+        },
+        {
+            "question": "What happens if approval request creation fails?",
+            "answer": "The requested update is not applied."
+        },
+        {
+            "question": "Are technical errors shown to users?",
+            "answer": "No, user-friendly error messages are displayed."
+        },
+        {
+            "question": "Can failed operations be retried?",
+            "answer": "Yes, retry options can be provided where applicable."
+        },
+        {
+            "question": "Why did my role update fail?",
+            "answer": "Verify permissions, selected role, and system availability."
+        },
+        {
+            "question": "Why did designation update fail?",
+            "answer": "Verify designation configuration and permission access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User list failed to load.",
+            "solution": "Verify user service availability and network connection."
+        },
+        {
+            "issue": "Role update failed.",
+            "solution": "Verify role configuration and update permission."
+        },
+        {
+            "issue": "Designation update failed.",
+            "solution": "Verify designation availability and assignment permission."
+        },
+        {
+            "issue": "Approval request failed.",
+            "solution": "Verify approval workflow configuration."
+        },
+        {
+            "issue": "Permission error displayed.",
+            "solution": "Verify assigned permissions for the logged-in user."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Change User Role",
+        "Assign Designation",
+        "Approval Based Role & Designation Update",
+        "Permission Based Access",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

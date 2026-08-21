@@ -1,0 +1,123 @@
+{
+    "application": "WEB_APP",
+    "code": "rules.delete",
+    "module": "Rules & Regulations",
+    "feature": "Rule Management",
+    "action": "Delete a rule",
+    "summary": "Permanently remove a school rule or guideline from the portal database.",
+    "purpose": "Enables administrators to delete outdated or irrelevant school guidelines.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have deletion permissions.",
+        "The target rule must exist on the list."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Rule to Delete",
+            "description": "Locate the target rule on the listing screen and click the Delete icon next to it."
+        },
+        {
+            "step": 2,
+            "title": "Confirm Deletion",
+            "description": "Confirm the deletion action when prompted by the system confirmation dialog box."
+        },
+        {
+            "step": 3,
+            "title": "Verify Removal",
+            "description": "On confirmation, the rule is deleted from the database and the listing screen automatically refreshes."
+        }
+    ],
+    "validation": [
+        "User must confirm the deletion pop-up before the rule is removed."
+    ],
+    "warnings": [
+        "Deleting a rule is permanent and cannot be undone. Once deleted, the rule cannot be recovered and must be manually recreated if needed."
+    ],
+    "notes": [
+        "If you click Cancel on the confirmation modal, the rule will not be deleted."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin delete rules?",
+            "answer": "Yes, School master Admin can delete rules."
+        },
+        {
+            "question": "Can Teacher delete rules?",
+            "answer": "No, Teacher cannot delete rules."
+        },
+        {
+            "question": "Can Class Teacher delete rules?",
+            "answer": "No, Class Teacher cannot delete rules."
+        },
+        {
+            "question": "Can Authorized Staff delete rules?",
+            "answer": "Yes, Authorized Staff with correct permissions can delete rules."
+        },
+        {
+            "question": "Can Students delete rules?",
+            "answer": "No, Students cannot delete rules."
+        },
+        {
+            "question": "Can Parents delete rules?",
+            "answer": "No, Parents cannot delete rules."
+        },
+        {
+            "question": "Is deleting a rule permanent?",
+            "answer": "Yes, deleting a rule is permanent and cannot be undone."
+        },
+        {
+            "question": "How do I delete a rule?",
+            "answer": "Click the Delete icon next to the target rule, confirm the action in the popup, and the rule will be removed."
+        },
+        {
+            "question": "What happens if I click cancel in the confirmation dialog?",
+            "answer": "The deletion is cancelled, the dialog closes, and the rule remains on the list intact."
+        },
+        {
+            "question": "Is there a trash or recovery folder for deleted rules?",
+            "answer": "No, there is no recycle bin for rules. Once confirmed, it is permanently purged from the database."
+        },
+        {
+            "question": "Does deleting a rule notify students or staff members?",
+            "answer": "No, no notifications are sent out. The rule simply disappears from their list views."
+        },
+        {
+            "question": "Can I delete multiple rules at once?",
+            "answer": "No, rules must be deleted one-by-one, and each deletion requires individual confirmation."
+        },
+        {
+            "question": "Will deleting a rule clear it from active archives?",
+            "answer": "Yes, it removes the rule completely from all active views across the portal."
+        },
+        {
+            "question": "Why can't I see the delete button next to the rules?",
+            "answer": "The delete button is only displayed to logged-in users who belong to authorized admin or staff roles with delete permissions."
+        },
+        {
+            "question": "What happens if a parent was viewing a rule when it was deleted?",
+            "answer": "The next time they refresh the page or navigate away, the rule will disappear from their screen."
+        },
+        {
+            "question": "Can I temporarily hide a rule instead of deleting it?",
+            "answer": "The module does not currently support archiving. If you do not want it visible, you must delete it and recreate it later."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Confirmation popup does not appear.",
+            "solution": "Verify that your browser is not blocking popups, refresh the page, and try clicking the delete button again."
+        },
+        {
+            "issue": "The rule remains on the screen after confirming deletion.",
+            "solution": "Refresh your browser. If it persists, check your internet connection and verify database synchronization."
+        }
+    ],
+    "related_actions": [
+        "View all rules",
+        "Create New Rule"
+    ]
+}

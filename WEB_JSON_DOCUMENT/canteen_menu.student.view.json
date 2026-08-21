@@ -1,0 +1,186 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.student.view",
+    "module": "Canteen Menu",
+    "feature": "Student View",
+    "action": "Student View Canteen Menu",
+    "summary": "Allow students to view the published monthly canteen menu.",
+    "purpose": "Provides students with read-only access to daily canteen menu information for working days.",
+    "who_can_use": [
+        "Student"
+    ],
+    "pre_conditions": [
+        "Student must be logged in.",
+        "Student must belong to a school with Canteen Menu access.",
+        "Published canteen menus should be available.",
+        "Academic year configuration must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Student Login",
+            "result": "Student can view the canteen menu."
+        },
+        {
+            "condition": "View Permission Available",
+            "result": "Student can access monthly menu calendar."
+        },
+        {
+            "condition": "No Menu Available",
+            "result": "Calendar displays available dates without menu items."
+        }
+    ],
+    "student_permissions": {
+        "access_type": "Read Only",
+        "can_view": [
+            "Monthly Canteen Menu",
+            "Working Day Menu Items",
+            "Non-Working Day N/A Status",
+            "Month Navigation"
+        ],
+        "cannot_perform": [
+            "Add Menu",
+            "Edit Menu",
+            "Update Menu",
+            "Delete Menu",
+            "Assign Menu Dates"
+        ]
+    },
+    "steps": [
+        {
+            "step": 1,
+            "title": "Login as Student",
+            "description": "Student logs into the school application."
+        },
+        {
+            "step": 2,
+            "title": "Open Canteen Menu",
+            "description": "Navigate to the Canteen Menu section."
+        },
+        {
+            "step": 3,
+            "title": "View Monthly Calendar",
+            "description": "The system displays the monthly canteen menu calendar."
+        },
+        {
+            "step": 4,
+            "title": "Navigate Month",
+            "description": "Student can move between available months within the academic year."
+        },
+        {
+            "step": 5,
+            "title": "View Daily Menu",
+            "description": "Student can view menu items assigned to working days."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Date",
+            "description": "Displays the menu date."
+        },
+        {
+            "field": "Day",
+            "description": "Displays the day name."
+        },
+        {
+            "field": "Daily Menu Items",
+            "description": "Displays food items available for that day."
+        },
+        {
+            "field": "Non-Working Day Status",
+            "description": "Displays N/A for holidays and non-working days."
+        }
+    ],
+    "validation": [
+        "Student should access only view functionality.",
+        "Monthly calendar should load correctly.",
+        "Working day menus should display correctly.",
+        "Non-working days should display N/A.",
+        "Student should not see menu management actions.",
+        "Displayed menu should match published school menu."
+    ],
+    "warnings": [
+        "Students cannot modify canteen menu data.",
+        "Menu visibility depends on school published menus.",
+        "Students cannot assign menus to dates.",
+        "Access depends on student permissions and school configuration."
+    ],
+    "notes": [
+        "Student Canteen Menu view is read-only.",
+        "Students can view monthly menus within the academic year.",
+        "Students can navigate between available months.",
+        "Only school-authorized users manage menus.",
+        "Menu updates made by school users are reflected for students."
+    ],
+    "faq": [
+        {
+            "question": "What is Student View Canteen Menu?",
+            "answer": "It allows students to view the published school canteen menu."
+        },
+        {
+            "question": "Can students add or edit menus?",
+            "answer": "No. Students have read-only access."
+        },
+        {
+            "question": "What can students view?",
+            "answer": "Students can view monthly menus, working day menus, and N/A days."
+        },
+        {
+            "question": "Can students navigate months?",
+            "answer": "Yes. Students can navigate available academic year months."
+        },
+        {
+            "question": "Why can't a student see the menu?",
+            "answer": "Verify school menu availability and student access configuration."
+        },
+        {
+            "question": "Can students assign menus to multiple dates?",
+            "answer": "No. Menu assignment is available only to authorized school users."
+        },
+        {
+            "question": "Can students update incorrect menu information?",
+            "answer": "No. Students cannot modify menu records."
+        },
+        {
+            "question": "Are holidays displayed to students?",
+            "answer": "Yes. Non-working days are displayed as N/A."
+        },
+        {
+            "question": "Do students see updated menus automatically?",
+            "answer": "Yes. Saved school menu updates are reflected in student view."
+        },
+        {
+            "question": "Who manages student-visible menus?",
+            "answer": "Authorized school users manage canteen menus."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Student cannot access Canteen Menu.",
+            "solution": "Verify student module access and school configuration."
+        },
+        {
+            "issue": "Menu is not visible.",
+            "solution": "Verify that the school has published menu records."
+        },
+        {
+            "issue": "Incorrect menu displayed.",
+            "solution": "Verify school menu assignment and updates."
+        },
+        {
+            "issue": "Student sees edit options.",
+            "solution": "Verify student read-only permission settings."
+        },
+        {
+            "issue": "Month navigation is unavailable.",
+            "solution": "Verify academic year configuration."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "Navigate Canteen Menu Month",
+        "View Working Day Menu",
+        "Parent View Canteen Menu",
+        "Canteen Menu Permission Based Access",
+        "Canteen Menu Change Impact Analysis"
+    ]
+}

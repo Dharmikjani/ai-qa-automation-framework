@@ -1,0 +1,180 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.teacher.select",
+  "module": "Generate Reports",
+  "feature": "School Report Configuration",
+  "action": "Select Teacher for Report",
+  "summary": "Select a Teacher for School Reports that require teacher-specific information before generating the report.",
+  "purpose": "Allows authorized users to select a Teacher for applicable School Reports such as Daily Book and User Leave History so that the generated report contains data related to the selected Teacher.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "School Reports must be selected as the Report Type.",
+    "A School Report Type that supports Teacher selection must be selected.",
+    "Teachers must exist in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select School Reports",
+      "description": "Choose School Reports as the Report Type."
+    },
+    {
+      "step": 3,
+      "title": "Select School Report Type",
+      "description": "Choose a School Report that supports Teacher selection, such as Daily Book or User Leave History."
+    },
+    {
+      "step": 4,
+      "title": "Select Teacher",
+      "description": "Choose the required Teacher from the available Teacher list."
+    },
+    {
+      "step": 5,
+      "title": "Generate Report",
+      "description": "Generate the report using the selected Teacher and other configured report parameters."
+    }
+  ],
+  "validation": [
+    "School Reports must be selected as the Report Type.",
+    "Teacher selection is available only for applicable School Reports.",
+    "Only available Teachers can be selected.",
+    "All mandatory report fields must be completed before generating the report."
+  ],
+  "warnings": [
+    "Teacher selection is available only for applicable School Reports.",
+    "Only data related to the selected Teacher is included in the generated report.",
+    "Verify the selected Teacher before generating the report."
+  ],
+  "notes": [
+    "Teacher selection is supported for reports such as Daily Book and User Leave History.",
+    "The selected Teacher is used while preparing the generated report.",
+    "Teacher selection is not displayed for School Reports where it is not applicable.",
+    "The selected Teacher can be changed before generating the report."
+  ],
+  "faq": [
+    {
+      "question": "What is Select Teacher for Report?",
+      "answer": "It allows users to select a Teacher for applicable School Reports before generating the report."
+    },
+    {
+      "question": "When is Teacher selection available?",
+      "answer": "Teacher selection is available only for applicable School Reports such as Daily Book and User Leave History."
+    },
+    {
+      "question": "Is Teacher selection mandatory?",
+      "answer": "Teacher selection is required only for School Reports where it is applicable."
+    },
+    {
+      "question": "Can I change the selected Teacher?",
+      "answer": "Yes. The selected Teacher can be changed before generating the report."
+    },
+    {
+      "question": "Can I select any Teacher?",
+      "answer": "Yes. You can select any Teacher available in the system."
+    },
+    {
+      "question": "Will the report contain data for other Teachers?",
+      "answer": "No. The report contains data only for the selected Teacher."
+    },
+    {
+      "question": "Why can't I see the Teacher field?",
+      "answer": "The selected School Report may not require Teacher selection."
+    },
+    {
+      "question": "What happens after selecting a Teacher?",
+      "answer": "The selected Teacher is included in the report configuration and used during report generation."
+    },
+    {
+      "question": "Can I generate the report without selecting a Teacher?",
+      "answer": "Only if the selected School Report does not require Teacher selection."
+    },
+    {
+      "question": "Which School Reports support Teacher selection?",
+      "answer": "According to the module documentation, Daily Book and User Leave History support Teacher selection."
+    },
+    {
+      "question": "Can School Master Admin select a Teacher for a report?",
+      "answer": "Yes. School Master Admin can select a Teacher for applicable School Reports."
+    },
+    {
+      "question": "Can Authorized Admin Staff select a Teacher for a report?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can select a Teacher for applicable School Reports."
+    },
+    {
+      "question": "Can Teacher select a Teacher for a report?",
+      "answer": "No. Teachers cannot select a Teacher for reports."
+    },
+    {
+      "question": "Can Class Teacher select a Teacher for a report?",
+      "answer": "No. Class Teachers cannot select a Teacher for reports."
+    },
+    {
+      "question": "Can Student select a Teacher for a report?",
+      "answer": "No. Students cannot select a Teacher for reports."
+    },
+    {
+      "question": "Can Parent select a Teacher for a report?",
+      "answer": "No. Parents cannot select a Teacher for reports."
+    },
+    {
+      "question": "Can I select a Teacher for every School Report?",
+      "answer": "No. Teacher selection is available only for applicable School Reports such as Daily Book and User Leave History."
+    },
+    {
+      "question": "Can I change the selected Teacher before generating the report?",
+      "answer": "Yes. You can change the selected Teacher before generating the report."
+    },
+    {
+      "question": "Can I generate a report without selecting a Teacher?",
+      "answer": "Yes. You can generate the report without selecting a Teacher if the selected School Report does not require Teacher selection."
+    },
+    {
+      "question": "Can the generated report include data for only the selected Teacher?",
+      "answer": "Yes. The generated report includes data only for the selected Teacher when Teacher selection is applicable."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Teacher selection field is not displayed.",
+      "solution": "Verify that the selected School Report supports Teacher selection."
+    },
+    {
+      "issue": "Teacher list is empty.",
+      "solution": "Ensure Teachers exist in the system and are available for selection."
+    },
+    {
+      "issue": "Unable to select a Teacher.",
+      "solution": "Refresh the page and verify that you have permission to generate reports."
+    },
+    {
+      "issue": "Generated report contains incorrect Teacher data.",
+      "solution": "Verify that the correct Teacher was selected before generating the report."
+    },
+    {
+      "issue": "Generate Report button is disabled.",
+      "solution": "Complete all mandatory report configuration fields, including Teacher selection if required."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

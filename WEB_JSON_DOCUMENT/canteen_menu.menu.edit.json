@@ -1,0 +1,180 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.menu.edit",
+    "module": "Canteen Menu",
+    "feature": "Menu Management",
+    "action": "Edit Canteen Menu",
+    "summary": "Update existing canteen menu details and assigned dates.",
+    "purpose": "Allows authorized school users to modify menu items and selected dates for existing canteen menus.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit canteen menus.",
+        "The selected menu must already exist.",
+        "The selected dates must be working days.",
+        "The user must have access to the Canteen Menu module."
+    ],
+    "editable_fields": [
+        {
+            "field": "Selected Dates",
+            "description": "Allows updating dates where the menu is assigned."
+        },
+        {
+            "field": "Menu Items",
+            "description": "Allows updating daily canteen menu details."
+        }
+    ],
+    "update_rules": [
+        {
+            "condition": "Working Dates Updated",
+            "result": "Menu assignment changes are reflected on selected dates."
+        },
+        {
+            "condition": "Menu Items Updated",
+            "result": "Updated menu items are displayed on assigned dates."
+        },
+        {
+            "condition": "Non-Working Date Selected",
+            "result": "Date cannot be updated for menu assignment."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Canteen Menu Module",
+            "description": "Navigate to the Canteen Menu management section."
+        },
+        {
+            "step": 2,
+            "title": "Select Existing Menu",
+            "description": "Choose the menu record that needs to be updated."
+        },
+        {
+            "step": 3,
+            "title": "Open Edit Menu",
+            "description": "Open the menu edit screen."
+        },
+        {
+            "step": 4,
+            "title": "Modify Selected Dates",
+            "description": "Update assigned working dates if required."
+        },
+        {
+            "step": 5,
+            "title": "Update Menu Items",
+            "description": "Modify daily canteen menu details."
+        },
+        {
+            "step": 6,
+            "title": "Validate Changes",
+            "description": "The system validates updated dates and menu information."
+        },
+        {
+            "step": 7,
+            "title": "Save Updated Menu",
+            "description": "Save the modified canteen menu."
+        },
+        {
+            "step": 8,
+            "title": "Verify Calendar Update",
+            "description": "Confirm updated menu information is reflected on selected dates."
+        }
+    ],
+    "validation": [
+        "Selected menu must exist.",
+        "User must have edit permission.",
+        "Selected dates must be working days.",
+        "Updated menu items must be valid.",
+        "Changes should save successfully.",
+        "Updated menu should display correctly on the calendar."
+    ],
+    "warnings": [
+        "Editing a menu affects all assigned dates.",
+        "Non-working days cannot be selected.",
+        "Students and parents cannot edit menus.",
+        "Incorrect date changes may affect multiple working days."
+    ],
+    "notes": [
+        "Authorized school users can update existing menus.",
+        "Both menu items and selected dates can be modified.",
+        "Updated information is reflected on the monthly calendar.",
+        "Multi-date assigned menus can be updated through this action.",
+        "Student and parent views automatically display updated menus."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Canteen Menu?",
+            "answer": "It allows school users to update existing canteen menu information."
+        },
+        {
+            "question": "Who can edit canteen menus?",
+            "answer": "Users with required edit permission can update menus."
+        },
+        {
+            "question": "Which fields can be updated?",
+            "answer": "Selected dates and menu items can be updated."
+        },
+        {
+            "question": "Can non-working dates be added during editing?",
+            "answer": "No. Only working dates can have menus."
+        },
+        {
+            "question": "Does editing update all assigned dates?",
+            "answer": "Yes. Changes are reflected on all selected assigned dates."
+        },
+        {
+            "question": "Can Student edit canteen menus?",
+            "answer": "No, Student cannot access the Canteen Menu management actions."
+        },
+        {
+            "question": "Can Parent edit canteen menus?",
+            "answer": "No, Parent cannot access the Canteen Menu management actions."
+        },
+        {
+            "question": "Why can't I edit a menu?",
+            "answer": "Verify edit permission and menu availability."
+        },
+        {
+            "question": "Where are updated menus displayed?",
+            "answer": "Updated menus are displayed on the monthly calendar."
+        },
+        {
+            "question": "Does editing create a new menu?",
+            "answer": "No. It updates the existing menu record."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit option is not visible.",
+            "solution": "Verify canteen menu edit permission."
+        },
+        {
+            "issue": "Menu update fails.",
+            "solution": "Verify selected dates and menu item details."
+        },
+        {
+            "issue": "Updated menu is not visible.",
+            "solution": "Refresh calendar and verify saved changes."
+        },
+        {
+            "issue": "Wrong dates are updated.",
+            "solution": "Verify selected date assignment before saving."
+        },
+        {
+            "issue": "User cannot modify menu.",
+            "solution": "Verify user permission configuration."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "Add Canteen Menu",
+        "Multi-Date Menu Assignment",
+        "Update Multi-Date Menu",
+        "Student View Canteen Menu",
+        "Parent View Canteen Menu"
+    ]
+}

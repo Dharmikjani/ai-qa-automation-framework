@@ -1,0 +1,148 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.online.delete",
+    "module": "Exam Management",
+    "feature": "Online Exam",
+    "action": "Delete Online Exam",
+    "summary": "Delete an existing online examination before the scheduled examination start time.",
+    "purpose": "Allows authorized users to permanently remove an online examination that is no longer required or was created incorrectly before students are allowed to start the examination.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to delete online examinations.",
+        "The online examination must already exist.",
+        "The scheduled examination start time must not have been reached.",
+        "The examination must satisfy the application's deletion rules.",
+        "The user should verify that the examination is no longer required.",
+        "A Teacher can delete online examinations only for the standards assigned to them.",
+        "A Class Teacher can delete online examinations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Academic section and open the Exam Management module."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Online Examination",
+            "description": "Find the online examination that needs to be deleted."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Click the Delete icon corresponding to the selected online examination."
+        },
+        {
+            "step": 4,
+            "title": "Review Confirmation",
+            "description": "Verify that the correct online examination has been selected for deletion."
+        },
+        {
+            "step": 5,
+            "title": "Confirm Deletion",
+            "description": "Click Confirm or Delete to permanently remove the online examination."
+        },
+        {
+            "step": 6,
+            "title": "Online Examination Removed",
+            "description": "The system permanently deletes the selected online examination and its associated configuration."
+        }
+    ],
+    "validation": [
+        "The online examination must exist.",
+        "The examination must not have started.",
+        "User confirmation is required before deletion.",
+        "The examination must satisfy the application's deletion rules.",
+        "Only authorized users can delete online examinations."
+    ],
+    "warnings": [
+        "Deleting an online examination is a permanent action.",
+        "Once the scheduled examination start time is reached, deletion is no longer allowed.",
+        "Deleting an examination removes its MCQ configuration and Answer Sheet.",
+        "Verify the selected examination carefully before confirming deletion.",
+        "A deleted examination must be created again if it is required in the future."
+    ],
+    "notes": [
+        "Only examinations that have not started can be deleted.",
+        "Deleted examinations cannot be restored through the application.",
+        "Deleting an examination removes the associated Answer Sheet and question configuration.",
+        "Students will no longer be able to access the deleted examination.",
+        "Only authorized users can perform this action."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Online Exam?",
+            "answer": "It allows authorized users to permanently remove an online examination before it starts."
+        },
+        {
+            "question": "Who can delete an online examination?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can delete online examinations."
+        },
+        {
+            "question": "Can I delete an online examination after it has started?",
+            "answer": "No. Once the scheduled examination start time is reached, the examination can no longer be deleted."
+        },
+        {
+            "question": "Will I receive a confirmation before deletion?",
+            "answer": "Yes. The system displays a confirmation dialog before permanently deleting the examination."
+        },
+        {
+            "question": "Is deleting an online examination permanent?",
+            "answer": "Yes. Once deleted, the examination cannot be restored through the application."
+        },
+        {
+            "question": "Will the Answer Sheet also be deleted?",
+            "answer": "Yes. The associated Answer Sheet and MCQ configuration are removed along with the examination."
+        },
+        {
+            "question": "Can I restore a deleted online examination?",
+            "answer": "No. A new online examination must be created if it is required again."
+        },
+        {
+            "question": "Why can't I see the Delete option?",
+            "answer": "The Delete option may not be available because of insufficient permissions or because the examination has already started."
+        },
+        {
+            "question": "What happens to students after an examination is deleted?",
+            "answer": "Students can no longer access or start the deleted online examination."
+        },
+        {
+            "question": "What should I verify before deleting an online examination?",
+            "answer": "Verify that the correct examination has been selected and that it has not yet started."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Delete button is not visible.",
+            "solution": "Verify that your account has permission to delete online examinations."
+        },
+        {
+            "issue": "Unable to delete the online examination.",
+            "solution": "Ensure the examination has not reached its scheduled start time and satisfies the application's deletion rules."
+        },
+        {
+            "issue": "The examination still appears after deletion.",
+            "solution": "Refresh the Exam Management screen to load the latest examination data."
+        },
+        {
+            "issue": "Access denied while deleting the examination.",
+            "solution": "Confirm that your account has the required permission to delete online examinations."
+        },
+        {
+            "issue": "The wrong examination was deleted.",
+            "solution": "The deleted examination cannot be restored. Create a new online examination with the required configuration."
+        }
+    ],
+    "related_actions": [
+        "Create Online Exam",
+        "Edit Online Exam",
+        "Configure Answer Sheet",
+        "Start Online Exam",
+        "View Online Exam Result"
+    ]
+}

@@ -1,0 +1,134 @@
+{
+    "application": "WEB_APP",
+    "code": "saturday_status.edit",
+    "module": "Saturday Status",
+    "feature": "Saturday configuration",
+    "action": "Edit Saturday Status",
+    "summary": "Modify the Week Off Pattern for an existing Saturday Status configuration, keeping reference fields read-only.",
+    "purpose": "Allows administrators and staff to adjust Saturday week-off patterns without modifying core scheduling keys such as shifts, slots, user types, or standards.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the required permissions to edit Saturday status.",
+        "The configuration record to be modified must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Configuration",
+            "description": "Find the Saturday Status record in the list page."
+        },
+        {
+            "step": 2,
+            "title": "Click Edit",
+            "description": "Click the Edit button next to the target configuration card."
+        },
+        {
+            "step": 3,
+            "title": "Modify Week Off Pattern",
+            "description": "Update the Week Off Pattern checkboxes (1st, 2nd, 3rd, 4th, or 5th Week) as needed."
+        },
+        {
+            "step": 4,
+            "title": "Save Updates",
+            "description": "Click Save to submit updates. Changes are applied immediately."
+        }
+    ],
+    "validation": [
+        "Only the Week Off Pattern can be edited.",
+        "Reference details (School Shift, Shift Slot, User Type, Standard) are displayed for reference and cannot be modified.",
+        "The user must have permission to edit Saturday Status."
+    ],
+    "warnings": [
+        "Modifying Saturday Status will instantly update calendars and Upcoming Schedules for all affected users.",
+        "Saturdays that are deselected will immediately return to normal working days."
+    ],
+    "notes": [
+        "Restricting edits to the Week Off Pattern only prevents the creation of duplicate configurations in the database."
+    ],
+    "faq": [
+        {
+            "question": "Can I edit an existing Saturday Status?",
+            "answer": "Yes, authorized users can edit the configuration to update the Week Off Pattern."
+        },
+        {
+            "question": "Which fields can be edited in Saturday Status?",
+            "answer": "Only the Week Off Pattern (1st, 2nd, 3rd, 4th, 5th week choices) can be edited."
+        },
+        {
+            "question": "Can I change the shift or slot during edit?",
+            "answer": "No. School Shift, Shift Slot, User Type, and Standard are displayed for reference only and cannot be modified."
+        },
+        {
+            "question": "What if I need to change the standard or user type of a configuration?",
+            "answer": "You must delete the existing configuration and create a new Saturday Status configuration with the correct details."
+        },
+        {
+            "question": "Who can edit Saturday configurations?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with edit permissions."
+        },
+        {
+            "question": "Does saving updates clear previously configured days?",
+            "answer": "It overwrites the previous Week Off Pattern with your new selection."
+        },
+        {
+            "question": "How long does it take for changes to reflect on calendar dashboards?",
+            "answer": "Changes reflect immediately on the Upcoming Schedules and calendars of affected users upon saving."
+        },
+        {
+            "question": "Why is the edit form locked for key fields?",
+            "answer": "Locking keys like Shift, Slot, User Type, and Standard prevents database conflicts and ensures validation integrity."
+        },
+        {
+            "question": "Can I edit a Saturday Status if Saturday gets disabled in the school profile?",
+            "answer": "No. If Saturday is deactivated in the School Profile, editing configurations for that slot may be blocked or restricted."
+        },
+        {
+            "question": "Can I cancel edits before saving?",
+            "answer": "Yes, you can close the edit dialog or click Cancel to discard changes."
+        },
+        {
+            "question": "Are teachers notified when Saturday status is edited?",
+            "answer": "No. The changes update dynamically in their calendars without direct alerts."
+        },
+        {
+            "question": "Is it possible to select all Saturdays as Week Off?",
+            "answer": "Yes, selecting 1st through 5th weeks will mark all Saturdays in the month as Week Off."
+        },
+        {
+            "question": "Does editing Saturday Status require admin approval?",
+            "answer": "Typically, the changes are finalized immediately when performed by authorized users."
+        },
+        {
+            "question": "How are changes validated?",
+            "answer": "The system ensures at least one week is selected or saves the updated pattern as empty (meaning no Saturday off)."
+        },
+        {
+            "question": "Can Class Teachers edit Saturday Status?",
+            "answer": "Yes, if they have edit permissions for Saturday Status in their role settings."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot modify standard or shift on edit form.",
+            "solution": "This is expected behavior. Delete the record and create a new configuration if these fields require changes."
+        },
+        {
+            "issue": "Changes are not showing on student dashboards.",
+            "solution": "Ask students to refresh their browser or re-login to sync their dashboard schedules."
+        },
+        {
+            "issue": "Save button is not responding.",
+            "solution": "Verify that your internet connection is active and try saving again."
+        }
+    ],
+    "related_actions": [
+        "Create Saturday Status",
+        "Delete Saturday Status",
+        "View Saturday Status"
+    ]
+}

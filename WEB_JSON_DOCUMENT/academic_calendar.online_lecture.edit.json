@@ -1,0 +1,117 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.online_lecture.edit",
+    "module": "Academic Calendar",
+    "feature": "Online Lecture Management",
+    "action": "Edit Online Lecture",
+    "summary": "Modify details of an existing online lecture schedule.",
+    "purpose": "Allows administrators or teachers to reschedule online classes or update subject and teacher details.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit online lectures.",
+        "The online lecture must exist in the system.",
+        "A Teacher can edit online lectures only for the standards assigned to them.",
+        "A Class Teacher can edit online lectures only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Lecture",
+            "description": "Find the online lecture on the Academic Calendar screen."
+        },
+        {
+            "step": 2,
+            "title": "Open Edit Dialog",
+            "description": "Click the lecture entry and click the Edit button."
+        },
+        {
+            "step": 3,
+            "title": "Modify Configuration",
+            "description": "Update Lecture Title, Date, times, assigned Teacher, or Subject."
+        },
+        {
+            "step": 4,
+            "title": "Save Changes",
+            "description": "Click Update or Save to apply modifications."
+        }
+    ],
+    "validation": [
+        "Lecture Title is required.",
+        "Date and times are mandatory.",
+        "Teacher and Subject must be active.",
+        "End Time must be later than Start Time."
+    ],
+    "warnings": [
+        "Rescheduling will update dashboard links for teachers and students immediately, so ensure they are notified."
+    ],
+    "notes": [
+        "Changes propagate to the assigned teacher and student dashboards in real-time."
+    ],
+    "faq": [
+        {
+            "question": "Can I edit a lecture that has already started?",
+            "answer": "No, completed or active lectures cannot be rescheduled or modified."
+        },
+        {
+            "question": "Who can edit online lectures?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Can I assign a different teacher during editing?",
+            "answer": "Yes, you can select another active teacher from the dropdown."
+        },
+        {
+            "question": "Does editing update student links?",
+            "answer": "Yes, the Join link on the student dashboard is updated automatically."
+        },
+        {
+            "question": "Can I change the division mapping?",
+            "answer": "Yes, you can edit the target division/batch."
+        },
+        {
+            "question": "Why is the edit button disabled?",
+            "answer": "Check your permissions, or verify if the lecture is already in progress or completed."
+        },
+        {
+            "question": "Does rescheduling check for conflicts?",
+            "answer": "Yes, the system re-runs availability checks for the new teacher and timeslot."
+        },
+        {
+            "question": "Can I edit the subject of the lecture?",
+            "answer": "Yes, subjects mapped to the target division can be updated."
+        },
+        {
+            "question": "Can I cancel changes before saving?",
+            "answer": "Yes, closing the edit dialog will discard all changes."
+        },
+        {
+            "question": "Will teachers receive email alerts for changes?",
+            "answer": "Depending on notification settings, automatic emails or dashboard alerts may be sent."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit form fails to load.",
+            "solution": "Verify that the lecture has not already completed and that your network is stable."
+        },
+        {
+            "issue": "Validation error on new timeslot.",
+            "solution": "Ensure that the selected teacher does not have other scheduled lectures at that time."
+        },
+        {
+            "issue": "Access denied error.",
+            "solution": "Ensure your user account has correct lecture edit permissions."
+        }
+    ],
+    "related_actions": [
+        "Add Online Lecture",
+        "Delete Online Lecture",
+        "Start Online Lecture",
+        "Join Online Lecture"
+    ]
+}

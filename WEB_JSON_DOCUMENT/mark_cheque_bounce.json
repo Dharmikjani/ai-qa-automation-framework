@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "cheque_collection.bounce",
+    "module": "Cheque Collection",
+    "feature": "Cheque Management",
+    "action": "Mark Cheque as Bounced",
+    "summary": "Update the status of a cheque to Bounce when it is returned unpaid by the bank.",
+    "purpose": "Enables administrators to void unpaid cheque transactions, keeping the student's remaining balance outstanding.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage cheque statuses.",
+        "The target cheque status must currently be 'Deposit to bank'."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Cheque to Bounce",
+            "description": "Navigate to the Cheque Collection list and locate the target cheque marked as 'Deposit to bank'."
+        },
+        {
+            "step": 2,
+            "title": "Click Mark as Bounce",
+            "description": "Click the 'Mark as Bounce' button on the cheque record to log the unpaid return."
+        },
+        {
+            "step": 3,
+            "title": "Verify Status Update",
+            "description": "Confirm the action. The status changes to Bounce, and the student's outstanding fees remain due. Note that the cheque cannot be re-deposited."
+        }
+    ],
+    "validation": [
+        "Only cheques with the status 'Deposit to bank' can be bounced."
+    ],
+    "warnings": [
+        "Once a cheque is marked as Bounced, it cannot be re-deposited to the bank or returned to a pending status in the system."
+    ],
+    "notes": [
+        "Bouncing a cheque keeps the student's outstanding balance unchanged (it remains unpaid).",
+        "A bounced cheque record is preserved in the system for auditing and history purposes."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin mark cheques as bounced?",
+            "answer": "Yes, School master Admin can mark cheques as bounced."
+        },
+        {
+            "question": "Can Teacher mark cheques as bounced?",
+            "answer": "No, Teacher cannot mark cheques as bounced."
+        },
+        {
+            "question": "Can Class Teacher mark cheques as bounced?",
+            "answer": "No, Class Teacher cannot mark cheques as bounced."
+        },
+        {
+            "question": "Can Authorized Staff mark cheques as bounced?",
+            "answer": "Yes, Authorized Staff with required permissions can mark cheques as bounced."
+        },
+        {
+            "question": "Can Students mark cheques as bounced?",
+            "answer": "No, Students cannot mark cheques as bounced."
+        },
+        {
+            "question": "Can Parents mark cheques as bounced?",
+            "answer": "No, Parents cannot mark cheques as bounced."
+        },
+        {
+            "question": "When should I click 'Mark as Bounce'?",
+            "answer": "You should click this option if the bank returns the cheque unpaid (insufficient funds, signature mismatch, etc.)."
+        },
+        {
+            "question": "What happens to the cheque status after bouncing it?",
+            "answer": "The status changes from 'Deposit to bank' to 'Bounce'."
+        },
+        {
+            "question": "Can I re-deposit a bounced cheque?",
+            "answer": "No, if a cheque is bounced, it cannot be re-deposited to the bank in the system."
+        },
+        {
+            "question": "Does bouncing a cheque reduce the student's remaining fee balance?",
+            "answer": "No, because the payment was unsuccessful, the student's outstanding balance remains unchanged (unpaid)."
+        },
+        {
+            "question": "What should the parent do if their cheque bounces?",
+            "answer": "The parent must issue a new payment (via Cash, UPI, or a new Cheque), which will be recorded as a new transaction in Fee Collection."
+        },
+        {
+            "question": "Is the bounced status permanent in the system?",
+            "answer": "Yes, a bounced status is permanent and serves as historical audit trail evidence."
+        },
+        {
+            "question": "Can I apply a fine or penalty for a bounced cheque?",
+            "answer": "You cannot apply it directly in this action; however, you can go to the student's details page and use the 'Record Fine' drawer to apply a bounce penalty."
+        },
+        {
+            "question": "Do parents get notified when a cheque bounces?",
+            "answer": "Depending on system alert settings, parents may receive an automated email notification informing them of the bounced cheque and unpaid balance."
+        },
+        {
+            "question": "Can I toggle a bounced cheque back to 'Deposit to bank'?",
+            "answer": "No, once marked as Bounced, the instrument cannot be modified or set back to pending."
+        },
+        {
+            "question": "How does a bounced cheque appear in the student's ledger?",
+            "answer": "It shows as a failed or bounced transaction entry, indicating that the fee remains unpaid."
+        },
+        {
+            "question": "Will a bounced cheque show in the Payment Terms installment list?",
+            "answer": "Yes, the corresponding installment status will continue to display as Unpaid."
+        },
+        {
+            "question": "Why is the bounce option missing from a cheque card?",
+            "answer": "Ensure you have the required permissions and that the cheque's current status is 'Deposit to bank' (not already cleared or bounced)."
+        },
+        {
+            "question": "Are bounce details logged with a timestamp?",
+            "answer": "Yes, the system logs the date, time, and user account that processed the bounce status change."
+        },
+        {
+            "question": "What changes must be verified in Fees Collection if a cheque bounces?",
+            "answer": "Verify that the student's remaining outstanding amount remains correct and does not falsely register the bounced payment."
+        },
+        {
+            "question": "Does the system support charging automatic bank bounce fees?",
+            "answer": "No, any bounce charges must be recorded manually using the Record Fine drawer."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Bounced status did not save.",
+            "solution": "Check your internet connection and reload the page. Make sure you have the required permissions."
+        },
+        {
+            "issue": "Bounced cheque is showing as cleared in student ledger.",
+            "solution": "This occurs if another administrator cleared the cheque before your action. Check the transaction log history."
+        }
+    ],
+    "related_actions": [
+        "View Cheque Collection List",
+        "Mark Cheque as Cleared"
+    ]
+}

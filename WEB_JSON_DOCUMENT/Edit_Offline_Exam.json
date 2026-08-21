@@ -1,0 +1,154 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.offline.edit",
+    "module": "Exam Management",
+    "feature": "Offline Exam",
+    "action": "Edit Offline Exam",
+    "summary": "Modify the details of an existing offline examination before it is completed.",
+    "purpose": "Allows authorized users to update examination details such as subject, exam title, exam type, schedule, classroom, batches, marks, and timings to ensure the examination information remains accurate before the examination is completed.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit offline examinations.",
+        "The offline examination must already exist.",
+        "The examination must not be completed.",
+        "The Scheduled Exam or Previous Exam category cannot be changed after the examination is created.",
+        "The required Exam Types, classrooms, and batches must exist.",
+        "A Teacher can edit offline examinations only for the standards assigned to them.",
+        "A Class Teacher can edit offline examinations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Academic section and open the Exam Management module."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Offline Examination",
+            "description": "Find the offline examination that needs to be updated."
+        },
+        {
+            "step": 3,
+            "title": "Click Edit",
+            "description": "Click the Edit icon corresponding to the selected offline examination."
+        },
+        {
+            "step": 4,
+            "title": "Update Examination Details",
+            "description": "Modify the subject, exam title, exam type, exam date, total marks, passing marks, batches, classroom, start time, end time, or other editable information."
+        },
+        {
+            "step": 5,
+            "title": "Review the Changes",
+            "description": "Verify that all updated information is accurate before saving."
+        },
+        {
+            "step": 6,
+            "title": "Save Changes",
+            "description": "Click Update or Save to apply the modifications to the offline examination."
+        }
+    ],
+    "validation": [
+        "The offline examination must exist.",
+        "Subject selection is mandatory.",
+        "Exam Title is required.",
+        "Exam Type must be selected.",
+        "Exam Date is mandatory.",
+        "Passing Marks cannot exceed Total Marks.",
+        "At least one Batch must be selected.",
+        "A Classroom must be selected.",
+        "Start Time must be earlier than End Time.",
+        "Scheduled Exam or Previous Exam cannot be changed after creation.",
+        "Only authorized users can edit offline examinations."
+    ],
+    "warnings": [
+        "The Scheduled Exam or Previous Exam category cannot be changed after the examination is created.",
+        "Editing examination details may affect batches, classrooms, and examination schedules.",
+        "Verify the updated examination date and time before saving.",
+        "Ensure the selected classroom remains available during the revised examination schedule.",
+        "Examinations cannot be edited after they are completed."
+    ],
+    "notes": [
+        "Most examination details can be modified before the examination is completed.",
+        "Multiple batches can remain assigned to the same examination.",
+        "Updated information becomes effective immediately after saving.",
+        "The examination category (Scheduled Exam or Previous Exam) remains fixed after creation.",
+        "Changes may affect future attendance validation and result entry."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Offline Exam?",
+            "answer": "It allows authorized users to modify an existing offline examination before it is completed."
+        },
+        {
+            "question": "Who can edit an offline examination?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can edit offline examinations."
+        },
+        {
+            "question": "Can I change the Subject after creating the examination?",
+            "answer": "Yes. The subject can be updated while the examination is eligible for editing."
+        },
+        {
+            "question": "Can I change the Scheduled Exam to Previous Exam?",
+            "answer": "No. Once the examination is created, the Scheduled Exam or Previous Exam category cannot be changed."
+        },
+        {
+            "question": "Can I update the classroom?",
+            "answer": "Yes. The classroom can be changed if the examination has not been completed."
+        },
+        {
+            "question": "Can I add or remove batches?",
+            "answer": "Yes. Batch assignments can be modified while editing the examination."
+        },
+        {
+            "question": "Can I update the examination date and time?",
+            "answer": "Yes. Examination date and timings can be modified before the examination is completed."
+        },
+        {
+            "question": "Can I edit an examination after it has been completed?",
+            "answer": "No. Completed examinations cannot be edited."
+        },
+        {
+            "question": "Will editing affect result entry?",
+            "answer": "Yes. Updated examination details are used during attendance validation and result entry."
+        },
+        {
+            "question": "What happens after saving the updated examination?",
+            "answer": "The system stores the updated examination information and uses it for future examination activities."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Edit button is not visible.",
+            "solution": "Verify that your account has permission to edit offline examinations."
+        },
+        {
+            "issue": "Unable to save the updated examination.",
+            "solution": "Ensure all mandatory fields are completed and all validation rules are satisfied."
+        },
+        {
+            "issue": "The examination category cannot be changed.",
+            "solution": "Scheduled Exam or Previous Exam cannot be modified after the examination has been created."
+        },
+        {
+            "issue": "The selected classroom is unavailable.",
+            "solution": "Choose another active classroom that is available during the examination schedule."
+        },
+        {
+            "issue": "The examination cannot be edited.",
+            "solution": "Verify that the examination has not been completed and is still eligible for editing."
+        }
+    ],
+    "related_actions": [
+        "Create Offline Exam",
+        "Delete Offline Exam",
+        "Add Offline Exam Result",
+        "View Exam Results",
+        "Generate Final Exam Marksheet"
+    ]
+}

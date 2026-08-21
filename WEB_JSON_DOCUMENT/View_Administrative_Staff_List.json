@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.administrative.staff.list.view",
+  "module": "Complete School Information",
+  "feature": "Administrative Staff Information",
+  "action": "View Administrative Staff List",
+  "summary": "View the list of administrative staff associated with the school.",
+  "purpose": "Allows users to view all administrative staff members available in the school along with their basic profile and professional information in a centralized list.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Administrative Staff Information.",
+    "The school profile must already exist.",
+    "At least one administrative staff record should be available.",
+    "A School master Admin can view the complete Administrative Staff List.",
+    "An Authorized Admin Staff member can view the Administrative Staff List according to their assigned permissions.",
+    "Teachers can view the Administrative Staff List.",
+    "Students can view the Administrative Staff List.",
+    "Parents can view the Administrative Staff List."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Administrative Staff Information",
+      "description": "Navigate to the Administrative Staff Information section."
+    },
+    {
+      "step": 3,
+      "title": "View Administrative Staff List",
+      "description": "The system displays the list of administrative staff available for the school."
+    },
+    {
+      "step": 4,
+      "title": "Review Staff Information",
+      "description": "Review the displayed staff details such as name, designation, department, contact information, and other available information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Administrative Staff Information.",
+    "The school profile must exist.",
+    "Only active and available administrative staff records should be displayed according to system configuration.",
+    "Viewing the Administrative Staff List does not modify any records."
+  ],
+  "warnings": [
+    "The Administrative Staff List is displayed in read-only mode.",
+    "Only configured administrative staff records are displayed.",
+    "Users cannot modify staff information from the Administrative Staff List.",
+    "Viewing the Administrative Staff List does not update any records."
+  ],
+  "notes": [
+    "The Administrative Staff List displays all available administrative staff records for the school.",
+    "Displayed information reflects the latest saved administrative staff records.",
+    "Only authorized users can edit administrative staff information.",
+    "Students and Parents have view-only access.",
+    "Viewing the Administrative Staff List is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is the Administrative Staff List?",
+      "answer": "The Administrative Staff List displays all administrative staff members associated with the school."
+    },
+    {
+      "question": "Who can view the Administrative Staff List?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view the Administrative Staff List."
+    },
+    {
+      "question": "What information is displayed in the Administrative Staff List?",
+      "answer": "The list displays available staff details such as name, designation, department, contact information, and other configured information."
+    },
+    {
+      "question": "Can I edit staff information from the Administrative Staff List?",
+      "answer": "No. The Administrative Staff List is available in read-only mode."
+    },
+    {
+      "question": "Can I view all administrative staff?",
+      "answer": "Yes. The system displays all available administrative staff records according to your permissions."
+    },
+    {
+      "question": "Can I view staff contact information?",
+      "answer": "Yes. Configured contact details are displayed if available."
+    },
+    {
+      "question": "Why are some staff members not displayed?",
+      "answer": "Only available administrative staff records and permitted information are displayed."
+    },
+    {
+      "question": "Does the Administrative Staff List update automatically?",
+      "answer": "Yes. The displayed list reflects the latest saved administrative staff records."
+    },
+    {
+      "question": "Does viewing the Administrative Staff List modify any records?",
+      "answer": "No. Viewing the Administrative Staff List is a read-only operation."
+    },
+    {
+      "question": "Can I print or export the Administrative Staff List?",
+      "answer": "The availability of print or export options depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin view the complete Administrative Staff List?",
+      "answer": "Yes. School Master Admin can view the complete Administrative Staff List."
+    },
+    {
+      "question": "Can Authorized Admin Staff view the Administrative Staff List?",
+      "answer": "Yes. Authorized Admin Staff can view the Administrative Staff List according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view the Administrative Staff List?",
+      "answer": "Yes. Teachers can view the Administrative Staff List."
+    },
+    {
+      "question": "Can Students view the Administrative Staff List?",
+      "answer": "Yes. Students can view the Administrative Staff List."
+    },
+    {
+      "question": "Can Parents view the Administrative Staff List?",
+      "answer": "Yes. Parents can view the Administrative Staff List."
+    },
+    {
+      "question": "Where can I find the list of administrative staff?",
+      "answer": "The complete Administrative Staff List is available in the Administrative Staff Information section of the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Administrative Staff List is not displayed.",
+      "solution": "Verify that administrative staff records exist and that you have permission to access Administrative Staff Information."
+    },
+    {
+      "issue": "Some administrative staff members are missing.",
+      "solution": "Only available administrative staff records are displayed according to system configuration and permissions."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page to load the latest administrative staff records."
+    },
+    {
+      "issue": "Unable to access the Administrative Staff List.",
+      "solution": "Verify that your account has permission to view Administrative Staff Information."
+    },
+    {
+      "issue": "Administrative staff information is incomplete.",
+      "solution": "Complete or update the staff records through the Administrative Staff Information management screens."
+    }
+  ],
+  "related_actions": [
+    "Import Administrative Staff",
+    "View Administrative Staff Details",
+    "Search Administrative Staff",
+    "Filter Administrative Staff",
+    "View Teacher List",
+    "View Complete School Information"
+  ]
+}

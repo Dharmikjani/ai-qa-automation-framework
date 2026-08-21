@@ -1,0 +1,151 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.filter",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "Filter Lecture Planner",
+    "summary": "Filter lecture planner data using Standard, Division, Subject, and Teacher criteria to display relevant lecture planning information.",
+    "purpose": "Allows users to narrow down lecture planner records and view specific lecture planning data based on selected academic filters.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The academic year must be active.",
+        "Required filter data such as Standard, Division, Subject, or Teacher should be available.",
+        "Lecture planning data should exist for the selected filter criteria.",
+        "A Teacher can filter lecture planner data only for the standards assigned to them.",
+        "A Class Teacher can filter lecture planner data only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module from the Sidebar to access lecture planning data."
+        },
+        {
+            "step": 2,
+            "title": "Open Filter Options",
+            "description": "Access the available filters provided in the Lecture Planner."
+        },
+        {
+            "step": 3,
+            "title": "Select Standard",
+            "description": "Choose the required Standard to filter lecture planning records."
+        },
+        {
+            "step": 4,
+            "title": "Select Division",
+            "description": "Choose the required Division (Batch) to view specific class lecture data."
+        },
+        {
+            "step": 5,
+            "title": "Select Subject",
+            "description": "Select the required Subject to view subject-wise lecture planning information."
+        },
+        {
+            "step": 6,
+            "title": "Select Teacher",
+            "description": "Select the required Teacher to view teacher-wise lecture planning records."
+        },
+        {
+            "step": 7,
+            "title": "View Filtered Data",
+            "description": "The system displays lecture planning information based on the selected filters."
+        }
+    ],
+    "validation": [
+        "Selected Standard must be valid.",
+        "Selected Division must belong to the selected Standard.",
+        "Selected Subject must be available for the selected academic structure.",
+        "Selected Teacher must be associated with the selected lecture planning records.",
+        "Users can only access data according to their permissions."
+    ],
+    "warnings": [
+        "Incorrect filter selection may display incomplete or unexpected lecture data.",
+        "If no matching lecture records exist, no data will be displayed.",
+        "Teacher and Class Teacher access is restricted according to their assignments.",
+        "Filter results depend on available lecture planning records."
+    ],
+    "notes": [
+        "The Lecture Planner supports filtering using Standard, Division (Batch), Subject, and Teacher.",
+        "Filters help users view specific lecture planning information without browsing all records.",
+        "The displayed data is based on the selected filter combination.",
+        "Filtering does not modify lecture planning records.",
+        "Lecture planning information is displayed only for available academic records."
+    ],
+    "faq": [
+        {
+            "question": "What is Filter Lecture Planner?",
+            "answer": "Filter Lecture Planner allows users to view specific lecture planning data by applying academic filters."
+        },
+        {
+            "question": "Which filters are available in Lecture Planner?",
+            "answer": "Users can filter data using Standard, Division (Batch), Subject, and Teacher."
+        },
+        {
+            "question": "Why should I use Lecture Planner filters?",
+            "answer": "Filters help users quickly find specific lecture planning information instead of viewing all records."
+        },
+        {
+            "question": "Can I filter lecture data by subject?",
+            "answer": "Yes. Users can select a Subject to view subject-wise lecture planning information."
+        },
+        {
+            "question": "Can I filter lecture data by teacher?",
+            "answer": "Yes. Users can select a Teacher to view teacher-wise lecture planning information."
+        },
+        {
+            "question": "Can Teachers view all filtered data?",
+            "answer": "No. Teachers can only access lecture planning data for the standards assigned to them."
+        },
+        {
+            "question": "Can Class Teachers filter all divisions?",
+            "answer": "No. Class Teachers can only access lecture planning data for their assigned divisions or batches."
+        },
+        {
+            "question": "What happens after applying filters?",
+            "answer": "The system displays lecture planning information matching the selected criteria."
+        },
+        {
+            "question": "Why is no data displayed after filtering?",
+            "answer": "There may be no lecture planning records available for the selected filter combination."
+        },
+        {
+            "question": "Does filtering change lecture planner data?",
+            "answer": "No. Filtering only changes the displayed data and does not modify any records."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "No data appears after applying filters.",
+            "solution": "Verify that lecture planning records exist for the selected Standard, Division, Subject, and Teacher."
+        },
+        {
+            "issue": "A required filter option is missing.",
+            "solution": "Verify that the required academic data is configured correctly."
+        },
+        {
+            "issue": "Teacher cannot view expected lecture data.",
+            "solution": "Verify that the Teacher is assigned to the required standards."
+        },
+        {
+            "issue": "Incorrect lecture records are displayed.",
+            "solution": "Review the selected filters and apply the correct filter combination."
+        },
+        {
+            "issue": "Access denied while filtering.",
+            "solution": "Verify that the user has permission to access Lecture Planner data."
+        }
+    ],
+    "related_actions": [
+        "View Lecture Planner",
+        "View Monthly Lecture Planner",
+        "Navigate Lecture Planner Month",
+        "View Lecture Schedule",
+        "View Lecture Content"
+    ]
+}

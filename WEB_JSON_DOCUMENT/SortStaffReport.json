@@ -1,0 +1,134 @@
+{
+  "application": "WEB_APP",
+  "code": "staff_report.sort",
+  "module": "Staff Report",
+  "feature": "Staff Report",
+  "action": "Sort Staff Report",
+  "summary": "Sort the generated staff report by Staff Name to organize the displayed records for easier review and analysis.",
+  "purpose": "Allows authorized users to arrange the generated staff report in a meaningful order, making it easier to locate and review staff records.",
+  "who_can_use": ["School master Admin", "Authorized Staff"],
+  "pre_conditions": [
+    "The user must have permission to view Staff Reports.",
+    "The Staff Report must be generated before sorting.",
+    "Staff records must be available in the report."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Staff Report",
+      "description": "Navigate to the Reports section and open the Staff Report page."
+    },
+    {
+      "step": 2,
+      "title": "Generate Report",
+      "description": "Apply the required filters and generate the staff report."
+    },
+    {
+      "step": 3,
+      "title": "Locate Staff Name Column",
+      "description": "Find the Staff Name column in the generated report."
+    },
+    {
+      "step": 4,
+      "title": "Sort the Report",
+      "description": "Click the Staff Name column header to sort the report records."
+    },
+    {
+      "step": 5,
+      "title": "Review Sorted Records",
+      "description": "Verify that the staff records are displayed in the required order."
+    }
+  ],
+  "validation": [
+    "The report must be generated before sorting.",
+    "Only Staff Name supports sorting.",
+    "Sorting is applied only to the currently displayed report data.",
+    "The user must have permission to access Staff Reports."
+  ],
+  "warnings": [
+    "Sorting does not modify any staff records.",
+    "Sorting only changes the display order of the report.",
+    "Sorting is based on the currently applied report filters.",
+    "Regenerating the report may reset the sorting order."
+  ],
+  "notes": [
+    "The Staff Report supports sorting by Staff Name.",
+    "Sorting improves report readability.",
+    "Sorting works together with report filters.",
+    "Sorted reports can still be paginated and exported."
+  ],
+  "faq": [
+    {
+      "question": "What is Sort Staff Report?",
+      "answer": "It allows users to arrange the generated staff report by Staff Name."
+    },
+    {
+      "question": "Who can sort the Staff Report?",
+      "answer": "Users with permission to access Staff Reports can sort the report."
+    },
+    {
+      "question": "Which column supports sorting?",
+      "answer": "The report supports sorting by Staff Name."
+    },
+    {
+      "question": "Do I need to generate the report before sorting?",
+      "answer": "Yes. Sorting is available only after the report has been generated."
+    },
+    {
+      "question": "Does sorting change the actual staff records?",
+      "answer": "No. Sorting only changes the display order of the report."
+    },
+    {
+      "question": "Can I sort filtered reports?",
+      "answer": "Yes. Sorting works on the filtered report data."
+    },
+    {
+      "question": "Will sorting affect exported reports?",
+      "answer": "The exported report reflects the currently displayed sorted data."
+    },
+    {
+      "question": "Can I remove sorting?",
+      "answer": "Yes. Regenerating the report or changing filters restores the default display order."
+    },
+    {
+      "question": "Does sorting work with pagination?",
+      "answer": "Yes. Sorting and pagination work together."
+    },
+    {
+      "question": "Why is the Sort option unavailable?",
+      "answer": "Verify that the report has been generated and contains staff records."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Sort option is not available.",
+      "solution": "Generate the Staff Report before attempting to sort."
+    },
+    {
+      "issue": "Records are not sorted correctly.",
+      "solution": "Refresh the report and apply the sorting again."
+    },
+    {
+      "issue": "No data is available for sorting.",
+      "solution": "Verify that the generated report contains staff records."
+    },
+    {
+      "issue": "Sorting resets after generating a new report.",
+      "solution": "This is expected behavior. Apply sorting again after generating the report."
+    },
+    {
+      "issue": "Unable to sort the report.",
+      "solution": "Verify that your account has permission to access Staff Reports."
+    }
+  ],
+  "related_actions": [
+    "Generate Staff Report",
+    "View Staff Report",
+    "Filter Staff Report",
+    "Reset Staff Report Filters",
+    "Export Staff Report",
+    "View User Type Information",
+    "View Staff Status Information",
+    "View Staff Report Details"
+  ]
+}

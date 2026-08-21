@@ -1,0 +1,153 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.personal_storage.move_file_folder",
+    "module": "KIPI Cloud Storage",
+    "feature": "Teacher Personal Storage",
+    "action": "Move Personal Files/Folders",
+    "summary": "Move personal files and folders from one location to another within Teacher Personal Storage.",
+    "purpose": "Allows teachers to reorganize their personal storage structure by moving files and folders between accessible folder locations.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to Teacher Personal Storage.",
+        "The selected file or folder must exist.",
+        "The destination folder must be accessible to the user.",
+        "The user must have move permission for files or folders.",
+        "A Teacher can move files or folders only within their own personal storage.",
+        "A School master Admin can move files or folders according to granted storage permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Teacher Personal Storage",
+            "description": "Navigate to the Teacher Personal Storage area."
+        },
+        {
+            "step": 2,
+            "title": "Select File or Folder",
+            "description": "Select the personal file or folder that needs to be moved."
+        },
+        {
+            "step": 3,
+            "title": "Choose Move Option",
+            "description": "Select the Move action from available storage actions."
+        },
+        {
+            "step": 4,
+            "title": "Select Destination Folder",
+            "description": "Choose the destination folder where the file or folder should be moved."
+        },
+        {
+            "step": 5,
+            "title": "Confirm Move Action",
+            "description": "Confirm the selected source and destination locations."
+        },
+        {
+            "step": 6,
+            "title": "Complete Move Operation",
+            "description": "The selected file or folder is moved to the new location."
+        },
+        {
+            "step": 7,
+            "title": "Verify Updated Location",
+            "description": "Confirm that the file or folder is available in the destination folder."
+        }
+    ],
+    "validation": [
+        "The selected file or folder must exist.",
+        "The destination folder must be accessible.",
+        "The user must have move permission.",
+        "The source and destination locations must be valid.",
+        "The move operation must complete successfully before updating storage structure."
+    ],
+    "warnings": [
+        "Moving a folder moves all files and sub-folders inside it.",
+        "Users should verify the destination folder before moving content.",
+        "Moving files does not change ownership or storage permissions.",
+        "Teacher Personal Storage remains isolated from other users after moving content."
+    ],
+    "notes": [
+        "Teachers can reorganize personal storage by moving files and folders.",
+        "Files and folders can be moved within available personal storage locations.",
+        "Move action does not duplicate content; it changes the storage location.",
+        "Teacher Personal Storage remains separate from School/Institute Storage.",
+        "Storage permissions continue to apply after moving files or folders.",
+        "Moved files and folders remain managed by the same storage owner."
+    ],
+    "faq": [
+        {
+            "question": "What is Move Personal Files/Folders?",
+            "answer": "It allows users to move files and folders from one location to another inside Teacher Personal Storage."
+        },
+        {
+            "question": "Who can move personal files and folders?",
+            "answer": "Teachers with required permissions can move files and folders inside their own personal storage."
+        },
+        {
+            "question": "Can a teacher move another teacher's files?",
+            "answer": "No. Teacher Personal Storage is isolated and teachers cannot manage another teacher's files."
+        },
+        {
+            "question": "Can I move multiple files together?",
+            "answer": "Yes. Multiple files can be moved together if bulk move permission is available."
+        },
+        {
+            "question": "Can I move a folder with files inside it?",
+            "answer": "Yes. Moving a folder also moves its contained files and sub-folders."
+        },
+        {
+            "question": "Does moving a file change its permissions?",
+            "answer": "No. Moving changes only the storage location and does not modify permissions."
+        },
+        {
+            "question": "Can School Admin move teacher files?",
+            "answer": "Yes, if appropriate storage permissions are granted."
+        },
+        {
+            "question": "Can I move files outside personal storage?",
+            "answer": "Movement is allowed only within accessible storage areas according to permissions."
+        },
+        {
+            "question": "What happens after moving a file?",
+            "answer": "The file becomes available in the selected destination folder."
+        },
+        {
+            "question": "Why can't I move a file or folder?",
+            "answer": "Verify move permission, source access, and destination folder availability."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Move option is not available.",
+            "solution": "Verify that the user has move permission for the selected file or folder."
+        },
+        {
+            "issue": "Destination folder cannot be selected.",
+            "solution": "Verify that the destination folder is accessible."
+        },
+        {
+            "issue": "File or folder was not moved.",
+            "solution": "Verify source selection and confirm the move operation successfully completed."
+        },
+        {
+            "issue": "Moved content is not visible.",
+            "solution": "Refresh the destination folder and verify storage synchronization."
+        },
+        {
+            "issue": "User cannot move personal content.",
+            "solution": "Verify Teacher Personal Storage access and move permissions."
+        }
+    ],
+    "related_actions": [
+        "View Teacher Personal Storage",
+        "Create Personal Folder",
+        "Upload Personal Storage File",
+        "Rename Personal Folder",
+        "Delete Personal Files/Folders",
+        "Bulk Move Files/Folders",
+        "View Storage Permissions"
+    ]
+}

@@ -1,0 +1,175 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.master.view",
+    "module": "Designation",
+    "feature": "Master Designation Management",
+    "action": "View Master Designations",
+    "summary": "Display system-provided master designations available for schools/institutes.",
+    "purpose": "Allows authorized users to view default designations provided by the system.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "User must have View Designations permission.",
+        "System master designations must be available."
+    ],
+    "permission_required": {
+        "permission": "View Designations",
+        "description": "Allows users to view designation information including master designations."
+    },
+    "master_designation_rules": [
+        {
+            "rule": "System Provided",
+            "description": "Master designations are created and maintained by the system."
+        },
+        {
+            "rule": "Automatic Availability",
+            "description": "Master designations are available automatically for schools/institutes."
+        },
+        {
+            "rule": "Edit Restriction",
+            "description": "Master designations cannot be edited."
+        },
+        {
+            "rule": "Delete Restriction",
+            "description": "Master designations cannot be deleted."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "Navigate to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Validate View Permission",
+            "description": "System checks View Designations permission."
+        },
+        {
+            "step": 3,
+            "title": "Load Master Designations",
+            "description": "System retrieves available system-created designations."
+        },
+        {
+            "step": 4,
+            "title": "Display Master Designations",
+            "description": "Master designations are displayed in the designation list."
+        },
+        {
+            "step": 5,
+            "title": "Verify Protection Status",
+            "description": "Confirm edit and delete actions are restricted."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Designation Name",
+            "description": "Displays the master designation name."
+        },
+        {
+            "field": "User Type",
+            "description": "Displays the user type associated with the designation."
+        },
+        {
+            "field": "Designation Category",
+            "description": "Displays the category assigned to the designation."
+        },
+        {
+            "field": "Designation Type",
+            "description": "Identifies the designation as Master/System created."
+        }
+    ],
+    "validation": [
+        "Only users with View Designations permission can view master designations.",
+        "Master designations should load automatically.",
+        "Master designations should display correct user type and category.",
+        "Edit action should not be available for master designations.",
+        "Delete action should not be available for master designations."
+    ],
+    "warnings": [
+        "Users without View Designations permission cannot view master designations.",
+        "Master designations must not be modified or removed.",
+        "Incorrect handling may affect system default designation availability."
+    ],
+    "notes": [
+        "Master designations are provided by the system.",
+        "Schools/institutes can use master designations but cannot modify them.",
+        "Only custom designations can be edited or deleted.",
+        "Master designation protection ensures system consistency.",
+        "Access follows role-based permission rules."
+    ],
+    "faq": [
+        {
+            "question": "What are Master Designations?",
+            "answer": "Master designations are system-provided default designations available automatically."
+        },
+        {
+            "question": "Who can view Master Designations?",
+            "answer": "Users with View Designations permission can view master designations."
+        },
+        {
+            "question": "Can a user view master designations without View Designations permission?",
+            "answer": "No, users without View Designations permission cannot access designation information."
+        },
+        {
+            "question": "Can Master Designations be edited?",
+            "answer": "No, system-created master designations cannot be edited."
+        },
+        {
+            "question": "Can Master Designations be deleted?",
+            "answer": "No, system-created master designations cannot be deleted."
+        },
+        {
+            "question": "Are Master Designations available automatically?",
+            "answer": "Yes, master designations are available automatically."
+        },
+        {
+            "question": "Can schools create their own Master Designations?",
+            "answer": "No, only system-created master designations are available."
+        },
+        {
+            "question": "How are Master Designations identified?",
+            "answer": "They are identified as system-created/master designations."
+        },
+        {
+            "question": "Can custom designations have the same management rules?",
+            "answer": "No, custom designations can be modified or removed based on permissions."
+        },
+        {
+            "question": "Why can't I edit a master designation?",
+            "answer": "Master designations are protected and cannot be modified."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Master designations are not visible.",
+            "solution": "Verify View Designations permission and system master data availability."
+        },
+        {
+            "issue": "Edit option is available for master designation.",
+            "solution": "Verify master designation protection rules."
+        },
+        {
+            "issue": "Delete option is available for master designation.",
+            "solution": "Verify deletion restriction for master designations."
+        },
+        {
+            "issue": "Wrong master designation category displayed.",
+            "solution": "Verify system designation mapping."
+        },
+        {
+            "issue": "User cannot view master designations.",
+            "solution": "Verify View Designations permission."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Edit Designation",
+        "Delete Designation",
+        "Protect Master Designation",
+        "Designation Permission Based Access"
+    ]
+}

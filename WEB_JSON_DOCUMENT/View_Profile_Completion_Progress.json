@@ -1,0 +1,163 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.profile_completion.progress.view",
+  "module": "Complete School Information",
+  "feature": "Profile Completion",
+  "action": "View Profile Completion Progress",
+  "summary": "View the overall completion status of the school's profile and identify completed and pending information sections.",
+  "purpose": "Allows users to monitor the profile completion progress by viewing which sections of the school profile have been completed and which sections still require information.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Profile Completion Progress.",
+    "The school profile must already exist.",
+    "A School master Admin can view the complete profile completion progress.",
+    "An Authorized Admin Staff member can view the profile completion progress according to their assigned permissions.",
+    "Teachers can view the profile completion progress.",
+    "Students can view the profile completion progress.",
+    "Parents can view the profile completion progress."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Profile Completion",
+      "description": "Navigate to the Profile Completion section."
+    },
+    {
+      "step": 3,
+      "title": "View Completion Status",
+      "description": "Review the overall profile completion percentage displayed by the system."
+    },
+    {
+      "step": 4,
+      "title": "Review Section Status",
+      "description": "View which information sections are completed and which sections are pending."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Profile Completion Progress.",
+    "The school profile must exist.",
+    "The displayed completion percentage should reflect the latest saved information.",
+    "Viewing Profile Completion Progress does not modify any school information."
+  ],
+  "warnings": [
+    "Profile Completion Progress is displayed in read-only mode.",
+    "The completion percentage changes automatically when school information is updated.",
+    "Incomplete sections may affect the overall profile completion percentage.",
+    "Viewing the progress does not update or modify any information."
+  ],
+  "notes": [
+    "Profile Completion Progress provides an overview of the school's profile completion status.",
+    "The completion percentage is calculated automatically based on completed sections.",
+    "Users can identify pending information that still requires completion.",
+    "The displayed progress reflects the latest saved school information.",
+    "Viewing Profile Completion Progress is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Profile Completion Progress?",
+      "answer": "It displays the overall completion status of the school's profile."
+    },
+    {
+      "question": "Who can view Profile Completion Progress?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Profile Completion Progress."
+    },
+    {
+      "question": "What does the completion percentage represent?",
+      "answer": "It represents how much of the school's profile information has been completed."
+    },
+    {
+      "question": "Can I view completed and pending sections?",
+      "answer": "Yes. The system displays completed and pending profile sections."
+    },
+    {
+      "question": "Does the completion percentage update automatically?",
+      "answer": "Yes. The percentage is updated automatically whenever profile information changes."
+    },
+    {
+      "question": "Can I edit information from the Profile Completion screen?",
+      "answer": "No. The screen is available in read-only mode."
+    },
+    {
+      "question": "Why is my profile not 100% complete?",
+      "answer": "One or more required sections may still be incomplete."
+    },
+    {
+      "question": "Can I identify missing information?",
+      "answer": "Yes. Pending sections help identify information that still needs to be completed."
+    },
+    {
+      "question": "Does Profile Completion Progress affect school data?",
+      "answer": "No. It only displays the completion status."
+    },
+    {
+      "question": "Is the displayed information updated in real time?",
+      "answer": "Yes. The progress reflects the latest saved school information."
+    },
+    {
+      "question": "Can School Master Admin view Profile Completion Progress?",
+      "answer": "Yes. School Master Admin can view the complete profile completion progress."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Profile Completion Progress?",
+      "answer": "Yes. Authorized Admin Staff can view the profile completion progress according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Profile Completion Progress?",
+      "answer": "Yes. Teachers have view access to Profile Completion Progress."
+    },
+    {
+      "question": "Can Students view Profile Completion Progress?",
+      "answer": "Yes. Students have view-only access to Profile Completion Progress."
+    },
+    {
+      "question": "Can Parents view Profile Completion Progress?",
+      "answer": "Yes. Parents have view-only access to Profile Completion Progress."
+    },
+    {
+      "question": "How can I increase the profile completion percentage?",
+      "answer": "Complete the pending school information sections so that the overall profile completion percentage increases."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Profile Completion Progress is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to access the module."
+    },
+    {
+      "issue": "The completion percentage appears incorrect.",
+      "solution": "Refresh the page to load the latest saved school information."
+    },
+    {
+      "issue": "Completed sections are still shown as pending.",
+      "solution": "Verify that the information has been saved successfully and refresh the page."
+    },
+    {
+      "issue": "Unable to access Profile Completion Progress.",
+      "solution": "Verify that your account has permission to access Complete School Information."
+    },
+    {
+      "issue": "Profile Completion Progress is not updated.",
+      "solution": "Ensure that all recent changes have been saved successfully before viewing the completion status."
+    }
+  ],
+  "related_actions": [
+    "View Complete School Information",
+    "View School Information",
+    "View Trust Information",
+    "View Trustee Information",
+    "View Building Information",
+    "View Principal Details"
+  ]
+}

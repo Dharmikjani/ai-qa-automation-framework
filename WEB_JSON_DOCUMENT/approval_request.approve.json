@@ -1,0 +1,161 @@
+{
+  "application": "WEB_APP",
+  "code": "approval_request.approve",
+  "module": "Approval Request",
+  "feature": "Approval Request Management",
+  "action": "Approve Request",
+  "summary": "Approve a pending approval request to publish the proposed changes live immediately, including Banners, Photo Albums, and Job Designations.",
+  "purpose": "Allows administrators to review pending requests and publish approved content immediately, ensuring that valid changes are deployed to the live system without unnecessary delays while maintaining content quality and security.",
+  "who_can_use": [
+    "School master Admin",
+    "Institute Admin",
+    "Authorized Administrators with approval permissions"
+  ],
+  "pre_conditions": [
+    "The user must have administrator or approval permissions.",
+    "The approval request must exist and be in Pending status.",
+    "The request must contain valid data for the target module (BANNERMA, PHOTOGAL, or DESIGNATION).",
+    "The user must have permission to approve requests for the specific module.",
+    "Approval must be enabled for the module in Setup → Roles & Permissions.",
+    "The academic year must be active if applicable to the module."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Approval Request Page",
+      "description": "Navigate to the Approval Request page to view all pending requests."
+    },
+    {
+      "step": 2,
+      "title": "Review Pending Requests",
+      "description": "Browse through the list of pending requests displayed as cards with request details."
+    },
+    {
+      "step": 3,
+      "title": "Select Request to Approve",
+      "description": "Identify the specific approval request that needs to be approved."
+    },
+    {
+      "step": 4,
+      "title": "Review Request Details",
+      "description": "Examine the proposed changes, including all fields and content submitted by the staff member."
+    },
+    {
+      "step": 5,
+      "title": "Click Approve Button",
+      "description": "Click the Approve button on the request card to publish the changes live immediately."
+    },
+    {
+      "step": 6,
+      "title": "Confirmation",
+      "description": "The system processes the approval and publishes the content. The request status changes to Approved."
+    },
+    {
+      "step": 7,
+      "title": "Verify Publication",
+      "description": "Verify that the approved content is now live and visible to all relevant users."
+    }
+  ],
+  "validation": [
+    "The user must have approval permissions for the specific module.",
+    "The request must be in Pending status.",
+    "The request data must be valid and complete for the target module.",
+    "The target module must be active and accessible.",
+    "All mandatory fields in the request must be present and valid.",
+    "The user cannot approve a request that has already been approved or declined.",
+    "Approval must be enabled for the module in Setup → Roles & Permissions."
+  ],
+  "warnings": [
+    "Approving a request publishes the changes immediately and makes them visible to all users.",
+    "Verify the request details carefully before approving to avoid publishing incorrect content.",
+    "Approved changes cannot be automatically reversed; they require a separate edit request or manual correction.",
+    "Ensure the content meets quality standards and organizational guidelines before approval.",
+    "Approved banners, photo albums, and designations become accessible to all relevant school users.",
+    "Incorrect approval may affect school schedules, communication, or user assignments."
+  ],
+  "notes": [
+    "Approval is a critical action that directly impacts the live system.",
+    "The Approval Request page displays all pending requests from Banners, Photo Albums, and Designations modules.",
+    "Approved content is immediately visible to users based on the module's visibility rules.",
+    "Administrators can also choose Edit & Approve to make changes before publishing.",
+    "Approval permissions are configured in Setup → Roles & Permissions per module.",
+    "Approved requests cannot be undone through the Approval Request page.",
+    "Changes requiring further modification should be handled through the Edit & Approve option.",
+    "The approval workflow ensures content quality and security before publication."
+  ],
+  "faq": [
+    {
+      "question": "What is Approve Request?",
+      "answer": "Approve Request allows administrators to publish pending changes (Banners, Photo Albums, Designations) live immediately by approving the request."
+    },
+    {
+      "question": "Who can approve a request?",
+      "answer": "School Master Admins, Institute Admins, and Authorized Administrators with specific approval permissions can approve requests."
+    },
+    {
+      "question": "What happens when I approve a request?",
+      "answer": "The requested changes are published immediately and become visible to all relevant users in the live system."
+    },
+    {
+      "question": "Can I undo an approved request?",
+      "answer": "No. Approved requests cannot be undone. To make further changes, submit a new edit request."
+    },
+    {
+      "question": "What types of requests can be approved?",
+      "answer": "Requests for Banners (BANNERMA), Photo Albums (PHOTOGAL), and Designations (DESIGNATION) can be approved."
+    },
+    {
+      "question": "Will the approved content be visible to all users?",
+      "answer": "Yes. Once approved, banners, photo albums, and designations become visible according to their module settings."
+    },
+    {
+      "question": "Can I edit the content before approving?",
+      "answer": "Yes. Use the Edit & Approve option to make changes to the request before publishing."
+    },
+    {
+      "question": "What if I accidentally approve the wrong request?",
+      "answer": "Create a new edit or delete request to correct the published content. The approval itself cannot be undone."
+    },
+    {
+      "question": "How do I know if a request is pending?",
+      "answer": "Pending requests appear on the Approval Request page with a Pending status indicator."
+    },
+    {
+      "question": "Why can't I approve a request?",
+      "answer": "Verify that you have approval permissions for the specific module and that the request is in Pending status."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Approve button is disabled or not visible.",
+      "solution": "Verify that your account has approval permissions for the specific module. Contact the system administrator if permissions are missing."
+    },
+    {
+      "issue": "Unable to approve a request.",
+      "solution": "Ensure the request is in Pending status and contains all required data. Check that approval is enabled in Setup → Roles & Permissions."
+    },
+    {
+      "issue": "Approved content is not visible.",
+      "solution": "Refresh the application and verify the content was published successfully. Check the module's visibility settings."
+    },
+    {
+      "issue": "Access denied while approving.",
+      "solution": "Contact the system administrator to verify your user permissions and role assignments."
+    },
+    {
+      "issue": "Approval failed with an error.",
+      "solution": "Review the request data for validity. Check if the target module is active and accessible."
+    },
+    {
+      "issue": "Approved request still shows as Pending.",
+      "solution": "Refresh the Approval Request page. If the issue persists, check the system logs for processing errors."
+    }
+  ],
+  "related_actions": [
+    "Edit & Approve Request",
+    "Decline Request",
+    "View Approval Request Visibility",
+    "View Module Information",
+    "Approval Request Change Impact Analysis"
+  ]
+}

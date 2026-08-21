@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.testimonials.add",
+  "module": "Complete School Information",
+  "feature": "Testimonials & Reviews",
+  "action": "Add Testimonial",
+  "summary": "Submit a new testimonial and rating for the selected school.",
+  "purpose": "Allows eligible users to submit a testimonial along with a star rating for the selected school. Submitted testimonials are available for administrator review and are displayed on the School Profile only after being activated.",
+  "who_can_use": ["Student", "Parent", "Teacher"],
+  "pre_conditions": [
+    "The Testimonials & Reviews feature must be available.",
+    "The user must be authenticated.",
+    "The user must belong to the selected school.",
+    "The user must have permission to submit a testimonial.",
+    "The testimonial submission form must be available."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Testimonials & Reviews",
+      "description": "Navigate to the Testimonials & Reviews section."
+    },
+    {
+      "step": 2,
+      "title": "Click Add Testimonial",
+      "description": "Select the Add Testimonial option."
+    },
+    {
+      "step": 3,
+      "title": "Enter Testimonial",
+      "description": "Provide the testimonial message."
+    },
+    {
+      "step": 4,
+      "title": "Provide Rating",
+      "description": "Select the appropriate star rating for the school."
+    },
+    {
+      "step": 5,
+      "title": "Review Information",
+      "description": "Verify the testimonial message and rating before submitting."
+    },
+    {
+      "step": 6,
+      "title": "Submit Testimonial",
+      "description": "Click Submit to send the testimonial for administrative review."
+    }
+  ],
+  "validation": [
+    "The user must have permission to submit a testimonial.",
+    "The testimonial must be associated with the selected school.",
+    "The testimonial message is required.",
+    "A valid rating must be selected.",
+    "The testimonial should be submitted successfully."
+  ],
+  "warnings": [
+    "Submitted testimonials may require administrator approval before becoming visible on the School Profile.",
+    "Only Active testimonials are displayed on the School Profile.",
+    "Review the testimonial before submitting.",
+    "Once submitted, modifications may depend on the system configuration."
+  ],
+  "notes": [
+    "Submitted testimonials are stored in the Testimonials & Reviews management section.",
+    "The testimonial is associated with the submitting user's profile.",
+    "The submitted rating is displayed in read-only mode after submission.",
+    "Inactive testimonials remain hidden from the School Profile.",
+    "Only Active testimonials are publicly displayed on the School Profile."
+  ],
+  "faq": [
+    {
+      "question": "What is Add Testimonial?",
+      "answer": "It allows eligible users to submit a testimonial and rating for the selected school."
+    },
+    {
+      "question": "Who can add a testimonial?",
+      "answer": "Students, Parents, and Teachers can submit testimonials if the feature is available."
+    },
+    {
+      "question": "Is a rating required?",
+      "answer": "Yes. A valid star rating must be selected before submitting the testimonial."
+    },
+    {
+      "question": "Can I submit a testimonial without a message?",
+      "answer": "No. A testimonial message is required."
+    },
+    {
+      "question": "Will my testimonial appear immediately on the School Profile?",
+      "answer": "No. It is displayed only after it becomes Active."
+    },
+    {
+      "question": "Who activates my testimonial?",
+      "answer": "An authorized administrator manages the testimonial status."
+    },
+    {
+      "question": "Can I edit my testimonial after submission?",
+      "answer": "Editing availability depends on the system configuration."
+    },
+    {
+      "question": "Can I submit more than one testimonial?",
+      "answer": "This depends on the system configuration and submission rules."
+    },
+    {
+      "question": "Will my profile information be displayed?",
+      "answer": "Yes. Active testimonials may display the user's profile information along with the testimonial."
+    },
+    {
+      "question": "Can I change my rating later?",
+      "answer": "This depends on whether testimonial editing is supported by the system."
+    },
+    {
+      "question": "Can Students add testimonials?",
+      "answer": "Yes. Students can submit testimonials."
+    },
+    {
+      "question": "Can Parents add testimonials?",
+      "answer": "Yes. Parents can submit testimonials."
+    },
+    {
+      "question": "Can Teachers add testimonials?",
+      "answer": "Yes. Teachers can submit testimonials."
+    },
+    {
+      "question": "Can School Master Admin submit testimonials?",
+      "answer": "No. School Master Admin manages testimonials but is not an intended submitter."
+    },
+    {
+      "question": "Can Authorized Admin Staff submit testimonials?",
+      "answer": "No. Authorized Admin Staff manages testimonials but is not an intended submitter."
+    },
+    {
+      "question": "What happens after submitting a testimonial?",
+      "answer": "The testimonial is stored for review and becomes visible on the School Profile only after it is marked Active."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to submit the testimonial.",
+      "solution": "Verify that all required fields have been completed and a valid rating has been selected."
+    },
+    {
+      "issue": "Submit option is unavailable.",
+      "solution": "Verify that you have permission to submit testimonials."
+    },
+    {
+      "issue": "The testimonial is not visible on the School Profile.",
+      "solution": "Only Active testimonials are displayed on the School Profile."
+    },
+    {
+      "issue": "Rating cannot be selected.",
+      "solution": "Refresh the page and try selecting the rating again."
+    },
+    {
+      "issue": "Submission failed.",
+      "solution": "Verify your network connection and ensure all required information has been entered before submitting."
+    }
+  ],
+  "related_actions": [
+    "View Testimonials",
+    "View Testimonial Details",
+    "Activate Testimonial",
+    "Deactivate Testimonial",
+    "View Active Testimonials",
+    "View Testimonials on School Profile"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.change_impact.analysis",
+    "module": "KIPI Cloud Storage",
+    "feature": "Change Impact Analysis",
+    "action": "Storage Change Impact Analysis",
+    "summary": "Verify all connected storage features and user access areas after changes are made in the KIPI Cloud Storage module.",
+    "purpose": "Ensures that any updates or modifications in KIPI Cloud Storage do not negatively affect storage access, file management, permissions, integrations, and connected modules.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have permission to verify storage configuration and changes.",
+        "Changes must be applied or planned within the KIPI Cloud Storage module.",
+        "Connected modules and storage workflows must be available for verification.",
+        "The user must understand affected storage areas and permission configurations."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Identify Storage Changes",
+            "description": "Identify the changes made within KIPI Cloud Storage such as permissions, storage structure, file actions, or integrations."
+        },
+        {
+            "step": 2,
+            "title": "Verify Storage Dashboard",
+            "description": "Verify that Storage Dashboard loads correctly and displays folders and files according to permissions."
+        },
+        {
+            "step": 3,
+            "title": "Verify Teacher Personal Storage",
+            "description": "Verify that teacher personal storage isolation is maintained and teachers cannot access another user's personal storage."
+        },
+        {
+            "step": 4,
+            "title": "Verify Institute Storage",
+            "description": "Verify that School/Institute Storage access follows permission-based rules."
+        },
+        {
+            "step": 5,
+            "title": "Verify User Permissions",
+            "description": "Verify School Admin, Teacher, and Authorized Staff storage permissions and available actions."
+        },
+        {
+            "step": 6,
+            "title": "Verify Storage Actions",
+            "description": "Verify folder and file actions such as create, upload, rename, move, preview, copy link, and delete."
+        },
+        {
+            "step": 7,
+            "title": "Verify Storage Limit Calculation",
+            "description": "Verify storage usage, storage limits, and additional storage handling."
+        },
+        {
+            "step": 8,
+            "title": "Verify Curriculum Builder Integration",
+            "description": "Verify that files from KIPI Cloud Storage can be attached correctly in Curriculum Builder."
+        },
+        {
+            "step": 9,
+            "title": "Verify View and Navigation Features",
+            "description": "Verify Grid View, List View, Search, Breadcrumb Navigation, and file/folder information display."
+        }
+    ],
+    "validation": [
+        "Storage Dashboard should display correct folders and files.",
+        "Teacher Personal Storage isolation should remain maintained.",
+        "Institute Storage permissions should work correctly.",
+        "School Admin should retain full storage control.",
+        "Authorized Staff should access only assigned storage areas.",
+        "Folder creation should work correctly.",
+        "File upload should work correctly.",
+        "Storage limit calculation should update correctly.",
+        "Additional storage purchase should work correctly.",
+        "Curriculum Builder file attachment should work correctly.",
+        "Folder rename and move actions should work correctly.",
+        "File preview, copy link, move, and delete actions should work correctly.",
+        "Search functionality should return permission-based results.",
+        "Grid View and List View should display correctly.",
+        "Bulk actions should work according to assigned permissions."
+    ],
+    "warnings": [
+        "Storage permission changes may affect user access immediately.",
+        "Teacher Personal Storage must never expose another user's private storage.",
+        "Institute Storage access must remain permission-based.",
+        "Changes to storage limits may affect file upload availability.",
+        "Changes to file access may affect Curriculum Builder attachments.",
+        "Bulk actions should be tested carefully because they affect multiple files or folders."
+    ],
+    "notes": [
+        "KIPI Cloud Storage is connected with multiple workflows and modules.",
+        "Any storage-related changes should be tested across all affected areas.",
+        "Teacher Personal Storage and School/Institute Storage must remain separate systems.",
+        "Storage actions must continue following role-based permissions.",
+        "Curriculum Builder integration should be verified after storage changes.",
+        "Storage usage and subscription calculations should be verified after plan-related changes.",
+        "All file and folder management actions should be regression tested after major updates."
+    ],
+    "faq": [
+        {
+            "question": "What is Storage Change Impact Analysis?",
+            "answer": "It is the process of verifying all affected storage features after changes are made in KIPI Cloud Storage."
+        },
+        {
+            "question": "Why is change impact analysis required?",
+            "answer": "It ensures storage functionality, permissions, and connected modules continue working correctly."
+        },
+        {
+            "question": "Which areas should be verified after storage changes?",
+            "answer": "Storage Dashboard, Personal Storage, Institute Storage, permissions, file actions, limits, and integrations should be verified."
+        },
+        {
+            "question": "Should Teacher Personal Storage be tested?",
+            "answer": "Yes. Teacher Personal Storage isolation must always be verified."
+        },
+        {
+            "question": "Should Institute Storage permissions be tested?",
+            "answer": "Yes. Permission-based access must be verified after changes."
+        },
+        {
+            "question": "Should Curriculum Builder integration be tested?",
+            "answer": "Yes. File attachment from KIPI Cloud Storage should be verified."
+        },
+        {
+            "question": "Which storage actions require verification?",
+            "answer": "Create, Upload, Rename, Move, Preview, Copy Link, Delete, and Bulk Actions should be tested."
+        },
+        {
+            "question": "Does changing storage permission affect users?",
+            "answer": "Yes. Storage visibility and available actions may change according to updated permissions."
+        },
+        {
+            "question": "Who verifies storage changes?",
+            "answer": "Authorized users such as School Admin or responsible staff verify storage changes."
+        },
+        {
+            "question": "What happens if a storage change causes an issue?",
+            "answer": "Review affected permissions, workflows, and connected modules to identify and resolve the issue."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Users cannot access storage after changes.",
+            "solution": "Verify updated role permissions and storage access configuration."
+        },
+        {
+            "issue": "Teacher personal storage isolation is not working.",
+            "solution": "Review personal storage access rules and user permissions."
+        },
+        {
+            "issue": "Institute Storage access is incorrect.",
+            "solution": "Verify assigned storage permissions and role configuration."
+        },
+        {
+            "issue": "File upload or actions are not working after changes.",
+            "solution": "Verify action-level permissions and storage availability."
+        },
+        {
+            "issue": "Curriculum Builder attachment is affected.",
+            "solution": "Verify KIPI Cloud Storage integration and file access permissions."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "View Teacher Personal Storage",
+        "View Institute Storage",
+        "Manage Institute Storage Permissions",
+        "Storage Access Based on User Role",
+        "View Storage Limit and Usage",
+        "Curriculum Builder File Attachment from KIPI Cloud Storage"
+    ]
+}

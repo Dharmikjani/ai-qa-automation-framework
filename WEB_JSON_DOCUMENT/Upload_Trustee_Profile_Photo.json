@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.trustee.profile.photo.upload",
+  "module": "Complete School Information",
+  "feature": "Trustee Information",
+  "action": "Upload Trustee Profile Photo",
+  "summary": "Upload or update the profile photo of a trustee associated with the school's trust or governing body.",
+  "purpose": "Allows authorized users to upload a profile photograph for a trustee so that the trustee's profile contains complete and up-to-date information.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to upload Trustee Profile Photos.",
+    "The school profile must already exist.",
+    "The trustee record must already exist.",
+    "The profile photo file must be available for upload.",
+    "A School master Admin can manage Trustee Information.",
+    "An Authorized Admin Staff member can manage Trustee Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trustee Information",
+      "description": "Select the Trustee Information section."
+    },
+    {
+      "step": 3,
+      "title": "Select Trustee",
+      "description": "Choose the trustee whose profile photo needs to be uploaded."
+    },
+    {
+      "step": 4,
+      "title": "Click Upload Profile Photo",
+      "description": "Select the Upload Profile Photo option."
+    },
+    {
+      "step": 5,
+      "title": "Choose Photo",
+      "description": "Select the trustee profile photo from your device."
+    },
+    {
+      "step": 6,
+      "title": "Upload Photo",
+      "description": "Click Save or Upload to upload the trustee profile photo."
+    }
+  ],
+  "validation": [
+    "The user must have permission to upload Trustee Profile Photos.",
+    "A trustee record must exist.",
+    "A profile photo must be selected before uploading.",
+    "The selected file must be in a supported image format."
+  ],
+  "warnings": [
+    "Uploading a new profile photo replaces the existing profile photo.",
+    "Verify the selected image before uploading.",
+    "Only supported image formats should be uploaded.",
+    "The uploaded profile photo becomes available immediately after a successful upload."
+  ],
+  "notes": [
+    "Each trustee can have a profile photo.",
+    "Only authorized users can upload or replace trustee profile photos.",
+    "The latest uploaded profile photo is displayed in the trustee profile.",
+    "Uploading a profile photo does not modify other trustee information.",
+    "Profile photos help identify trustees within the Complete School Information module."
+  ],
+  "faq": [
+    {
+      "question": "What is Upload Trustee Profile Photo?",
+      "answer": "It allows authorized users to upload or replace a trustee's profile photo."
+    },
+    {
+      "question": "Who can upload trustee profile photos?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can upload trustee profile photos."
+    },
+    {
+      "question": "Can I replace an existing profile photo?",
+      "answer": "Yes. Uploading a new image replaces the existing trustee profile photo."
+    },
+    {
+      "question": "Is selecting an image mandatory?",
+      "answer": "Yes. A profile photo must be selected before uploading."
+    },
+    {
+      "question": "Can I review the image before uploading?",
+      "answer": "Yes. Verify the selected image before uploading."
+    },
+    {
+      "question": "When does the uploaded photo become visible?",
+      "answer": "The uploaded profile photo becomes visible after it has been successfully uploaded."
+    },
+    {
+      "question": "Can I upload profile photos for multiple trustees?",
+      "answer": "Yes. Profile photos can be uploaded individually for each trustee."
+    },
+    {
+      "question": "Does uploading a profile photo modify trustee details?",
+      "answer": "No. Uploading a profile photo only updates the trustee's profile image."
+    },
+    {
+      "question": "Can I remove and upload another profile photo later?",
+      "answer": "Yes. Authorized users can replace the trustee profile photo whenever required."
+    },
+    {
+      "question": "What happens if no profile photo is uploaded?",
+      "answer": "The trustee profile will be displayed without a profile photo."
+    },
+    {
+      "question": "Can School Master Admin upload trustee profile photos?",
+      "answer": "Yes. School Master Admin has full permission to upload trustee profile photos."
+    },
+    {
+      "question": "Can Authorized Admin Staff upload trustee profile photos?",
+      "answer": "Yes. Authorized Admin Staff can upload trustee profile photos according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers upload trustee profile photos?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students upload trustee profile photos?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents upload trustee profile photos?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after uploading the trustee profile photo?",
+      "answer": "The uploaded image becomes the current profile photo for the selected trustee."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to upload the trustee profile photo.",
+      "solution": "Verify that a valid image file has been selected and that you have permission to upload profile photos."
+    },
+    {
+      "issue": "Upload option is not available.",
+      "solution": "Verify that your account has permission to manage Trustee Information."
+    },
+    {
+      "issue": "Uploaded profile photo is not displayed.",
+      "solution": "Refresh the page after the upload completes successfully."
+    },
+    {
+      "issue": "Access denied while uploading the profile photo.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "The selected image cannot be uploaded.",
+      "solution": "Ensure that the selected image is in a supported format and try again."
+    }
+  ],
+  "related_actions": [
+    "View Trustee Information",
+    "Add Trustee",
+    "Edit Trustee",
+    "Delete Trustee",
+    "View Complete School Information",
+    "View Trust Information"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+    "application": "WEB_APP",
+    "code": "id.card.select_template",
+    "module": "ID Card",
+    "feature": "ID Card Design Selection",
+    "action": "Select and Save Template",
+    "summary": "Choose a specific ID card template and save it as the active design for the school.",
+    "purpose": "Ensures that all generated ID cards use a uniform and approved design.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have permissions to manage ID Card settings.",
+        "Templates must be available for viewing."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Browse Templates",
+            "description": "View the list of available ID card templates."
+        },
+        {
+            "step": 2,
+            "title": "Select Template",
+            "description": "Click on the template that best fits the school's requirements."
+        },
+        {
+            "step": 3,
+            "title": "Save Selection",
+            "description": "Click the Save button to store the selected design in the backend."
+        }
+    ],
+    "validation": [
+        "The selected design configuration is saved to the system backend."
+    ],
+    "warnings": [
+        "Changing the template will affect all newly generated ID cards. Previously printed cards are not physically affected, but reprints will use the new design."
+    ],
+    "notes": [
+        "You must save a template before you can generate any ID cards."
+    ],
+    "faq": [
+        {
+            "question": "What happens when I save a template?",
+            "answer": "The system records your choice in the backend and uses it for all future ID card generations."
+        },
+        {
+            "question": "Can I change the template later?",
+            "answer": "Yes, you can return to this screen and select a different template at any time."
+        },
+        {
+            "question": "If I change the template, do I need to reprint old cards?",
+            "answer": "No, it is not mandatory to reprint old cards, but any new reprints will use the new design."
+        },
+        {
+            "question": "Can I have different templates for different standards (grades)?",
+            "answer": "Typically, the system applies one global template for students and one for teachers, unless specified otherwise."
+        },
+        {
+            "question": "Who can save the template selection?",
+            "answer": "Only administrators and authorized staff with the necessary permissions."
+        },
+        {
+            "question": "How do I know which template is currently active?",
+            "answer": "The active template is usually highlighted or marked with an 'Active' badge on the selection screen."
+        },
+        {
+            "question": "Does saving a template automatically generate cards?",
+            "answer": "No, it only sets the design. You must manually generate the cards from the Generation section."
+        },
+        {
+            "question": "What if I accidentally select the wrong template?",
+            "answer": "Simply select the correct one and click Save again to overwrite the previous selection."
+        },
+        {
+            "question": "Is the template saved per user or per school?",
+            "answer": "The template selection is a school-wide configuration."
+        },
+        {
+            "question": "Can teachers select their own templates?",
+            "answer": "No, template selection is restricted to school administrators."
+        },
+        {
+            "question": "I am a Student. Can I select and save template?",
+            "answer": "No, Students do not have access to select and save template."
+        },
+        {
+            "question": "I am a Parent. Can I select and save template?",
+            "answer": "No, Parents do not have access to select and save template."
+        },
+        {
+            "question": "I am a Teacher. Can I select and save template?",
+            "answer": "No, Teachers do not have access to select and save template."
+        },
+        {
+            "question": "I am a Class teacher. Can I select and save template?",
+            "answer": "No, Class teachers do not have access to select and save template."
+        },
+        {
+            "question": "I am a School master Admin. Can I select and save template?",
+            "answer": "Yes, School master Admins have access to select and save template."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I select and save template?",
+            "answer": "Yes, Authorized Admin Staffs have access to select and save template."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot save the selected template.",
+            "solution": "Ensure you have clicked the Save button after selecting the template. Verify you have admin permissions."
+        }
+    ],
+    "related_actions": [
+        "View Available Templates",
+        "Generate Student ID Cards"
+    ]
+}

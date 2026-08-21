@@ -1,0 +1,98 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.school_profile",
+    "module": "Bank Account",
+    "feature": "Bank Account Rules & Dependencies",
+    "action": "View School Profile Auto-population Rules",
+    "summary": "Rules explaining the 'Use School Profile' automatic data population feature.",
+    "purpose": "Clarifies how branding information is automatically pulled into bank account configurations using the School Profile.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The School Profile must be properly configured with branding details."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Enable Checkbox",
+            "description": "During bank account creation or editing, locate the 'Use School Profile' checkbox."
+        },
+        {
+            "step": 2,
+            "title": "Automatic Population",
+            "description": "When enabled, the system automatically populates the branding information."
+        },
+        {
+            "step": 3,
+            "title": "Data Source",
+            "description": "The populated data is sourced directly from the details configured in the main School Profile."
+        }
+    ],
+    "validation": [
+        "The 'Use School Profile' feature strictly pulls existing data; it does not overwrite the main School Profile."
+    ],
+    "warnings": [
+        "If the School Profile branding details are empty or incorrect, the populated data will also be incorrect."
+    ],
+    "notes": [
+        "This feature saves time and ensures consistent branding across all financial documents and receipts."
+    ],
+    "faq": [
+        {
+            "question": "What is the 'Use School Profile' check?",
+            "answer": "It is a feature that automatically populates branding information into the bank account configuration."
+        },
+        {
+            "question": "Where does the branding information come from?",
+            "answer": "It comes from the details configured in the main School Profile."
+        },
+        {
+            "question": "Do I have to manually enter branding details?",
+            "answer": "Not if you enable the 'Use School Profile' checkbox."
+        },
+        {
+            "question": "Who can use this feature?",
+            "answer": "School master Admin and Authorized Staff while creating or editing a bank account."
+        },
+        {
+            "question": "What if my School Profile is not set up?",
+            "answer": "The system will not have branding data to populate. You should configure the School Profile first."
+        },
+        {
+            "question": "Can I disable it after enabling?",
+            "answer": "Yes, you can edit the bank account and uncheck the option if needed."
+        },
+        {
+            "question": "Does this change my bank details?",
+            "answer": "No, it only affects branding information used for receipts and system display."
+        },
+        {
+            "question": "Will updating the School Profile automatically update the bank account branding?",
+            "answer": "Yes, if the check is enabled, it references the current School Profile."
+        },
+        {
+            "question": "Is this feature available for every bank account?",
+            "answer": "Yes, it can be applied to any bank account you create."
+        },
+        {
+            "question": "Why did my branding information change?",
+            "answer": "Someone may have updated the main School Profile, which reflected here."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Branding information is blank when checkbox is enabled.",
+            "solution": "Verify that the main School Profile has branding details configured."
+        },
+        {
+            "issue": "Checkbox is greyed out.",
+            "solution": "Ensure you have the required permissions or contact support."
+        }
+    ],
+    "related_actions": [
+        "Create Bank Account",
+        "Edit Bank Account"
+    ]
+}

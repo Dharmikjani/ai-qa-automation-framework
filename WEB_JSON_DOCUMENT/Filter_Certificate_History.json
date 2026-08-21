@@ -1,0 +1,161 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.history.filter",
+  "module": "Certificate Management",
+  "feature": "Certificate History",
+  "action": "Filter Certificate History",
+  "summary": "Filter previously generated certificate records using available filter options to quickly locate the required certificates.",
+  "purpose": "Allows authorized users to narrow certificate history records using Certificate Type, Standard, Division, and Search Keyword filters, making it easier to locate specific certificates.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view Certificate History.",
+    "The Certificate Management module must be accessible.",
+    "Previously generated certificate records must exist in the system.",
+    "The Certificate History page must be opened.",
+    "Certificate Types, Standards, and Divisions should be available.",
+    "A School master Admin can filter certificate history across the school.",
+    "An Authorized Admin Staff member can filter certificate history according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate History",
+      "description": "Navigate to Certificate Management and open the Certificate History page."
+    },
+    {
+      "step": 2,
+      "title": "Select Filter Criteria",
+      "description": "Choose one or more filter options such as Certificate Type, Standard, Division, or Search Keyword."
+    },
+    {
+      "step": 3,
+      "title": "Apply Filters",
+      "description": "Apply the selected filter criteria to narrow the certificate records."
+    },
+    {
+      "step": 4,
+      "title": "Review Filtered Records",
+      "description": "The system automatically displays certificate records matching the selected filters."
+    },
+    {
+      "step": 5,
+      "title": "Open Required Certificate",
+      "description": "Select the required certificate record to view certificate details or regenerate the certificate."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access Certificate History.",
+    "Filter options should display valid values.",
+    "Filtered results should match the selected filter criteria.",
+    "Displayed records should reflect the latest certificate history."
+  ],
+  "warnings": [
+    "Only certificate records matching the selected filters are displayed.",
+    "Applying multiple filters may reduce the number of displayed records.",
+    "Filtering certificate history does not modify any certificate records.",
+    "Verify the selected filter values before concluding that a certificate does not exist."
+  ],
+  "notes": [
+    "Certificate History supports filtering by Certificate Type.",
+    "Certificate History supports filtering by Standard.",
+    "Certificate History supports filtering by Division.",
+    "Certificate History supports filtering using a Search Keyword.",
+    "Filtered data is automatically refreshed whenever filter values change."
+  ],
+  "faq": [
+    {
+      "question": "What is Filter Certificate History?",
+      "answer": "It allows users to display certificate records matching selected filter criteria."
+    },
+    {
+      "question": "Who can filter Certificate History?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can filter Certificate History."
+    },
+    {
+      "question": "Which filters are available?",
+      "answer": "Certificate History can be filtered by Certificate Type, Standard, Division, and Search Keyword."
+    },
+    {
+      "question": "Can I apply multiple filters together?",
+      "answer": "Yes. Multiple filters can be applied simultaneously."
+    },
+    {
+      "question": "Does filtering delete certificate records?",
+      "answer": "No. Filtering only changes the displayed records."
+    },
+    {
+      "question": "Can I clear the applied filters?",
+      "answer": "Yes. Removing the selected filters displays all available certificate records again."
+    },
+    {
+      "question": "Why are no certificate records displayed after filtering?",
+      "answer": "No certificate records may match the selected filter criteria."
+    },
+    {
+      "question": "Can filtering be combined with search?",
+      "answer": "Yes. Search and filters work together to narrow certificate records."
+    },
+    {
+      "question": "Does the certificate list refresh automatically?",
+      "answer": "Yes. The displayed records update automatically after changing filter values."
+    },
+    {
+      "question": "Can I open a certificate after filtering?",
+      "answer": "Yes. Any displayed certificate can be opened directly from the filtered results."
+    },
+    {
+      "question": "Can School Master Admin filter all certificate records?",
+      "answer": "Yes. School Master Admin can filter certificate records across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff filter Certificate History?",
+      "answer": "Yes. Authorized Admin Staff can filter certificate records according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers filter Certificate History?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Does filtering affect certificate generation?",
+      "answer": "No. Filtering only helps locate previously generated certificates."
+    },
+    {
+      "question": "Can I filter certificates immediately after generation?",
+      "answer": "Yes. Newly generated certificates become available in Certificate History and can be filtered."
+    },
+    {
+      "question": "What happens when I change a filter?",
+      "answer": "The certificate history is automatically refreshed based on the newly selected filter values."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No records are displayed after applying filters.",
+      "solution": "Verify that certificate records exist for the selected filter criteria."
+    },
+    {
+      "issue": "Filter values are unavailable.",
+      "solution": "Ensure that Certificate Types, Standards, and Divisions are configured correctly."
+    },
+    {
+      "issue": "Filtered results appear incorrect.",
+      "solution": "Clear all filters and apply them again."
+    },
+    {
+      "issue": "Unable to filter Certificate History.",
+      "solution": "Verify that your account has permission to access Certificate History."
+    },
+    {
+      "issue": "Recently generated certificate is not visible after filtering.",
+      "solution": "Refresh the Certificate History page and verify the selected filter criteria."
+    }
+  ],
+  "related_actions": [
+    "View Certificate History",
+    "Search Certificate History",
+    "View Certificate Details",
+    "Open Generated Certificate",
+    "Generate Individual Certificate",
+    "Generate Bulk Certificates"
+  ]
+}

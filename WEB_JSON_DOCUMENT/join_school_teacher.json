@@ -1,0 +1,121 @@
+{
+    "application": "WEB_APP",
+    "code": "job_application.teacher.join",
+    "module": "Job Applications",
+    "feature": "Teacher Job Application Management",
+    "action": "Join School",
+    "summary": "Teachers submit a join request to a school to get dashboard access and permissions.",
+    "purpose": "Enables teachers and class teachers to link their profiles directly to a school, subject to school approval.",
+    "who_can_use": [
+        "Teacher",
+        "Class teacher"
+    ],
+    "pre_conditions": [
+        "The teacher must search and open the target school page.",
+        "The teacher's Interested Subjects must match the subjects offered by the school.",
+        "The teacher cannot have an active job application process or existing membership at the school."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Join School",
+            "description": "On the selected school's information page, click the 'Join School' button."
+        },
+        {
+            "step": 2,
+            "title": "Fill Joining Details",
+            "description": "Complete the joining form by filling out all required profile and educational details."
+        },
+        {
+            "step": 3,
+            "title": "Submit Join Request",
+            "description": "Submit the form. The request is sent to the school, and the status shows as 'Pending' in your Joined School List."
+        }
+    ],
+    "validation": [
+        "Interested subjects must match school offerings to join.",
+        "Cannot join if already applied for a job at the same school."
+    ],
+    "warnings": [
+        "Once submitted, you must wait for the school's administration to approve your request."
+    ],
+    "notes": [
+        "Once accepted, the status changes to Accepted, and you can open the school's workspace dashboard."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin join a school as a teacher?",
+            "answer": "No, School master Admin manages the school and does not submit join requests as a teacher."
+        },
+        {
+            "question": "Can Teacher join a school?",
+            "answer": "Yes, Teachers can submit join requests to schools."
+        },
+        {
+            "question": "Can Class Teacher join a school?",
+            "answer": "Yes, Class Teachers can search and submit join requests to schools."
+        },
+        {
+            "question": "Can Authorized Staff join a school as a teacher?",
+            "answer": "No, Authorized Staff manage school operations and do not use the teacher joining workflow."
+        },
+        {
+            "question": "Can Students join a school using this form?",
+            "answer": "No, Students cannot join a school using this form."
+        },
+        {
+            "question": "Can Parents join a school using this form?",
+            "answer": "No, Parents cannot join a school using this form."
+        },
+        {
+            "question": "Where can I see the status of my join request?",
+            "answer": "You can check the status (Pending/Accepted) in your Joined School List on the teacher dashboard."
+        },
+        {
+            "question": "What happens after the school approves my join request?",
+            "answer": "The status changes from Pending to Accepted, and you can access the school's workspace dashboard."
+        },
+        {
+            "question": "What determines my access level after joining the school?",
+            "answer": "Your module access is determined by your teacher subscription plan, assigned role (such as Class Teacher), and specific permissions granted by the admin."
+        },
+        {
+            "question": "Can I submit a join request if I already applied for a job there?",
+            "answer": "No, you cannot perform both the Join School and Apply for Job actions for the same school at the same time."
+        },
+        {
+            "question": "What happens if a school rejects my join request?",
+            "answer": "The status will update to show the rejection, and dashboard access will remain blocked."
+        },
+        {
+            "question": "Do I need to update my profile before joining?",
+            "answer": "Yes, you must have added your Interested Subjects in your profile settings first."
+        },
+        {
+            "question": "Can I join multiple schools?",
+            "answer": "Yes, a teacher can submit join requests to multiple schools within the ecosystem."
+        },
+        {
+            "question": "What details are required in the joining form?",
+            "answer": "The form requires basic info, qualifications, and class/subject preferences."
+        },
+        {
+            "question": "How long does it take for a join request to be approved?",
+            "answer": "Approval times depend entirely on the school's master admin or HR team."
+        },
+        {
+            "question": "Can I cancel a pending join request?",
+            "answer": "Yes, you can retract or cancel a pending request from your Joined School List."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Joined School List is not showing the school.",
+            "solution": "Refresh your teacher dashboard or verify that the join request form submission succeeded."
+        }
+    ],
+    "related_actions": [
+        "Apply for Job",
+        "View Joined School List"
+    ]
+}

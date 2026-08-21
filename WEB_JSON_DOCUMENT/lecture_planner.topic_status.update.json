@@ -1,0 +1,156 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.topic_status.update",
+    "module": "Lecture Planner",
+    "feature": "Topic Tracking",
+    "action": "Update Topic Status",
+    "summary": "Update the completion status of lecture topics and sub-topics based on the actual teaching progress.",
+    "purpose": "Allows teachers and authorized users to update topic completion status after completing lectures so that Lecture Planner, Logbook, and Syllabus Tracking reflect accurate curriculum progress.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The lecture must already exist in the Lecture Planner.",
+        "Subject Index must be assigned to the lecture.",
+        "Topics and Sub Topics must be available from the assigned Subject Index.",
+        "The user must have access to the selected class and subject.",
+        "A Teacher can update topic status only for the standards and subjects assigned to them.",
+        "A Class Teacher can update topic status only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Upcoming Schedule",
+            "description": "Navigate to Upcoming Schedule and open the required lecture."
+        },
+        {
+            "step": 2,
+            "title": "Complete Class Out",
+            "description": "After completing the lecture, select the Class Out option to open the lecture completion popup."
+        },
+        {
+            "step": 3,
+            "title": "Select Subject Index",
+            "description": "Select the Subject Index assigned to the lecture."
+        },
+        {
+            "step": 4,
+            "title": "Select Topics and Sub Topics",
+            "description": "Choose the topics and sub-topics covered during the lecture."
+        },
+        {
+            "step": 5,
+            "title": "Update Topic Status",
+            "description": "Update the selected topics and sub-topics completion status according to the lecture progress."
+        },
+        {
+            "step": 6,
+            "title": "Add Teaching Aid Details",
+            "description": "Add teaching aid information used during the lecture if required."
+        },
+        {
+            "step": 7,
+            "title": "Submit Topic Status Update",
+            "description": "Submit the lecture completion details to save updated topic status."
+        }
+    ],
+    "validation": [
+        "The selected lecture must exist.",
+        "Subject Index must be assigned to the lecture.",
+        "Selected topics and sub-topics must belong to the assigned Subject Index.",
+        "Topic status must be valid.",
+        "The user must have permission to update topic status."
+    ],
+    "warnings": [
+        "Updating topic status affects syllabus progress and curriculum coverage.",
+        "Incorrect topic status updates may show inaccurate progress to students and parents.",
+        "Verify selected topics and sub-topics before submitting.",
+        "Updated topic status will reflect in connected modules."
+    ],
+    "notes": [
+        "Topic status is updated during the lecture completion Class Out workflow.",
+        "Teachers select Subject Index, Topics, Sub Topics, and Teaching Aid details before submission.",
+        "Updated topic status is reflected in Lecture Planner.",
+        "Updated topic status is connected with Teacher Logbook.",
+        "Completed syllabus information is reflected in Student and Parent Syllabus Tracking.",
+        "Topic status updates help maintain accurate curriculum coverage."
+    ],
+    "faq": [
+        {
+            "question": "What is Update Topic Status?",
+            "answer": "Update Topic Status allows users to update whether lecture topics and sub-topics are completed."
+        },
+        {
+            "question": "Who can update topic status?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can update topic status."
+        },
+        {
+            "question": "When should topic status be updated?",
+            "answer": "Topic status should be updated after completing a lecture through the Class Out workflow."
+        },
+        {
+            "question": "Where does topic status update happen?",
+            "answer": "Topic status is updated through the lecture completion popup opened from Class Out."
+        },
+        {
+            "question": "What can be updated in topic status?",
+            "answer": "Users can update completion status of Topics and Sub Topics."
+        },
+        {
+            "question": "Does topic status update affect Syllabus Tracking?",
+            "answer": "Yes. Updated topic status contributes to Student and Parent Syllabus Tracking."
+        },
+        {
+            "question": "Does topic status update affect Logbook?",
+            "answer": "Yes. Lecture completion details are reflected in Teacher Logbook."
+        },
+        {
+            "question": "Can teachers update all topic statuses?",
+            "answer": "No. Teachers can update topic status only for assigned classes and subjects."
+        },
+        {
+            "question": "Why is updated topic status not visible?",
+            "answer": "Verify that the update was submitted successfully and the connected modules are synchronized."
+        },
+        {
+            "question": "Why is topic status important?",
+            "answer": "Topic status helps track syllabus completion and curriculum coverage."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to update topic status.",
+            "solution": "Verify lecture availability, Subject Index assignment, and user permissions."
+        },
+        {
+            "issue": "Topics are not available for selection.",
+            "solution": "Verify that Subject Index contains topics and sub-topics for the lecture."
+        },
+        {
+            "issue": "Updated status is not reflected.",
+            "solution": "Verify that the lecture completion details were submitted successfully."
+        },
+        {
+            "issue": "Teacher cannot update topic status.",
+            "solution": "Verify teacher assignment and Lecture Planner access permissions."
+        },
+        {
+            "issue": "Student syllabus progress is not updated.",
+            "solution": "Verify that topic status updates are saved correctly."
+        }
+    ],
+    "related_actions": [
+        "View Topic Tracking",
+        "View Lecture Planner",
+        "View Lecture Content",
+        "Mark Topic as Completed",
+        "Mark Sub Topic as Completed",
+        "Add Teaching Aid Details",
+        "View Logbook",
+        "View Syllabus Tracking"
+    ]
+}

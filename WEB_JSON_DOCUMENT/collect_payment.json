@@ -1,0 +1,167 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_collection.collect_payment",
+    "module": "Fees Collection",
+    "feature": "Collect Payments",
+    "action": "Collect Payments",
+    "summary": "Collect fee payments (Regular, Consolidated, and Arrears) from students using various payment modes.",
+    "purpose": "Enables administrators and authorized staff to record cash, UPI, cheque, or PDC payments, utilize credit balances, and update remaining balances.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the Fee Collection permission.",
+        "The student must have outstanding fees to pay."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open payment Collection Option",
+            "description": "Locate the student in the Fees Collection list, open their details page, and select either 'Payment Mode Wise' (to pay multiple fees) or click 'Pay Remaining Fee' under a specific fee head card."
+        },
+        {
+            "step": 2,
+            "title": "Use Credit Amount",
+            "description": "If the student has available credit, optionally select the 'Use Credit Amount' checkbox to auto-deduct outstanding fees from credit."
+        },
+        {
+            "step": 3,
+            "title": "Select Payment Mode and Deposite Account",
+            "description": "Select the Payment Type (Cash, UPI, Cheque, or PDC Cheque). For non-cash payments, select the linked receiving Bank Account from the dropdown."
+        },
+        {
+            "step": 4,
+            "title": "Enter Mode-Specific Fields",
+            "description": "For UPI: Input the mandatory Transaction ID. For Cheque and PDC Cheque: Input the Bank Name and Cheque Number (exactly 6 digits)."
+        },
+        {
+            "step": 5,
+            "title": "Set Payment Amount and Submit",
+            "description": "Enter the Amount to Pay. The system defaults to the outstanding balance. Click Submit to record the payment, generate a receipt, and update the ledger."
+        }
+    ],
+    "validation": [
+        "Transaction ID is mandatory for UPI payments.",
+        "Bank Name is mandatory for Cheque and PDC Cheque payments.",
+        "Cheque Number is mandatory for Cheque and PDC Cheque and must contain exactly 6 digits.",
+        "Users cannot enter a payment amount greater than the outstanding balance for that fee.",
+        "Bank Account Selection is required for all non-cash payment methods."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Collection module, verify dependent modules: User Management (Student Profile), Fees Configuration, Offers & Discounts, and Accounting / Ledger Invoices.",
+        "Cheque and PDC Cheque payments will initially set the transaction status to Pending, keeping the outstanding amount unchanged until the instrument is cleared."
+    ],
+    "notes": [
+        "Carry Forward Restriction: If the student has carry forwarded pending amounts, regular fee payment buttons are disabled.",
+        "Old Pending Restriction: Users must clear the Old Pending Amount before paying Regular Fees. Regular Fee buttons are enabled only after clearing the old pending balance.",
+        "Present Parent Mode Restriction: Parents cannot pay remaining fees or old pending amounts.",
+        "Payment Mode Wise button filters fees to display only those linked to the selected bank account and payment method.",
+        "Pay Remaining Fee button defaults the payment to that specific fee's outstanding balance, showing only configured payment types and linked deposit bank accounts."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin collect payments?",
+            "answer": "Yes, School master Admin can collect payments."
+        },
+        {
+            "question": "Can Teacher collect payments?",
+            "answer": "No, Teacher cannot collect payments."
+        },
+        {
+            "question": "Can Class Teacher collect payments?",
+            "answer": "No, Class Teacher cannot collect payments."
+        },
+        {
+            "question": "Can Authorized Staff collect payments?",
+            "answer": "Yes, Authorized Staff with Fee Collection permission can collect payments."
+        },
+        {
+            "question": "Can Students collect payments?",
+            "answer": "No, Students cannot collect payments."
+        },
+        {
+            "question": "Can Parents collect payments?",
+            "answer": "No, Parents cannot collect payments."
+        },
+        {
+            "question": "What payment methods are supported in the system?",
+            "answer": "Cash, UPI, Cheque, or PDC Cheque are supported, depending on the Fee Configuration."
+        },
+        {
+            "question": "When is the 'Use Credit Amount' checkbox visible?",
+            "answer": "It is visible only if the student has available credit in their account. Selecting it deducts the payment amount from their credit."
+        },
+        {
+            "question": "What is the validation rule for cheque numbers?",
+            "answer": "The cheque number must be a numeric field and contain exactly 6 digits."
+        },
+        {
+            "question": "Can I collect a payment that is higher than the outstanding balance?",
+            "answer": "No, the system validates that you cannot enter a payment amount greater than the outstanding balance for that specific fee."
+        },
+        {
+            "question": "What is the difference between 'Payment Mode Wise' and 'Pay Remaining Fee'?",
+            "answer": "'Payment Mode Wise' allows paying multiple fees linked to a selected bank account and method. 'Pay Remaining Fee' is located under a specific fee card and is used to pay the outstanding balance for that specific fee only."
+        },
+        {
+            "question": "What is the Carry Forward Restriction?",
+            "answer": "If a student has a carry forwarded pending amount, regular fee payment buttons are disabled."
+        },
+        {
+            "question": "What is the Old Pending Restriction?",
+            "answer": "Users must clear the student's Old Pending Amount first before they can pay Regular Fees. Regular Fee buttons enable after clearing."
+        },
+        {
+            "question": "Can parents pay remaining fees in Parent Mode?",
+            "answer": "No, parents cannot pay remaining fees or old pending amounts directly due to the Present Parent Mode Restriction."
+        },
+        {
+            "question": "Is Transaction ID mandatory for UPI payments?",
+            "answer": "Yes, entering a Transaction ID is required for UPI validation."
+        },
+        {
+            "question": "Are cheque payments completed immediately?",
+            "answer": "No, Cheque and PDC Cheque payments are marked as Pending, and the outstanding balance remains unchanged until they are cleared."
+        },
+        {
+            "question": "What happens after a payment is successfully submitted?",
+            "answer": "The payment is recorded, a receipt is generated, the remaining balance is updated, and the user is redirected to the list page."
+        },
+        {
+            "question": "Can I choose any bank account for deposit during payment?",
+            "answer": "No, for non-cash payment methods, you must choose from the receiving bank accounts linked to that specific fee configuration."
+        },
+        {
+            "question": "What changes must be verified in User Management if Fees Collection is modified?",
+            "answer": "Verify Standard, Division, GR Number, Roll Number, and Parent details in the Student Profile."
+        },
+        {
+            "question": "What changes must be verified in Fees Configuration if Fees Collection is modified?",
+            "answer": "Verify Payment Methods, Late Fee calculations, and Deposit Bank Accounts."
+        },
+        {
+            "question": "What changes must be verified in Offers & Discounts if Fees Collection is modified?",
+            "answer": "Verify applied Offers, Discounts, and fee calculations."
+        },
+        {
+            "question": "What changes must be verified in Accounting/Ledger Invoices if Fees Collection is modified?",
+            "answer": "Verify payment entries, ledger updates, and invoice generation."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Regular Fee payment buttons are disabled for a student.",
+            "solution": "Check if the student has carry-forwarded pending amounts or old outstanding balances. Clear the Old Pending Amount first."
+        },
+        {
+            "issue": "Bank account dropdown is empty for a non-cash payment.",
+            "solution": "Ensure that the selected fee category has deposit bank accounts correctly linked in Fees Configuration, and that those accounts are Active."
+        }
+    ],
+    "related_actions": [
+        "View Fees Collection List",
+        "Clear Pending Cheques",
+        "Authorize Wave-Off"
+    ]
+}

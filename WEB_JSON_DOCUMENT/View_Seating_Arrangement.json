@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.seating_arrangement.view",
+    "module": "Exam Management",
+    "feature": "Seating Arrangement",
+    "action": "View Seating Arrangement",
+    "summary": "View the seating arrangements created for an examination, including classroom assignments, student capacity, standard, division, and roll number ranges.",
+    "purpose": "Allows authorized users to review existing seating arrangements, verify student classroom assignments, and access available management actions before the examination.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to view seating arrangements.",
+        "At least one seating arrangement must exist.",
+        "The examination must be available.",
+        "The academic year must be active.",
+        "A Teacher can view seating arrangements only for the standards assigned to them.",
+        "A Class Teacher can view seating arrangements only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Seating Arrangement",
+            "description": "Navigate to the Exam Management module and open the Seating Arrangement screen."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Choose the examination whose seating arrangements need to be viewed."
+        },
+        {
+            "step": 3,
+            "title": "View Seating Arrangement List",
+            "description": "The system displays all seating arrangements created for the selected examination."
+        },
+        {
+            "step": 4,
+            "title": "Review Arrangement Details",
+            "description": "View classroom name, student capacity, standard, division, and assigned roll number range for each seating arrangement."
+        },
+        {
+            "step": 5,
+            "title": "Search or Filter Arrangements",
+            "description": "Use the available search or filter options to quickly locate a specific seating arrangement if supported by the application."
+        },
+        {
+            "step": 6,
+            "title": "Perform Available Actions",
+            "description": "Use the available actions such as Edit or Delete based on your permissions."
+        }
+    ],
+    "validation": [
+        "The selected examination must exist.",
+        "Only authorized users can access seating arrangements.",
+        "The displayed seating arrangements must belong to the selected examination.",
+        "Available management actions depend on the user's assigned permissions.",
+        "Only active seating arrangements are displayed according to the application's configuration."
+    ],
+    "warnings": [
+        "Viewing seating arrangements does not modify examination data.",
+        "Verify classroom assignments before the examination begins.",
+        "Ensure there are no duplicate roll number ranges across classrooms.",
+        "Review classroom capacities to avoid student allocation issues.",
+        "Only authorized users should access examination seating information."
+    ],
+    "notes": [
+        "The Seating Arrangement screen provides a complete overview of examination room allocations.",
+        "Each arrangement displays the assigned classroom, capacity, standard, division, and roll number range.",
+        "Users can access Edit and Delete actions directly from the seating arrangement list if permitted.",
+        "The displayed information reflects the latest saved seating arrangements.",
+        "Seating arrangements help organize students efficiently during examinations."
+    ],
+    "faq": [
+        {
+            "question": "What is View Seating Arrangement?",
+            "answer": "It allows users to view all seating arrangements created for a selected examination."
+        },
+        {
+            "question": "Who can view seating arrangements?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can view seating arrangements."
+        },
+        {
+            "question": "What information is displayed in the seating arrangement?",
+            "answer": "The seating arrangement displays the classroom, student capacity, standard, division, and assigned roll number range."
+        },
+        {
+            "question": "Can I view seating arrangements for different examinations?",
+            "answer": "Yes. Users can select different examinations to view their corresponding seating arrangements."
+        },
+        {
+            "question": "Can I search for a seating arrangement?",
+            "answer": "Yes. Search or filter options can be used if they are available in the application."
+        },
+        {
+            "question": "Can I edit a seating arrangement from this screen?",
+            "answer": "Yes. Users with the required permissions can edit seating arrangements directly from the list."
+        },
+        {
+            "question": "Can I delete a seating arrangement from this screen?",
+            "answer": "Yes. Authorized users can delete eligible seating arrangements using the available Delete action."
+        },
+        {
+            "question": "Does viewing a seating arrangement modify any data?",
+            "answer": "No. Viewing seating arrangements is a read-only operation."
+        },
+        {
+            "question": "Why can't I see any seating arrangements?",
+            "answer": "Verify that seating arrangements have been created for the selected examination and that the correct examination is selected."
+        },
+        {
+            "question": "What should I verify while reviewing seating arrangements?",
+            "answer": "Verify classroom assignments, student capacity, standard, division, and roll number ranges to ensure the seating plan is accurate."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "No seating arrangements are displayed.",
+            "solution": "Verify that seating arrangements have been created for the selected examination."
+        },
+        {
+            "issue": "The required seating arrangement cannot be found.",
+            "solution": "Use the available search or filter options and verify the selected examination."
+        },
+        {
+            "issue": "The Edit or Delete actions are missing.",
+            "solution": "These actions are available only to users with the required permissions."
+        },
+        {
+            "issue": "Displayed seating information is outdated.",
+            "solution": "Refresh the Seating Arrangement screen to load the latest saved information."
+        },
+        {
+            "issue": "Access denied while viewing seating arrangements.",
+            "solution": "Confirm that your account has permission to access the Seating Arrangement module."
+        }
+    ],
+    "related_actions": [
+        "Create Seating Arrangement",
+        "Edit Seating Arrangement",
+        "Delete Seating Arrangement",
+        "View Exam Timetable",
+        "Generate Final Exam Marksheet"
+    ]
+}

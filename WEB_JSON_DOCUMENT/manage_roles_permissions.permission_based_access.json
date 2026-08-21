@@ -1,0 +1,247 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.permission_based_access",
+    "module": "Manage Roles & Permissions",
+    "feature": "Access Control",
+    "action": "Permission Based Access",
+    "summary": "Controls access to Roles & Permissions actions based on assigned permissions.",
+    "purpose": "Ensures only authorized users can create roles, update permissions, delete roles, and perform sensitive role management operations.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Assigned Permissions"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User role and permission mapping must exist.",
+        "Permission configuration must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Required Permission Available",
+            "result": "User can perform the permitted action."
+        },
+        {
+            "condition": "Required Permission Not Available",
+            "result": "Action access is restricted."
+        }
+    ],
+    "permission_mapping": [
+        {
+            "action": "View Roles & Permissions",
+            "permission_required": "Role View Permission",
+            "description": "Allows users to access role list and permission details."
+        },
+        {
+            "action": "Add Role",
+            "permission_required": "Role Create Permission",
+            "description": "Allows users to create new custom roles."
+        },
+        {
+            "action": "Edit Role Permissions",
+            "permission_required": "Permission Update Permission",
+            "description": "Allows users to modify role permission configuration."
+        },
+        {
+            "action": "Delete Role",
+            "permission_required": "Permission Delete Permission",
+            "description": "Allows users to delete custom roles."
+        },
+        {
+            "action": "Reset Roles",
+            "permission_required": "Master Admin Access",
+            "description": "Allows users to restore default role configurations."
+        }
+    ],
+    "permission_controlled_actions": [
+        {
+            "action": "View Role List",
+            "required_permission": "Role View Permission",
+            "allowed_operations": [
+                "View available roles",
+                "Select roles",
+                "View assigned permissions"
+            ]
+        },
+        {
+            "action": "Create Role",
+            "required_permission": "Role Create Permission",
+            "allowed_operations": [
+                "Open Add New Role",
+                "Configure permissions",
+                "Create custom role"
+            ]
+        },
+        {
+            "action": "Update Permissions",
+            "required_permission": "Permission Update Permission",
+            "allowed_operations": [
+                "Edit module permissions",
+                "Edit feature permissions",
+                "Edit action permissions"
+            ]
+        },
+        {
+            "action": "Delete Role",
+            "required_permission": "Permission Delete Permission",
+            "allowed_operations": [
+                "Delete custom roles",
+                "Remove role configuration"
+            ]
+        },
+        {
+            "action": "Reset Default Roles",
+            "required_permission": "Master Admin Access",
+            "allowed_operations": [
+                "Reset all default roles",
+                "Reset single role"
+            ]
+        }
+    ],
+    "permission_validation_flow": [
+        {
+            "step": 1,
+            "title": "User Opens Module",
+            "description": "System identifies logged-in user's assigned permissions."
+        },
+        {
+            "step": 2,
+            "title": "Check Action Permission",
+            "description": "System validates permission required for requested action."
+        },
+        {
+            "step": 3,
+            "title": "Allow or Restrict Action",
+            "description": "System provides access based on permission availability."
+        },
+        {
+            "step": 4,
+            "title": "Execute Authorized Operation",
+            "description": "User performs action if validation succeeds."
+        }
+    ],
+    "ui_permission_behavior": [
+        {
+            "condition": "Permission Available",
+            "result": [
+                "Action button displayed.",
+                "User can perform operation."
+            ]
+        },
+        {
+            "condition": "Permission Missing",
+            "result": [
+                "Action hidden or disabled.",
+                "Operation cannot be performed."
+            ]
+        }
+    ],
+    "api_permission_validation": {
+        "required": true,
+        "rules": [
+            "Backend must validate permissions.",
+            "Unauthorized API requests must be rejected.",
+            "Frontend visibility should not be the only security layer."
+        ]
+    },
+    "security_rules": [
+        "Users should access only assigned capabilities.",
+        "Role creation requires explicit permission.",
+        "Permission updates require higher authorization.",
+        "Role deletion requires delete access.",
+        "Reset operations require Master Admin access."
+    ],
+    "validation": [
+        "Permission must be checked before every restricted action.",
+        "User role mapping should be valid.",
+        "Permission changes should reflect correctly.",
+        "Unauthorized users should not bypass restrictions.",
+        "API and UI permissions should remain synchronized."
+    ],
+    "warnings": [
+        "Incorrect permission assignment may expose sensitive features.",
+        "Frontend-only permission checks are insufficient.",
+        "Permission changes may immediately affect user access.",
+        "Reset permissions should be limited to trusted users."
+    ],
+    "notes": [
+        "Permission Based Access controls the entire Roles & Permissions module.",
+        "Different actions require different permissions.",
+        "Sensitive operations require higher-level access.",
+        "Role permissions define available system capabilities.",
+        "All restricted actions require validation."
+    ],
+    "faq": [
+        {
+            "question": "What is Permission Based Access?",
+            "answer": "It controls access to Roles & Permissions features according to assigned permissions."
+        },
+        {
+            "question": "Who can create roles?",
+            "answer": "Users with Role Create Permission can create roles."
+        },
+        {
+            "question": "Who can edit role permissions?",
+            "answer": "Users with Permission Update Permission can edit permissions."
+        },
+        {
+            "question": "Who can delete roles?",
+            "answer": "Users with Permission Delete Permission can delete custom roles."
+        },
+        {
+            "question": "Who can reset default roles?",
+            "answer": "Only users with Master Admin Access can reset roles."
+        },
+        {
+            "question": "Can users access actions without permission?",
+            "answer": "No, restricted actions are blocked."
+        },
+        {
+            "question": "Are frontend checks enough for security?",
+            "answer": "No, backend permission validation is required."
+        },
+        {
+            "question": "Why is an action not visible?",
+            "answer": "Verify whether the required permission is assigned."
+        },
+        {
+            "question": "Do permission updates affect users?",
+            "answer": "Yes, updated role permissions can change user access."
+        },
+        {
+            "question": "Can unauthorized API calls update permissions?",
+            "answer": "No, backend validation should reject unauthorized requests."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot access Roles & Permissions module.",
+            "solution": "Verify Role View Permission."
+        },
+        {
+            "issue": "Add Role button is missing.",
+            "solution": "Verify Role Create Permission."
+        },
+        {
+            "issue": "Edit permission option is unavailable.",
+            "solution": "Verify Permission Update Permission."
+        },
+        {
+            "issue": "Delete role option is unavailable.",
+            "solution": "Verify Permission Delete Permission."
+        },
+        {
+            "issue": "Reset option is unavailable.",
+            "solution": "Verify Master Admin Access."
+        }
+    ],
+    "related_actions": [
+        "View Roles & Permissions",
+        "Add New Role",
+        "Edit Role Permissions",
+        "Delete Role",
+        "Reset Default Roles",
+        "OTP Verification",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

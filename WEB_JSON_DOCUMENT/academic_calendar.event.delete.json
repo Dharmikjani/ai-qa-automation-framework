@@ -1,0 +1,115 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.event.delete",
+    "module": "Academic Calendar",
+    "feature": "Event Management",
+    "action": "Delete Event",
+    "summary": "Delete an existing calendar event from the school calendar.",
+    "purpose": "Allows administrators to remove cancelled or incorrect event schedules, keeping the calendar clean.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to delete events.",
+        "The event must exist in the system.",
+        "A Teacher can delete events only for the standards assigned to them.",
+        "A Class Teacher can delete events only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Identify Creation Source",
+            "description": "Verify whether the event was created from Sidebar or the Academics module."
+        },
+        {
+            "step": 2,
+            "title": "Navigate to Interface",
+            "description": "Open Sidebar → Academic Calendar if Sidebar-created, or Academics → Academic Calendar if Academics-created."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Select the event on the calendar and click the Delete button."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Deletion",
+            "description": "Confirm the prompt to permanently delete the event."
+        }
+    ],
+    "validation": [
+        "Delete source validation: The deletion interface must match the creation source.",
+        "User confirmation must be provided."
+    ],
+    "warnings": [
+        "Deleting an event is permanent and cannot be undone.",
+        "If you attempt to delete a Sidebar event from Academics calendar, the delete option will be restricted."
+    ],
+    "notes": [
+        "Deleting an event removes it from the Planner, Custom Calendar, and Upcoming Schedules for all mapped users."
+    ],
+    "faq": [
+        {
+            "question": "Can I delete a calendar event from any calendar screen?",
+            "answer": "No, it must be deleted from the same location it was created (either Sidebar or Academics calendar)."
+        },
+        {
+            "question": "Who can delete calendar events?",
+            "answer": "Authorized school staff and administrators with event delete privileges."
+        },
+        {
+            "question": "What happens if I try to delete a Sidebar event in Academics?",
+            "answer": "The delete button will not be active or will be hidden, and the system will block the operation."
+        },
+        {
+            "question": "Is deletion immediate?",
+            "answer": "Yes, once confirmed, the event is deleted from the database and calendar screens immediately."
+        },
+        {
+            "question": "Does deleting an event notify students?",
+            "answer": "The event disappears from their planner and schedules, and notification may be triggered depending on configuration."
+        },
+        {
+            "question": "Can I cancel a delete request?",
+            "answer": "Yes, clicking 'Cancel' in the confirmation prompt stops the deletion."
+        },
+        {
+            "question": "Does it delete history of past events?",
+            "answer": "Yes, if you delete a past event, it is removed from the calendar history."
+        },
+        {
+            "question": "Why is the delete button missing?",
+            "answer": "Check if you have correct permissions, and ensure you are using the correct calendar entry path (Sidebar vs Academics)."
+        },
+        {
+            "question": "Does it impact other calendars?",
+            "answer": "Yes, it removes the event from Planner, Custom Calendar, and Upcoming Schedules."
+        },
+        {
+            "question": "Can I delete multiple events at once?",
+            "answer": "No, events must be deleted individually."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is not available in Sidebar → Academic Calendar.",
+            "solution": "The event was likely created in Academics → Academic Calendar. Navigate there to delete it."
+        },
+        {
+            "issue": "Delete button is not available in Academics → Academic Calendar.",
+            "solution": "The event was likely created in Sidebar → Academic Calendar. Navigate there to delete it."
+        },
+        {
+            "issue": "Delete operation failed.",
+            "solution": "Verify network connection and check that the event still exists in the system."
+        }
+    ],
+    "related_actions": [
+        "Add Event",
+        "Edit Event",
+        "View Academic Calendar"
+    ]
+}

@@ -1,0 +1,119 @@
+{
+    "application": "WEB_APP",
+    "code": "id.card.impact_analysis",
+    "module": "ID Card",
+    "feature": "Change Impact Analysis",
+    "action": "ID Card Assignment Verification (Future Flow)",
+    "summary": "Guidelines for verifying that ID card designs are correctly mapped to users if a direct assignment feature is added in the future.",
+    "purpose": "Ensures forward compatibility and accurate data mapping for upcoming system enhancements.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "Changes have been made to ID card designs or assignment logic."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Identify Changes",
+            "description": "Note any new templates saved or modifications made to assignment flows."
+        },
+        {
+            "step": 2,
+            "title": "Simulate Generation",
+            "description": "Generate a test batch of student and teacher ID cards."
+        },
+        {
+            "step": 3,
+            "title": "Verify Design Matching",
+            "description": "Confirm that the PDF outputs exactly match the designs assigned to those specific users or groups."
+        }
+    ],
+    "validation": [
+        "The generated PDF must strictly adhere to the saved backend template configuration."
+    ],
+    "warnings": [
+        "If assignment logic fails, students may receive teacher designs or vice versa."
+    ],
+    "notes": [
+        "This is an anticipatory test for future system scaling."
+    ],
+    "faq": [
+        {
+            "question": "What is ID Card Assignment Flow?",
+            "answer": "It is a planned future feature that may allow specific designs to be assigned to specific groups rather than globally."
+        },
+        {
+            "question": "Why do I need to verify this?",
+            "answer": "To ensure that when the feature is rolled out, students and teachers receive the correct branding."
+        },
+        {
+            "question": "How do I verify the design is correct?",
+            "answer": "Generate a test PDF and visually inspect it against the template you selected."
+        },
+        {
+            "question": "Who performs this verification?",
+            "answer": "Administrators or QA staff testing the ID Card module changes."
+        },
+        {
+            "question": "What happens if a student gets a teacher design?",
+            "answer": "This indicates a mapping error in the backend logic that needs to be reported."
+        },
+        {
+            "question": "Does this impact current generation?",
+            "answer": "Currently, generation relies on global defaults. This rule is to safeguard future feature logic."
+        },
+        {
+            "question": "Can I assign multiple designs right now?",
+            "answer": "No, currently the system uses the one template you save for students and one for teachers."
+        },
+        {
+            "question": "Will I be notified when the assignment flow is implemented?",
+            "answer": "Yes, feature updates are typically communicated via release notes."
+        },
+        {
+            "question": "How long does verification take?",
+            "answer": "Only a few minutes to generate a PDF and visually review it."
+        },
+        {
+            "question": "Is this a technical IT task?",
+            "answer": "No, it is a simple functional verification any administrator can perform."
+        },
+        {
+            "question": "I am a Student. Can I id card assignment verification (future flow)?",
+            "answer": "No, Students do not have access to id card assignment verification (future flow)."
+        },
+        {
+            "question": "I am a Parent. Can I id card assignment verification (future flow)?",
+            "answer": "No, Parents do not have access to id card assignment verification (future flow)."
+        },
+        {
+            "question": "I am a Teacher. Can I id card assignment verification (future flow)?",
+            "answer": "No, Teachers do not have access to id card assignment verification (future flow)."
+        },
+        {
+            "question": "I am a Class teacher. Can I id card assignment verification (future flow)?",
+            "answer": "No, Class teachers do not have access to id card assignment verification (future flow)."
+        },
+        {
+            "question": "I am a School master Admin. Can I id card assignment verification (future flow)?",
+            "answer": "Yes, School master Admins have access to id card assignment verification (future flow)."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I id card assignment verification (future flow)?",
+            "answer": "Yes, Authorized Admin Staffs have access to id card assignment verification (future flow)."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The generated card does not match the saved design.",
+            "solution": "Ensure you clicked 'Save' after selecting the template. If it still fails, report the bug."
+        }
+    ],
+    "related_actions": [
+        "Select and Save Template",
+        "Generate Student ID Cards",
+        "Generate Teacher ID Cards"
+    ]
+}

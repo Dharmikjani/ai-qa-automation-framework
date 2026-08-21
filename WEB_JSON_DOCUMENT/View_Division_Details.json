@@ -1,0 +1,174 @@
+{
+  "application": "WEB_APP",
+  "code": "division.details.view",
+  "module": "Manage Division",
+  "feature": "Manage Division",
+  "action": "View Division Details",
+  "summary": "View complete information about a selected division, including its academic configuration, timings, assigned subjects, class teacher, and student capacity.",
+  "purpose": "Allows authorized users to review the complete configuration of a division, helping administrators verify academic assignments, schedules, and overall division setup.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view division details.",
+    "The division must already exist.",
+    "The division must be available in the Manage Division Dashboard.",
+    "The user must have access to the selected division."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Locate the Division",
+      "description": "Browse or search for the required division from the dashboard."
+    },
+    {
+      "step": 3,
+      "title": "Click View Details",
+      "description": "Select the View Division Details action for the chosen division."
+    },
+    {
+      "step": 4,
+      "title": "Review Division Information",
+      "description": "View the complete division configuration including academic details, timings, subjects, class teacher, and maximum student capacity."
+    }
+  ],
+  "validation": [
+    "The division must exist.",
+    "Only authorized users can view division details.",
+    "The displayed information should match the selected division.",
+    "All configured division information should be displayed correctly."
+  ],
+  "warnings": [
+    "Division information is displayed in read-only mode.",
+    "Only users with the required permissions can access division details.",
+    "The displayed information reflects the current division configuration.",
+    "Sensitive academic information should be accessed only by authorized users."
+  ],
+  "notes": [
+    "The View Division Details window provides a complete overview of the selected division.",
+    "Monday to Friday and Saturday timings are displayed separately.",
+    "The information displayed reflects the latest saved division configuration.",
+    "Viewing division details does not modify any division information."
+  ],
+  "faq": [
+    {
+      "question": "What is View Division Details?",
+      "answer": "It allows users to view the complete configuration of a selected division."
+    },
+    {
+      "question": "Who can view division details?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can view division details."
+    },
+    {
+      "question": "What information is displayed?",
+      "answer": "The page displays Division Name, Standard, Shift Type, Slot, Monday to Friday Timing, Saturday Timing, Assigned Subjects, Class Teacher, and Maximum Student Capacity."
+    },
+    {
+      "question": "Can I view the assigned Class Teacher?",
+      "answer": "Yes. The assigned Class Teacher is displayed in the division details."
+    },
+    {
+      "question": "Can I view the assigned subjects?",
+      "answer": "Yes. All subjects assigned to the division are displayed."
+    },
+    {
+      "question": "Are division timings displayed?",
+      "answer": "Yes. Monday to Friday Timing and Saturday Timing are displayed separately."
+    },
+    {
+      "question": "Can I view the Maximum Student Capacity?",
+      "answer": "Yes. The configured Maximum Student Capacity is displayed."
+    },
+    {
+      "question": "Can I edit the information from the View Details page?",
+      "answer": "No. The View Division Details page is intended only for reviewing the division configuration."
+    },
+    {
+      "question": "Does viewing division details change any information?",
+      "answer": "No. Viewing division details does not modify the division configuration."
+    },
+    {
+      "question": "Why can't I view a division?",
+      "answer": "Verify that the division exists and that your account has permission to access division details."
+    },
+    {
+      "question": "Can School Master Admin view Division Details?",
+      "answer": "Yes. School Master Admin can view Division Details."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Division Details?",
+      "answer": "Yes. Authorized Admin Staff can view Division Details if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view Division Details?",
+      "answer": "No. Teachers cannot view Division Details."
+    },
+    {
+      "question": "Can Class Teacher view Division Details?",
+      "answer": "No. Class Teachers cannot view Division Details."
+    },
+    {
+      "question": "Can Student view Division Details?",
+      "answer": "No. Students cannot view Division Details."
+    },
+    {
+      "question": "Can Parent view Division Details?",
+      "answer": "No. Parents cannot view Division Details."
+    },
+    {
+      "question": "Can I view the assigned Class Teacher in Division Details?",
+      "answer": "Yes. The assigned Class Teacher is displayed in the Division Details."
+    },
+    {
+      "question": "Can I view the assigned Subjects in Division Details?",
+      "answer": "Yes. All assigned Subjects for the Division are displayed."
+    },
+    {
+      "question": "Can I view the Maximum Student Capacity of a Division?",
+      "answer": "Yes. The configured Maximum Student Capacity is displayed in the Division Details."
+    },
+    {
+      "question": "Can I edit the Division from the View Division Details page?",
+      "answer": "No. The View Division Details page is read-only and is intended only for reviewing the Division configuration."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to open division details.",
+      "solution": "Verify that the selected division exists and that you have permission to view it."
+    },
+    {
+      "issue": "Some division information is missing.",
+      "solution": "Ensure the division has been configured completely and refresh the page."
+    },
+    {
+      "issue": "Incorrect division information is displayed.",
+      "solution": "Refresh the dashboard and verify that the latest changes have been saved."
+    },
+    {
+      "issue": "Assigned Subjects or Class Teacher are not displayed.",
+      "solution": "Verify that these details have been configured for the selected division."
+    },
+    {
+      "issue": "Access denied while viewing division details.",
+      "solution": "Contact the system administrator to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

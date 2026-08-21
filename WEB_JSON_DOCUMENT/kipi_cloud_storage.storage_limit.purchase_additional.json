@@ -1,0 +1,155 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.storage_limit.purchase_additional",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Limit and Subscription",
+    "action": "Purchase Additional Storage",
+    "summary": "Purchase additional storage capacity when the available storage limit is insufficient for uploading and managing files.",
+    "purpose": "Allows users to increase available storage capacity by purchasing additional storage according to their requirements.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have an active storage plan.",
+        "The current available storage capacity must be insufficient or additional storage must be required.",
+        "Additional storage purchase options must be available in the system.",
+        "The user must have permission to purchase additional storage.",
+        "A Teacher can purchase additional storage only for their available personal storage if allowed by the system.",
+        "Authorized Staff can purchase additional storage only according to assigned storage access and subscription rules.",
+        "School master Admin can purchase additional storage according to institute storage requirements."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "View Storage Usage",
+            "description": "Check current storage capacity, used storage, and remaining available storage."
+        },
+        {
+            "step": 3,
+            "title": "Open Additional Storage Purchase",
+            "description": "Select the option to purchase additional storage capacity."
+        },
+        {
+            "step": 4,
+            "title": "Select Storage Plan",
+            "description": "Choose the required additional storage plan according to available options."
+        },
+        {
+            "step": 5,
+            "title": "Review Purchase Details",
+            "description": "Verify selected storage capacity, plan details, and applicable charges before proceeding."
+        },
+        {
+            "step": 6,
+            "title": "Complete Purchase",
+            "description": "Complete the payment or purchase process according to the available system flow."
+        },
+        {
+            "step": 7,
+            "title": "Verify Updated Storage Limit",
+            "description": "Confirm that the additional storage capacity is added successfully."
+        }
+    ],
+    "validation": [
+        "The user must have permission to purchase additional storage.",
+        "A valid storage plan must be selected.",
+        "Purchase details must be verified before completion.",
+        "Payment or purchase confirmation must be completed successfully.",
+        "Storage limit must update after successful purchase."
+    ],
+    "warnings": [
+        "Additional storage purchase increases available capacity but does not change existing permissions.",
+        "Users should verify selected storage capacity before purchase.",
+        "Storage availability depends on the active subscription plan.",
+        "Additional storage cannot be used until purchase completion is confirmed."
+    ],
+    "notes": [
+        "KIPI Cloud Storage provides storage capacity based on available storage plans.",
+        "Users can purchase additional storage when existing capacity is exhausted.",
+        "Additional storage can be used for images, PDF documents, videos, and supported files.",
+        "Storage usage is automatically updated after successful purchase.",
+        "Teacher Personal Storage and Institute Storage storage limits may be managed separately.",
+        "Storage purchase does not provide access to restricted files or folders.",
+        "Permissions and storage capacity are separate controls."
+    ],
+    "faq": [
+        {
+            "question": "What is Purchase Additional Storage?",
+            "answer": "It allows users to increase available KIPI Cloud Storage capacity by purchasing extra storage."
+        },
+        {
+            "question": "Why is additional storage required?",
+            "answer": "Additional storage is required when available capacity is insufficient for uploading and managing files."
+        },
+        {
+            "question": "Who can purchase additional storage?",
+            "answer": "Users with required purchase permission can purchase additional storage according to system rules."
+        },
+        {
+            "question": "Does purchasing storage provide file access?",
+            "answer": "No. Storage capacity and file access permissions are separate."
+        },
+        {
+            "question": "What happens after purchasing additional storage?",
+            "answer": "The available storage capacity increases after successful purchase confirmation."
+        },
+        {
+            "question": "Can teachers purchase additional storage?",
+            "answer": "Yes, if the system allows teachers to manage and purchase their personal storage capacity."
+        },
+        {
+            "question": "Can School Admin purchase storage for the institute?",
+            "answer": "Yes. School Admin can purchase additional storage according to institute storage requirements."
+        },
+        {
+            "question": "Can additional storage be used for all file types?",
+            "answer": "Yes. Additional storage can be used for supported files such as images, PDFs, videos, and documents."
+        },
+        {
+            "question": "Does storage purchase remove permission restrictions?",
+            "answer": "No. Users still require appropriate permissions to access files and folders."
+        },
+        {
+            "question": "Why is additional storage not reflected after purchase?",
+            "answer": "Verify payment completion and refresh storage usage information."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Additional storage purchase option is not available.",
+            "solution": "Verify that the user has permission to purchase additional storage."
+        },
+        {
+            "issue": "Storage limit is not updated after purchase.",
+            "solution": "Verify purchase completion and refresh storage information."
+        },
+        {
+            "issue": "Purchase process fails.",
+            "solution": "Verify selected storage plan and payment details."
+        },
+        {
+            "issue": "User cannot use purchased storage.",
+            "solution": "Verify that the storage plan is activated successfully."
+        },
+        {
+            "issue": "Storage capacity is incorrect.",
+            "solution": "Check subscription status and storage calculation."
+        }
+    ],
+    "related_actions": [
+        "View Storage Limit and Usage",
+        "View Storage Dashboard",
+        "Upload Personal Storage File",
+        "Upload Institute Storage File",
+        "Storage Subscription Management",
+        "View Storage Permissions"
+    ]
+}

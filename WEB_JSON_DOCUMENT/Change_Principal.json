@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.principal.change",
+  "module": "Complete School Information",
+  "feature": "Principal Information",
+  "action": "Change Principal",
+  "summary": "Change the currently assigned Principal by assigning another eligible teacher or administrative staff member.",
+  "purpose": "Allows authorized users to replace the existing Principal with another eligible teacher or administrative staff member so that the school's Principal Information remains accurate and up to date.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Principal Information.",
+    "The school profile must already exist.",
+    "A Principal must already be assigned.",
+    "At least one eligible teacher or administrative staff member must be available for reassignment.",
+    "A School master Admin can change the Principal.",
+    "An Authorized Admin Staff member can change the Principal according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Principal Information",
+      "description": "Navigate to the Principal Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Change Principal",
+      "description": "Select the Change Principal option."
+    },
+    {
+      "step": 4,
+      "title": "Select New Principal",
+      "description": "Choose the eligible teacher or administrative staff member who will become the new Principal."
+    },
+    {
+      "step": 5,
+      "title": "Review Assignment",
+      "description": "Verify the selected person before confirming the change."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to replace the existing Principal with the selected person."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Principal Information.",
+    "A Principal must already be assigned.",
+    "The selected replacement must exist in the school records.",
+    "The Principal change should be saved successfully."
+  ],
+  "warnings": [
+    "Changing the Principal replaces the currently assigned Principal.",
+    "Verify the selected replacement before saving.",
+    "Only authorized users can change the Principal.",
+    "The updated Principal information becomes effective after it is successfully saved."
+  ],
+  "notes": [
+    "Only eligible teachers or administrative staff members can be assigned as the Principal.",
+    "The previous Principal is replaced after the change is confirmed.",
+    "The updated Principal information is reflected throughout the application.",
+    "Only authorized users can change the Principal.",
+    "The Principal assignment can be updated again whenever required."
+  ],
+  "faq": [
+    {
+      "question": "What is Change Principal?",
+      "answer": "It allows authorized users to replace the currently assigned Principal with another eligible person."
+    },
+    {
+      "question": "Who can change the Principal?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can change the Principal."
+    },
+    {
+      "question": "Who can be selected as the new Principal?",
+      "answer": "Any eligible teacher or administrative staff member available in the school records can be selected."
+    },
+    {
+      "question": "Can I replace the existing Principal?",
+      "answer": "Yes. Authorized users can replace the current Principal with another eligible person."
+    },
+    {
+      "question": "Is selecting a new Principal mandatory?",
+      "answer": "Yes. A replacement must be selected before saving the changes."
+    },
+    {
+      "question": "Can I review the new assignment before saving?",
+      "answer": "Yes. Users should review the selected replacement before confirming the change."
+    },
+    {
+      "question": "When does the new Principal become active?",
+      "answer": "The new Principal becomes active immediately after the changes are successfully saved."
+    },
+    {
+      "question": "Does changing the Principal delete the previous Principal's record?",
+      "answer": "No. Only the Principal assignment changes. The person's staff or teacher record remains unchanged."
+    },
+    {
+      "question": "Can I change the Principal again later?",
+      "answer": "Yes. Authorized users can update the Principal assignment whenever required."
+    },
+    {
+      "question": "Does changing the Principal update Complete School Information?",
+      "answer": "Yes. The Principal Information section displays the newly assigned Principal."
+    },
+    {
+      "question": "Can School Master Admin change the Principal?",
+      "answer": "Yes. School Master Admin has full permission to change the Principal."
+    },
+    {
+      "question": "Can Authorized Admin Staff change the Principal?",
+      "answer": "Yes. Authorized Admin Staff can change the Principal according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers change the Principal?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students change the Principal?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents change the Principal?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after changing the Principal?",
+      "answer": "The selected person becomes the new Principal, and the updated information is displayed throughout the application."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to change the Principal.",
+      "solution": "Verify that a valid replacement has been selected and that you have permission to manage Principal Information."
+    },
+    {
+      "issue": "Change Principal option is not available.",
+      "solution": "Verify that your account has permission to manage Principal Information."
+    },
+    {
+      "issue": "Updated Principal information is not displayed.",
+      "solution": "Refresh the page after successfully saving the changes."
+    },
+    {
+      "issue": "Access denied while changing the Principal.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Selected person cannot be assigned as the new Principal.",
+      "solution": "Ensure that the selected teacher or administrative staff member is eligible for Principal assignment."
+    }
+  ],
+  "related_actions": [
+    "Assign Principal",
+    "View Principal Information",
+    "View Teacher List",
+    "View Administrative Staff List",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

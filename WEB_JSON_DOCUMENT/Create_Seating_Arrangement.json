@@ -1,0 +1,166 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.seating_arrangement.create",
+    "module": "Exam Management",
+    "feature": "Seating Arrangement",
+    "action": "Create Seating Arrangement",
+    "summary": "Create an examination seating arrangement by assigning a classroom, student capacity, standard, division, and roll number range.",
+    "purpose": "Allows authorized users to organize students into examination rooms by defining seating arrangements based on classroom capacity and student roll number ranges.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage seating arrangements.",
+        "The examination must already exist.",
+        "The classroom must be active and available.",
+        "The selected Standard and Division must contain students.",
+        "Valid roll numbers must exist for the selected Standard and Division.",
+        "A Teacher can manage seating arrangements only for the standards assigned to them.",
+        "A Class Teacher can manage seating arrangements only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Seating Arrangement",
+            "description": "Navigate to the Exam Management module and open the Seating Arrangement screen."
+        },
+        {
+            "step": 2,
+            "title": "Click Create",
+            "description": "Click the Create button to add a new seating arrangement."
+        },
+        {
+            "step": 3,
+            "title": "Select Examination",
+            "description": "Choose the examination for which the seating arrangement needs to be created."
+        },
+        {
+            "step": 4,
+            "title": "Select Classroom",
+            "description": "Choose the classroom where students will be seated."
+        },
+        {
+            "step": 5,
+            "title": "Enter Student Capacity",
+            "description": "Specify the maximum number of students that can be accommodated in the selected classroom."
+        },
+        {
+            "step": 6,
+            "title": "Select Standard and Division",
+            "description": "Choose the Standard and Division whose students will be assigned to the classroom."
+        },
+        {
+            "step": 7,
+            "title": "Enter Roll Number Range",
+            "description": "Specify the From Roll Number and To Roll Number for students to be included in the seating arrangement."
+        },
+        {
+            "step": 8,
+            "title": "Review Arrangement",
+            "description": "Verify the selected examination, classroom, capacity, standard, division, and roll number range."
+        },
+        {
+            "step": 9,
+            "title": "Submit Seating Arrangement",
+            "description": "Click Submit to create the seating arrangement. The system assigns the specified roll number range to the selected classroom."
+        }
+    ],
+    "validation": [
+        "An examination must be selected.",
+        "A classroom must be selected.",
+        "Student capacity is mandatory.",
+        "Standard and Division must be selected.",
+        "From Roll Number and To Roll Number are required.",
+        "From Roll Number must be less than or equal to To Roll Number.",
+        "Student capacity should be sufficient for the selected roll number range.",
+        "Only authorized users can create seating arrangements."
+    ],
+    "warnings": [
+        "Ensure the selected classroom has sufficient seating capacity.",
+        "Verify the roll number range before saving the arrangement.",
+        "Avoid assigning overlapping roll number ranges to multiple classrooms.",
+        "Incorrect seating arrangements may affect examination management.",
+        "Review all selected details before submitting."
+    ],
+    "notes": [
+        "Each seating arrangement is created for a specific examination.",
+        "Students are assigned based on the specified roll number range.",
+        "Multiple classrooms can be configured for the same examination.",
+        "The seating arrangement can be modified later if permitted by the application.",
+        "Classroom capacity is considered while assigning students."
+    ],
+    "faq": [
+        {
+            "question": "What is Create Seating Arrangement?",
+            "answer": "It allows users to assign students to examination classrooms using classroom capacity and roll number ranges."
+        },
+        {
+            "question": "Who can create seating arrangements?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can create seating arrangements."
+        },
+        {
+            "question": "Why is classroom capacity required?",
+            "answer": "It ensures that the selected classroom can accommodate the assigned students."
+        },
+        {
+            "question": "Can I create multiple seating arrangements for the same examination?",
+            "answer": "Yes. Multiple classrooms can be configured for the same examination."
+        },
+        {
+            "question": "What is the purpose of the roll number range?",
+            "answer": "The roll number range determines which students are assigned to the selected classroom."
+        },
+        {
+            "question": "Can I use the same roll number range in multiple classrooms?",
+            "answer": "No. Roll number ranges should not overlap to avoid duplicate student assignments."
+        },
+        {
+            "question": "Can I edit the seating arrangement later?",
+            "answer": "Yes. Authorized users can modify the seating arrangement if editing is permitted."
+        },
+        {
+            "question": "Can I delete a seating arrangement?",
+            "answer": "Yes. Authorized users can remove seating arrangements if they are no longer required."
+        },
+        {
+            "question": "What happens after the seating arrangement is created?",
+            "answer": "The selected students are assigned to the specified classroom for the examination."
+        },
+        {
+            "question": "What should I verify before creating the seating arrangement?",
+            "answer": "Verify the examination, classroom, student capacity, standard, division, and roll number range."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to create the seating arrangement.",
+            "solution": "Verify that all mandatory fields have been completed correctly."
+        },
+        {
+            "issue": "The selected classroom is not available.",
+            "solution": "Ensure the classroom is active and available for examination scheduling."
+        },
+        {
+            "issue": "Student capacity is insufficient.",
+            "solution": "Increase the classroom capacity or reduce the selected roll number range."
+        },
+        {
+            "issue": "Roll number validation fails.",
+            "solution": "Ensure the From Roll Number is less than or equal to the To Roll Number and that the range is valid."
+        },
+        {
+            "issue": "The Submit button is disabled.",
+            "solution": "Complete all mandatory fields including examination, classroom, capacity, standard, division, and roll number range."
+        }
+    ],
+    "related_actions": [
+        "Edit Seating Arrangement",
+        "Delete Seating Arrangement",
+        "View Seating Arrangement",
+        "View Exam Timetable",
+        "Generate Final Exam Marksheet"
+    ]
+}

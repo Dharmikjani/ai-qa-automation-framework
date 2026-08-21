@@ -1,0 +1,227 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.parent_role_management",
+    "module": "Manage User Roles",
+    "feature": "Parent Role Management",
+    "action": "Parent Role Management",
+    "summary": "Allows administrators to view and manage parent users along with their linked student information.",
+    "purpose": "Provides visibility of parent details and associated children to manage role assignments and responsibilities.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with User Role View Permission",
+        "Users with Role Update Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have required permissions.",
+        "Parent user records must exist.",
+        "Linked student information must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "User Role View Permission Available",
+            "result": "User can view parent information and linked students."
+        },
+        {
+            "condition": "Role Update Permission Available",
+            "result": "User can update role assignments for eligible users."
+        },
+        {
+            "condition": "Required Permission Not Available",
+            "result": "Restricted actions are not available."
+        }
+    ],
+    "parent_user_type": {
+        "description": "When Parent User Type is selected, the system displays parent-specific information.",
+        "user_type": "Parent"
+    },
+    "parent_information_display": [
+        {
+            "field": "Parent Name",
+            "description": "Displays parent's full name."
+        },
+        {
+            "field": "Parent Email",
+            "description": "Displays registered parent email address."
+        },
+        {
+            "field": "Parent Mobile Number",
+            "description": "Displays registered parent mobile number."
+        }
+    ],
+    "linked_student_information": [
+        {
+            "field": "Student Name",
+            "description": "Displays linked student's name."
+        },
+        {
+            "field": "Standard",
+            "description": "Displays student's class/standard information."
+        },
+        {
+            "field": "Stream",
+            "description": "Displays student's stream information."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage User Roles",
+            "description": "Administrator opens the Manage User Roles module."
+        },
+        {
+            "step": 2,
+            "title": "Select Parent User Type",
+            "description": "Administrator selects Parent from User Type dropdown."
+        },
+        {
+            "step": 3,
+            "title": "Load Parent List",
+            "description": "System loads parent users based on selected institute."
+        },
+        {
+            "step": 4,
+            "title": "View Parent Information",
+            "description": "System displays parent details."
+        },
+        {
+            "step": 5,
+            "title": "View Linked Students",
+            "description": "System displays associated children details."
+        },
+        {
+            "step": 6,
+            "title": "Manage User Actions",
+            "description": "Authorized users can perform available role-related actions."
+        }
+    ],
+    "parent_role_workflow": [
+        {
+            "action": "Select Parent User Type",
+            "result": "Parent records are displayed."
+        },
+        {
+            "action": "View Linked Students",
+            "result": "Associated student information is displayed."
+        },
+        {
+            "action": "Update Role Assignment",
+            "result": "Role changes are processed according to permissions."
+        }
+    ],
+    "linked_student_rules": [
+        {
+            "rule": "Parent-Student Mapping",
+            "description": "Parent records display only linked student information."
+        },
+        {
+            "rule": "Institute Based Data",
+            "description": "Only students belonging to selected institute are displayed."
+        },
+        {
+            "rule": "Access Controlled",
+            "description": "Student details visibility depends on permissions."
+        }
+    ],
+    "role_update_support": {
+        "available": true,
+        "description": "Authorized users can update role assignments for linked users according to permissions.",
+        "rules": [
+            "Role Update Permission is required.",
+            "Updated roles affect user access.",
+            "Approval workflow applies if enabled."
+        ]
+    },
+    "validation": [
+        "Only authorized users can view parent role information.",
+        "Parent records should load according to selected institute.",
+        "Linked students should match parent mapping.",
+        "Student information should not be displayed for unrelated parents.",
+        "Role changes should follow permission rules."
+    ],
+    "warnings": [
+        "Unauthorized users should not access parent or student information.",
+        "Incorrect parent-student mapping may show wrong data.",
+        "Role updates should not bypass approval workflow.",
+        "Sensitive parent and student details should be protected."
+    ],
+    "notes": [
+        "Parent role management provides parent-specific user handling.",
+        "Linked student information helps administrators identify parent relationships.",
+        "Parent records are managed separately from other user types.",
+        "Role updates follow the same permission-based workflow.",
+        "Student information visibility depends on access permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Parent Role Management?",
+            "answer": "It allows administrators to manage parent users and view linked student information."
+        },
+        {
+            "question": "Who can view parent details?",
+            "answer": "Users with User Role View Permission can view parent information."
+        },
+        {
+            "question": "What information is displayed for parents?",
+            "answer": "Parent name, email, mobile number, and linked student details are displayed."
+        },
+        {
+            "question": "What student information is shown?",
+            "answer": "Student name, standard, and stream information are displayed."
+        },
+        {
+            "question": "Can administrators update parent roles?",
+            "answer": "Yes, if they have required role update permission."
+        },
+        {
+            "question": "Can a parent view other parents' linked students?",
+            "answer": "No, access depends on assigned permissions."
+        },
+        {
+            "question": "Are parent role changes immediate?",
+            "answer": "Changes apply according to approval workflow configuration."
+        },
+        {
+            "question": "Can unrelated student information appear?",
+            "answer": "No, student information is based on parent-student mapping."
+        },
+        {
+            "question": "Why are linked students not displayed?",
+            "answer": "Verify parent-student relationship mapping."
+        },
+        {
+            "question": "Why can't I update parent role?",
+            "answer": "Verify Role Update Permission and approval configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Parent list is not loading.",
+            "solution": "Verify institute selection and parent user records."
+        },
+        {
+            "issue": "Linked student information is missing.",
+            "solution": "Verify parent-student mapping."
+        },
+        {
+            "issue": "Incorrect student details displayed.",
+            "solution": "Review parent-student relationship data."
+        },
+        {
+            "issue": "Role update action is unavailable.",
+            "solution": "Verify Role Update Permission."
+        },
+        {
+            "issue": "Unauthorized user can view parent details.",
+            "solution": "Review User Role View Permission."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Search User",
+        "Change User Role",
+        "Assign Designation",
+        "Approval Based Role Update",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

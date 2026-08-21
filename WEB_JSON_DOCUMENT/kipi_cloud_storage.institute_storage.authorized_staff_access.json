@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.authorized_staff_access",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "Access Institute Storage as Authorized Staff",
+    "summary": "Allow authorized staff members to access School/Institute Storage areas according to assigned permissions.",
+    "purpose": "Allows authorized staff to access and manage shared institute storage content for assigned areas while maintaining permission-based storage control.",
+    "who_can_use": [
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The authorized staff account must be active.",
+        "Institute Storage access must be granted by School Admin.",
+        "Required storage permissions must be assigned to the authorized staff member.",
+        "The user must access KIPI Cloud Storage from the available dashboard navigation entry point.",
+        "Authorized Staff can access only explicitly assigned institute storage areas.",
+        "Authorized Staff cannot access Teacher Personal Storage unless system-level permission is granted."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard or profile menu."
+        },
+        {
+            "step": 2,
+            "title": "Verify Storage Permission",
+            "description": "The system checks authorized staff role and assigned Institute Storage permissions."
+        },
+        {
+            "step": 3,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage areas assigned to the authorized staff member."
+        },
+        {
+            "step": 4,
+            "title": "View Assigned Storage Content",
+            "description": "View available folders and files according to assigned access rights."
+        },
+        {
+            "step": 5,
+            "title": "Perform Allowed Actions",
+            "description": "Perform available actions such as view, create folder, upload, rename, move, or delete based on assigned permissions."
+        }
+    ],
+    "validation": [
+        "The authorized staff member must have Institute Storage access permission.",
+        "Only assigned storage areas should be visible.",
+        "Available actions must match assigned permissions.",
+        "Restricted storage areas must not be accessible.",
+        "Teacher Personal Storage must remain separate from Institute Storage."
+    ],
+    "warnings": [
+        "Authorized Staff do not receive Institute Storage access by default.",
+        "Access is completely controlled through role-based permissions.",
+        "Authorized Staff cannot access unassigned storage areas.",
+        "Incorrect permission assignment may expose restricted organizational files.",
+        "Storage actions depend on assigned rights."
+    ],
+    "notes": [
+        "Institute Storage is a shared organizational storage system.",
+        "School Admin controls Authorized Staff storage access.",
+        "Authorized Staff can manage only assigned institute storage areas.",
+        "Available actions include View Storage, Open Files/Folders, Create Folder, Upload Files, Rename Folder, Move Files/Folders, and Delete Files/Folders based on permissions.",
+        "Authorized Staff access does not overlap with Teacher Personal Storage.",
+        "All storage activities follow role-based permission rules.",
+        "Permission changes are managed by School Admin."
+    ],
+    "faq": [
+        {
+            "question": "What is Access Institute Storage as Authorized Staff?",
+            "answer": "It allows authorized staff members to access shared institute storage areas according to assigned permissions."
+        },
+        {
+            "question": "Who grants storage access to Authorized Staff?",
+            "answer": "School Admin assigns Institute Storage permissions to Authorized Staff."
+        },
+        {
+            "question": "Can Authorized Staff access all institute folders?",
+            "answer": "No. Authorized Staff can access only folders and areas explicitly assigned to them."
+        },
+        {
+            "question": "Can Authorized Staff access teacher personal storage?",
+            "answer": "No. Teacher Personal Storage is separate and cannot be accessed without specific system-level permission."
+        },
+        {
+            "question": "What actions can Authorized Staff perform?",
+            "answer": "Authorized Staff can perform actions such as viewing, creating folders, uploading, renaming, moving, and deleting files based on assigned permissions."
+        },
+        {
+            "question": "Can Authorized Staff upload files to Institute Storage?",
+            "answer": "Yes, if upload permission is granted for the assigned storage area."
+        },
+        {
+            "question": "Can Authorized Staff manage permissions?",
+            "answer": "No. Storage permission management is controlled by School Admin."
+        },
+        {
+            "question": "Why can't Authorized Staff see Institute Storage?",
+            "answer": "The user may not have required storage permissions assigned."
+        },
+        {
+            "question": "Can Authorized Staff access another user's personal files?",
+            "answer": "No. Personal storage remains isolated from institute storage."
+        },
+        {
+            "question": "What happens after permission is updated?",
+            "answer": "Updated permissions control the Authorized Staff member's available storage access and actions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Authorized Staff cannot access Institute Storage.",
+            "solution": "Verify that School Admin has assigned Institute Storage access permissions."
+        },
+        {
+            "issue": "Authorized Staff can view folders but cannot edit.",
+            "solution": "Verify action-level permissions such as upload, rename, move, or delete."
+        },
+        {
+            "issue": "Unauthorized storage areas are visible.",
+            "solution": "Review assigned storage permissions and folder access configuration."
+        },
+        {
+            "issue": "Upload option is unavailable.",
+            "solution": "Verify upload permission for the assigned institute storage area."
+        },
+        {
+            "issue": "Permission updates are not reflected.",
+            "solution": "Verify that permission changes were saved successfully and refresh storage access."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Access Institute Storage as Teacher",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control",
+        "View Storage Permissions",
+        "Upload File",
+        "Create New Folder"
+    ]
+}

@@ -1,0 +1,174 @@
+{
+  "application": "WEB_APP",
+  "code": "student_report.sort",
+  "module": "Student Report",
+  "feature": "Student Report",
+  "action": "Sort Student Report",
+  "summary": "Sort the generated Student Report by Student Name to organize the displayed student records for easier review and analysis.",
+  "purpose": "Allows authorized users to arrange the generated Student Report in a meaningful order, making it easier to locate, review, and analyze student records.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view Student Reports.",
+    "The Student Report must be generated before sorting.",
+    "Student records must be available in the report."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Student Report",
+      "description": "Navigate to the Reports section and open the Student Report page."
+    },
+    {
+      "step": 2,
+      "title": "Generate Report",
+      "description": "Apply the required filters and generate the Student Report."
+    },
+    {
+      "step": 3,
+      "title": "Locate Student Name Column",
+      "description": "Find the Student Name column in the generated report."
+    },
+    {
+      "step": 4,
+      "title": "Sort the Report",
+      "description": "Click the Student Name column header to sort the report records."
+    },
+    {
+      "step": 5,
+      "title": "Review Sorted Records",
+      "description": "Verify that the student records are displayed in the required order."
+    }
+  ],
+  "validation": [
+    "The report must be generated before sorting.",
+    "Only Student Name supports sorting.",
+    "Sorting is applied only to the currently displayed report data.",
+    "The user must have permission to access Student Reports."
+  ],
+  "warnings": [
+    "Sorting does not modify any student records.",
+    "Sorting only changes the display order of the report.",
+    "Sorting is based on the currently applied report filters.",
+    "Regenerating the report may reset the sorting order."
+  ],
+  "notes": [
+    "The Student Report supports sorting by Student Name.",
+    "Sorting improves report readability.",
+    "Sorting works together with report filters.",
+    "Sorted reports can still be paginated and exported."
+  ],
+  "faq": [
+    {
+      "question": "What is Sort Student Report?",
+      "answer": "It allows users to arrange the generated Student Report by Student Name."
+    },
+    {
+      "question": "Who can sort the Student Report?",
+      "answer": "Users with permission to access Student Reports can sort the report."
+    },
+    {
+      "question": "Which column supports sorting?",
+      "answer": "The report supports sorting by Student Name."
+    },
+    {
+      "question": "Do I need to generate the report before sorting?",
+      "answer": "Yes. Sorting is available only after the report has been generated."
+    },
+    {
+      "question": "Does sorting change the actual student records?",
+      "answer": "No. Sorting only changes the display order of the report."
+    },
+    {
+      "question": "Can I sort filtered reports?",
+      "answer": "Yes. Sorting works on the filtered report data."
+    },
+    {
+      "question": "Will sorting affect exported reports?",
+      "answer": "The exported report reflects the currently displayed sorted data."
+    },
+    {
+      "question": "Can I remove sorting?",
+      "answer": "Yes. Regenerating the report or changing filters restores the default display order."
+    },
+    {
+      "question": "Does sorting work with pagination?",
+      "answer": "Yes. Sorting and pagination work together."
+    },
+    {
+      "question": "Why is the Sort option unavailable?",
+      "answer": "Verify that the report has been generated and contains student records."
+    },
+    {
+      "question": "Can School Master Admin sort the Student Report?",
+      "answer": "Yes. School Master Admin can sort the Student Report."
+    },
+    {
+      "question": "Can Authorized Admin Staff sort the Student Report?",
+      "answer": "Yes. Authorized Admin Staff can sort the Student Report if they have the required permission."
+    },
+    {
+      "question": "Can Teacher sort the Student Report?",
+      "answer": "No. Teachers cannot sort the Student Report."
+    },
+    {
+      "question": "Can Class Teacher sort the Student Report?",
+      "answer": "No. Class Teachers cannot sort the Student Report."
+    },
+    {
+      "question": "Can Student sort the Student Report?",
+      "answer": "No. Students cannot sort the Student Report."
+    },
+    {
+      "question": "Can Parent sort the Student Report?",
+      "answer": "No. Parents cannot sort the Student Report."
+    },
+    {
+      "question": "Can I sort the Student Report by Student Name?",
+      "answer": "Yes. The Student Report supports sorting by Student Name."
+    },
+    {
+      "question": "Can I sort the Student Report before generating it?",
+      "answer": "No. The Student Report must be generated before sorting."
+    },
+    {
+      "question": "Can I sort a filtered Student Report?",
+      "answer": "Yes. Sorting is applied to the currently filtered report data."
+    },
+    {
+      "question": "Can I export the sorted Student Report?",
+      "answer": "Yes. The exported report reflects the currently displayed sorted data."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Sort option is not available.",
+      "solution": "Generate the Student Report before attempting to sort."
+    },
+    {
+      "issue": "Records are not sorted correctly.",
+      "solution": "Refresh the report and apply the sorting again."
+    },
+    {
+      "issue": "No data is available for sorting.",
+      "solution": "Verify that the generated report contains student records."
+    },
+    {
+      "issue": "Sorting resets after generating a new report.",
+      "solution": "This is expected behavior. Apply sorting again after generating the report."
+    },
+    {
+      "issue": "Unable to sort the report.",
+      "solution": "Verify that your account has permission to access Student Reports."
+    }
+  ],
+  "related_actions": [
+    "Generate Student Report",
+    "View Student Report",
+    "Filter Student Report",
+    "Reset Student Report Filters",
+    "Export Student Report",
+    "View Student Type Information",
+    "View Inquiry Student Admission Filters",
+    "View Student Report Details"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.storage.transfer",
+    "module": "KIPI Wallet",
+    "feature": "Storage Management",
+    "action": "Send Storage",
+    "summary": "Allows users to transfer KIPI Cloud Storage capacity to another registered KIPI user using secure verification.",
+    "purpose": "Provides a secure method for users to share available storage capacity with other registered users through redeem code generation.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have sufficient available storage balance.",
+        "Receiver must be a registered KIPI user.",
+        "Registered email must be available for OTP verification."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can initiate storage transfer."
+        },
+        {
+            "condition": "Insufficient Storage",
+            "result": "Storage transfer cannot be processed."
+        }
+    ],
+    "transfer_requirements": [
+        {
+            "field": "Receiver Email",
+            "required": true,
+            "description": "Email address of the registered KIPI user receiving storage."
+        },
+        {
+            "field": "Storage Quantity",
+            "required": true,
+            "description": "Storage capacity to transfer."
+        },
+        {
+            "field": "OTP Verification",
+            "required": true,
+            "description": "OTP verification is required before generating storage redeem code."
+        }
+    ],
+    "receiver_validation": [
+        {
+            "condition": "Registered KIPI User",
+            "result": "Receiver is displayed for selection."
+        },
+        {
+            "condition": "Invalid Email",
+            "result": "Receiver cannot be selected."
+        },
+        {
+            "condition": "Non Registered User",
+            "result": "Storage transfer cannot proceed."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Section",
+            "description": "User navigates to Storage actions."
+        },
+        {
+            "step": 3,
+            "title": "Click Send Storage",
+            "description": "User opens the Send Storage drawer."
+        },
+        {
+            "step": 4,
+            "title": "Enter Receiver Email",
+            "description": "User enters receiver registered email address."
+        },
+        {
+            "step": 5,
+            "title": "Search Receiver",
+            "description": "System searches registered KIPI users."
+        },
+        {
+            "step": 6,
+            "title": "Select Receiver",
+            "description": "User selects the required receiver."
+        },
+        {
+            "step": 7,
+            "title": "Enter Storage Quantity",
+            "description": "User enters storage amount to transfer."
+        },
+        {
+            "step": 8,
+            "title": "Submit Transfer Request",
+            "description": "User submits storage transfer request."
+        },
+        {
+            "step": 9,
+            "title": "Verify OTP",
+            "description": "User enters OTP received on registered email."
+        },
+        {
+            "step": 10,
+            "title": "Generate Storage Redeem Code",
+            "description": "System generates a unique storage redeem code after successful verification."
+        }
+    ],
+    "otp_verification": {
+        "required": true,
+        "process": [
+            "OTP is sent to registered email.",
+            "User enters received OTP.",
+            "System validates OTP.",
+            "Successful verification allows redeem code generation."
+        ]
+    },
+    "storage_balance_rules": [
+        {
+            "condition": "Sufficient Storage Available",
+            "result": "Transfer request can proceed."
+        },
+        {
+            "condition": "Insufficient Storage Available",
+            "result": "Transfer request is blocked."
+        }
+    ],
+    "redeem_code_generation": {
+        "description": "A unique storage redeem code is generated after successful OTP verification.",
+        "user_actions": [
+            "Copy redeem code",
+            "Share redeem code with receiver"
+        ]
+    },
+    "validation": [
+        "Receiver must be a registered KIPI user.",
+        "Storage quantity must be valid.",
+        "Sender must have sufficient storage balance.",
+        "OTP verification must be successful.",
+        "Redeem code should be generated only after verification.",
+        "Transfer transaction should be recorded."
+    ],
+    "warnings": [
+        "Storage is not transferred directly until receiver redeems the code.",
+        "Invalid receiver emails cannot receive storage.",
+        "Insufficient storage prevents transfer.",
+        "OTP verification is mandatory for security.",
+        "Redeem codes should not be shared with unauthorized users."
+    ],
+    "notes": [
+        "Send Storage generates a redeem code for the receiver.",
+        "Receiver must redeem the code to receive storage.",
+        "Only registered KIPI users can receive storage.",
+        "OTP verification protects storage transfers.",
+        "Storage transfer activity is tracked in wallet transactions."
+    ],
+    "faq": [
+        {
+            "question": "What is Send Storage?",
+            "answer": "It allows users to transfer KIPI Cloud Storage capacity to another registered KIPI user."
+        },
+        {
+            "question": "Who can send storage?",
+            "answer": "Registered KIPI users with available storage balance can send storage."
+        },
+        {
+            "question": "Can a user send storage without enough balance?",
+            "answer": "No, users cannot transfer storage if available storage is insufficient."
+        },
+        {
+            "question": "Can users send storage to unregistered users?",
+            "answer": "No, only registered KIPI users can receive storage."
+        },
+        {
+            "question": "Is OTP verification required for sending storage?",
+            "answer": "Yes, OTP verification is required before storage redeem code generation."
+        },
+        {
+            "question": "Is storage directly added to receiver after sending?",
+            "answer": "No, the receiver must redeem the generated code to receive storage."
+        },
+        {
+            "question": "What is generated after OTP verification?",
+            "answer": "A unique storage redeem code is generated."
+        },
+        {
+            "question": "Can the sender share the storage redeem code?",
+            "answer": "Yes, the sender can copy and share the redeem code."
+        },
+        {
+            "question": "Why can't I send storage?",
+            "answer": "Verify receiver registration, available storage balance, and OTP verification."
+        },
+        {
+            "question": "Where can users view storage transfer records?",
+            "answer": "Storage transfer records are available in Wallet Transaction History."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Receiver is not found.",
+            "solution": "Verify receiver email and ensure the user is registered with KIPI."
+        },
+        {
+            "issue": "Storage transfer fails due to insufficient balance.",
+            "solution": "Purchase additional storage before sending."
+        },
+        {
+            "issue": "OTP verification failed.",
+            "solution": "Verify OTP and retry verification."
+        },
+        {
+            "issue": "Storage redeem code is not generated.",
+            "solution": "Verify successful OTP verification."
+        },
+        {
+            "issue": "Storage transfer record is missing.",
+            "solution": "Verify transaction creation after successful transfer."
+        }
+    ],
+    "related_actions": [
+        "View Storage Balance",
+        "View Storage Usage Limit",
+        "Generate Storage Redeem Code",
+        "Redeem Storage",
+        "View Transaction History",
+        "Wallet Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,143 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.schedule.view",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "View Lecture Schedule",
+    "summary": "View date-wise lecture schedules with details such as subject, batch, teacher, lecture type, lecture time, planned topics, and completed topics.",
+    "purpose": "Allows users to monitor daily lecture planning and track the progress of lectures by reviewing scheduled lectures and their associated topic completion details.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The academic year must be active.",
+        "Lecture schedule data must exist for the selected criteria.",
+        "The required Standard, Division, Subject, or Teacher information must be available.",
+        "A Teacher can view lecture schedules only for the standards and subjects assigned to them.",
+        "A Class Teacher can view lecture schedules only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access lecture schedule information."
+        },
+        {
+            "step": 2,
+            "title": "Apply Required Filters",
+            "description": "Select Standard, Division (Batch), Subject, and Teacher filters to view the required lecture schedule."
+        },
+        {
+            "step": 3,
+            "title": "Open Schedule View",
+            "description": "View the lecture planner in date-wise schedule format."
+        },
+        {
+            "step": 4,
+            "title": "Review Lecture Details",
+            "description": "Review lecture information including Subject, Batch, Teacher, Lecture Type, and Lecture Time."
+        },
+        {
+            "step": 5,
+            "title": "Review Topic Progress",
+            "description": "View Planned Topics and Completed Topics associated with each lecture."
+        }
+    ],
+    "validation": [
+        "The user must have permission to access lecture schedule information.",
+        "Lecture schedule records must exist for the selected criteria.",
+        "The selected Standard, Division, Subject, and Teacher filters must be valid.",
+        "Only authorized lecture schedule data should be displayed."
+    ],
+    "warnings": [
+        "Displayed lecture schedules depend on selected filters.",
+        "If no lectures are planned for the selected criteria, no schedule records will be displayed.",
+        "Users can only view lecture schedules according to their assigned access permissions.",
+        "Lecture schedule information should be verified before making planning decisions."
+    ],
+    "notes": [
+        "The Lecture Planner displays lectures date-wise.",
+        "Each lecture contains Subject, Batch, Teacher, Lecture Type, Lecture Time, Planned Topics, and Completed Topics information.",
+        "The current date is highlighted as Today in the lecture schedule view.",
+        "Lecture schedule data helps track teaching progress and curriculum completion.",
+        "Lecture schedule information is connected with topic completion tracking and syllabus coverage."
+    ],
+    "faq": [
+        {
+            "question": "What is View Lecture Schedule?",
+            "answer": "View Lecture Schedule allows users to see date-wise planned lectures and their completion details."
+        },
+        {
+            "question": "What information is displayed in the lecture schedule?",
+            "answer": "The schedule displays Subject, Batch, Teacher, Lecture Type, Lecture Time, Planned Topics, and Completed Topics."
+        },
+        {
+            "question": "Can I view lectures date-wise?",
+            "answer": "Yes. The Lecture Planner displays lectures according to their scheduled dates."
+        },
+        {
+            "question": "Who can view lecture schedules?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can view lecture schedules."
+        },
+        {
+            "question": "Can Teachers view all lecture schedules?",
+            "answer": "No. Teachers can view only the lecture schedules related to their assigned standards and subjects."
+        },
+        {
+            "question": "Can Class Teachers view all batches?",
+            "answer": "No. Class Teachers can view lecture schedules only for their assigned divisions or batches."
+        },
+        {
+            "question": "What are Planned Topics in the lecture schedule?",
+            "answer": "Planned Topics are the topics scheduled to be covered during a specific lecture."
+        },
+        {
+            "question": "What are Completed Topics in the lecture schedule?",
+            "answer": "Completed Topics are topics that have been marked as completed for the lecture."
+        },
+        {
+            "question": "Why is today's date highlighted?",
+            "answer": "The current date is highlighted as Today to help users identify the current lecture schedule."
+        },
+        {
+            "question": "Is lecture schedule connected with syllabus tracking?",
+            "answer": "Yes. Lecture schedule and topic completion information help measure syllabus and curriculum coverage."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Lecture schedule is not displayed.",
+            "solution": "Verify that lecture planning exists for the selected Standard, Division, Subject, and Teacher."
+        },
+        {
+            "issue": "Some lecture details are missing.",
+            "solution": "Verify that complete lecture information has been configured."
+        },
+        {
+            "issue": "Wrong lectures are displayed.",
+            "solution": "Review the selected filters and reload the Lecture Planner."
+        },
+        {
+            "issue": "Teacher cannot view lecture schedule.",
+            "solution": "Verify that the teacher is assigned to the required standards and subjects."
+        },
+        {
+            "issue": "Unable to access lecture schedule.",
+            "solution": "Verify that the user has permission to access the Lecture Planner module."
+        }
+    ],
+    "related_actions": [
+        "View Lecture Planner",
+        "Filter Lecture Planner",
+        "View Monthly Lecture Planner",
+        "View Lecture Content",
+        "Edit Lecture Topics",
+        "View Topic Completion Tracking",
+        "View Logbook",
+        "View Syllabus Tracking"
+    ]
+}

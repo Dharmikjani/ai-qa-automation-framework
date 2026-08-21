@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.dynamic_fields.validate",
+  "module": "Certificate Management",
+  "feature": "Dynamic Certificate Fields",
+  "action": "Validate Dynamic Certificate Fields",
+  "summary": "Validate all dynamically generated certificate fields before allowing certificate generation to ensure that mandatory information is completed correctly.",
+  "purpose": "Ensures that all required dynamic certificate fields configured by the Super Admin are validated before certificate generation, preventing incomplete or invalid certificate data from being submitted.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate certificates.",
+    "The Certificate Management module must be accessible.",
+    "A Certificate Type must be selected.",
+    "Dynamic certificate fields must be loaded from the selected certificate template.",
+    "A School master Admin can validate certificate details for all eligible students.",
+    "An Authorized Admin Staff member can validate certificate details according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Certificate",
+      "description": "Navigate to the Generate Certificate page."
+    },
+    {
+      "step": 2,
+      "title": "Select Certificate Type",
+      "description": "Choose the required Certificate Type to load the configured certificate fields."
+    },
+    {
+      "step": 3,
+      "title": "Complete Certificate Details",
+      "description": "Enter values into all displayed dynamic certificate fields."
+    },
+    {
+      "step": 4,
+      "title": "System Validation",
+      "description": "The system validates all mandatory fields based on the configured certificate template."
+    },
+    {
+      "step": 5,
+      "title": "Correct Validation Errors",
+      "description": "Complete or correct any fields highlighted by the system."
+    },
+    {
+      "step": 6,
+      "title": "Generate Certificate",
+      "description": "After successful validation, proceed with certificate generation."
+    }
+  ],
+  "validation": [
+    "Mandatory text fields cannot be left blank.",
+    "Mandatory date fields must contain a valid date.",
+    "Boolean fields are displayed as Yes/No toggle switches.",
+    "Certificate generation is not allowed until all mandatory fields are completed.",
+    "Validation rules are applied according to the selected certificate template."
+  ],
+  "warnings": [
+    "Certificate generation is blocked if validation fails.",
+    "Mandatory fields must be completed before submission.",
+    "Different certificate templates may contain different validation rules.",
+    "Changing the Certificate Type reloads the validation rules."
+  ],
+  "notes": [
+    "Validation rules are automatically applied from the certificate template configured by the Super Admin.",
+    "Only fields configured as mandatory are validated.",
+    "Text, Date, and Boolean fields are validated according to their respective field types.",
+    "Validation occurs before certificate generation.",
+    "Successful validation allows certificate generation to continue."
+  ],
+  "faq": [
+    {
+      "question": "What is Dynamic Certificate Field Validation?",
+      "answer": "It is the process of validating all required certificate fields before generating a certificate."
+    },
+    {
+      "question": "Who performs the validation?",
+      "answer": "The system automatically validates the certificate fields before submission."
+    },
+    {
+      "question": "Why are some fields mandatory?",
+      "answer": "The Super Admin configures mandatory fields in the certificate template."
+    },
+    {
+      "question": "Can I generate a certificate if a mandatory field is empty?",
+      "answer": "No. Certificate generation is blocked until all mandatory fields are completed."
+    },
+    {
+      "question": "Which field types are validated?",
+      "answer": "Text Fields, Date Fields, and Boolean (Yes/No) fields are validated."
+    },
+    {
+      "question": "How are Boolean fields displayed?",
+      "answer": "Boolean fields are displayed as Yes/No toggle switches."
+    },
+    {
+      "question": "Does every certificate type have the same validation?",
+      "answer": "No. Validation depends on the selected certificate template."
+    },
+    {
+      "question": "Can validation rules change?",
+      "answer": "Yes. Validation changes automatically when a different Certificate Type is selected."
+    },
+    {
+      "question": "What happens after successful validation?",
+      "answer": "The user can proceed with certificate generation."
+    },
+    {
+      "question": "What happens if validation fails?",
+      "answer": "The system highlights the missing or invalid fields and prevents submission."
+    },
+    {
+      "question": "Can School Master Admin validate all certificate details?",
+      "answer": "Yes. School Master Admin can validate certificate information for all eligible students."
+    },
+    {
+      "question": "Can Authorized Admin Staff validate certificate details?",
+      "answer": "Yes. Authorized Admin Staff can validate certificate details according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers validate certificate details?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Can validation be skipped?",
+      "answer": "No. Validation is mandatory before certificate generation."
+    },
+    {
+      "question": "Does validation generate the certificate?",
+      "answer": "No. Validation only verifies the entered information before certificate generation."
+    },
+    {
+      "question": "Are validation rules configured manually every time?",
+      "answer": "No. They are automatically loaded from the certificate template configured by the Super Admin."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Certificate cannot be generated.",
+      "solution": "Verify that all mandatory certificate fields have been completed."
+    },
+    {
+      "issue": "A required field is highlighted.",
+      "solution": "Enter a valid value into the highlighted mandatory field."
+    },
+    {
+      "issue": "Date field validation failed.",
+      "solution": "Enter a valid date in the required format."
+    },
+    {
+      "issue": "Validation rules appear different after changing the Certificate Type.",
+      "solution": "This is expected because each certificate template has its own validation configuration."
+    },
+    {
+      "issue": "Unable to proceed after completing all fields.",
+      "solution": "Review all required fields again and ensure that every mandatory value has been entered correctly."
+    }
+  ],
+  "related_actions": [
+    "View Dynamic Certificate Fields",
+    "Generate Individual Certificate",
+    "Generate Bulk Certificates",
+    "View Eligible Students for Certificate Generation",
+    "View Certificate History"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.online.submit",
+    "module": "Exam Management",
+    "feature": "Online Exam",
+    "action": "Submit Online Exam",
+    "summary": "Submit a completed online examination manually or automatically for result evaluation.",
+    "purpose": "Allows students to submit their completed online examination. Once submitted, the system locks the answers, evaluates the responses using the configured answer key, applies negative marking if configured, and generates the examination result.",
+    "who_can_use": [
+        "Student"
+    ],
+    "pre_conditions": [
+        "The student must be logged into the Student Portal.",
+        "The student must have started the online examination.",
+        "The online examination must be active.",
+        "The examination must not have been submitted already.",
+        "The scheduled examination end time must not have passed unless automatic submission is triggered."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Complete the Examination",
+            "description": "Answer all required questions before submitting the examination."
+        },
+        {
+            "step": 2,
+            "title": "Review Responses",
+            "description": "Review the selected answers and verify that all intended responses are correct."
+        },
+        {
+            "step": 3,
+            "title": "Click Submit Exam",
+            "description": "Click the Submit Exam button to finish the examination."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Submission",
+            "description": "Review the confirmation message and confirm the submission."
+        },
+        {
+            "step": 5,
+            "title": "System Locks Answers",
+            "description": "After submission, all answers become read-only and can no longer be modified."
+        },
+        {
+            "step": 6,
+            "title": "Automatic Evaluation",
+            "description": "The system evaluates the submitted answers using the configured answer key and applies negative marking if enabled."
+        },
+        {
+            "step": 7,
+            "title": "Result Generation",
+            "description": "The system calculates the obtained marks, total marks, result status, and examination performance."
+        }
+    ],
+    "validation": [
+        "The student must have started the examination.",
+        "The examination must not already be submitted.",
+        "Only eligible students can submit the examination.",
+        "Submission is allowed only during the examination period unless automatic submission occurs.",
+        "Once submitted, answers cannot be modified."
+    ],
+    "warnings": [
+        "Submitting the examination is a final action.",
+        "Answers cannot be edited after submission.",
+        "Ensure all responses are reviewed before confirming submission.",
+        "If the examination is not submitted manually, the system automatically submits it at the scheduled end time.",
+        "Negative marking is applied if configured for the examination."
+    ],
+    "notes": [
+        "Students may submit the examination before the scheduled end time.",
+        "Automatic submission occurs when the examination duration expires.",
+        "Submitted responses are evaluated automatically.",
+        "The student's final score is calculated immediately after evaluation.",
+        "Result visibility depends on the institution's result publication settings."
+    ],
+    "faq": [
+        {
+            "question": "What is Submit Online Exam?",
+            "answer": "It is the process of completing and submitting an online examination for automatic evaluation."
+        },
+        {
+            "question": "Who can submit an online examination?",
+            "answer": "Only eligible students who have started the examination can submit it."
+        },
+        {
+            "question": "Can I change my answers after submission?",
+            "answer": "No. Once the examination is submitted, answers become read-only and cannot be modified."
+        },
+        {
+            "question": "Do I have to answer every question before submitting?",
+            "answer": "No. You can submit the examination even if some questions are unanswered, subject to the application's rules."
+        },
+        {
+            "question": "What happens if I do not submit the examination?",
+            "answer": "The system automatically submits the examination when the scheduled end time is reached."
+        },
+        {
+            "question": "How are my marks calculated?",
+            "answer": "The system evaluates your responses using the configured answer key and applies negative marking if enabled."
+        },
+        {
+            "question": "Can I submit the examination more than once?",
+            "answer": "No. An online examination can only be submitted once."
+        },
+        {
+            "question": "Will I immediately see my result after submission?",
+            "answer": "Result visibility depends on the institution's configuration and publication settings."
+        },
+        {
+            "question": "Does automatic submission affect my answers?",
+            "answer": "No. The system submits your latest saved answers when the examination time expires."
+        },
+        {
+            "question": "What happens after the examination is submitted?",
+            "answer": "The system locks your answers, evaluates the examination, calculates your score, and generates the examination result."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Submit Exam button is not visible.",
+            "solution": "Verify that the examination has been started and is currently active."
+        },
+        {
+            "issue": "Unable to submit the examination.",
+            "solution": "Ensure the examination has not already been submitted and that it is still within the allowed examination period."
+        },
+        {
+            "issue": "The examination was submitted automatically.",
+            "solution": "The system automatically submits the examination when the scheduled end time is reached."
+        },
+        {
+            "issue": "Unable to modify answers after submission.",
+            "solution": "Answer modification is not allowed after the examination has been submitted."
+        },
+        {
+            "issue": "The result is not visible after submission.",
+            "solution": "Wait until the institution publishes the examination results or verify the configured result visibility settings."
+        }
+    ],
+    "related_actions": [
+        "Start Online Exam",
+        "View Online Exam Result",
+        "Create Online Exam",
+        "Configure Answer Sheet"
+    ]
+}

@@ -1,0 +1,146 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.full_control",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "School Admin Full Storage Control",
+    "summary": "Provide School Admin with complete visibility and management control over Teacher Storage and School/Institute Storage.",
+    "purpose": "Allows School Admin to manage organizational storage, access teacher folders, control permissions, and perform storage operations across the institute according to administrative rights.",
+    "who_can_use": [
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "The user must have School master Admin access.",
+        "The user must have permission for full storage control.",
+        "KIPI Cloud Storage must be enabled for the school/institute.",
+        "Teacher Personal Storage and School/Institute Storage must exist in the system.",
+        "The user must access KIPI Cloud Storage from the available dashboard navigation entry point.",
+        "Full storage control permissions must be assigned to the School Admin account."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the dashboard or available storage entry point."
+        },
+        {
+            "step": 2,
+            "title": "Verify Admin Access",
+            "description": "The system verifies School Admin role and full storage control permissions."
+        },
+        {
+            "step": 3,
+            "title": "Access Institute Storage",
+            "description": "Open School/Institute Storage with full administrative visibility."
+        },
+        {
+            "step": 4,
+            "title": "View Teacher Storage Areas",
+            "description": "View teacher folders and storage areas according to admin-level access."
+        },
+        {
+            "step": 5,
+            "title": "Manage Storage Content",
+            "description": "Perform permitted storage actions such as view, create, upload, rename, move, and delete files or folders."
+        },
+        {
+            "step": 6,
+            "title": "Manage Storage Permissions",
+            "description": "Assign or update storage access permissions for teachers and authorized staff."
+        }
+    ],
+    "validation": [
+        "The user must have School Admin full storage control permission.",
+        "Only authorized School Admin users can access all storage areas.",
+        "Storage actions must follow administrative permission rules.",
+        "Permission updates must be saved successfully.",
+        "Teacher Personal Storage access must follow configured override rules."
+    ],
+    "warnings": [
+        "School Admin full control provides access to sensitive organizational storage areas.",
+        "Incorrect permission changes may provide unwanted access to users.",
+        "Teacher Personal Storage privacy rules must be respected unless system-level override permission exists.",
+        "Storage deletion actions may permanently remove files and folders."
+    ],
+    "notes": [
+        "School Admin has full visibility and control over School/Institute Storage.",
+        "School Admin can view and manage teacher folders according to system-level permissions.",
+        "School Admin can control and assign storage permissions.",
+        "Full management includes Create Folder, Upload Files, Rename Folder, Move Files/Folders, Delete Files/Folders, and permission management.",
+        "Teacher Personal Storage and School/Institute Storage operate separately.",
+        "School Admin access ensures centralized storage administration.",
+        "Storage usage is calculated according to available storage capacity."
+    ],
+    "faq": [
+        {
+            "question": "What is School Admin Full Storage Control?",
+            "answer": "It allows School Admin to manage and control School/Institute Storage and authorized teacher storage areas."
+        },
+        {
+            "question": "Who can use Full Storage Control?",
+            "answer": "Only School Admin users with full storage permissions can use this functionality."
+        },
+        {
+            "question": "Can School Admin view teacher folders?",
+            "answer": "Yes. School Admin can view teacher storage areas according to system-level permissions."
+        },
+        {
+            "question": "Can School Admin manage institute storage?",
+            "answer": "Yes. School Admin has full control over School/Institute Storage."
+        },
+        {
+            "question": "Can School Admin assign permissions to teachers?",
+            "answer": "Yes. School Admin can assign and manage storage permissions."
+        },
+        {
+            "question": "Can School Admin delete files?",
+            "answer": "Yes. School Admin can delete files and folders according to full storage control permissions."
+        },
+        {
+            "question": "Can School Admin access Teacher Personal Storage?",
+            "answer": "Yes, only according to configured system-level override permissions."
+        },
+        {
+            "question": "Is School Admin access different from teacher access?",
+            "answer": "Yes. School Admin has administrative control while teachers have limited assigned access."
+        },
+        {
+            "question": "Can Authorized Staff get full storage control?",
+            "answer": "No. Authorized Staff can only access areas and actions explicitly assigned to them."
+        },
+        {
+            "question": "Why can't School Admin manage storage?",
+            "answer": "Verify that full storage control permission is enabled for the admin account."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "School Admin cannot access all storage areas.",
+            "solution": "Verify that full storage control permission is assigned."
+        },
+        {
+            "issue": "Teacher folders are not visible to School Admin.",
+            "solution": "Verify system-level storage access configuration."
+        },
+        {
+            "issue": "Permission changes are not applied.",
+            "solution": "Verify that permission updates were saved successfully."
+        },
+        {
+            "issue": "Storage actions are unavailable.",
+            "solution": "Verify admin role and assigned storage permissions."
+        },
+        {
+            "issue": "Unable to manage institute storage.",
+            "solution": "Verify that KIPI Cloud Storage is enabled and accessible for the school."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Manage Institute Storage Permissions",
+        "Access Institute Storage as Teacher",
+        "Access Institute Storage as Authorized Staff",
+        "View Storage Permissions",
+        "Storage Permission Action Control"
+    ]
+}

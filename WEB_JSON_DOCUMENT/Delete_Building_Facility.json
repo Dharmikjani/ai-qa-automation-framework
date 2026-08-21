@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.building.facility.delete",
+  "module": "Complete School Information",
+  "feature": "Building Information",
+  "action": "Delete Building Facility",
+  "summary": "Delete an existing building facility associated with the school's infrastructure.",
+  "purpose": "Allows authorized users to permanently remove building facilities that are no longer available or are no longer part of the school's infrastructure.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Building Information.",
+    "The school profile must already exist.",
+    "At least one building facility must already exist.",
+    "A School master Admin can manage the complete Building Information.",
+    "An Authorized Admin Staff member can manage the Building Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Building Information",
+      "description": "Select the Building Information section."
+    },
+    {
+      "step": 3,
+      "title": "Open Building Facilities",
+      "description": "Navigate to the Building Facilities section."
+    },
+    {
+      "step": 4,
+      "title": "Select Facility",
+      "description": "Choose the building facility that needs to be removed."
+    },
+    {
+      "step": 5,
+      "title": "Confirm Deletion",
+      "description": "Review the selected facility information and confirm the deletion."
+    },
+    {
+      "step": 6,
+      "title": "Delete Facility",
+      "description": "Click Confirm or Delete to permanently remove the building facility."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Building Information.",
+    "The selected building facility must exist.",
+    "Deletion confirmation is required before removing the facility.",
+    "The facility should be deleted successfully."
+  ],
+  "warnings": [
+    "Deleting a building facility permanently removes it from the school's infrastructure records.",
+    "The deleted facility cannot be restored through the application.",
+    "Verify the selected facility before confirming deletion.",
+    "Deleting a facility may affect the school's profile completion progress."
+  ],
+  "notes": [
+    "Only authorized users can delete building facilities.",
+    "Deleted facilities are removed from the Complete School Information module.",
+    "Profile Completion Progress may change after deleting a building facility.",
+    "The deletion takes effect immediately after confirmation.",
+    "Deleted facility records cannot be restored through the application."
+  ],
+  "faq": [
+    {
+      "question": "What is Delete Building Facility?",
+      "answer": "It allows authorized users to permanently remove an existing building facility."
+    },
+    {
+      "question": "Who can delete building facilities?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can delete building facilities."
+    },
+    {
+      "question": "Can I delete any building facility?",
+      "answer": "Yes. Authorized users can delete any existing building facility."
+    },
+    {
+      "question": "Is confirmation required before deleting a facility?",
+      "answer": "Yes. The system requires confirmation before permanently deleting a building facility."
+    },
+    {
+      "question": "Can a deleted facility be restored?",
+      "answer": "No. Deleted building facilities cannot be restored through the application."
+    },
+    {
+      "question": "Does deleting a building facility affect Profile Completion?",
+      "answer": "Yes. Removing building facility information may affect the school's profile completion progress."
+    },
+    {
+      "question": "Can I cancel the deletion?",
+      "answer": "Yes. Users can cancel the deletion before confirming it."
+    },
+    {
+      "question": "When is the facility removed?",
+      "answer": "The building facility is removed immediately after the deletion is confirmed."
+    },
+    {
+      "question": "Does deleting a facility affect other building information?",
+      "answer": "No. Only the selected building facility is removed. Other building information remains unchanged."
+    },
+    {
+      "question": "Why can't I delete a building facility?",
+      "answer": "Verify that you have permission and that the selected facility exists."
+    },
+    {
+      "question": "Can School Master Admin delete building facilities?",
+      "answer": "Yes. School Master Admin has full permission to delete building facilities."
+    },
+    {
+      "question": "Can Authorized Admin Staff delete building facilities?",
+      "answer": "Yes. Authorized Admin Staff can delete building facilities according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers delete building facilities?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students delete building facilities?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents delete building facilities?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after a building facility is deleted?",
+      "answer": "The selected building facility is permanently removed from the Complete School Information module and is no longer available for viewing."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to delete the building facility.",
+      "solution": "Verify that the selected facility exists and that you have permission to manage Building Information."
+    },
+    {
+      "issue": "Delete Facility option is not available.",
+      "solution": "Verify that your account has permission to manage Building Information."
+    },
+    {
+      "issue": "The building facility is still displayed after deletion.",
+      "solution": "Refresh the page after the facility has been deleted successfully."
+    },
+    {
+      "issue": "Access denied while deleting a building facility.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Wrong building facility was deleted.",
+      "solution": "Deleted building facilities cannot be restored through the application. Verify the selected facility carefully before confirming deletion."
+    }
+  ],
+  "related_actions": [
+    "View Building Information",
+    "Add Building Facility",
+    "Edit Building Facility",
+    "Edit Building Information",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

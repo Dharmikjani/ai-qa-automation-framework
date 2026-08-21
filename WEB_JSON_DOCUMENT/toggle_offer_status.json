@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "offer_discount.toggle_status",
+    "module": "Offer & Discount Management",
+    "feature": "Active & Inactive Status",
+    "action": "Toggle status between Active and Inactive",
+    "summary": "Toggle an offer's status switch to pause or resume its application eligibility.",
+    "purpose": "Enables administrators to temporarily disable an offer without deleting it, or reactivate it when needed.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the ACTIVE_INACTIVE permission.",
+        "The target offer configuration must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Status Toggle",
+            "description": "Find the target offer card on the listing page. Locate the status toggle switch on the card."
+        },
+        {
+            "step": 2,
+            "title": "Toggle the Switch",
+            "description": "Click the status toggle switch to change the state between Active and Inactive."
+        },
+        {
+            "step": 3,
+            "title": "Verify Status Update",
+            "description": "Observe that the switch color changes (Green for Active, Gray for Inactive), the status message updates, and the list refreshed."
+        }
+    ],
+    "validation": [
+        "Toggling status requires valid user permission ACTIVE_INACTIVE."
+    ],
+    "warnings": [
+        "Toggling an offer to Inactive will immediately prevent it from being applied to any student fee transactions."
+    ],
+    "notes": [
+        "Active State is color-coded green, meaning the offer is active and eligible.",
+        "Inactive State is color-coded gray, meaning the offer is paused."
+    ],
+    "change_impact_analysis": {
+        "fees_collection": "If changes are made to the Offers & Discount module, verify the Fees Collection module on the school side to ensure the correct offers and discounts are processed during student fee payment."
+    },
+    "faq": [
+        {
+            "question": "Can School master Admin toggle offer status?",
+            "answer": "Yes, School master Admin can toggle offer status."
+        },
+        {
+            "question": "Can Teacher toggle offer status?",
+            "answer": "No, Teacher cannot toggle offer status."
+        },
+        {
+            "question": "Can Class Teacher toggle offer status?",
+            "answer": "No, Class Teacher cannot toggle offer status."
+        },
+        {
+            "question": "Can Authorized Staff toggle offer status?",
+            "answer": "Yes, Authorized Staff with the ACTIVE_INACTIVE permission can toggle offer status."
+        },
+        {
+            "question": "Can Students toggle offer status?",
+            "answer": "No, Students cannot toggle offer status."
+        },
+        {
+            "question": "Can Parents toggle offer status?",
+            "answer": "No, Parents cannot toggle offer status."
+        },
+        {
+            "question": "What are the visual indicators of the offer status?",
+            "answer": "An Active offer shows a Green toggle switch, while an Inactive offer shows a Gray toggle switch."
+        },
+        {
+            "question": "What happens when an offer is set to Inactive?",
+            "answer": "The offer is paused and cannot be applied to any student fee accounts until it is reactivated."
+        },
+        {
+            "question": "Does toggling an offer to Inactive hide it from the listing page?",
+            "answer": "Yes, once an offer is toggled to Inactive, it is hidden from the general list view."
+        },
+        {
+            "question": "How do I reactivate a paused offer?",
+            "answer": "You can view inactive configurations (if a filter is available) and click the status switch to toggle it back to Active (Green)."
+        },
+        {
+            "question": "Do I need to save the page after toggling the status switch?",
+            "answer": "No, toggling the switch updates the status message and refreshes the view automatically in real-time."
+        },
+        {
+            "question": "Will active students lose their discounts if I deactivate the offer?",
+            "answer": "If they have already paid, their transaction is safe. If the fee is unpaid, the paused discount will no longer apply at checkout."
+        },
+        {
+            "question": "Can I toggle status of multiple offers simultaneously?",
+            "answer": "No, status toggles are operated individually per offer card."
+        },
+        {
+            "question": "Does toggling status require administrative approval?",
+            "answer": "No, the toggle is executed immediately by authorized staff with ACTIVE_INACTIVE permission."
+        },
+        {
+            "question": "What happens to the validity dates when an offer is deactivated?",
+            "answer": "The validity dates (Start & End Date) remain unchanged, but the offer is paused regardless of the current date."
+        },
+        {
+            "question": "Why is the toggle switch disabled or locked?",
+            "answer": "This happens if you do not have the required ACTIVE_INACTIVE permission assigned to your user account."
+        },
+        {
+            "question": "Can I toggle an offer's status if its End Date has already passed?",
+            "answer": "Even if toggled to Active, an expired offer will not be applied because validity date rules take precedence."
+        },
+        {
+            "question": "Is the status toggle state stored in the database?",
+            "answer": "Yes, the status change is recorded immediately in the database and synchronized across all portals."
+        },
+        {
+            "question": "Does deactivating an offer notify the eligible students?",
+            "answer": "No, no automated notifications are sent when an offer is activated or deactivated."
+        },
+        {
+            "question": "Where is the toggle switch located on the card?",
+            "answer": "The switch is situated directly on the header or body of the specific offer card in the list grid."
+        },
+        {
+            "question": "What should be verified in Fees Collection after deactivating an offer?",
+            "answer": "Ensure that the deactivated offer does not appear as an eligible discount during student fee payments."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Toggling does not update the switch color.",
+            "solution": "Verify your network connection and reload the page. Make sure you have the ACTIVE_INACTIVE permission."
+        },
+        {
+            "issue": "Deactivated offer still shows on student fee invoice.",
+            "solution": "Clear the application cache or refresh the Fees Collection checkout page to sync the status change."
+        }
+    ],
+    "related_actions": [
+        "View Offer & Discount List",
+        "Edit Offer / Discount"
+    ]
+}

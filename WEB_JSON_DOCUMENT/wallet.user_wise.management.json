@@ -1,0 +1,249 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.user_wise.management",
+    "module": "KIPI Wallet",
+    "feature": "Wallet Management",
+    "action": "User-wise Wallet Management",
+    "summary": "Manage credits, storage, and wallet transactions separately for each user account.",
+    "purpose": "Ensures every user's wallet balance, storage capacity, and transaction records are securely managed independently.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be registered with KIPI.",
+        "User must be logged in.",
+        "Wallet account must be created for the user."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can access and manage their own wallet."
+        },
+        {
+            "condition": "Another User Wallet Access",
+            "result": "Access is restricted."
+        }
+    ],
+    "user_wallet_components": [
+        {
+            "component": "Credit Balance",
+            "description": "Stores and manages user's available KIPI Credits."
+        },
+        {
+            "component": "Storage Balance",
+            "description": "Stores and manages user's KIPI Cloud Storage capacity."
+        },
+        {
+            "component": "Transaction History",
+            "description": "Stores all wallet-related transactions performed by the user."
+        }
+    ],
+    "wallet_management_rules": [
+        {
+            "rule": "Individual Wallet Ownership",
+            "description": "Each user has a separate wallet account."
+        },
+        {
+            "rule": "Personal Balance Management",
+            "description": "Credits and storage are managed only for the respective user."
+        },
+        {
+            "rule": "Transaction Isolation",
+            "description": "Users can view only their own wallet transaction records."
+        },
+        {
+            "rule": "Secure Transfer Handling",
+            "description": "Transferred credits and storage are reflected after successful redemption."
+        }
+    ],
+    "user_wallet_operations": [
+        {
+            "operation": "Credit Management",
+            "supported_actions": [
+                "Buy Credits",
+                "Send Credits",
+                "Redeem Credits",
+                "View Credit History"
+            ]
+        },
+        {
+            "operation": "Storage Management",
+            "supported_actions": [
+                "Buy Storage",
+                "Send Storage",
+                "Redeem Storage",
+                "View Storage Balance"
+            ]
+        },
+        {
+            "operation": "Transaction Management",
+            "supported_actions": [
+                "View Transaction History",
+                "View Transaction Details",
+                "View Transaction Status"
+            ]
+        }
+    ],
+    "transfer_management": [
+        {
+            "transfer_type": "Credit Transfer",
+            "process": [
+                "Sender generates credit redeem code.",
+                "Receiver redeems code.",
+                "Credits are added to receiver wallet after successful redemption."
+            ]
+        },
+        {
+            "transfer_type": "Storage Transfer",
+            "process": [
+                "Sender generates storage redeem code.",
+                "Receiver redeems code.",
+                "Storage capacity is added to receiver wallet after successful redemption."
+            ]
+        }
+    ],
+    "balance_update_rules": [
+        {
+            "condition": "Successful Credit Purchase",
+            "result": "Credits are added to user's wallet."
+        },
+        {
+            "condition": "Successful Storage Purchase",
+            "result": "Storage capacity is added to user's wallet."
+        },
+        {
+            "condition": "Successful Redemption",
+            "result": "Transferred credits or storage are added to receiver wallet."
+        },
+        {
+            "condition": "Failed Transaction",
+            "result": "Wallet balance remains unchanged."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "User Login",
+            "description": "User logs into KIPI account."
+        },
+        {
+            "step": 2,
+            "title": "Access Wallet",
+            "description": "System loads wallet information linked with the user."
+        },
+        {
+            "step": 3,
+            "title": "Display User Wallet",
+            "description": "System displays user's credits, storage, and transactions."
+        },
+        {
+            "step": 4,
+            "title": "Perform Wallet Actions",
+            "description": "User performs available wallet operations."
+        },
+        {
+            "step": 5,
+            "title": "Update User Wallet",
+            "description": "System updates wallet information after successful operations."
+        }
+    ],
+    "security_rules": [
+        "Each wallet is mapped to a specific user account.",
+        "Users cannot access another user's wallet.",
+        "Users cannot manually modify wallet balances.",
+        "Wallet transactions maintain user ownership.",
+        "Transfer operations require verification."
+    ],
+    "validation": [
+        "Wallet data should be loaded according to logged-in user.",
+        "Credit balance should match user transactions.",
+        "Storage balance should match storage transactions.",
+        "Transaction history should display only user-specific records.",
+        "Balance updates should happen only after successful operations."
+    ],
+    "warnings": [
+        "Do not expose wallet information of other users.",
+        "Do not allow manual balance modification.",
+        "Do not update receiver balance before redemption.",
+        "Do not process unauthorized wallet actions."
+    ],
+    "notes": [
+        "Wallet management is completely user-wise.",
+        "Each user's credits and storage are independent.",
+        "Transactions are maintained separately for each user.",
+        "Transfer operations require sender and receiver validation.",
+        "Wallet security ensures data privacy and balance accuracy."
+    ],
+    "faq": [
+        {
+            "question": "What is User-wise Wallet Management?",
+            "answer": "It manages each user's credits, storage, and transactions separately."
+        },
+        {
+            "question": "Can users access another user's wallet?",
+            "answer": "No, users can only access their own wallet."
+        },
+        {
+            "question": "Are wallet balances shared between users?",
+            "answer": "No, each user has an independent wallet balance."
+        },
+        {
+            "question": "When are transferred credits added to receiver wallet?",
+            "answer": "Credits are added after successful redeem code redemption."
+        },
+        {
+            "question": "When is transferred storage added to receiver wallet?",
+            "answer": "Storage is added after successful storage redeem code redemption."
+        },
+        {
+            "question": "Can users manually change wallet balance?",
+            "answer": "No, wallet balances are controlled by the system."
+        },
+        {
+            "question": "Are transactions user-specific?",
+            "answer": "Yes, every transaction belongs to the respective user wallet."
+        },
+        {
+            "question": "What happens after failed transactions?",
+            "answer": "Wallet balance remains unchanged."
+        },
+        {
+            "question": "Why is my wallet balance incorrect?",
+            "answer": "Verify transaction records and wallet update processing."
+        },
+        {
+            "question": "How is wallet security maintained?",
+            "answer": "User authentication and access control protect wallet information."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Incorrect wallet balance displayed.",
+            "solution": "Verify successful transactions and balance update processing."
+        },
+        {
+            "issue": "User can access another wallet.",
+            "solution": "Review wallet ownership and access control."
+        },
+        {
+            "issue": "Transferred credits not received.",
+            "solution": "Verify redeem code redemption status."
+        },
+        {
+            "issue": "Transferred storage not received.",
+            "solution": "Verify storage redeem code redemption status."
+        },
+        {
+            "issue": "Transaction history mismatch.",
+            "solution": "Verify user-wise transaction records."
+        }
+    ],
+    "related_actions": [
+        "View Wallet Dashboard",
+        "View Credit Balance",
+        "View Storage Balance",
+        "View Wallet Transaction History",
+        "Wallet Error Handling & Validation",
+        "Wallet Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,132 @@
+{
+    "application": "WEB_APP",
+    "code": "student.image.upload",
+    "module": "Student Upload Image",
+    "feature": "Upload Profile Picture",
+    "action": "Upload Student Image",
+    "summary": "Upload and crop profile pictures for students.",
+    "purpose": "To accurately identify students and maintain updated visual records across the application.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "You must have administrative permissions to update student records."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Upload Section",
+            "description": "Navigate to the Student Upload Image section."
+        },
+        {
+            "step": 2,
+            "title": "Filter Students",
+            "description": "Select the Standard and Division to find the correct student list."
+        },
+        {
+            "step": 3,
+            "title": "Select Image",
+            "description": "Click the Upload Image button and select a PNG, JPG, or JPEG file from your device."
+        },
+        {
+            "step": 4,
+            "title": "Crop Image",
+            "description": "Adjust the image in the Crop Image window so the student's face is centered, then click Apply."
+        },
+        {
+            "step": 5,
+            "title": "Assign and Save",
+            "description": "Select one or more students from the list, preview, and click Save to upload."
+        }
+    ],
+    "validation": [
+        "Only PNG, JPG, and JPEG image formats are allowed.",
+        "Image cropping is required before saving."
+    ],
+    "warnings": [
+        "Uploading a new image will permanently replace the student's existing profile picture."
+    ],
+    "notes": [
+        "Only the cropped portion of the image is saved.",
+        "The uploaded image will reflect everywhere the student's profile appears."
+    ],
+    "faq": [
+        {
+            "question": "What happens when I upload a new photo?",
+            "answer": "It instantly replaces the student's old profile picture across the entire application."
+        },
+        {
+            "question": "Which image formats are supported?",
+            "answer": "You can upload PNG (.png), JPG (.jpg), and JPEG (.jpeg) files."
+        },
+        {
+            "question": "What happens if I upload an unsupported format like PDF?",
+            "answer": "The system will block it and display an error message."
+        },
+        {
+            "question": "Do I have to crop the image?",
+            "answer": "Yes, cropping is a required step to ensure the face is centered."
+        },
+        {
+            "question": "If I cancel the cropping, what happens?",
+            "answer": "The image selection is discarded and nothing is uploaded."
+        },
+        {
+            "question": "Does the system save my original uncropped photo?",
+            "answer": "No, only the final cropped portion of the image is saved."
+        },
+        {
+            "question": "Can I apply the same photo to multiple students?",
+            "answer": "Yes, you can select one or more students from the list before saving."
+        },
+        {
+            "question": "How do I find a specific student to add a photo to?",
+            "answer": "You can filter the student list by selecting their Standard and Division."
+        },
+        {
+            "question": "Where does this photo show up?",
+            "answer": "It appears on their ID card, profile page, and anywhere else their picture is needed."
+        },
+        {
+            "question": "What type of photo should I use?",
+            "answer": "You should use a clear, front-facing photograph for best results."
+        },
+        {
+            "question": "I am a Student. Can I upload student image?",
+            "answer": "No, Students do not have access to upload student image."
+        },
+        {
+            "question": "I am a Parent. Can I upload student image?",
+            "answer": "No, Parents do not have access to upload student image."
+        },
+        {
+            "question": "I am a Teacher. Can I upload student image?",
+            "answer": "Yes, Teachers have access to upload student image."
+        },
+        {
+            "question": "I am a Class teacher. Can I upload student image?",
+            "answer": "Yes, Class teachers have access to upload student image."
+        },
+        {
+            "question": "I am a School master Admin. Can I upload student image?",
+            "answer": "Yes, School master Admins have access to upload student image."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I upload student image?",
+            "answer": "Yes, Authorized Admin Staffs have access to upload student image."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I get an error when selecting a photo.",
+            "solution": "Make sure the file format is PNG, JPG, or JPEG."
+        }
+    ],
+    "related_actions": [
+        "View Student Profile",
+        "Generate Student Id Cards"
+    ]
+}

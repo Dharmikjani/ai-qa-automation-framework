@@ -1,0 +1,213 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.role_selection_panel",
+    "module": "Manage Roles & Permissions",
+    "feature": "Role Management Dashboard",
+    "action": "Role Selection Panel",
+    "summary": "Displays all available roles in the left-side panel and allows authorized users to select a role for permission viewing or management.",
+    "purpose": "Provides a simple way to navigate between roles and load their assigned permission configurations.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Role View Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Manage Roles & Permissions.",
+        "Role records must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Role View Permission Available",
+            "result": "User can view and select roles."
+        },
+        {
+            "condition": "Role View Permission Not Available",
+            "result": "Role Selection Panel access is restricted."
+        }
+    ],
+    "panel_structure": {
+        "location": "Left Side Panel",
+        "purpose": "Displays available roles for selection.",
+        "display_information": [
+            {
+                "field": "Role Name",
+                "description": "Displays the name of each available role."
+            }
+        ]
+    },
+    "role_loading_flow": [
+        {
+            "step": 1,
+            "title": "Open Roles & Permissions",
+            "description": "User opens the Manage Roles & Permissions dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Load Available Roles",
+            "description": "System fetches configured roles."
+        },
+        {
+            "step": 3,
+            "title": "Display Role List",
+            "description": "System displays roles in the selection panel."
+        },
+        {
+            "step": 4,
+            "title": "Select Role",
+            "description": "User selects required role."
+        },
+        {
+            "step": 5,
+            "title": "Activate Selected Role",
+            "description": "Selected role becomes active and related permissions are loaded."
+        }
+    ],
+    "role_selection_behavior": [
+        {
+            "condition": "Role Selected",
+            "result": [
+                "Selected role becomes active.",
+                "Assigned permissions are loaded.",
+                "Permission configuration panel is updated."
+            ]
+        },
+        {
+            "condition": "Role Changed",
+            "result": "System loads newly selected role permissions."
+        }
+    ],
+    "role_information": [
+        {
+            "field": "Role Name",
+            "description": "Unique name of configured role."
+        },
+        {
+            "field": "Role Status",
+            "description": "Availability status of role if configured."
+        }
+    ],
+    "supported_role_types": [
+        {
+            "type": "Default Roles",
+            "description": "System-created roles."
+        },
+        {
+            "type": "Custom Roles",
+            "description": "Roles created by administrators."
+        }
+    ],
+    "integration_with_permissions": {
+        "description": "Selected role determines which permissions are displayed.",
+        "permission_loading": [
+            "Module permissions",
+            "Feature permissions",
+            "Action permissions"
+        ]
+    },
+    "loading_state": {
+        "condition": "Roles Loading",
+        "behavior": [
+            "Display loading placeholders.",
+            "Prevent invalid role selection until data loads."
+        ]
+    },
+    "empty_state": {
+        "condition": "No Roles Available",
+        "behavior": [
+            "Display empty state message.",
+            "Inform user that no roles are configured."
+        ]
+    },
+    "validation": [
+        "Only authorized users can view role list.",
+        "Available roles should load correctly.",
+        "Selected role should be highlighted.",
+        "Permissions should match selected role.",
+        "Role switching should refresh permission details."
+    ],
+    "warnings": [
+        "Incorrect role selection may display wrong permissions.",
+        "Unauthorized users should not view role configurations.",
+        "Deleted roles should not appear in the role list."
+    ],
+    "notes": [
+        "Role Selection Panel controls navigation between roles.",
+        "Selecting a role does not modify permissions.",
+        "Permission changes are handled through Edit Role Permissions.",
+        "Both default and custom roles can appear based on configuration.",
+        "Selected role controls the permission details displayed."
+    ],
+    "faq": [
+        {
+            "question": "What is Role Selection Panel?",
+            "answer": "It is the left-side panel that displays available roles for selection."
+        },
+        {
+            "question": "Who can access Role Selection Panel?",
+            "answer": "Authorized users with Role View Permission can access it."
+        },
+        {
+            "question": "What happens after selecting a role?",
+            "answer": "The selected role becomes active and its permissions are loaded."
+        },
+        {
+            "question": "What information is displayed in the role list?",
+            "answer": "Role Name is displayed for each available role."
+        },
+        {
+            "question": "Can users edit roles from Role Selection Panel?",
+            "answer": "No, it is used for role selection only."
+        },
+        {
+            "question": "What types of roles are available?",
+            "answer": "System-created default roles and administrator-created custom roles are available."
+        },
+        {
+            "question": "What happens if no roles exist?",
+            "answer": "The system displays an empty state message."
+        },
+        {
+            "question": "Does selecting a role change permissions?",
+            "answer": "No, selecting only displays existing permissions."
+        },
+        {
+            "question": "Why are roles not displayed?",
+            "answer": "Verify role configuration and access permissions."
+        },
+        {
+            "question": "Why are permissions not updated after selecting role?",
+            "answer": "Verify role-permission mapping and permission loading."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Role list is empty.",
+            "solution": "Verify role configuration and available role records."
+        },
+        {
+            "issue": "Role selection is not working.",
+            "solution": "Verify UI interaction and role loading status."
+        },
+        {
+            "issue": "Incorrect permissions displayed after selection.",
+            "solution": "Verify role-permission mapping."
+        },
+        {
+            "issue": "Unauthorized user can view roles.",
+            "solution": "Review Role View Permission."
+        },
+        {
+            "issue": "Deleted role still appears.",
+            "solution": "Refresh role list and verify deletion status."
+        }
+    ],
+    "related_actions": [
+        "View Roles & Permissions",
+        "View Role Permissions",
+        "Edit Role Permissions",
+        "Delete Role",
+        "Reset Default Roles",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

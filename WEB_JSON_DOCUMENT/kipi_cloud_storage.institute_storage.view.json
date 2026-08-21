@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.view",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "View Institute Storage",
+    "summary": "View shared School/Institute Storage containing organizational folders and files based on assigned permissions.",
+    "purpose": "Allows authorized users to access shared institute storage areas where files and folders are managed according to role-based permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "Institute Storage access must be granted based on user role and permissions.",
+        "The user account must be active.",
+        "Institute storage folders and files must exist.",
+        "A Teacher can access institute storage only if permissions are granted.",
+        "Authorized Staff can access only assigned institute storage areas.",
+        "School master Admin can view and manage institute storage with full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module."
+        },
+        {
+            "step": 2,
+            "title": "Check Storage Permission",
+            "description": "The system checks the user's role and assigned institute storage permissions."
+        },
+        {
+            "step": 3,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area available for the user."
+        },
+        {
+            "step": 4,
+            "title": "View Shared Folders and Files",
+            "description": "View organizational folders and files according to assigned access rights."
+        },
+        {
+            "step": 5,
+            "title": "Perform Available Actions",
+            "description": "Perform available actions such as view, create, upload, rename, move, or delete based on permissions."
+        }
+    ],
+    "validation": [
+        "The user must have institute storage access permission.",
+        "Only assigned folders and files should be displayed.",
+        "Access must follow role-based permission rules.",
+        "Restricted institute storage areas must not be accessible.",
+        "Available actions must match assigned rights."
+    ],
+    "warnings": [
+        "Institute Storage is permission-based and not user-specific.",
+        "No access is granted by default without assigned permission.",
+        "Teachers and Authorized Staff cannot access all institute storage unless permissions are provided.",
+        "Personal Teacher Storage and Institute Storage are separate systems."
+    ],
+    "notes": [
+        "School/Institute Storage is a shared organizational storage system.",
+        "Storage access is controlled through role-based permissions.",
+        "School Admin manages institute storage access and permissions.",
+        "Authorized users can perform actions only according to assigned rights.",
+        "Institute Storage supports folders, files, documents, images, videos, and other supported content.",
+        "Storage actions include Create Folder, Upload File, Rename, Move, Delete, and File Management based on permissions.",
+        "Institute Storage does not overlap with Teacher Personal Storage."
+    ],
+    "faq": [
+        {
+            "question": "What is Institute Storage?",
+            "answer": "Institute Storage is a shared organizational storage area managed through role-based permissions."
+        },
+        {
+            "question": "Who can access Institute Storage?",
+            "answer": "School Admin, authorized teachers, and staff with required permissions can access Institute Storage."
+        },
+        {
+            "question": "Is Institute Storage private like Teacher Personal Storage?",
+            "answer": "No. Institute Storage is shared organizational storage controlled by permissions."
+        },
+        {
+            "question": "Can every teacher access Institute Storage?",
+            "answer": "No. Teachers can access only institute storage areas assigned to them."
+        },
+        {
+            "question": "Who controls Institute Storage permissions?",
+            "answer": "School Admin controls and assigns storage permissions."
+        },
+        {
+            "question": "Can Authorized Staff manage institute files?",
+            "answer": "Yes, if required permissions are assigned."
+        },
+        {
+            "question": "Can School Admin access all institute storage?",
+            "answer": "Yes. School Admin has full visibility and control according to admin permissions."
+        },
+        {
+            "question": "Can Institute Storage access Teacher Personal Storage?",
+            "answer": "No. Both storage systems operate independently."
+        },
+        {
+            "question": "What actions can users perform in Institute Storage?",
+            "answer": "Users can perform actions such as create folder, upload, rename, move, and delete based on assigned permissions."
+        },
+        {
+            "question": "Why can't I see Institute Storage?",
+            "answer": "Verify that the required storage permission has been assigned."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Institute Storage is not visible.",
+            "solution": "Verify that the user has required institute storage permissions."
+        },
+        {
+            "issue": "User cannot open institute folders.",
+            "solution": "Verify folder-level access permissions."
+        },
+        {
+            "issue": "Teacher cannot access institute storage.",
+            "solution": "Verify that institute storage access has been granted."
+        },
+        {
+            "issue": "Unauthorized files are visible.",
+            "solution": "Review storage permission configuration."
+        },
+        {
+            "issue": "Storage actions are unavailable.",
+            "solution": "Verify assigned permissions for required actions."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control",
+        "Create New Folder",
+        "Upload File",
+        "Rename Folder",
+        "Move Files/Folders",
+        "Delete Files/Folders",
+        "View Storage Permissions"
+    ]
+}

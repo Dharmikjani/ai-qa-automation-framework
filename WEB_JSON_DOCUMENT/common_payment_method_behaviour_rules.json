@@ -1,0 +1,99 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.payment_method_rules",
+    "module": "Fee Configuration",
+    "feature": "Fee Configuration Rules & Dependencies",
+    "action": "Common Payment Method Behaviour Rules",
+    "summary": "Informational document detailing the consistent behaviour of each payment method across the configuration module.",
+    "purpose": "Ensures administrators understand system behaviour regarding bank account selection for different payment types.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User is accessing Fee Configuration and needs to understand payment method logic."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Behaviour for Cash",
+            "description": "Bank Account selection is not displayed and is not required."
+        },
+        {
+            "step": 2,
+            "title": "Behaviour for Cheque",
+            "description": "Bank Account selection is mandatory."
+        },
+        {
+            "step": 3,
+            "title": "Behaviour for UPI",
+            "description": "Bank Account selection is mandatory."
+        },
+        {
+            "step": 4,
+            "title": "Behaviour for PDC",
+            "description": "Bank Account selection is mandatory."
+        }
+    ],
+    "validation": [
+        "Only active School Bank Accounts are available for linking for Cheque, UPI, and PDC."
+    ],
+    "warnings": [
+        "Attempting to configure Cheque, UPI, or PDC without a bank account will fail validation."
+    ],
+    "notes": [
+        "This behaviour applies universally throughout the Fee Configuration module (e.g., standard fees and past year fees)."
+    ],
+    "faq": [
+        {
+            "question": "Is the behaviour the same for regular and past year fees?",
+            "answer": "Yes, this common behaviour applies throughout the Fee Configuration module."
+        },
+        {
+            "question": "Why is bank account selection mandatory for PDC?",
+            "answer": "PDC, like regular Cheque, requires a destination account for depositing."
+        },
+        {
+            "question": "Can I override this behaviour?",
+            "answer": "No, this is hardcoded system behaviour to ensure data integrity."
+        },
+        {
+            "question": "Who needs to know these rules?",
+            "answer": "School master Admin and Authorized Staff who configure fee settings."
+        },
+        {
+            "question": "Why does Cash not require a bank account?",
+            "answer": "Because it is collected physically and does not require system-level electronic settlement."
+        },
+        {
+            "question": "What accounts can I link?",
+            "answer": "Only active School Bank Accounts."
+        },
+        {
+            "question": "Where does this behaviour manifest?",
+            "answer": "In the Bank Account Linking and Past Year Pending Collection Configuration screens."
+        },
+        {
+            "question": "Will an inactive account show up for linking?",
+            "answer": "No, it will be filtered out."
+        },
+        {
+            "question": "What if I select Cheque but the dropdown is empty?",
+            "answer": "You must create and activate an account in the Bank Account Module."
+        },
+        {
+            "question": "Is UPI supported as a standard method?",
+            "answer": "Yes, and it strictly requires a bank account mapping."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Validation error when saving UPI.",
+            "solution": "Ensure you have selected an active bank account, as it is mandatory."
+        }
+    ],
+    "related_actions": [
+        "Payment Method Bank Account Mapping Rules",
+        "Fee Configuration Dependencies and Impact"
+    ]
+}

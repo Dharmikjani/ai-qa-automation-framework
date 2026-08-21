@@ -1,0 +1,143 @@
+{
+    "application": "WEB_APP",
+    "code": "cheque_collection.clear",
+    "module": "Cheque Collection",
+    "feature": "Cheque Management",
+    "action": "Mark Cheque as Cleared",
+    "summary": "Update the status of a pending cheque to Clear when funds are successfully received in the bank.",
+    "purpose": "Enables administrators to finalize cheque transactions, credit student accounts, and reduce outstanding balances.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have cheque clearance permissions.",
+        "The target cheque status must currently be 'Deposit to bank'."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Cheque to Clear",
+            "description": "Navigate to the Cheque Collection list and locate the cheque with 'Deposit to bank' status."
+        },
+        {
+            "step": 2,
+            "title": "Click Mark as Clear",
+            "description": "Click the 'Mark as Clear' button on the cheque record to indicate successful receipt of funds."
+        },
+        {
+            "step": 3,
+            "title": "Verify Status Update",
+            "description": "Confirm the action. The status changes to Clear, the student's ledger registers the cleared payment, and the remaining fee balance is updated."
+        }
+    ],
+    "validation": [
+        "Only cheques with the status 'Deposit to bank' can be cleared."
+    ],
+    "warnings": [
+        "Ensure funds are fully settled in the school account before marking the cheque as cleared, as this action updates student fee balances immediately."
+    ],
+    "notes": [
+        "Once cleared, the cheque status is finalized and cannot be set back to pending."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin mark cheques as cleared?",
+            "answer": "Yes, School master Admin can mark cheques as cleared."
+        },
+        {
+            "question": "Can Teacher mark cheques as cleared?",
+            "answer": "No, Teacher cannot mark cheques as cleared."
+        },
+        {
+            "question": "Can Class Teacher mark cheques as cleared?",
+            "answer": "No, Class Teacher cannot mark cheques as cleared."
+        },
+        {
+            "question": "Can Authorized Staff mark cheques as cleared?",
+            "answer": "Yes, Authorized Staff with required permissions can mark cheques as cleared."
+        },
+        {
+            "question": "Can Students mark cheques as cleared?",
+            "answer": "No, Students cannot mark cheques as cleared."
+        },
+        {
+            "question": "Can Parents mark cheques as cleared?",
+            "answer": "No, Parents cannot mark cheques as cleared."
+        },
+        {
+            "question": "When should I click 'Mark as Clear'?",
+            "answer": "You should click this option when the cheque amount has been successfully received and credited to the school's bank account."
+        },
+        {
+            "question": "What happens to the cheque status after clearing it?",
+            "answer": "The status changes from 'Deposit to bank' to 'Clear'."
+        },
+        {
+            "question": "Does clearing a cheque update the student's outstanding fees?",
+            "answer": "Yes, it immediately deducts the paid amount from the student's outstanding fee balance."
+        },
+        {
+            "question": "Can a cleared cheque be changed to bounced later?",
+            "answer": "No, once marked as Clear, the payment status is Completed and finalized in the ledger."
+        },
+        {
+            "question": "What is the visual indicator of a cleared cheque?",
+            "answer": "The cheque record shows a status label of 'Clear' (often colored green or completed state)."
+        },
+        {
+            "question": "Is the ledger update automatic after clearing?",
+            "answer": "Yes, the student's transaction ledger and invoice log are updated automatically."
+        },
+        {
+            "question": "Can I bulk-clear multiple cheques at the same time?",
+            "answer": "No, cheque clearance is performed individually per cheque entry to ensure tracking accuracy."
+        },
+        {
+            "question": "Do parents get notified when a cheque is cleared?",
+            "answer": "Depending on portal configurations, parents may receive an automated receipt email once the cheque transitions to 'Clear'."
+        },
+        {
+            "question": "Where does the cleared amount get deposited?",
+            "answer": "It is deposited into the bank account selected when the cheque payment was initially collected in Fee Collection."
+        },
+        {
+            "question": "Can I clear a cheque that was entered as PDC?",
+            "answer": "Yes, once a Post-Dated Cheque (PDC) reaches its due date and is deposited, you can mark it as Clear on this list."
+        },
+        {
+            "question": "What happens if a cheque was marked cleared in error?",
+            "answer": "You will need to manually reverse the payment in the accounting system or record a manual charge to correct the balance."
+        },
+        {
+            "question": "Are transaction logs updated with the clearance date?",
+            "answer": "Yes, the system logs the date and time when the cheque was marked as cleared."
+        },
+        {
+            "question": "Why is the clear button missing on a cheque card?",
+            "answer": "Ensure your user profile has cheque clearance permissions, and that the cheque is not already marked as Clear or Bounce."
+        },
+        {
+            "question": "What changes must be verified in Fees Collection if a cheque is cleared?",
+            "answer": "Verify that the student's remaining outstanding amount in Fees Collection is reduced by the cleared amount."
+        },
+        {
+            "question": "Does a cleared cheque status reflect in the Payment Terms modal?",
+            "answer": "Yes, the installment status in the View Payment Terms modal will update from pending/unpaid to Paid."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Clear button is disabled.",
+            "solution": "Verify that the current status of the cheque is 'Deposit to bank'. If it is already marked Clear or Bounce, it cannot be cleared again."
+        },
+        {
+            "issue": "Outstanding balance did not decrease after marking a cheque as cleared.",
+            "solution": "Refresh your browser or log out and log back in to renew your session cache."
+        }
+    ],
+    "related_actions": [
+        "View Cheque Collection List",
+        "Mark Cheque as Bounced"
+    ]
+}

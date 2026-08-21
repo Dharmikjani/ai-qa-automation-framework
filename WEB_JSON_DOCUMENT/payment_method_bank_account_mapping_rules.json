@@ -1,0 +1,103 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.payment_method_bank_mapping_rules",
+    "module": "Fee Configuration",
+    "feature": "Payment Method Configuration",
+    "action": "Payment Method Bank Account Mapping Rules",
+    "summary": "Informational rules governing how bank accounts must be mapped to different payment methods.",
+    "purpose": "Ensures that administrators understand the mandatory logic behind linking bank accounts for settlements.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must be accessing the Fee Configuration Module to view or apply these rules."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Rule for Cash",
+            "description": "If Cash is selected, Bank Account selection is not displayed and no mapping is required."
+        },
+        {
+            "step": 2,
+            "title": "Rule for Cheque",
+            "description": "If Cheque is selected, Bank Account selection is mandatory."
+        },
+        {
+            "step": 3,
+            "title": "Rule for UPI",
+            "description": "If UPI is selected, Bank Account selection is mandatory."
+        },
+        {
+            "step": 4,
+            "title": "Rule for PDC",
+            "description": "If PDC (Post-Dated Cheque) is selected, Bank Account selection is mandatory."
+        }
+    ],
+    "validation": [
+        "Only active School Bank Accounts are retrieved and available for selection."
+    ],
+    "warnings": [
+        "Failing to map a mandatory bank account will result in configuration errors."
+    ],
+    "notes": [
+        "These rules enforce data integrity so that non-cash payments always have a destination for settlement."
+    ],
+    "faq": [
+        {
+            "question": "Why doesn't Cash require a bank account?",
+            "answer": "Because cash is collected in hand and does not require immediate electronic settlement routing."
+        },
+        {
+            "question": "Is it mandatory to link an account for UPI?",
+            "answer": "Yes, Bank Account selection is mandatory for UPI payments."
+        },
+        {
+            "question": "Can I use an inactive bank account for Cheque payments?",
+            "answer": "No, only active School Bank Accounts are available for selection."
+        },
+        {
+            "question": "Why is the bank account field hidden?",
+            "answer": "If only Cash is selected, the system hides the Bank Account field automatically."
+        },
+        {
+            "question": "What happens if I select PDC?",
+            "answer": "Like Cheque and UPI, Bank Account selection becomes mandatory for PDC."
+        },
+        {
+            "question": "Who enforces these mapping rules?",
+            "answer": "The system automatically enforces these rules based on the selected payment method."
+        },
+        {
+            "question": "Can I link multiple bank accounts to one method?",
+            "answer": "Typically, you select one active bank account per payment method configuration."
+        },
+        {
+            "question": "Does this mapping apply to past year fees?",
+            "answer": "Yes, similar mapping rules apply when configuring Past Year Pending Collections."
+        },
+        {
+            "question": "What if no active bank accounts exist?",
+            "answer": "You must create and activate a bank account in the Bank Account module first."
+        },
+        {
+            "question": "Can teachers override these mappings during collection?",
+            "answer": "No, the mappings are configured centrally and cannot be bypassed during fee collection."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "System asks for a bank account when only Cash is needed.",
+            "solution": "Ensure no other methods like Cheque or UPI are accidentally checked."
+        },
+        {
+            "issue": "Cannot find a bank account to map to UPI.",
+            "solution": "Go to the Bank Account Module and ensure the account is created and marked as Active."
+        }
+    ],
+    "related_actions": [
+        "Enable Payment Method",
+        "Link Bank Account"
+    ]
+}

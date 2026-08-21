@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.trust.edit",
+  "module": "Complete School Information",
+  "feature": "Trust Information",
+  "action": "Edit Trust Information",
+  "summary": "Update the trust information associated with the school, including its basic details, registration information, address, and contact details.",
+  "purpose": "Allows authorized users to modify the existing trust information so that accurate and up-to-date trust details are maintained throughout the Complete School Information module.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to edit Trust Information.",
+    "The school profile must already exist.",
+    "Trust Information must already be available.",
+    "A School master Admin can manage the complete Trust Information.",
+    "An Authorized Admin Staff member can manage the Trust Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trust Information",
+      "description": "Select the Trust Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Edit",
+      "description": "Click the Edit option to modify the existing Trust Information."
+    },
+    {
+      "step": 4,
+      "title": "Update Trust Information",
+      "description": "Modify the required trust details such as trust name, registration details, address, contact information, and other available fields."
+    },
+    {
+      "step": 5,
+      "title": "Review Changes",
+      "description": "Verify the updated trust information before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the Trust Information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit Trust Information.",
+    "Required trust information must be completed before saving.",
+    "The updated information must be valid.",
+    "The changes should be saved successfully."
+  ],
+  "warnings": [
+    "Updating Trust Information affects the information displayed throughout the application.",
+    "Review all updated trust information carefully before saving.",
+    "Only authorized users can edit Trust Information.",
+    "Changes become effective after they are successfully saved."
+  ],
+  "notes": [
+    "Trust Information can be updated whenever authorized users need to maintain trust records.",
+    "The latest saved Trust Information is displayed throughout the application.",
+    "Only authorized users can edit Trust Information.",
+    "Changes are reflected in the Complete School Information module after saving.",
+    "Profile Completion Progress may be updated after successful changes."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Trust Information?",
+      "answer": "It allows authorized users to update the existing trust information associated with the school."
+    },
+    {
+      "question": "Who can edit Trust Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can edit Trust Information."
+    },
+    {
+      "question": "What information can be updated?",
+      "answer": "Users can update trust name, registration details, address, contact information, and other available trust details."
+    },
+    {
+      "question": "Can I update the trust's contact information?",
+      "answer": "Yes. Authorized users can update the trust's contact details."
+    },
+    {
+      "question": "Can I update the trust's address?",
+      "answer": "Yes. The trust's address can be updated."
+    },
+    {
+      "question": "Are all fields editable?",
+      "answer": "Only editable fields configured by the system can be modified."
+    },
+    {
+      "question": "When do the changes become visible?",
+      "answer": "The updated Trust Information becomes available after it is successfully saved."
+    },
+    {
+      "question": "Does editing Trust Information update Profile Completion Progress?",
+      "answer": "Yes. The profile completion status may change if pending information is completed."
+    },
+    {
+      "question": "Can I cancel my changes before saving?",
+      "answer": "Yes. Users can discard unsaved changes before saving."
+    },
+    {
+      "question": "Does editing Trust Information affect other modules?",
+      "answer": "Yes. Updated Trust Information is reflected wherever trust details are displayed."
+    },
+    {
+      "question": "Can School Master Admin edit Trust Information?",
+      "answer": "Yes. School Master Admin has full permission to edit Trust Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit Trust Information?",
+      "answer": "Yes. Authorized Admin Staff can edit Trust Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers edit Trust Information?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students edit Trust Information?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents edit Trust Information?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after Trust Information is updated?",
+      "answer": "The latest Trust Information is saved and displayed throughout the application wherever trust details are used."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save Trust Information.",
+      "solution": "Verify that all required fields have been completed and contain valid information."
+    },
+    {
+      "issue": "Edit option is not available.",
+      "solution": "Verify that your account has permission to edit Trust Information."
+    },
+    {
+      "issue": "Updated Trust Information is not displayed.",
+      "solution": "Refresh the page after successfully saving the changes."
+    },
+    {
+      "issue": "Access denied while editing Trust Information.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some fields cannot be edited.",
+      "solution": "Only fields configured as editable by the system can be modified."
+    }
+  ],
+  "related_actions": [
+    "View Trust Information",
+    "Add Trust Information",
+    "View Complete School Information",
+    "View Profile Completion Progress",
+    "View School Information",
+    "View Trustee Information"
+  ]
+}

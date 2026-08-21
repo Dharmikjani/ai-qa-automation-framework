@@ -1,0 +1,107 @@
+{
+    "application": "WEB_APP",
+    "code": "inquiry.enroll",
+    "module": "Inquiry",
+    "feature": "Import Student (Enroll Inquiry)",
+    "action": "Enroll Inquiry as Student",
+    "summary": "Convert an eligible admission inquiry into an enrolled student in the system.",
+    "purpose": "To officially admit a prospective student into an academic year and batch.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "All required information, such as the student's Email Address, must be completed."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Initiate Import",
+            "description": "Select the Import Student option on an eligible inquiry."
+        },
+        {
+            "step": 2,
+            "title": "Select Academic Calendar Year",
+            "description": "Select the Academic Calendar Year during the enrollment process."
+        },
+        {
+            "step": 3,
+            "title": "Select Batch",
+            "description": "Select the Batch during the enrollment process."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Enrollment",
+            "description": "Complete the process to successfully enroll the student."
+        }
+    ],
+    "validation": [
+        "Users must select the Academic Calendar Year and Batch during the enrollment process."
+    ],
+    "warnings": [
+        "The inquiry cannot be imported if required information is missing."
+    ],
+    "notes": [
+        "After successful enrollment, the student is added to the Student Module."
+    ],
+    "faq": [
+        {
+            "question": "What does the Import Student feature do?",
+            "answer": "It allows an inquiry to be converted into an enrolled student."
+        },
+        {
+            "question": "What must users select during the enrollment process?",
+            "answer": "Users must select the Academic Calendar Year and the Batch."
+        },
+        {
+            "question": "What happens to the inquiry status after enrollment?",
+            "answer": "The inquiry status is updated to Enrolled."
+        },
+        {
+            "question": "Where is the student added after successful enrollment?",
+            "answer": "The student is added to the Student Module."
+        },
+        {
+            "question": "What is the student's status after enrollment?",
+            "answer": "The student becomes active for the selected Academic Year and Batch."
+        },
+        {
+            "question": "What modules can the enrolled student access?",
+            "answer": "The student can access all academic modules based on the assigned Batch and Subjects."
+        },
+        {
+            "question": "I am a Student. Can I enroll inquiry as student?",
+            "answer": "No, Students do not have access to enroll inquiry as student."
+        },
+        {
+            "question": "I am a Parent. Can I enroll inquiry as student?",
+            "answer": "No, Parents do not have access to enroll inquiry as student."
+        },
+        {
+            "question": "I am a Teacher. Can I enroll inquiry as student?",
+            "answer": "No, Teachers do not have access to enroll inquiry as student."
+        },
+        {
+            "question": "I am a Class teacher. Can I enroll inquiry as student?",
+            "answer": "No, Class teachers do not have access to enroll inquiry as student."
+        },
+        {
+            "question": "I am a School master Admin. Can I enroll inquiry as student?",
+            "answer": "Yes, School master Admins have access to enroll inquiry as student."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I enroll inquiry as student?",
+            "answer": "Yes, Authorized Admin Staffs have access to enroll inquiry as student."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot enroll the inquiry.",
+            "solution": "Ensure you have selected the Academic Calendar Year and Batch."
+        }
+    ],
+    "related_actions": [
+        "View Inquiry Details",
+        "Update Existing Inquiry"
+    ]
+}

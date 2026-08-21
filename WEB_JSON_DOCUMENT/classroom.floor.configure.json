@@ -1,0 +1,115 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.floor.configure",
+    "module": "Classroom",
+    "feature": "Floor Structure Configuration",
+    "action": "Configure Floor Structure",
+    "summary": "Configure the floor structure of the school by defining the total number of floors and custom names for each floor.",
+    "purpose": "Allows school administrators to establish a structured naming convention for floors (e.g., Ground Floor, First Floor) to organize classrooms efficiently.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage the classroom configuration."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Classroom Management",
+            "description": "Navigate to the Classroom module from the admin dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Configure Floors",
+            "description": "Select the option to configure floor structures."
+        },
+        {
+            "step": 3,
+            "title": "Define Floor Names",
+            "description": "Enter the custom names for each floor (e.g., Ground Floor, First Floor) and specify the floor organization."
+        },
+        {
+            "step": 4,
+            "title": "Save Floor Structure",
+            "description": "Click the Save or Submit button to finalize the floor structure configuration."
+        }
+    ],
+    "validation": [
+        "Floor name is required.",
+        "Duplicate floor names are not allowed.",
+        "The user must have permission to configure floors."
+    ],
+    "warnings": [
+        "Changing floor names or configurations may affect classroom floor associations.",
+        "Verify floor structures carefully before saving to prevent mapping issues."
+    ],
+    "notes": [
+        "Supports adding new floors later whenever school infrastructure expands.",
+        "Maintains floor-wise organization of all classrooms."
+    ],
+    "faq": [
+        {
+            "question": "What is Configure Floor Structure?",
+            "answer": "It is a feature that allows school administrators to define and name the floors in the school infrastructure."
+        },
+        {
+            "question": "Who can configure floor structures?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with appropriate permissions."
+        },
+        {
+            "question": "Can I edit floor names later?",
+            "answer": "Yes, floor names can be modified as the school infrastructure expands."
+        },
+        {
+            "question": "Can I delete a floor?",
+            "answer": "Yes, but only if the floor contains zero classrooms."
+        },
+        {
+            "question": "Where are floor structures displayed?",
+            "answer": "They are displayed in an accordion layout on the Floor & Classroom List screen."
+        },
+        {
+            "question": "Is custom floor naming supported?",
+            "answer": "Yes, custom names such as Ground Floor, First Floor, or Section A Floor are supported."
+        },
+        {
+            "question": "Can I add floors at a later time?",
+            "answer": "Yes, administrators can add new floors whenever the school infrastructure expands."
+        },
+        {
+            "question": "Why can't I access this feature?",
+            "answer": "Ensure your user account has permission to view and edit the classroom configuration module."
+        },
+        {
+            "question": "Does configuring floors affect existing classrooms?",
+            "answer": "No, unless floor details are changed or mapped classrooms are moved to different floors."
+        },
+        {
+            "question": "How do floor names help in the system?",
+            "answer": "They organize classrooms floor-wise, helping users easily locate rooms during schedules and exams."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Floor configuration option is not visible.",
+            "solution": "Verify that your account has administrator or authorized staff privileges for the Classroom module."
+        },
+        {
+            "issue": "Duplicate floor name error is shown.",
+            "solution": "Ensure that every configured floor has a unique custom name."
+        },
+        {
+            "issue": "Unable to save floor structure.",
+            "solution": "Check that all required floor names are entered and the system connection is active."
+        }
+    ],
+    "related_actions": [
+        "View Floor & Classroom List",
+        "Bulk Create Floors & Classrooms",
+        "Edit Floor & Classrooms",
+        "Delete Floor"
+    ]
+}

@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.seating_arrangement.delete",
+    "module": "Exam Management",
+    "feature": "Seating Arrangement",
+    "action": "Delete Seating Arrangement",
+    "summary": "Delete an existing examination seating arrangement that is no longer required.",
+    "purpose": "Allows authorized users to permanently remove a seating arrangement when it has been created incorrectly, is no longer needed, or a new seating plan needs to be created.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to delete seating arrangements.",
+        "The seating arrangement must already exist.",
+        "The seating arrangement must be eligible for deletion according to the system rules.",
+        "The examination should not be in a state where deletion is restricted.",
+        "A Teacher can delete seating arrangements only for the standards assigned to them.",
+        "A Class Teacher can delete seating arrangements only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Seating Arrangement",
+            "description": "Navigate to the Exam Management module and open the Seating Arrangement screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Seating Arrangement",
+            "description": "Find the seating arrangement that needs to be removed."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Click the Delete icon corresponding to the selected seating arrangement."
+        },
+        {
+            "step": 4,
+            "title": "Review Confirmation",
+            "description": "Verify that the correct seating arrangement has been selected for deletion."
+        },
+        {
+            "step": 5,
+            "title": "Confirm Deletion",
+            "description": "Click Confirm or Delete to permanently remove the seating arrangement."
+        },
+        {
+            "step": 6,
+            "title": "Seating Arrangement Removed",
+            "description": "The system deletes the selected seating arrangement and removes the associated student seating assignments."
+        }
+    ],
+    "validation": [
+        "The seating arrangement must exist.",
+        "The user must have permission to delete seating arrangements.",
+        "User confirmation is required before deletion.",
+        "The seating arrangement must satisfy the application's deletion rules.",
+        "Only eligible seating arrangements can be deleted."
+    ],
+    "warnings": [
+        "Deleting a seating arrangement is a permanent action.",
+        "Students assigned to the deleted seating arrangement will no longer have classroom assignments for that examination.",
+        "Verify the selected seating arrangement before confirming deletion.",
+        "A new seating arrangement must be created if the deleted arrangement is still required.",
+        "Deletion may impact examination room planning."
+    ],
+    "notes": [
+        "Only authorized users can delete seating arrangements.",
+        "Deletion removes the classroom assignment and associated roll number mapping.",
+        "Deleted seating arrangements cannot be restored through the application.",
+        "The seating arrangement can be recreated if required.",
+        "The application may restrict deletion based on the examination status."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Seating Arrangement?",
+            "answer": "It allows authorized users to permanently remove an existing examination seating arrangement."
+        },
+        {
+            "question": "Who can delete seating arrangements?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can delete seating arrangements."
+        },
+        {
+            "question": "Is deleting a seating arrangement permanent?",
+            "answer": "Yes. Once deleted, the seating arrangement cannot be recovered through the application."
+        },
+        {
+            "question": "Will I receive a confirmation before deletion?",
+            "answer": "Yes. The system displays a confirmation dialog before deleting the seating arrangement."
+        },
+        {
+            "question": "Can I restore a deleted seating arrangement?",
+            "answer": "No. If required, a new seating arrangement must be created."
+        },
+        {
+            "question": "What happens to student classroom assignments after deletion?",
+            "answer": "The classroom assignments associated with the deleted seating arrangement are removed."
+        },
+        {
+            "question": "Can I delete a seating arrangement after the examination has started?",
+            "answer": "Deletion depends on the application's rules and the current examination status."
+        },
+        {
+            "question": "Why can't I see the Delete option?",
+            "answer": "The Delete option may not be available because of insufficient permissions or system restrictions."
+        },
+        {
+            "question": "Can I create another seating arrangement after deleting one?",
+            "answer": "Yes. A new seating arrangement can be created whenever required."
+        },
+        {
+            "question": "What should I verify before deleting a seating arrangement?",
+            "answer": "Verify that the correct seating arrangement has been selected and that deleting it will not affect the examination planning."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Delete button is not visible.",
+            "solution": "Verify that your account has permission to delete seating arrangements."
+        },
+        {
+            "issue": "Unable to delete the seating arrangement.",
+            "solution": "Ensure the seating arrangement satisfies the application's deletion rules and is not restricted."
+        },
+        {
+            "issue": "The seating arrangement still appears after deletion.",
+            "solution": "Refresh the Seating Arrangement screen to load the latest data."
+        },
+        {
+            "issue": "Access denied while deleting the seating arrangement.",
+            "solution": "Confirm that your account has the required permission to delete seating arrangements."
+        },
+        {
+            "issue": "The wrong seating arrangement was deleted.",
+            "solution": "Create a new seating arrangement with the required classroom, student capacity, and roll number range."
+        }
+    ],
+    "related_actions": [
+        "Create Seating Arrangement",
+        "Edit Seating Arrangement",
+        "View Seating Arrangement",
+        "View Exam Timetable",
+        "Generate Final Exam Marksheet"
+    ]
+}

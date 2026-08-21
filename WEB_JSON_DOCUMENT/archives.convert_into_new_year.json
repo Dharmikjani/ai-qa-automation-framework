@@ -1,0 +1,254 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.convert_into_new_year",
+    "module": "Archives",
+    "feature": "Academic Year Migration",
+    "action": "Convert Into New Year",
+    "summary": "Converts cloned academic data into the new academic year and makes student records available for further academic processing.",
+    "purpose": "Completes the academic transition process after Clone To Next Year by activating cloned academic mappings.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with Academic Year Conversion Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Academic Year Conversion Permission.",
+        "Clone To Next Year process must be completed.",
+        "Target academic year must exist.",
+        "Required cloned data must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Academic Year Conversion Permission Available",
+            "result": "User can execute Convert Into New Year."
+        },
+        {
+            "condition": "Academic Year Conversion Permission Not Available",
+            "result": "Conversion action is restricted."
+        }
+    ],
+    "overview": {
+        "description": "Convert Into New Year changes cloned academic data into active new academic year records.",
+        "purpose": [
+            "Complete academic transition.",
+            "Activate cloned academic structure.",
+            "Prepare students for new academic year."
+        ]
+    },
+    "conversion_flow": [
+        {
+            "step": 1,
+            "title": "Select Target Academic Year",
+            "description": "Administrator selects the academic year that was prepared through cloning."
+        },
+        {
+            "step": 2,
+            "title": "Verify Cloned Data",
+            "description": "System verifies required cloned academic data."
+        },
+        {
+            "step": 3,
+            "title": "Start Conversion",
+            "description": "Administrator clicks Convert Into New Year."
+        },
+        {
+            "step": 4,
+            "title": "Process Academic Conversion",
+            "description": "System converts cloned records into new academic year data."
+        },
+        {
+            "step": 5,
+            "title": "Update Academic Mapping",
+            "description": "Student academic mapping information is updated."
+        },
+        {
+            "step": 6,
+            "title": "Complete Conversion",
+            "description": "Converted data becomes available for new year operations."
+        }
+    ],
+    "conversion_dependencies": [
+        {
+            "dependency": "Clone To Next Year",
+            "purpose": "Provides cloned academic data required for conversion."
+        },
+        {
+            "dependency": "User Institute Meta",
+            "purpose": "Provides student academic mapping information."
+        },
+        {
+            "dependency": "Academic Structure",
+            "purpose": "Provides target board, medium, standard, and batch information."
+        }
+    ],
+    "converted_data": [
+        {
+            "data": "Academic Mapping",
+            "action": "Updated for new academic year."
+        },
+        {
+            "data": "User Institute Meta",
+            "action": "Updated with target academic information."
+        },
+        {
+            "data": "Batch Assignment",
+            "action": "Mapped to new academic structure."
+        },
+        {
+            "data": "Academic Configuration",
+            "action": "Activated for target year."
+        }
+    ],
+    "student_availability_after_conversion": {
+        "description": "After conversion, student records become available for further academic processing.",
+        "flow": [
+            "Clone completed.",
+            "Conversion completed.",
+            "Students available for archive movement.",
+            "Students assigned to required academic structure."
+        ]
+    },
+    "integration_with_archives": {
+        "description": "Archives handles students whose placement requires completion after conversion.",
+        "flow": [
+            "Convert cloned data.",
+            "View archive students.",
+            "Select target academic structure.",
+            "Move students."
+        ]
+    },
+    "validation": [
+        "Target academic year must be selected.",
+        "Clone process should be completed before conversion.",
+        "Required cloned data should exist.",
+        "Academic mapping should update successfully.",
+        "Previous academic year data should remain unchanged."
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Conversion Processing",
+            "result": [
+                "Display progress/loading state.",
+                "Prevent duplicate conversion requests."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Cloned Data Available",
+            "result": [
+                "Display conversion unavailable message.",
+                "Request clone completion first."
+            ]
+        }
+    ],
+    "error_handling": [
+        {
+            "error": "Conversion Failed",
+            "behavior": "Display conversion failure message and maintain existing data."
+        },
+        {
+            "error": "Clone Data Missing",
+            "behavior": "Prevent conversion until cloning is completed."
+        },
+        {
+            "error": "Academic Mapping Update Failed",
+            "behavior": "Display mapping update error."
+        },
+        {
+            "error": "Permission Error",
+            "behavior": "Restrict conversion action."
+        }
+    ],
+    "security_rules": [
+        "Only authorized users can convert academic data.",
+        "Conversion actions should be logged.",
+        "Previous academic year data should not be modified.",
+        "Incomplete conversion should not activate records."
+    ],
+    "warnings": [
+        "Conversion affects student academic availability.",
+        "Verify target academic year before execution.",
+        "Conversion should be performed after successful cloning.",
+        "Incorrect conversion may affect academic mapping."
+    ],
+    "notes": [
+        "Convert Into New Year is the second phase after cloning.",
+        "It activates cloned academic data for the new year.",
+        "Archives depends on successful conversion.",
+        "Student movement happens after required academic preparation.",
+        "Conversion does not replace previous year records."
+    ],
+    "faq": [
+        {
+            "question": "What is Convert Into New Year?",
+            "answer": "It converts cloned academic data into the active new academic year."
+        },
+        {
+            "question": "When should conversion be performed?",
+            "answer": "Conversion should be performed after Clone To Next Year completes successfully."
+        },
+        {
+            "question": "Who can perform conversion?",
+            "answer": "Users with Academic Year Conversion Permission can perform conversion."
+        },
+        {
+            "question": "Does conversion delete previous year data?",
+            "answer": "No, previous academic year data remains unchanged."
+        },
+        {
+            "question": "What data is updated during conversion?",
+            "answer": "Academic mapping, User Institute Meta, batch assignment, and academic configuration are updated."
+        },
+        {
+            "question": "Why is conversion unavailable?",
+            "answer": "Verify clone completion and conversion permission."
+        },
+        {
+            "question": "How is Archives connected with conversion?",
+            "answer": "Archives manages students requiring placement after conversion."
+        },
+        {
+            "question": "Does conversion directly assign students?",
+            "answer": "Students may require further movement based on academic structure."
+        },
+        {
+            "question": "What happens if conversion fails?",
+            "answer": "The system keeps existing data and displays an error message."
+        },
+        {
+            "question": "Why is User Institute Meta required?",
+            "answer": "It maintains student academic mapping information."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Convert button is unavailable.",
+            "solution": "Verify conversion permission and clone completion."
+        },
+        {
+            "issue": "Conversion failed.",
+            "solution": "Verify cloned data and academic dependencies."
+        },
+        {
+            "issue": "Students are not available after conversion.",
+            "solution": "Verify User Institute Meta and academic mapping."
+        },
+        {
+            "issue": "Wrong academic structure assigned.",
+            "solution": "Verify target academic configuration."
+        },
+        {
+            "issue": "Conversion cannot start.",
+            "solution": "Verify target year and required cloned records."
+        }
+    ],
+    "related_actions": [
+        "Connection With Clone To Next Year",
+        "Clone To Next Year Flow",
+        "Student Movement From Archives",
+        "Move Student To New Academic Structure",
+        "Archives Change Impact Analysis"
+    ]
+}

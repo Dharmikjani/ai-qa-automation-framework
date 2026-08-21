@@ -1,0 +1,149 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.access.role_based",
+    "module": "KIPI Cloud Storage",
+    "feature": "Permission-Based Storage Access",
+    "action": "Storage Access Based on User Role",
+    "summary": "Control and provide storage access according to user roles and assigned permissions.",
+    "purpose": "Allows KIPI Cloud Storage to provide different storage visibility and actions based on user roles such as School Admin, Teacher, and Authorized Staff.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have an active account in the system.",
+        "The user must have permission to access KIPI Cloud Storage.",
+        "User role must be configured in the system.",
+        "Storage permissions must be assigned according to user role.",
+        "The system must identify the user's role before providing storage access.",
+        "Teacher storage access must follow user-wise personal storage and assigned institute storage permissions.",
+        "Authorized Staff storage access must follow assigned institute storage permissions.",
+        "School master Admin storage access must follow administrative full storage control permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Identify User Role",
+            "description": "The system identifies the logged-in user's role and assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Check Storage Access Rules",
+            "description": "The system verifies available storage access based on the user's role and permissions."
+        },
+        {
+            "step": 4,
+            "title": "Display Accessible Storage",
+            "description": "The system displays Personal Storage or Institute Storage according to user access."
+        },
+        {
+            "step": 5,
+            "title": "Allow Permitted Actions",
+            "description": "Users can perform available storage actions according to assigned permissions."
+        }
+    ],
+    "validation": [
+        "User role must be correctly identified.",
+        "Storage visibility must match assigned permissions.",
+        "Restricted storage areas must not be accessible.",
+        "Available actions must match user permissions.",
+        "Teacher Personal Storage isolation must be maintained.",
+        "Institute Storage access must follow permission-based rules."
+    ],
+    "warnings": [
+        "Storage access is controlled through role-based permissions.",
+        "Users cannot access storage areas without required permissions.",
+        "Teacher Personal Storage must remain isolated from other teachers.",
+        "Permission changes may affect available storage visibility and actions.",
+        "Role access does not automatically grant all storage permissions."
+    ],
+    "notes": [
+        "KIPI Cloud Storage has two separate storage systems:",
+        "Teacher Personal Storage: User-wise isolated storage.",
+        "School/Institute Storage: Permission-based shared organizational storage.",
+        "School Admin has full visibility and control according to assigned administrative permissions.",
+        "Teachers manage their own personal storage and assigned institute storage areas.",
+        "Authorized Staff access only explicitly assigned institute storage areas.",
+        "Storage actions such as View, Create Folder, Upload, Rename, Move, and Delete depend on permissions.",
+        "No storage access is granted by default without permission assignment."
+    ],
+    "faq": [
+        {
+            "question": "What is Storage Access Based on User Role?",
+            "answer": "It is a permission system that controls storage visibility and actions according to user roles."
+        },
+        {
+            "question": "Which roles can access KIPI Cloud Storage?",
+            "answer": "School Admin, Teachers, and Authorized Staff can access storage according to assigned permissions."
+        },
+        {
+            "question": "Can all users see the same storage content?",
+            "answer": "No. Storage content is displayed according to user role and permissions."
+        },
+        {
+            "question": "Can one teacher access another teacher's personal storage?",
+            "answer": "No. Teacher Personal Storage is isolated and private."
+        },
+        {
+            "question": "What storage can teachers access?",
+            "answer": "Teachers can access their personal storage and assigned institute storage areas."
+        },
+        {
+            "question": "What storage can Authorized Staff access?",
+            "answer": "Authorized Staff can access only institute storage areas explicitly assigned to them."
+        },
+        {
+            "question": "Can School Admin access all storage?",
+            "answer": "School Admin can access and manage storage according to full administrative permissions."
+        },
+        {
+            "question": "Does role access provide delete or upload permission automatically?",
+            "answer": "No. Individual storage actions require assigned permissions."
+        },
+        {
+            "question": "Can permissions be changed later?",
+            "answer": "Yes. School Admin can manage storage permissions according to system rules."
+        },
+        {
+            "question": "Why can't I access storage?",
+            "answer": "Verify user role, storage permission assignment, and account status."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot access KIPI Cloud Storage.",
+            "solution": "Verify that the user has storage access permission and an active account."
+        },
+        {
+            "issue": "Incorrect storage areas are visible.",
+            "solution": "Review role-based storage permission configuration."
+        },
+        {
+            "issue": "Teacher can access another teacher's personal storage.",
+            "solution": "Verify Teacher Personal Storage isolation settings."
+        },
+        {
+            "issue": "Authorized Staff cannot access institute storage.",
+            "solution": "Verify assigned institute storage permissions."
+        },
+        {
+            "issue": "Storage actions are unavailable.",
+            "solution": "Verify action-level permissions such as upload, rename, move, or delete."
+        }
+    ],
+    "related_actions": [
+        "View Storage Permissions",
+        "Manage Institute Storage Permissions",
+        "View Teacher Personal Storage",
+        "View Institute Storage",
+        "Access Institute Storage as Teacher",
+        "Access Institute Storage as Authorized Staff",
+        "School Admin Full Storage Control"
+    ]
+}

@@ -1,0 +1,220 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.storage.balance.view",
+    "module": "KIPI Wallet",
+    "feature": "Storage Management",
+    "action": "View Storage Balance",
+    "summary": "Display the user's available KIPI Cloud Storage information.",
+    "purpose": "Allows users to monitor purchased storage capacity, used storage, and remaining storage availability.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Storage wallet information must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can view their own storage balance."
+        },
+        {
+            "condition": "User Not Logged In",
+            "result": "Storage balance access is restricted."
+        }
+    ],
+    "storage_information": [
+        {
+            "field": "Total Storage Available",
+            "description": "Displays total purchased KIPI Cloud Storage capacity."
+        },
+        {
+            "field": "Used Storage",
+            "description": "Displays storage capacity already consumed by uploaded files."
+        },
+        {
+            "field": "Remaining Storage",
+            "description": "Displays available storage capacity for future uploads."
+        }
+    ],
+    "storage_usage_supported_files": [
+        {
+            "type": "Images",
+            "description": "Storage consumed by uploaded image files."
+        },
+        {
+            "type": "PDF Documents",
+            "description": "Storage consumed by uploaded PDF files."
+        },
+        {
+            "type": "Videos",
+            "description": "Storage consumed by uploaded video files."
+        },
+        {
+            "type": "Other Supported Files",
+            "description": "Storage consumed by other supported file formats."
+        }
+    ],
+    "storage_balance_update_rules": [
+        {
+            "transaction": "Successful Storage Purchase",
+            "result": "Additional storage capacity is added to wallet."
+        },
+        {
+            "transaction": "File Upload",
+            "result": "Used storage increases based on uploaded file size."
+        },
+        {
+            "transaction": "File Removal",
+            "result": "Used storage decreases based on removed file size."
+        },
+        {
+            "transaction": "Storage Redemption",
+            "result": "Redeemed storage capacity is added to wallet."
+        }
+    ],
+    "storage_limit_rules": [
+        {
+            "condition": "Available Storage Remaining",
+            "result": "User can upload files within available storage limit."
+        },
+        {
+            "condition": "Storage Capacity Reached",
+            "result": "User cannot upload additional files until extra storage is purchased."
+        }
+    ],
+    "available_actions": [
+        {
+            "action": "Buy Storage",
+            "description": "Allows users to purchase additional storage capacity."
+        },
+        {
+            "action": "Send Storage",
+            "description": "Allows users to transfer storage capacity to another user."
+        },
+        {
+            "action": "Redeem Storage",
+            "description": "Allows users to redeem received storage codes."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Navigate to Storage Section",
+            "description": "User opens the Storage section."
+        },
+        {
+            "step": 3,
+            "title": "Load Storage Information",
+            "description": "System retrieves user's storage details."
+        },
+        {
+            "step": 4,
+            "title": "Display Storage Balance",
+            "description": "System displays total, used, and remaining storage."
+        },
+        {
+            "step": 5,
+            "title": "Manage Storage Actions",
+            "description": "User can perform available storage operations."
+        }
+    ],
+    "validation": [
+        "User should only view their own storage information.",
+        "Total storage should display correctly.",
+        "Used storage should match uploaded file usage.",
+        "Remaining storage should calculate correctly.",
+        "Storage updates should reflect successful transactions."
+    ],
+    "warnings": [
+        "Users cannot view another user's storage balance.",
+        "Uploads should be restricted when storage limit is reached.",
+        "Storage balance should update only after successful operations.",
+        "Manual storage modification is not allowed."
+    ],
+    "notes": [
+        "Storage balance is managed user-wise.",
+        "Cloud storage capacity depends on purchased storage plans.",
+        "Used storage changes based on uploaded and removed files.",
+        "Users can increase capacity through Buy Storage.",
+        "Storage transactions are tracked separately in wallet history."
+    ],
+    "faq": [
+        {
+            "question": "What is View Storage Balance?",
+            "answer": "It displays the user's total, used, and remaining KIPI Cloud Storage."
+        },
+        {
+            "question": "Who can view Storage Balance?",
+            "answer": "Registered KIPI users can view their own storage information."
+        },
+        {
+            "question": "Can a user view another user's storage?",
+            "answer": "No, users can only view their own storage balance."
+        },
+        {
+            "question": "What storage information is displayed?",
+            "answer": "Total storage, used storage, and remaining storage are displayed."
+        },
+        {
+            "question": "What happens when storage capacity is full?",
+            "answer": "Users cannot upload additional files until extra storage is purchased."
+        },
+        {
+            "question": "Which files consume storage?",
+            "answer": "Images, PDFs, videos, and other supported files consume storage."
+        },
+        {
+            "question": "Does storage update after purchase?",
+            "answer": "Yes, additional storage is added after successful purchase."
+        },
+        {
+            "question": "Does deleting files increase remaining storage?",
+            "answer": "Yes, removing files reduces used storage and increases availability."
+        },
+        {
+            "question": "Can users manually increase storage?",
+            "answer": "No, storage capacity changes through purchase or redemption."
+        },
+        {
+            "question": "Why can't I upload files?",
+            "answer": "Verify remaining storage capacity and purchase additional storage if required."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Incorrect storage balance displayed.",
+            "solution": "Refresh storage information and verify latest storage transactions."
+        },
+        {
+            "issue": "Used storage calculation is incorrect.",
+            "solution": "Verify uploaded file records and storage calculation."
+        },
+        {
+            "issue": "Purchased storage is not reflected.",
+            "solution": "Verify successful storage purchase transaction."
+        },
+        {
+            "issue": "User can access another user's storage.",
+            "solution": "Review user-wise wallet access restrictions."
+        },
+        {
+            "issue": "Upload blocked despite available storage.",
+            "solution": "Verify storage calculation and file size validation."
+        }
+    ],
+    "related_actions": [
+        "View Wallet Dashboard",
+        "Buy Storage",
+        "Send Storage",
+        "Redeem Storage",
+        "View Transaction History",
+        "Wallet Change Impact Analysis"
+    ]
+}

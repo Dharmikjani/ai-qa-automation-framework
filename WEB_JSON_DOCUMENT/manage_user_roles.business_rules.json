@@ -1,0 +1,246 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.business_rules",
+    "module": "Manage User Roles",
+    "feature": "Business Rule Management",
+    "action": "Manage User Roles Business Rules",
+    "summary": "Defines business rules that control role assignment, designation management, permissions, and approval workflows.",
+    "purpose": "Ensures user roles and designations are managed according to school/institute policies and system configurations.",
+    "who_can_use": [
+        "Development Team",
+        "QA Team",
+        "Product Team",
+        "System Administrators"
+    ],
+    "business_rules": [
+        {
+            "rule": "Permission Controlled Access",
+            "description": "Users can perform role and designation actions only according to assigned permissions.",
+            "validation": [
+                "View User Roles requires User Role View Permission.",
+                "Change Role requires Role Update Permission.",
+                "Add Designation requires Designation Add Permission.",
+                "Assign Designation requires Designation Assign Permission."
+            ]
+        },
+        {
+            "rule": "User Type Based Management",
+            "description": "User roles and designations are managed according to selected User Type.",
+            "supported_user_types": [
+                "Teacher",
+                "Student",
+                "Institute Admin",
+                "Parent"
+            ],
+            "validation": [
+                "Users should be displayed according to selected User Type.",
+                "Designations should be available according to User Type."
+            ]
+        },
+        {
+            "rule": "Institute Specific User Data",
+            "description": "User role and designation data should belong to the selected institute.",
+            "validation": [
+                "Users from other institutes should not be displayed.",
+                "Institute configuration should control available data."
+            ]
+        },
+        {
+            "rule": "Role Controls Access",
+            "description": "Assigned roles define user permissions and system access.",
+            "impact": [
+                "Module access",
+                "Feature visibility",
+                "Available actions",
+                "Permission availability"
+            ]
+        },
+        {
+            "rule": "Designation Defines Responsibility",
+            "description": "Designations represent user position or responsibility within the institute.",
+            "validation": [
+                "Designation should match selected User Type.",
+                "Custom designations should be available only for configured users."
+            ]
+        },
+        {
+            "rule": "Approval Based Updates",
+            "description": "Role and designation changes require approval when approval workflow is enabled.",
+            "validation": [
+                "Approval request must be created.",
+                "Changes should apply only after approval.",
+                "Rejected requests should not update user information."
+            ]
+        },
+        {
+            "rule": "Direct Update When Approval Disabled",
+            "description": "Role and designation updates apply immediately when approval is not required.",
+            "validation": [
+                "Permission validation must pass.",
+                "Updated information should reflect immediately."
+            ]
+        },
+        {
+            "rule": "Custom Designation Availability",
+            "description": "Custom designations are available only for their configured User Type.",
+            "validation": [
+                "Designation should not appear for unsupported User Types.",
+                "Designation mapping should remain consistent."
+            ]
+        },
+        {
+            "rule": "Master Configuration Protection",
+            "description": "System-defined configurations should not be modified incorrectly.",
+            "validation": [
+                "System rules should remain protected.",
+                "Only allowed configurations can be changed."
+            ]
+        },
+        {
+            "rule": "User Data Privacy",
+            "description": "Users should access only permitted institute user information.",
+            "validation": [
+                "Unauthorized users cannot view user details.",
+                "Cross-institute access should be blocked."
+            ]
+        }
+    ],
+    "role_assignment_rules": [
+        {
+            "rule": "Valid Role Required",
+            "description": "Only configured roles can be assigned."
+        },
+        {
+            "rule": "Permission Required",
+            "description": "Role changes require Role Update Permission."
+        },
+        {
+            "rule": "Access Update",
+            "description": "New role updates user permissions and module access."
+        }
+    ],
+    "designation_assignment_rules": [
+        {
+            "rule": "Valid Designation Required",
+            "description": "Only available designations can be assigned."
+        },
+        {
+            "rule": "User Type Matching",
+            "description": "Designation must belong to selected User Type."
+        },
+        {
+            "rule": "Permission Required",
+            "description": "Designation assignment requires Designation Assign Permission."
+        }
+    ],
+    "approval_rules": [
+        {
+            "condition": "Approval Enabled",
+            "process": [
+                "Create approval request.",
+                "Wait for approver action.",
+                "Apply changes after approval."
+            ]
+        },
+        {
+            "condition": "Approval Disabled",
+            "process": [
+                "Validate permissions.",
+                "Apply changes immediately."
+            ]
+        }
+    ],
+    "validation": [
+        "Every action must follow permission rules.",
+        "Role assignment must use valid roles.",
+        "Designation assignment must use valid designations.",
+        "User Type mapping must be maintained.",
+        "Approval workflow must be followed when enabled.",
+        "Institute data isolation must be maintained."
+    ],
+    "warnings": [
+        "Incorrect role assignment may provide unwanted access.",
+        "Incorrect designation mapping may affect responsibilities.",
+        "Bypassing approval workflow can create security issues.",
+        "Permission changes may affect user access immediately."
+    ],
+    "notes": [
+        "Business rules define expected behavior of Manage User Roles.",
+        "Roles and permissions control system access.",
+        "Designations control user responsibilities.",
+        "Approval workflow provides controlled updates.",
+        "All operations are permission and institute based."
+    ],
+    "faq": [
+        {
+            "question": "What are Manage User Roles Business Rules?",
+            "answer": "They define rules for managing user roles, designations, permissions, and approvals."
+        },
+        {
+            "question": "Can any user change roles?",
+            "answer": "No, only users with Role Update Permission can change roles."
+        },
+        {
+            "question": "Can designations be assigned to any user type?",
+            "answer": "No, designations are available according to User Type."
+        },
+        {
+            "question": "When are approvals required?",
+            "answer": "Approvals are required when approval workflow is enabled."
+        },
+        {
+            "question": "What happens after role update?",
+            "answer": "User access changes according to the new role."
+        },
+        {
+            "question": "What happens after designation update?",
+            "answer": "User responsibility information is updated."
+        },
+        {
+            "question": "Can users access other institute users?",
+            "answer": "No, institute-level data isolation is maintained."
+        },
+        {
+            "question": "Can custom designations be used for all users?",
+            "answer": "No, they are available only for configured User Types."
+        },
+        {
+            "question": "Can approval be skipped?",
+            "answer": "No, approval workflow must be followed when enabled."
+        },
+        {
+            "question": "Why was a role update rejected?",
+            "answer": "Verify permissions, approval status, and role configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot update role.",
+            "solution": "Verify Role Update Permission and role configuration."
+        },
+        {
+            "issue": "Designation is not available.",
+            "solution": "Verify User Type mapping and designation configuration."
+        },
+        {
+            "issue": "Role update applied without approval.",
+            "solution": "Verify approval workflow settings."
+        },
+        {
+            "issue": "Incorrect user data displayed.",
+            "solution": "Verify institute mapping and user filters."
+        },
+        {
+            "issue": "User access is incorrect after role update.",
+            "solution": "Verify role-permission mapping."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Change User Role",
+        "Assign Designation",
+        "Approval Based Role & Designation Update",
+        "Permission Based Access",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

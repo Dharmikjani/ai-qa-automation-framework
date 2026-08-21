@@ -1,0 +1,261 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.loading_empty_states",
+    "module": "Manage Roles & Permissions",
+    "feature": "User Experience Handling",
+    "action": "Loading & Empty States",
+    "summary": "Handles loading and empty data scenarios while displaying roles and permission configurations.",
+    "purpose": "Provides clear feedback to users when data is being loaded or when no records are available.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Assigned Permissions"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must access Manage Roles & Permissions module.",
+        "System must perform data loading operations."
+    ],
+    "state_types": [
+        {
+            "type": "Loading State",
+            "purpose": "Indicates that system data is being fetched."
+        },
+        {
+            "type": "Empty State",
+            "purpose": "Indicates that no data is available."
+        }
+    ],
+    "loading_state": {
+        "overview": "Displayed while roles or permissions data is being fetched.",
+        "scenarios": [
+            {
+                "scenario": "Role List Loading",
+                "description": "System loads available roles.",
+                "display_behavior": [
+                    "Show loading placeholders.",
+                    "Disable invalid role selection.",
+                    "Prevent incomplete data display."
+                ]
+            },
+            {
+                "scenario": "Permission Loading",
+                "description": "System loads selected role permissions.",
+                "display_behavior": [
+                    "Show permission loading placeholders.",
+                    "Wait until permission data is available."
+                ]
+            },
+            {
+                "scenario": "Role Creation Processing",
+                "description": "System processes new role creation request.",
+                "display_behavior": [
+                    "Show loading indicator.",
+                    "Prevent duplicate submissions."
+                ]
+            },
+            {
+                "scenario": "Permission Update Processing",
+                "description": "System saves updated role permissions.",
+                "display_behavior": [
+                    "Show save processing state.",
+                    "Prevent multiple update requests."
+                ]
+            },
+            {
+                "scenario": "Role Deletion Processing",
+                "description": "System removes selected custom role.",
+                "display_behavior": [
+                    "Show deletion progress.",
+                    "Prevent duplicate delete requests."
+                ]
+            },
+            {
+                "scenario": "Role Reset Processing",
+                "description": "System restores default role configuration.",
+                "display_behavior": [
+                    "Show reset processing state.",
+                    "Prevent repeated reset actions."
+                ]
+            }
+        ]
+    },
+    "loading_components": [
+        {
+            "component": "Role List Skeleton",
+            "purpose": "Displays placeholder while roles are loading."
+        },
+        {
+            "component": "Permission Skeleton",
+            "purpose": "Displays placeholder while permissions are loading."
+        },
+        {
+            "component": "Action Loader",
+            "purpose": "Indicates ongoing operations."
+        }
+    ],
+    "empty_state": {
+        "overview": "Displayed when no roles or permissions are available.",
+        "scenarios": [
+            {
+                "scenario": "No Roles Available",
+                "condition": "Role list contains no records.",
+                "message": "No roles found."
+            },
+            {
+                "scenario": "No Permissions Available",
+                "condition": "Selected role has no permissions.",
+                "message": "No permissions found for this role."
+            },
+            {
+                "scenario": "No Search Result",
+                "condition": "Role search returns no matching records.",
+                "message": "No roles available."
+            }
+        ]
+    },
+    "empty_state_components": [
+        {
+            "component": "Empty State Icon",
+            "description": "Visual indication that no data exists."
+        },
+        {
+            "component": "Empty State Message",
+            "description": "Displays reason for unavailable data."
+        },
+        {
+            "component": "Empty State Description",
+            "description": "Provides additional guidance."
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Roles Found",
+            "result": [
+                "Display empty state.",
+                "Allow user to create role if permission exists."
+            ]
+        },
+        {
+            "condition": "No Permissions Found",
+            "result": [
+                "Display no permissions message.",
+                "Allow permission configuration if user has update access."
+            ]
+        }
+    ],
+    "state_priority": [
+        {
+            "priority": 1,
+            "state": "Loading",
+            "description": "Displayed while data request is processing."
+        },
+        {
+            "priority": 2,
+            "state": "Error",
+            "description": "Displayed when request fails."
+        },
+        {
+            "priority": 3,
+            "state": "Empty",
+            "description": "Displayed when request succeeds but no data exists."
+        },
+        {
+            "priority": 4,
+            "state": "Success",
+            "description": "Display available roles and permissions."
+        }
+    ],
+    "validation": [
+        "Loading state should appear during data fetching.",
+        "Empty state should appear only when no data exists.",
+        "Loading and empty states should not appear together.",
+        "Correct empty messages should be displayed.",
+        "Actions should follow permission rules during empty states."
+    ],
+    "warnings": [
+        "Do not display empty state while data is still loading.",
+        "Do not allow duplicate actions during processing states.",
+        "Do not show incorrect empty messages.",
+        "Loading state should not hide actual errors."
+    ],
+    "notes": [
+        "Loading states improve user experience during asynchronous operations.",
+        "Empty states help users understand unavailable data.",
+        "Each state should have clear user feedback.",
+        "Permission validation remains active in all states.",
+        "Loading and empty handling applies across the module."
+    ],
+    "faq": [
+        {
+            "question": "What is Loading State?",
+            "answer": "It displays placeholders while roles or permissions data is loading."
+        },
+        {
+            "question": "What is Empty State?",
+            "answer": "It informs users when no roles or permissions are available."
+        },
+        {
+            "question": "When is 'No permissions found for this role' displayed?",
+            "answer": "It is displayed when the selected role has no assigned permissions."
+        },
+        {
+            "question": "Can users create roles from empty role list?",
+            "answer": "Yes, if they have Role Create Permission."
+        },
+        {
+            "question": "Can empty state appear during loading?",
+            "answer": "No, loading state has higher priority."
+        },
+        {
+            "question": "Why are loading placeholders displayed?",
+            "answer": "Because the system is fetching required data."
+        },
+        {
+            "question": "Do empty states bypass permissions?",
+            "answer": "No, permission rules remain active."
+        },
+        {
+            "question": "What happens during permission update loading?",
+            "answer": "The system prevents duplicate updates until completion."
+        },
+        {
+            "question": "Why is role data not displayed?",
+            "answer": "Verify loading status, permissions, and role availability."
+        },
+        {
+            "question": "Why is permission empty state displayed?",
+            "answer": "Verify selected role permission configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Loading state remains continuously visible.",
+            "solution": "Verify API response and data loading process."
+        },
+        {
+            "issue": "Empty state appears when data exists.",
+            "solution": "Verify data mapping and API response."
+        },
+        {
+            "issue": "Incorrect empty message displayed.",
+            "solution": "Verify state handling conditions."
+        },
+        {
+            "issue": "Duplicate actions executed during loading.",
+            "solution": "Disable actions while processing."
+        },
+        {
+            "issue": "Permissions not displayed after loading.",
+            "solution": "Verify role-permission mapping."
+        }
+    ],
+    "related_actions": [
+        "View Roles & Permissions",
+        "View Role Permissions",
+        "Add New Role",
+        "Edit Role Permissions",
+        "Delete Role",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

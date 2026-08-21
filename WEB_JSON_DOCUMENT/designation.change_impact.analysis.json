@@ -1,0 +1,216 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.change_impact.analysis",
+    "module": "Designation",
+    "feature": "Change Impact Analysis",
+    "action": "Designation Change Impact Analysis",
+    "summary": "Verify all affected designation features and related functionality after changes are made in the Designation module.",
+    "purpose": "Ensures designation creation, updates, deletion, grouping, permissions, and institute-wise data management continue working correctly after module changes.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "Changes must be applied or planned within the Designation module.",
+        "Designation module must be available.",
+        "User roles and permissions must be configured."
+    ],
+    "change_impact_areas": [
+        {
+            "area": "Designation List",
+            "verification": [
+                "Designation list loads correctly.",
+                "All available designations are displayed.",
+                "Updated designation information is reflected."
+            ]
+        },
+        {
+            "area": "User Type Grouping",
+            "verification": [
+                "Designations appear under correct user types.",
+                "Teacher, Student, School Admin, and Parents groups display correctly."
+            ]
+        },
+        {
+            "area": "Category Grouping",
+            "verification": [
+                "Designations appear under correct designation categories.",
+                "Teaching Staff, Non-Teaching Staff, Management Staff, Student Category, and Parents Category display correctly."
+            ]
+        },
+        {
+            "area": "Add Designation",
+            "verification": [
+                "Users with Add Designations permission can create custom designations.",
+                "Created designations appear under selected user type and category."
+            ]
+        },
+        {
+            "area": "Edit Designation",
+            "verification": [
+                "Users with Update Designations permission can edit custom designations.",
+                "Updated information reflects correctly."
+            ]
+        },
+        {
+            "area": "Delete Designation",
+            "verification": [
+                "Users with Delete Designations permission can delete custom designations.",
+                "Confirmation dialog appears before deletion.",
+                "Deleted designation is removed from the list."
+            ]
+        },
+        {
+            "area": "Master Designation Protection",
+            "verification": [
+                "Master designations cannot be edited.",
+                "Master designations cannot be deleted.",
+                "Protection works regardless of user permissions."
+            ]
+        },
+        {
+            "area": "Permission-Based Actions",
+            "verification": [
+                "View Designations permission controls list visibility.",
+                "Add Designations permission controls creation access.",
+                "Update Designations permission controls edit access.",
+                "Delete Designations permission controls deletion access."
+            ]
+        },
+        {
+            "area": "Institute-wise Designation Data",
+            "verification": [
+                "Designation data is displayed according to selected school/institute.",
+                "Custom designations do not appear across other institutes."
+            ]
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Identify Designation Changes",
+            "description": "Identify changes made to designation creation, editing, deletion, grouping, or permissions."
+        },
+        {
+            "step": 2,
+            "title": "Verify Designation List",
+            "description": "Check that designation records load correctly."
+        },
+        {
+            "step": 3,
+            "title": "Verify Grouping",
+            "description": "Check user type and category grouping."
+        },
+        {
+            "step": 4,
+            "title": "Verify Permission Access",
+            "description": "Test designation actions with different permission configurations."
+        },
+        {
+            "step": 5,
+            "title": "Verify Master Protection",
+            "description": "Confirm master designation restrictions remain active."
+        },
+        {
+            "step": 6,
+            "title": "Verify Institute Data Isolation",
+            "description": "Confirm designation data is separated by institute."
+        }
+    ],
+    "validation": [
+        "Designation list should display correctly.",
+        "User type grouping should work correctly.",
+        "Category grouping should work correctly.",
+        "Custom designation creation should work.",
+        "Custom designation updates should work.",
+        "Custom designation deletion should work.",
+        "Master designation protection should remain active.",
+        "Permission restrictions should work correctly.",
+        "Institute-wise data separation should remain intact."
+    ],
+    "warnings": [
+        "Changes in designation mapping may affect grouping.",
+        "Permission changes may change user access.",
+        "Master designation protection must not be removed.",
+        "Incorrect institute filtering may expose wrong designation data."
+    ],
+    "notes": [
+        "Any Designation module change requires regression verification.",
+        "All permission-based actions should be tested after changes.",
+        "Master and custom designation behavior should be verified separately.",
+        "User type and category grouping should always remain consistent.",
+        "Institute-wise designation isolation must be maintained."
+    ],
+    "faq": [
+        {
+            "question": "What is Designation Change Impact Analysis?",
+            "answer": "It verifies the impact of Designation module changes across related features."
+        },
+        {
+            "question": "Which areas should be verified after Designation changes?",
+            "answer": "Designation List, Grouping, Add, Edit, Delete, Master Protection, Permissions, and Institute-wise Data should be verified."
+        },
+        {
+            "question": "Should permissions be tested after designation changes?",
+            "answer": "Yes, View, Add, Update, and Delete Designations permissions should be verified."
+        },
+        {
+            "question": "Should master designation protection be tested?",
+            "answer": "Yes, master designations should remain protected from edit and delete actions."
+        },
+        {
+            "question": "Should institute-wise designation data be verified?",
+            "answer": "Yes, designation data should remain separated between institutes."
+        },
+        {
+            "question": "Can users perform restricted actions after permission changes?",
+            "answer": "No, users should only access actions allowed by their assigned permissions."
+        },
+        {
+            "question": "Should grouping be checked after designation updates?",
+            "answer": "Yes, user type and category grouping should display correctly."
+        },
+        {
+            "question": "Is regression testing required after Designation changes?",
+            "answer": "Yes, related designation workflows should be verified."
+        },
+        {
+            "question": "Why can't a user perform an action after changes?",
+            "answer": "Verify required designation permission and user access configuration."
+        },
+        {
+            "question": "Who performs Designation impact verification?",
+            "answer": "Authorized users responsible for Designation module management."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Designation list does not show updated data.",
+            "solution": "Refresh designation records and verify saved changes."
+        },
+        {
+            "issue": "Designation appears under wrong group.",
+            "solution": "Verify user type and category mapping."
+        },
+        {
+            "issue": "User cannot perform designation action.",
+            "solution": "Verify required designation permission."
+        },
+        {
+            "issue": "Master designation can be edited or deleted.",
+            "solution": "Verify master designation protection rules."
+        },
+        {
+            "issue": "Designation data appears from another institute.",
+            "solution": "Verify institute-wise data isolation."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Add Designation",
+        "Edit Designation",
+        "Delete Designation",
+        "Protect Master Designation",
+        "Designation Permission Based Access"
+    ]
+}

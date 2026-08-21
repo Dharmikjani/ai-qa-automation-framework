@@ -1,0 +1,180 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.division_selection_behavior.view",
+  "module": "Generate Reports",
+  "feature": "Standard & Division Selection",
+  "action": "View Division Selection Behavior",
+  "summary": "View how individual Division selection works while selecting Standards and Divisions for report generation.",
+  "purpose": "Allows authorized users to understand how individual Divisions can be selected or deselected independently when configuring report filters, without affecting other Standards.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "Student Reports or Teacher Reports must be selected as the Report Type.",
+    "The Standards & Divisions selection window must be available.",
+    "Standards and Divisions must exist in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Standards & Divisions",
+      "description": "Open the Select Standard & Division window from the report filters."
+    },
+    {
+      "step": 2,
+      "title": "Expand a Standard",
+      "description": "View the available Divisions under the required Standard."
+    },
+    {
+      "step": 3,
+      "title": "Select Individual Divisions",
+      "description": "Select one or more Divisions as required."
+    },
+    {
+      "step": 4,
+      "title": "Modify Division Selection",
+      "description": "Select or deselect individual Divisions without affecting other Standards."
+    },
+    {
+      "step": 5,
+      "title": "Save Selection",
+      "description": "Click Save to apply the selected Divisions to the report filters."
+    }
+  ],
+  "validation": [
+    "Users can select individual Divisions.",
+    "Users can deselect individual Divisions.",
+    "Division selection does not affect other Standards.",
+    "Selected Divisions are applied after clicking Save."
+  ],
+  "warnings": [
+    "Only the selected Divisions are included in the generated report.",
+    "Deselecting a Division removes it from the report selection.",
+    "Verify the selected Divisions before saving."
+  ],
+  "notes": [
+    "Individual Divisions can be selected independently.",
+    "Users can select multiple Divisions across different Standards.",
+    "Division selection does not automatically affect other Standards.",
+    "The selected Divisions are applied to the report filters after saving."
+  ],
+  "faq": [
+    {
+      "question": "What is Division Selection Behavior?",
+      "answer": "It explains how individual Divisions can be selected or deselected while configuring report filters."
+    },
+    {
+      "question": "Can I select only one Division?",
+      "answer": "Yes. Individual Divisions can be selected independently."
+    },
+    {
+      "question": "Can I select multiple Divisions?",
+      "answer": "Yes. Multiple Divisions can be selected across different Standards."
+    },
+    {
+      "question": "Can I deselect a Division?",
+      "answer": "Yes. Individual Divisions can be deselected without affecting other Divisions."
+    },
+    {
+      "question": "Does selecting a Division affect other Standards?",
+      "answer": "No. Division selection affects only the selected Division."
+    },
+    {
+      "question": "Can I select Divisions from different Standards?",
+      "answer": "Yes. Divisions from multiple Standards can be selected."
+    },
+    {
+      "question": "What happens after clicking Save?",
+      "answer": "The selected Divisions are applied to the report filters."
+    },
+    {
+      "question": "Can I change my selected Divisions later?",
+      "answer": "Yes. Division selections can be modified before generating the report."
+    },
+    {
+      "question": "Will only selected Divisions appear in the report?",
+      "answer": "Yes. The report includes only the selected Divisions."
+    },
+    {
+      "question": "Why is a Division not included in my report?",
+      "answer": "Verify that the Division was selected before saving the configuration."
+    },
+    {
+      "question": "Can School Master Admin view Division Selection Behavior?",
+      "answer": "Yes. School Master Admin can view Division Selection Behavior."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Division Selection Behavior?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can view Division Selection Behavior."
+    },
+    {
+      "question": "Can Teacher view Division Selection Behavior?",
+      "answer": "No. Teachers cannot view Division Selection Behavior."
+    },
+    {
+      "question": "Can Class Teacher view Division Selection Behavior?",
+      "answer": "No. Class Teachers cannot view Division Selection Behavior."
+    },
+    {
+      "question": "Can Student view Division Selection Behavior?",
+      "answer": "No. Students cannot view Division Selection Behavior."
+    },
+    {
+      "question": "Can Parent view Division Selection Behavior?",
+      "answer": "No. Parents cannot view Division Selection Behavior."
+    },
+    {
+      "question": "Can I select multiple Divisions?",
+      "answer": "Yes. Multiple Divisions can be selected across different Standards."
+    },
+    {
+      "question": "Can I deselect an individual Division?",
+      "answer": "Yes. Individual Divisions can be selected or deselected independently."
+    },
+    {
+      "question": "Can I select Divisions from different Standards?",
+      "answer": "Yes. Divisions from multiple Standards can be selected."
+    },
+    {
+      "question": "Can I change the selected Divisions before generating the report?",
+      "answer": "Yes. You can modify the selected Divisions before generating the report."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to select a Division.",
+      "solution": "Verify that Divisions are available under the selected Standard."
+    },
+    {
+      "issue": "Division is not displayed.",
+      "solution": "Ensure the selected Standard has configured Divisions."
+    },
+    {
+      "issue": "Selected Divisions are not applied.",
+      "solution": "Click Save after selecting the required Divisions."
+    },
+    {
+      "issue": "Generated report does not contain the selected Division.",
+      "solution": "Review the selected Divisions and generate the report again."
+    },
+    {
+      "issue": "Unable to modify Division selection.",
+      "solution": "Refresh the selection window and verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

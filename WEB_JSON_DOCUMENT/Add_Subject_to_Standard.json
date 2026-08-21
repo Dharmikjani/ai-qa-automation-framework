@@ -1,0 +1,167 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.academic_information.subject.add",
+  "module": "School Profile",
+  "feature": "Academic Information",
+  "action": "Add Subject to Standard",
+  "summary": "Add a new Subject under a selected Standard while editing the school's Academic Information.",
+  "purpose": "Allows authorized users to add new Subjects under selected Standards so the school's academic structure can be maintained according to its educational requirements.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to edit Academic Information.",
+    "The school's Basic Information must be saved successfully.",
+    "The Board of Education and Medium of Instruction must already be configured.",
+    "At least one Standard must be selected.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Academic Information",
+      "description": "Navigate to the School Profile module and open the Academic Information section."
+    },
+    {
+      "step": 2,
+      "title": "Edit Academic Information",
+      "description": "Click Edit to modify the academic configuration."
+    },
+    {
+      "step": 3,
+      "title": "Select Standard",
+      "description": "Choose the Standard under which the new Subject needs to be added."
+    },
+    {
+      "step": 4,
+      "title": "Add Subject",
+      "description": "Click the Add Subject option and enter the required Subject information."
+    },
+    {
+      "step": 5,
+      "title": "Review Subject",
+      "description": "Verify the entered Subject information before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Save the Academic Information to add the Subject under the selected Standard."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit Academic Information.",
+    "The Board of Education and Medium of Instruction must already be configured.",
+    "A Standard must be selected before adding a Subject.",
+    "The Subject information must be completed before saving.",
+    "The added Subject should be associated with the selected Standard."
+  ],
+  "warnings": [
+    "Subjects can only be added under selected Standards.",
+    "Board of Education and Medium of Instruction cannot be modified during this process.",
+    "Review the Subject information carefully before saving.",
+    "Changes become effective only after the Academic Information is saved."
+  ],
+  "notes": [
+    "New Subjects can be added only while editing Academic Information.",
+    "Subjects are added under the selected Standard.",
+    "Previously configured Subjects cannot be deleted from this screen.",
+    "After adding a Subject, it can be selected or unselected for the Standard.",
+    "Only authorized users can add new Subjects."
+  ],
+  "faq": [
+    {
+      "question": "What is Add Subject to Standard?",
+      "answer": "It allows authorized users to add a new Subject under a selected Standard."
+    },
+    {
+      "question": "Who can add a Subject to a Standard?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can add Subjects."
+    },
+    {
+      "question": "Can I add a Subject without selecting a Standard?",
+      "answer": "No. A Standard must be selected before adding a Subject."
+    },
+    {
+      "question": "Can I add multiple Subjects?",
+      "answer": "Yes. Multiple Subjects can be added under selected Standards."
+    },
+    {
+      "question": "Can I edit the Board of Education while adding a Subject?",
+      "answer": "No. The Board of Education remains read-only after configuration."
+    },
+    {
+      "question": "Can I edit the Medium of Instruction while adding a Subject?",
+      "answer": "No. The Medium of Instruction remains read-only after configuration."
+    },
+    {
+      "question": "When does the added Subject become available?",
+      "answer": "The Subject becomes available after the updated Academic Information is successfully saved."
+    },
+    {
+      "question": "Can I remove the Subject after adding it?",
+      "answer": "No. Subjects cannot be deleted from this screen. They can only be selected or unselected."
+    },
+    {
+      "question": "Can I select or unselect the added Subject?",
+      "answer": "Yes. Added Subjects can be selected or unselected for the selected Standard."
+    },
+    {
+      "question": "Why can't I add a Subject?",
+      "answer": "Verify that a Standard is selected and that you have permission to edit Academic Information."
+    },
+    {
+      "question": "Can School Master Admin add Subjects?",
+      "answer": "Yes. School Master Admin has full permission to add Subjects."
+    },
+    {
+      "question": "Can Authorized Admin Staff add Subjects?",
+      "answer": "Yes. Authorized Admin Staff can add Subjects according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers add Subjects?",
+      "answer": "No. Teachers have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Students add Subjects?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents add Subjects?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "What happens after adding a Subject?",
+      "answer": "The Subject becomes part of the selected Standard's academic structure after the Academic Information is saved."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to add a Subject.",
+      "solution": "Verify that a Standard is selected and all required Subject information has been entered."
+    },
+    {
+      "issue": "The Add Subject option is unavailable.",
+      "solution": "Ensure that you are editing Academic Information and have selected a Standard."
+    },
+    {
+      "issue": "The added Subject is not displayed.",
+      "solution": "Refresh the page after successfully saving the Academic Information."
+    },
+    {
+      "issue": "Access denied while adding a Subject.",
+      "solution": "Verify that your account has permission to edit Academic Information."
+    },
+    {
+      "issue": "The selected Standard is unavailable.",
+      "solution": "Verify that the Standard is selected and active for the configured Board of Education and Medium of Instruction."
+    }
+  ],
+  "related_actions": [
+    "Edit Academic Information",
+    "Select Standards",
+    "Select Subjects",
+    "View Academic Information",
+    "Configure Board of Education",
+    "Configure Medium of Instruction"
+  ]
+}

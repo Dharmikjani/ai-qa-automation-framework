@@ -1,0 +1,116 @@
+{
+    "application": "WEB_APP",
+    "code": "leave.type.add",
+    "module": "Leave Type",
+    "feature": "Leave Management",
+    "action": "Add Leave Type Configuration",
+    "summary": "Create and manage leave types for users.",
+    "purpose": "To let the school set up what types of leave are available.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have access to the Leave Management page."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Leave Management",
+            "description": "Go to the Leave Management page."
+        },
+        {
+            "step": 2,
+            "title": "Add New Leave",
+            "description": "Click to add a new leave configuration."
+        },
+        {
+            "step": 3,
+            "title": "Fill Details",
+            "description": "Enter the number of leaves, leave type, and if it is paid or unpaid."
+        },
+        {
+            "step": 4,
+            "title": "Save",
+            "description": "Save the configuration. You can edit, delete, or activate it later."
+        }
+    ],
+    "validation": [
+        "Only active leave types from Type Management show up in the dropdown.",
+        "Paid/Unpaid options are fixed by the system."
+    ],
+    "warnings": [
+        "Make sure the leave type is active so users can pick it."
+    ],
+    "notes": [
+        "This is for admins to set up rules, not for asking for time off."
+    ],
+    "faq": [
+        {
+            "question": "I am a student, can I apply for leave here?",
+            "answer": "No, students do not use the Leave module."
+        },
+        {
+            "question": "I am a parent, can I request leave for my child here?",
+            "answer": "No, parents do not use the Leave module."
+        },
+        {
+            "question": "I'm a teacher. How can I create a new leave type?",
+            "answer": "Only administrators can create new leave types, not teachers."
+        },
+        {
+            "question": "How do I set up leave rules for the school as an admin?",
+            "answer": "You can use the Leave Management page to create and manage leave types."
+        },
+        {
+            "question": "Where do I go to add a new type of leave?",
+            "answer": "Go to the Leave Management page in the system."
+        },
+        {
+            "question": "What information do I need to provide when creating a leave type?",
+            "answer": "You need to provide the number of leaves, the leave type, and whether it is paid or unpaid."
+        },
+        {
+            "question": "Why isn't the leave type I want showing up in the dropdown?",
+            "answer": "Leave types come from the Type Management page. Check if it is created and active there."
+        },
+        {
+            "question": "I made a mistake, can I change a leave type after creating it?",
+            "answer": "Yes, you can edit, delete, or activate/deactivate it later."
+        },
+        {
+            "question": "Why can't users see the leave type I just created?",
+            "answer": "Make sure you have set the leave type to 'Active'."
+        },
+        {
+            "question": "Can I type in my own Paid/Unpaid options?",
+            "answer": "No, you must choose from the system-provided list."
+        },
+        {
+            "question": "I am a Teacher. Can I add leave type configuration?",
+            "answer": "No, Teachers do not have access to add leave type configuration."
+        },
+        {
+            "question": "I am a Class teacher. Can I add leave type configuration?",
+            "answer": "No, Class teachers do not have access to add leave type configuration."
+        },
+        {
+            "question": "I am a School master Admin. Can I add leave type configuration?",
+            "answer": "Yes, School master Admins have access to add leave type configuration."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I add leave type configuration?",
+            "answer": "Yes, Authorized Admin Staffs have access to add leave type configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I don't see a specific leave type in the dropdown.",
+            "solution": "Check if it is active in Type Management."
+        }
+    ],
+    "related_actions": [
+        "Type Management",
+        "Add Leave (Teacher)"
+    ]
+}

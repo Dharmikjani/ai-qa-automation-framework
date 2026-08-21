@@ -1,0 +1,160 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.general.create",
+    "module": "General Fees",
+    "feature": "Fee Structure Management",
+    "action": "Create Fee Structure",
+    "summary": "Create a new general fee structure for different academic standards, configuring fee types, required/optional settings, student applicability, category/caste variations, and payment installment terms.",
+    "purpose": "Allows school administrators to define fee types and structure installment payments academic year-wise, ensuring correct fee calculation, required/optional classification, and collection rules are enforced.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage fees.",
+        "Active Fee Types must be configured in the Link Account Module.",
+        "The academic year start and end dates must be active and defined."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Fees Module",
+            "description": "Navigate to the General Fees module and open the fee configuration form."
+        },
+        {
+            "step": 2,
+            "title": "Select Fee Type",
+            "description": "Select an active fee type from the Fee Type dropdown, loaded from the Link Account Module."
+        },
+        {
+            "step": 3,
+            "title": "Configure Required Status",
+            "description": "Mark the fee as Required (automatically included in student's fee structure) or Non-Required / Optional (not automatically assigned)."
+        },
+        {
+            "step": 4,
+            "title": "Configure Gender Exclusions",
+            "description": "Optionally enable 'Not Applicable for Girls' to exclude female students from this fee collection."
+        },
+        {
+            "step": 5,
+            "title": "Define Caste and Category Settings",
+            "description": "Configure category and caste-wise fees by defining different fee amounts for different Category/Caste combinations."
+        },
+        {
+            "step": 6,
+            "title": "Configure Payment Terms",
+            "description": "Select the Payment Terms (Monthly, Quarterly, Half-Yearly, Yearly) and configure installment-wise amounts."
+        },
+        {
+            "step": 7,
+            "title": "Set Installment Due Dates",
+            "description": "Assign due dates for each installment. Optionally choose a Common Due Date to automatically generate installment due dates based on the selected start date and Board year."
+        },
+        {
+            "step": 8,
+            "title": "Save Fee Structure",
+            "description": "Click Submit to save the fee structure for the selected academic year and standard."
+        }
+    ],
+    "validation": [
+        "Fee Type must be selected and must be Active.",
+        "Required status (Required or Non-Required) must be specified.",
+        "Installment due dates must be scheduled within the academic year start date and end date.",
+        "Caste/Category fee amounts must be positive numbers.",
+        "Installment amounts must sum up to the total fee amount defined for each category."
+    ],
+    "warnings": [
+        "If 'Not Applicable for Girls' is enabled, fee amounts for female students are excluded from both terms and total collections.",
+        "Inactive Fee Types are not displayed and cannot be selected.",
+        "Changes to Non-Required Service Fees immediately impact and propagate to the Assign Service Fees module."
+    ],
+    "notes": [
+        "Payment Terms and Fee Structures are maintained academic year-wise.",
+        "Installment due dates are automatically generated when using the Common Due Date setup.",
+        "Non-Required fees configured here will display in the Assign Service Fees module for manual student assignment."
+    ],
+    "faq": [
+        {
+            "question": "What is the Create Fee Structure feature?",
+            "answer": "It is a feature that allows administrators to set up fees, payment terms, and installments for different standards."
+        },
+        {
+            "question": "Who can create fee structures?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with fee management permissions."
+        },
+        {
+            "question": "Where does Fee Type selection fetch data from?",
+            "answer": "The Fee Type dropdown displays active Fee Types configured in the Link Account Module."
+        },
+        {
+            "question": "What happens if a Fee Type is inactive?",
+            "answer": "Inactive Fee Types are hidden from the dropdown and cannot be used to create fee structures."
+        },
+        {
+            "question": "How does 'Not Applicable for Girls' work?",
+            "answer": "If enabled, the fee is not collected from female students, and the amount is not added to their terms or collections."
+        },
+        {
+            "question": "Can I define different fee amounts for different castes?",
+            "answer": "Yes. The module supports category and caste-wise fees where different amounts are configured for different combinations."
+        },
+        {
+            "question": "What are the available Payment Terms?",
+            "answer": "You can select terms such as Monthly, Quarterly, Half-Yearly, or Yearly."
+        },
+        {
+            "question": "Can I schedule installment due dates outside the academic year?",
+            "answer": "No. All installment due dates must fall within the academic year start and end dates."
+        },
+        {
+            "question": "How does the Common Due Date feature work?",
+            "answer": "It automatically generates installment due dates based on the selected start date and Board year."
+        },
+        {
+            "question": "Are fee structures global or academic year-specific?",
+            "answer": "They are created and maintained academic year-wise."
+        },
+        {
+            "question": "Can I define custom due dates for installments?",
+            "answer": "Yes, you can manually assign due dates for each installment instead of using the common due date."
+        },
+        {
+            "question": "Does category selection filter terms amount?",
+            "answer": "Yes. Terms amount displays according to the student's category/caste configuration."
+        },
+        {
+            "question": "What is the difference between Required and Non-Required fees?",
+            "answer": "Required fees are automatically assigned to all students. Non-Required (Optional) fees are not automatically assigned and must be manually assigned in the Assign Service Fees module."
+        },
+        {
+            "question": "Where do optional/Non-Required fees go?",
+            "answer": "They are displayed in the Assign Service Fees module, allowing school users to assign them based on student requirements."
+        },
+        {
+            "question": "Do changes in Non-Required fees reflect in the Assign Service Fees module?",
+            "answer": "Yes, any changes made to Non-Required Service Fees are reflected in the Assign Service Fees module."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The required Fee Type is missing in the dropdown.",
+            "solution": "Go to the Link Account Module and verify that the Fee Type is active."
+        },
+        {
+            "issue": "Due dates are not generating automatically.",
+            "solution": "Ensure that both a valid start date and the Board year are selected in the Common Due Date setup."
+        },
+        {
+            "issue": "Save fails due to date range validation.",
+            "solution": "Verify that all installment due dates are set within the active academic year start and end dates."
+        }
+    ],
+    "related_actions": [
+        "Edit Fee Structure",
+        "Delete Fee Structure",
+        "View Fee Structure"
+    ]
+}

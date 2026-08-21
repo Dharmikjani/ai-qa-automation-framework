@@ -1,0 +1,170 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.non_working_day.view",
+    "module": "Canteen Menu",
+    "feature": "Calendar View",
+    "action": "View Non-Working Day (N/A)",
+    "summary": "Display non-working days as N/A in the canteen menu calendar.",
+    "purpose": "Allows users to identify non-working days where canteen menus cannot be assigned or edited.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Admin Staff",
+        "Student",
+        "Parent"
+    ],
+    "pre_conditions": [
+        "The user must have access to the Canteen Menu module.",
+        "Working day calendar configuration must be available.",
+        "The selected month must be loaded in the calendar."
+    ],
+    "non_working_day_rules": [
+        {
+            "condition": "Date is Non-Working Day",
+            "result": "Date is displayed as N/A."
+        },
+        {
+            "condition": "Date is Non-Working Day",
+            "result": "Menu cannot be added or edited."
+        },
+        {
+            "condition": "Date is Working Day",
+            "result": "Menu can be viewed and managed based on permission."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Canteen Menu Calendar",
+            "description": "Navigate to the monthly canteen menu calendar."
+        },
+        {
+            "step": 2,
+            "title": "Select Month",
+            "description": "Navigate to the required month."
+        },
+        {
+            "step": 3,
+            "title": "Identify Non-Working Date",
+            "description": "View dates marked as non-working days."
+        },
+        {
+            "step": 4,
+            "title": "View N/A Status",
+            "description": "The system displays N/A for non-working days."
+        },
+        {
+            "step": 5,
+            "title": "Verify Edit Restriction",
+            "description": "Confirm that non-working days cannot be modified."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Date",
+            "description": "Displays the calendar date."
+        },
+        {
+            "field": "Day",
+            "description": "Displays the day name."
+        },
+        {
+            "field": "Menu Status",
+            "description": "Displays N/A for non-working days."
+        }
+    ],
+    "validation": [
+        "Non-working days should display correctly.",
+        "N/A status should be visible.",
+        "Menu add option should not be available.",
+        "Menu edit option should not be available.",
+        "Working day menus should remain unaffected.",
+        "Students and parents should only have view access."
+    ],
+    "warnings": [
+        "Non-working days cannot have canteen menus.",
+        "Users cannot edit N/A dates.",
+        "Changing working day configuration may affect calendar display.",
+        "Menu assignment is restricted to working days only."
+    ],
+    "notes": [
+        "Non-working days are automatically identified from calendar configuration.",
+        "The system displays N/A instead of menu items.",
+        "School users cannot assign menus to non-working days.",
+        "Students and parents can only view the N/A status.",
+        "Non-working days help prevent incorrect menu assignments."
+    ],
+    "faq": [
+        {
+            "question": "What is View Non-Working Day (N/A)?",
+            "answer": "It displays non-working days as N/A in the canteen menu calendar."
+        },
+        {
+            "question": "Can menus be added on non-working days?",
+            "answer": "No. Non-working days cannot have menu assignments."
+        },
+        {
+            "question": "Can users edit non-working days?",
+            "answer": "No. Non-working days are not editable."
+        },
+        {
+            "question": "Who can view non-working days?",
+            "answer": "School users, students, and parents can view calendar information."
+        },
+        {
+            "question": "Why is N/A displayed?",
+            "answer": "N/A indicates that the date is not a working day."
+        },
+        {
+            "question": "Can students change N/A status?",
+            "answer": "No. Students have view-only access."
+        },
+        {
+            "question": "Can parents change N/A status?",
+            "answer": "No. Parents have view-only access."
+        },
+        {
+            "question": "What happens if a holiday is selected for menu assignment?",
+            "answer": "The system prevents menu assignment."
+        },
+        {
+            "question": "Does N/A affect working day menus?",
+            "answer": "No. Working day menus continue to work normally."
+        },
+        {
+            "question": "Where is N/A displayed?",
+            "answer": "N/A is displayed on the monthly canteen menu calendar."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Non-working day does not show N/A.",
+            "solution": "Verify working day calendar configuration."
+        },
+        {
+            "issue": "User can edit non-working day.",
+            "solution": "Verify date validation rules."
+        },
+        {
+            "issue": "Menu is assigned to holiday.",
+            "solution": "Verify non-working day restrictions."
+        },
+        {
+            "issue": "Wrong dates are marked N/A.",
+            "solution": "Verify school working day configuration."
+        },
+        {
+            "issue": "Student or parent cannot view calendar.",
+            "solution": "Verify user access permissions."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "View Working Day Menu",
+        "Add Canteen Menu",
+        "Edit Canteen Menu",
+        "Student View Canteen Menu",
+        "Parent View Canteen Menu"
+    ]
+}

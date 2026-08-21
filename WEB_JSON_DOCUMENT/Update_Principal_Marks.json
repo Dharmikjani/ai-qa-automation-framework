@@ -1,0 +1,165 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.results.update_principal_marks",
+    "module": "Exam Management",
+    "feature": "Exam Results",
+    "action": "Update Principal Marks",
+    "summary": "Update Grace (GR) Marks and Principal's Discretionary (DIS) Marks for failed subjects to recalculate the student's final examination result.",
+    "purpose": "Allows authorized users to award Grace Marks and Principal's Discretionary Marks to eligible students, automatically recalculate their marks, and determine whether the student satisfies the passing criteria.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to update Principal Marks.",
+        "The student's examination result must already be generated.",
+        "The student's marksheet must be available.",
+        "The student must have one or more failed subjects.",
+        "Gracing Marks Setup must already be configured.",
+        "The student must be eligible according to the configured Grace Marks policy.",
+        "A Teacher can update Principal Marks only for the standards assigned to them.",
+        "A Class Teacher can update Principal Marks only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Results",
+            "description": "Navigate to the Exam Management module and open the Exam Results screen."
+        },
+        {
+            "step": 2,
+            "title": "Select Academic Details",
+            "description": "Select the Section, Stream, Standard, Division, and Examination."
+        },
+        {
+            "step": 3,
+            "title": "Open Student Marksheet",
+            "description": "Locate the student and click the View icon to open the detailed marksheet."
+        },
+        {
+            "step": 4,
+            "title": "Click Edit",
+            "description": "Click the Edit button to enable marksheet editing."
+        },
+        {
+            "step": 5,
+            "title": "Update GR and DIS Marks",
+            "description": "For failed subjects, enter the required Grace (GR) Marks and Principal's Discretionary (DIS) Marks where applicable."
+        },
+        {
+            "step": 6,
+            "title": "Review Updated Marks",
+            "description": "Verify the entered GR Marks and DIS Marks before saving."
+        },
+        {
+            "step": 7,
+            "title": "Update Marksheet",
+            "description": "Click Update Marksheet to save the changes."
+        },
+        {
+            "step": 8,
+            "title": "Result Recalculation",
+            "description": "The system recalculates subject marks, total marks, percentage, grade, and the student's final examination result."
+        },
+        {
+            "step": 9,
+            "title": "Regenerate Marksheet",
+            "description": "Generate the updated marksheet to view the revised examination result."
+        }
+    ],
+    "validation": [
+        "The student's marksheet must exist.",
+        "Only failed subjects are eligible for Principal Marks updates.",
+        "GR Marks must not exceed the configured Grace Marks limit.",
+        "DIS Marks must not exceed the configured Discretionary Marks limit.",
+        "Only authorized users can update Principal Marks.",
+        "The student must satisfy the configured eligibility rules."
+    ],
+    "warnings": [
+        "Updating Principal Marks affects the student's final examination result.",
+        "Verify all entered GR Marks and DIS Marks before saving.",
+        "Incorrect marks may produce inaccurate examination results.",
+        "The marksheet should be regenerated after updating Principal Marks.",
+        "Principal Marks should be awarded according to the institution's academic policy."
+    ],
+    "notes": [
+        "Only failed subjects become editable during Principal Marks update.",
+        "GR Marks are awarded according to the configured Grace Marks policy.",
+        "DIS Marks represent Principal's Discretionary Marks.",
+        "The system automatically recalculates the student's final result after saving.",
+        "Updated results become visible after regenerating the marksheet."
+    ],
+    "faq": [
+        {
+            "question": "What is Update Principal Marks?",
+            "answer": "It allows authorized users to award Grace Marks and Principal's Discretionary Marks to eligible students and recalculate their examination results."
+        },
+        {
+            "question": "Who can update Principal Marks?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can update Principal Marks."
+        },
+        {
+            "question": "Which subjects can be updated?",
+            "answer": "Only failed subjects become editable for updating GR Marks and DIS Marks."
+        },
+        {
+            "question": "What are GR Marks?",
+            "answer": "GR Marks are Grace Marks awarded according to the configured Grace Marks policy."
+        },
+        {
+            "question": "What are DIS Marks?",
+            "answer": "DIS Marks are Principal's Discretionary Marks awarded manually to eligible students."
+        },
+        {
+            "question": "Will the system recalculate the student's result automatically?",
+            "answer": "Yes. After updating the marksheet, the system recalculates subject marks, total marks, percentage, grade, and the final result."
+        },
+        {
+            "question": "Can a student's result change from Fail to Pass?",
+            "answer": "Yes. If the updated marks satisfy the configured passing criteria, the student's result changes from Fail to Pass."
+        },
+        {
+            "question": "Do I need to regenerate the marksheet after updating Principal Marks?",
+            "answer": "Yes. Regenerating the marksheet displays the updated marks, percentage, grade, and final result."
+        },
+        {
+            "question": "Can I update Principal Marks for every student?",
+            "answer": "No. Only students who satisfy the configured eligibility conditions can receive Principal Marks."
+        },
+        {
+            "question": "What happens after updating the marksheet?",
+            "answer": "The updated marks are saved, the student's examination result is recalculated, and the revised marksheet becomes available after regeneration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Edit button is not visible.",
+            "solution": "Verify that the student's marksheet exists and that your account has permission to update Principal Marks."
+        },
+        {
+            "issue": "GR Marks or DIS Marks fields are not displayed.",
+            "solution": "Only failed subjects display editable GR Marks and DIS Marks fields."
+        },
+        {
+            "issue": "Unable to save the updated marksheet.",
+            "solution": "Ensure the entered GR Marks and DIS Marks satisfy the configured validation rules."
+        },
+        {
+            "issue": "The student's result did not change after updating marks.",
+            "solution": "Verify that the updated marks satisfy the configured passing criteria and regenerate the marksheet."
+        },
+        {
+            "issue": "Updated marks are not visible in the marksheet.",
+            "solution": "Regenerate the student's marksheet after successfully updating the Principal Marks."
+        }
+    ],
+    "related_actions": [
+        "View Exam Results",
+        "View Student Marksheet",
+        "Regenerate Marksheet",
+        "Configure Gracing Marks",
+        "Generate Final Exam Marksheet"
+    ]
+}

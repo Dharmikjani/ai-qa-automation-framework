@@ -1,0 +1,111 @@
+{
+    "application": "WEB_APP",
+    "code": "assign_service_fees.deactivate",
+    "module": "Assign Service Fees",
+    "feature": "Service Fee Management",
+    "action": "Deactivate Service Fee",
+    "summary": "Deactivate an active service fee charge for an individual student, stopping further billing after a selected End Date.",
+    "purpose": "Enables administrators and authorized staff to remove optional service fees from a student's active profile and cease charge calculations from the specified date.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the FEESMANA.ACTION.SERVICEF.ACTIVE_INACTIVE permission.",
+        "The service fee must currently be in an ACTIVE state for the selected student."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Active Student",
+            "description": "Select the service fee type from the dropdown and locate the student with the active service status."
+        },
+        {
+            "step": 2,
+            "title": "Toggle Switch OFF",
+            "description": "Toggle the action switch to OFF for the student's row."
+        },
+        {
+            "step": 3,
+            "title": "Set End Date & Confirm",
+            "description": "In the pop-up modal dialog, select the End Date when the service will cease, then click Confirm to call upsertServiceFee and set status to INACTIVE."
+        }
+    ],
+    "validation": [
+        "A valid End Date must be selected when deactivating an active service."
+    ],
+    "warnings": [
+        "Deactivating a service will stop charging the student for this service after the designated End Date. Ensure the date aligns with the billing period."
+    ],
+    "notes": [
+        "Outstanding dues generated prior to the End Date will remain outstanding until paid."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin deactivate service fees?",
+            "answer": "Yes, School master Admin can deactivate service fees."
+        },
+        {
+            "question": "Can Teacher deactivate service fees?",
+            "answer": "No, Teacher cannot deactivate service fees."
+        },
+        {
+            "question": "Can Class Teacher deactivate service fees?",
+            "answer": "No, Class Teacher cannot deactivate service fees."
+        },
+        {
+            "question": "Can Authorized Staff deactivate service fees?",
+            "answer": "Yes, Authorized Staff with required permissions (FEESMANA.ACTION.SERVICEF.ACTIVE_INACTIVE) can deactivate service fees."
+        },
+        {
+            "question": "Can Students deactivate service fees?",
+            "answer": "No, Students cannot deactivate service fees."
+        },
+        {
+            "question": "Can Parents deactivate service fees?",
+            "answer": "No, Parents cannot deactivate service fees."
+        },
+        {
+            "question": "What happens when a service fee is deactivated for a student?",
+            "answer": "The system stops charging the student for this service starting after the designated End Date."
+        },
+        {
+            "question": "Does deactivating a service delete historical service fee invoices?",
+            "answer": "No, past invoices and dues accrued before the End Date remain unchanged and must still be paid."
+        },
+        {
+            "question": "Can parents configure or cancel optional services themselves?",
+            "answer": "No, parents cannot modify, activate, or deactivate optional service settings; they can only view active assignments and pay dues."
+        },
+        {
+            "question": "What parameters can be modified when turning off a service fee?",
+            "answer": "Only the End Date can be specified during the deactivation workflow."
+        },
+        {
+            "question": "How do I see which students currently have active service fees?",
+            "answer": "Select the service type in the dropdown; active students will display the toggle switch in the ON position."
+        },
+        {
+            "question": "Can I search for students by their Standard or Batch?",
+            "answer": "Yes, filters are available to narrow down the student listing by Standard and Division/Batch."
+        },
+        {
+            "question": "Does deactivating remove the service fee from the student's future list of dues?",
+            "answer": "Yes, the service fee will not generate new dues beyond the selected End Date."
+        },
+        {
+            "question": "Why did the student's dues not decrease immediately after deactivating?",
+            "answer": "Deactivation prevents new dues from generating after the End Date, but does not auto-waive dues already generated before the End Date."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Confirmation modal does not appear when toggling OFF.",
+            "solution": "Refresh the browser page to ensure the service fee state is properly synced from the server before attempting the toggle."
+        }
+    ],
+    "related_actions": [
+        "Assign / Activate Service Fee",
+        "View Student Service Fee List"
+    ]
+}

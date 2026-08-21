@@ -1,0 +1,126 @@
+{
+    "application": "WEB_APP",
+    "code": "appointments.create",
+    "module": "Appointments and Appointments Desk",
+    "feature": "Create / Schedule a New Appointment",
+    "action": "Create Appointment",
+    "summary": "Book a new meeting using the form.",
+    "purpose": "To let you request a meeting with someone.",
+    "who_can_use": [
+        "Teacher",
+        "Class Teacher",
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have access to the Appointments page."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Dashboard",
+            "description": "Go to the Appointments page."
+        },
+        {
+            "step": 2,
+            "title": "Find the Form",
+            "description": "Scroll down to find the 'Create Appointment' form."
+        },
+        {
+            "step": 3,
+            "title": "Enter Details",
+            "description": "Choose who you want to meet."
+        },
+        {
+            "step": 4,
+            "title": "Pick a Time",
+            "description": "Select a date and time for the meeting."
+        },
+        {
+            "step": 5,
+            "title": "Save",
+            "description": "Add any notes and submit the form."
+        }
+    ],
+    "validation": [
+        "You must fill in all required fields."
+    ],
+    "warnings": [
+        "Make sure the meeting time fits inside the date range."
+    ],
+    "notes": [
+        "New meetings stay in the Requests list until someone confirms them."
+    ],
+    "faq": [
+        {
+            "question": "I am a student, can I book an appointment using this module?",
+            "answer": "No, students don't use this directly."
+        },
+        {
+            "question": "I'm a parent. Can I use this to schedule a meeting with a teacher?",
+            "answer": "Yes, parents can book meetings with staff."
+        },
+        {
+            "question": "As a teacher, can I view and book meetings here?",
+            "answer": "Yes, teachers can view and book meetings."
+        },
+        {
+            "question": "Can I, as an admin, manage meetings for everyone?",
+            "answer": "Yes, admins can manage all meetings."
+        },
+        {
+            "question": "Where can I find the form to create a new appointment?",
+            "answer": "It is at the bottom of the Appointments page."
+        },
+        {
+            "question": "What information do I need to provide to schedule a meeting?",
+            "answer": "You need to choose a person, date, time, and write a note."
+        },
+        {
+            "question": "Is there a field where I can specify who the 'Appointer' is?",
+            "answer": "No, only the Appointments Desk has that."
+        },
+        {
+            "question": "What happens after I click submit on my appointment request?",
+            "answer": "It waits for confirmation as a Request."
+        },
+        {
+            "question": "Is there a way to search for specific meetings?",
+            "answer": "Yes, you can search and filter on the dashboard."
+        },
+        {
+            "question": "What are all the possible statuses my appointment could have?",
+            "answer": "Requested, Received, Confirmed, Rescheduled, Completed, or Cancelled."
+        },
+        {
+            "question": "I am a Parent. Can I create appointment?",
+            "answer": "No, Parents do not have access to create appointment."
+        },
+        {
+            "question": "I am a Teacher. Can I create appointment?",
+            "answer": "Yes, Teachers have access to create appointment."
+        },
+        {
+            "question": "I am a Class teacher. Can I create appointment?",
+            "answer": "Yes, Class teachers have access to create appointment."
+        },
+        {
+            "question": "I am a School master Admin. Can I create appointment?",
+            "answer": "Yes, School master Admins have access to create appointment."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I create appointment?",
+            "answer": "Yes, Authorized Admin Staffs have access to create appointment."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't submit the form.",
+            "solution": "Check that all required fields are filled out."
+        }
+    ],
+    "related_actions": [
+        "Create Appointments Desk Entry",
+        "View Appointment Requests"
+    ]
+}

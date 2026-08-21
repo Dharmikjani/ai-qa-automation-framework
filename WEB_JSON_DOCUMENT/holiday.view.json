@@ -1,0 +1,134 @@
+{
+    "application": "WEB_APP",
+    "code": "holiday.visibility.view",
+    "module": "Holiday",
+    "feature": "Holiday Information",
+    "action": "View Holiday Visibility",
+    "summary": "View where created and updated holidays are displayed throughout the school application.",
+    "purpose": "Allows users to understand where holidays are visible after they are created, updated, activated, or deactivated, ensuring that holiday information is consistently reflected across all relevant school modules and users.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Students",
+        "Parents"
+    ],
+    "pre_conditions": [
+        "The user must have permission to view holiday information.",
+        "At least one holiday should exist in the system.",
+        "The holiday should be active or available according to the application's visibility rules.",
+        "A Teacher can view holidays only for the standards assigned to them.",
+        "A Class Teacher can view holidays only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Holiday Module",
+            "description": "Navigate to the Holiday module or any module where holiday information is displayed."
+        },
+        {
+            "step": 2,
+            "title": "View Holiday Information",
+            "description": "Locate the created or updated holiday in the application."
+        },
+        {
+            "step": 3,
+            "title": "Verify Visibility",
+            "description": "Confirm that the holiday is displayed across all supported locations within the school application."
+        },
+        {
+            "step": 4,
+            "title": "Review User Availability",
+            "description": "Verify that the holiday is visible to all users associated with the school."
+        }
+    ],
+    "validation": [
+        "The holiday must exist.",
+        "The user must have permission to view holiday information.",
+        "Only active or applicable holidays are displayed according to the application's rules.",
+        "Holiday information should be synchronized across all supported modules."
+    ],
+    "warnings": [
+        "Holiday visibility depends on successful holiday creation or updates.",
+        "If a holiday is inactive or deleted, it may no longer be visible.",
+        "Verify holiday details before reporting missing holiday information.",
+        "Changes to holidays should be reflected across all supported locations."
+    ],
+    "notes": [
+        "Created holidays are visible to all users associated with the school.",
+        "Holiday information is reflected throughout the school application.",
+        "Holiday visibility helps users stay informed about school holidays.",
+        "Updated holiday information is automatically reflected in supported modules.",
+        "Deleted or deactivated holidays are removed according to the application's visibility rules."
+    ],
+    "faq": [
+        {
+            "question": "Where can I see created holidays?",
+            "answer": "Created holidays are visible throughout the school application, including Planner, Upcoming Schedule, Custom Calendar, School, and to Student, Parent, Teacher, and Staff users."
+        },
+        {
+            "question": "Who can see created holidays?",
+            "answer": "All users associated with the school can view created holidays."
+        },
+        {
+            "question": "Will updated holidays be reflected automatically?",
+            "answer": "Yes. Updated holiday information is reflected across all supported modules."
+        },
+        {
+            "question": "Will deleted holidays disappear from the application?",
+            "answer": "Yes. Deleted holidays are removed from all supported locations."
+        },
+        {
+            "question": "Where are holidays displayed in the application?",
+            "answer": "Holidays are reflected in Planner, Upcoming Schedule, Custom Calendar, School, and for Student, Parent, Teacher, and Staff users."
+        },
+        {
+            "question": "Can Teachers view holidays?",
+            "answer": "Yes. Teachers can view holidays according to their assigned standards."
+        },
+        {
+            "question": "Can Parents and Students see holidays?",
+            "answer": "Yes. Created holidays are available to Parent and Student users associated with the school."
+        },
+        {
+            "question": "Why can't I see a holiday?",
+            "answer": "Verify that the holiday exists, is active, and has been successfully saved."
+        },
+        {
+            "question": "Does editing a holiday update all locations?",
+            "answer": "Yes. Updated holiday information is reflected wherever holidays are displayed."
+        },
+        {
+            "question": "What should I verify after creating or updating a holiday?",
+            "answer": "Verify that the holiday is visible in Planner, Upcoming Schedule, Custom Calendar, School, and for Student, Parent, Teacher, and Staff users."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The created holiday is not visible.",
+            "solution": "Verify that the holiday was created successfully and refresh the application."
+        },
+        {
+            "issue": "The updated holiday is not reflected.",
+            "solution": "Ensure the changes were saved successfully and reopen the affected module."
+        },
+        {
+            "issue": "The holiday is missing from Planner or Calendar.",
+            "solution": "Verify that the holiday is active and check whether synchronization has completed."
+        },
+        {
+            "issue": "Users cannot see the holiday.",
+            "solution": "Verify that the users belong to the same school and have permission to access holiday information."
+        },
+        {
+            "issue": "Deleted holidays are still displayed.",
+            "solution": "Refresh the application and verify that the holiday was deleted successfully."
+        }
+    ],
+    "related_actions": [
+        "Create Holiday",
+        "Edit Holiday",
+        "Delete Holiday"
+    ]
+}

@@ -1,0 +1,180 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.teacher_filters.configure",
+  "module": "Generate Reports",
+  "feature": "Report Filters",
+  "action": "Configure Teacher Report Filters",
+  "summary": "Configure report filters for Teacher Reports to generate customized teacher data based on selected criteria.",
+  "purpose": "Allows authorized users to select one or more teacher-specific filters so that only the required teacher information is included in the generated report.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "Teacher Reports must be selected as the Report Type.",
+    "Teacher report filters must be available in the system.",
+    "Applicable Standards and Divisions must exist."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select Teacher Reports",
+      "description": "Choose Teacher Reports as the Report Type."
+    },
+    {
+      "step": 3,
+      "title": "Open Filter Options",
+      "description": "View the Teacher Filter Options window."
+    },
+    {
+      "step": 4,
+      "title": "Select Required Filters",
+      "description": "Choose one or more filters such as Standards & Divisions, Gender, and Category."
+    },
+    {
+      "step": 5,
+      "title": "Apply Filters",
+      "description": "Save the selected filters to display them on the main report configuration screen."
+    }
+  ],
+  "validation": [
+    "Teacher Reports must be selected before Teacher Filters are available.",
+    "Only supported Teacher Filters are displayed.",
+    "Users can select one or more filters.",
+    "Only the selected filters are displayed on the main report configuration screen."
+  ],
+  "warnings": [
+    "Only selected filters are applied while generating the report.",
+    "Changing the selected filters updates the report configuration.",
+    "Verify the selected filters before generating the report."
+  ],
+  "notes": [
+    "Teacher Filters are displayed only when Teacher Reports are selected.",
+    "Available Teacher Filters include Standards & Divisions, Gender, and Category.",
+    "Users can select multiple filters simultaneously.",
+    "Only the selected filters appear on the main report configuration screen."
+  ],
+  "faq": [
+    {
+      "question": "What are Teacher Report Filters?",
+      "answer": "Teacher Report Filters allow users to generate reports using selected teacher-related criteria."
+    },
+    {
+      "question": "When are Teacher Filters displayed?",
+      "answer": "Teacher Filters are displayed after selecting Teacher Reports as the Report Type."
+    },
+    {
+      "question": "Which Teacher Filters are available?",
+      "answer": "Standards & Divisions, Gender, and Category."
+    },
+    {
+      "question": "Can I select multiple Teacher Filters?",
+      "answer": "Yes. One or more Teacher Filters can be selected."
+    },
+    {
+      "question": "Can I filter teachers by Standards and Divisions?",
+      "answer": "Yes. Standards & Divisions is one of the available Teacher Filters."
+    },
+    {
+      "question": "Can I filter teachers by Gender?",
+      "answer": "Yes. Gender is available as a Teacher Report Filter."
+    },
+    {
+      "question": "Can I filter teachers by Category?",
+      "answer": "Yes. Category is available as a Teacher Report Filter."
+    },
+    {
+      "question": "What happens after selecting the filters?",
+      "answer": "Only the selected filters are displayed on the main report configuration screen."
+    },
+    {
+      "question": "Can I change the selected filters later?",
+      "answer": "Yes. Users can modify the selected filters before generating the report."
+    },
+    {
+      "question": "Are Admission Type filters available for Teacher Reports?",
+      "answer": "No. Admission Type is available only for Student Reports."
+    },
+    {
+      "question": "Can School Master Admin configure Teacher Report Filters?",
+      "answer": "Yes. School Master Admin can configure Teacher Report Filters."
+    },
+    {
+      "question": "Can Authorized Admin Staff configure Teacher Report Filters?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can configure Teacher Report Filters."
+    },
+    {
+      "question": "Can Teacher configure Teacher Report Filters?",
+      "answer": "No. Teachers cannot configure Teacher Report Filters."
+    },
+    {
+      "question": "Can Class Teacher configure Teacher Report Filters?",
+      "answer": "No. Class Teachers cannot configure Teacher Report Filters."
+    },
+    {
+      "question": "Can Student configure Teacher Report Filters?",
+      "answer": "No. Students cannot configure Teacher Report Filters."
+    },
+    {
+      "question": "Can Parent configure Teacher Report Filters?",
+      "answer": "No. Parents cannot configure Teacher Report Filters."
+    },
+    {
+      "question": "Can I select multiple Teacher Report Filters?",
+      "answer": "Yes. One or more Teacher Report Filters can be selected."
+    },
+    {
+      "question": "Can I filter Teacher Reports by Standards and Divisions?",
+      "answer": "Yes. Standards & Divisions is one of the available Teacher Report Filters."
+    },
+    {
+      "question": "Can I change the selected Teacher Report Filters before generating the report?",
+      "answer": "Yes. You can modify the selected Teacher Report Filters before generating the report."
+    },
+    {
+      "question": "Can I generate a Teacher Report using only the selected filters?",
+      "answer": "Yes. The generated Teacher Report includes data based only on the selected filters."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Teacher Filters are not displayed.",
+      "solution": "Verify that Teacher Reports have been selected as the Report Type."
+    },
+    {
+      "issue": "Required filter is missing.",
+      "solution": "Ensure the appropriate Teacher Report has been selected and the filter is supported."
+    },
+    {
+      "issue": "Selected filters are not displayed on the report screen.",
+      "solution": "Save the selected filters from the Filter Options window."
+    },
+    {
+      "issue": "Unable to apply Teacher Filters.",
+      "solution": "Refresh the Generate Reports page and select the filters again."
+    },
+    {
+      "issue": "Generated report does not match the selected filters.",
+      "solution": "Review the selected filters and generate the report again."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

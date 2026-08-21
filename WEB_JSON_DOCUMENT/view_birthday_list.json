@@ -1,0 +1,125 @@
+{
+    "application": "WEB_APP",
+    "code": "birthday_list.view",
+    "module": "Birthday List",
+    "feature": "Birthday List Management",
+    "action": "View Birthday List",
+    "summary": "View the list of users having birthdays within a selected or default date range.",
+    "purpose": "Enables administrators and staff to track upcoming and current birthdays of students and staff members in the school.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Birthday List module.",
+        "Users to be displayed must have their Date of Birth configured in their profiles."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Birthday List",
+            "description": "Open the Birthday List screen from the sidebar or dashboard shortcuts."
+        },
+        {
+            "step": 2,
+            "title": "Apply Date Range Filter",
+            "description": "Optionally select a start date and end date to filter records. If left blank, the current date range is applied by default."
+        },
+        {
+            "step": 3,
+            "title": "Review Birthday Records",
+            "description": "Browse the generated list of users showing User Name, User Type, Date of Birth, and Profile Image."
+        }
+    ],
+    "validation": [
+        "If a date range is selected, the start date must be prior to or equal to the end date."
+    ],
+    "warnings": [
+        "Users who do not have a configured Date of Birth in their profile will not appear in the birthday list, even if their birthday falls within the range."
+    ],
+    "notes": [
+        "By default, the screen filters and lists birthdays for the current date range.",
+        "Profile images are fetched from the user database profiles."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin view the Birthday List?",
+            "answer": "Yes, School master Admin can view the Birthday List."
+        },
+        {
+            "question": "Can Teacher view the Birthday List?",
+            "answer": "Yes, Teacher can view the Birthday List."
+        },
+        {
+            "question": "Can Class Teacher view the Birthday List?",
+            "answer": "Yes, Class Teacher can view the Birthday List."
+        },
+        {
+            "question": "Can Authorized Staff view the Birthday List?",
+            "answer": "Yes, Authorized Staff can view the Birthday List."
+        },
+        {
+            "question": "Can Students view the Birthday List?",
+            "answer": "No, Students cannot view the Birthday List."
+        },
+        {
+            "question": "Can Parents view the Birthday List?",
+            "answer": "No, Parents cannot view the Birthday List."
+        },
+        {
+            "question": "Which user details are visible in the birthday list?",
+            "answer": "The list displays User Name, User Type, Date of Birth, and Profile Image."
+        },
+        {
+            "question": "What happens if a user doesn't have a configured Date of Birth?",
+            "answer": "They will not be displayed in the birthday list until their Date of Birth is updated in their profile."
+        },
+        {
+            "question": "What is the default date range if I do not select any filter?",
+            "answer": "The current date range is used by default."
+        },
+        {
+            "question": "Can I filter birthdays by standard or division?",
+            "answer": "No, the filter works purely on a date range basis across all registered school users."
+        },
+        {
+            "question": "Does the system display both students and staff birthdays?",
+            "answer": "Yes, it displays all user types (Students, Teachers, Admin, Staff) whose birthdays fall in the range."
+        },
+        {
+            "question": "Can I see future birthdays beyond the current month?",
+            "answer": "Yes, you can select any future date range using the Date Range Filter to view upcoming birthdays."
+        },
+        {
+            "question": "How do I fix a missing birthday in the list?",
+            "answer": "Update the respective user's profile with their correct Date of Birth, and they will start showing up in the list."
+        },
+        {
+            "question": "Does the list display profile pictures?",
+            "answer": "Yes, it displays the configured Profile Image of the users next to their names."
+        },
+        {
+            "question": "Is the date filter selection saved for my next session?",
+            "answer": "No, the filter resets to the default current date range when you reload the screen."
+        },
+        {
+            "question": "Can I search for a specific user's birthday directly?",
+            "answer": "You can select a broad date range and browse, or use browser search features to find the user in the list."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "A student's birthday is today but they do not appear in the list.",
+            "solution": "Verify that their profile contains a valid, matching Date of Birth configured in the system."
+        },
+        {
+            "issue": "Invalid date range error.",
+            "solution": "Ensure that the start date selected is not later than the end date in the date filter."
+        }
+    ],
+    "related_actions": [
+        "Send Birthday Wish"
+    ]
+}

@@ -1,0 +1,140 @@
+{
+    "application": "WEB_APP",
+    "code": "saturday_status.create",
+    "module": "Saturday Status",
+    "feature": "Saturday configuration",
+    "action": "Add Saturday Status",
+    "summary": "Configure Saturday week-off patterns for specific user types and standards under selected shifts and slots.",
+    "purpose": "Allows administrators and staff to designate which Saturdays of the month are non-working days for teachers, students, or staff based on shift schedules.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the required permissions to add Saturday status.",
+        "Saturday must be enabled for the selected School Shift and Shift Slot in the School Profile."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Saturday Status Page",
+            "description": "Navigate to the Saturday Status module from the school administration menu."
+        },
+        {
+            "step": 2,
+            "title": "Select Shift and Slot",
+            "description": "Select the School Shift first, then choose from its associated Shift Slots."
+        },
+        {
+            "step": 3,
+            "title": "Choose Week Off Pattern",
+            "description": "Select the Saturdays that will be off (1st, 2nd, 3rd, 4th, or 5th Week)."
+        },
+        {
+            "step": 4,
+            "title": "Select Target Audience",
+            "description": "Select the User Types (Teacher, Student, Admin Staff) and the applicable Standards."
+        },
+        {
+            "step": 5,
+            "title": "Submit Configuration",
+            "description": "Click Submit to save and apply the Saturday Week Off configuration."
+        }
+    ],
+    "validation": [
+        "School Shift, Shift Slot, Week Off Pattern, User Type, and Standard are required fields.",
+        "If Saturday is not enabled for the selected Shift Slot, configuration is blocked and the system displays: 'Please enable Saturday for this shift slot from School Profile.'",
+        "Duplicate Configuration Validation: The combination of School Shift, Shift Slot, User Type, and Standard must be unique. If a record already exists, creation is blocked and the user must update the existing record instead."
+    ],
+    "warnings": [
+        "Ensure Saturday availability in the School Profile is configured before attempting setup.",
+        "Any Saturday week that is not selected as a Week Off will default to a normal working day."
+    ],
+    "notes": [
+        "If multiple weeks are selected (e.g. 1st and 3rd), both Saturdays will be marked as Week Off.",
+        "Saturday Status is managed academic structure-wise."
+    ],
+    "faq": [
+        {
+            "question": "What is the Add Saturday Status feature?",
+            "answer": "It is a feature that allows administrators to configure Saturday week-offs for different standards and user types."
+        },
+        {
+            "question": "Who can configure Saturday Status?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with configuration permissions."
+        },
+        {
+            "question": "Can I configure Saturday off if Saturday is disabled in the school profile?",
+            "answer": "No. The system will display the message: 'Please enable Saturday for this shift slot from School Profile' and disable all selection fields."
+        },
+        {
+            "question": "What happens if a configuration already exists for a standard and user type?",
+            "answer": "The system will block the creation of a duplicate record. You must edit the existing Saturday Status record to modify its Week Off pattern."
+        },
+        {
+            "question": "What user types are supported for Saturday status configuration?",
+            "answer": "Teacher, Student, and Admin Staff user types are supported."
+        },
+        {
+            "question": "Can I select multiple user types at once?",
+            "answer": "Yes, multiple User Types can be selected during the configuration process."
+        },
+        {
+            "question": "Can I select multiple standards?",
+            "answer": "Yes, you can select one or more Standards when configuring the status."
+        },
+        {
+            "question": "How does the Week Off pattern apply?",
+            "answer": "Selecting a week (e.g., 1st Week) makes the corresponding Saturday of every month (e.g., 1st Saturday) a Week Off."
+        },
+        {
+            "question": "What happens to Saturdays that are not selected?",
+            "answer": "They remain normal working days for the selected standards and user types."
+        },
+        {
+            "question": "Where are Shift Slots populated from?",
+            "answer": "They are dynamically populated based on the selected School Shift."
+        },
+        {
+            "question": "Do changes apply immediately?",
+            "answer": "Yes, once submitted, the configured Saturdays are updated as week-offs immediately."
+        },
+        {
+            "question": "What if there is a 5th Saturday in a month?",
+            "answer": "You can select the '5th Week' option to apply a week-off specifically for the 5th Saturday of the month."
+        },
+        {
+            "question": "Can Students configure Saturday Status?",
+            "answer": "No. Only administrative and authorized staff can configure Saturday Status."
+        },
+        {
+            "question": "Is the configuration academic year-specific?",
+            "answer": "Yes, configurations align with the active academic structure and calendar year."
+        },
+        {
+            "question": "Where can I view configured Saturday Statuses?",
+            "answer": "They are displayed in the Saturday Status List page, grouped by User Type."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "All selection fields are disabled and a message is shown.",
+            "solution": "Go to the School Profile settings and enable Saturday for the selected shift and slot first."
+        },
+        {
+            "issue": "Duplicate configuration error on save.",
+            "solution": "Locate the existing record in the list for that Shift + Slot + User Type + Standard combination and edit it instead of creating a new one."
+        },
+        {
+            "issue": "Shift slot list is empty.",
+            "solution": "Select a School Shift first to populate its associated Shift Slots."
+        }
+    ],
+    "related_actions": [
+        "Edit Saturday Status",
+        "Delete Saturday Status",
+        "View Saturday Status"
+    ]
+}

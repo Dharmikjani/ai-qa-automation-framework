@@ -1,0 +1,119 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_payment_history.mark_clear",
+    "module": "Fees Payment History",
+    "feature": "Payment History Management",
+    "action": "Mark Pending Payment as Clear",
+    "summary": "Mark a pending transaction (such as an uncleared cheque or pending UPI payment) as clear to finalize the transaction status to COMPLETED.",
+    "purpose": "Enables administrators and authorized staff to finalize pending payment records, generate official invoice numbers, and move funds from a pending/uncleared state to a cleared/realized state.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to clear/edit collected fees (EDIT_COLLECTED_FEE).",
+        "The payment status must be in a pending state."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Payment to Clear",
+            "description": "Navigate to the Fees Payment History page and locate the pending transaction."
+        },
+        {
+            "step": 2,
+            "title": "Click Mark as Clear",
+            "description": "Click the 'Marked as Clear' button in the Invoice column of the transaction row."
+        },
+        {
+            "step": 3,
+            "title": "Verify Invoice Generation",
+            "description": "Confirm the clearance. The system sends a status update request, transitions the transaction status to COMPLETED, generates the official Invoice Number, and finalizes the accounting record."
+        }
+    ],
+    "validation": [
+        "Only payments in a pending/uncleared state can be marked as clear."
+    ],
+    "warnings": [
+        "Ensure the funds have actually cleared in the bank account before marking the transaction as clear, as this generates a finalized invoice number."
+    ],
+    "notes": [
+        "Transitioning to COMPLETED updates the student ledger and moves funds from pending to realized."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin mark pending payments as clear?",
+            "answer": "Yes, School master Admin can mark pending payments as clear."
+        },
+        {
+            "question": "Can Teacher mark pending payments as clear?",
+            "answer": "No, Teacher cannot mark pending payments as clear."
+        },
+        {
+            "question": "Can Class Teacher mark pending payments as clear?",
+            "answer": "No, Class Teacher cannot mark pending payments as clear."
+        },
+        {
+            "question": "Can Authorized Staff mark pending payments as clear?",
+            "answer": "Yes, Authorized Staff with required permissions can mark pending payments as clear."
+        },
+        {
+            "question": "Can Students mark pending payments as clear?",
+            "answer": "No, Students cannot mark pending payments as clear."
+        },
+        {
+            "question": "Can Parents mark pending payments as clear?",
+            "answer": "No, Parents cannot mark pending payments as clear."
+        },
+        {
+            "question": "What happens when a payment is marked as clear?",
+            "answer": "The transaction status transitions to COMPLETED, an official Invoice Number is generated, and the status moves from pending/uncleared to cleared/realized."
+        },
+        {
+            "question": "Can I mark a cash payment as clear?",
+            "answer": "Typically, cash payments are already marked as completed upon receipt creation, so this action is only needed for pending instruments like Cheques or UPI transfers."
+        },
+        {
+            "question": "Where is the 'Marked as Clear' button located?",
+            "answer": "It is located under the Invoice column for the specific pending transaction row."
+        },
+        {
+            "question": "Does marking a payment as clear change the student's outstanding fees?",
+            "answer": "Yes, it finalizes the deduction of the paid amount from the student's outstanding balance in the system."
+        },
+        {
+            "question": "What roles have permission to mark payments as clear by default?",
+            "answer": "School Master Admin, and Authorized Staff/Accountant who are assigned the EDIT_COLLECTED_FEE permission."
+        },
+        {
+            "question": "Do parents get notified when a payment is marked as clear?",
+            "answer": "Yes, an invoice is generated and the payment details are reflected in the parents' fee portal."
+        },
+        {
+            "question": "Can I revert a transaction back to pending after marking it as clear?",
+            "answer": "No, once a payment is marked as clear, the status transitions to COMPLETED and cannot be returned to pending."
+        },
+        {
+            "question": "What happens to the invoice breakdown after clearing a payment?",
+            "answer": "The invoice breakdown details are finalized and updated across the school fees records."
+        },
+        {
+            "question": "Is an invoice number generated immediately?",
+            "answer": "Yes, the system generates the official Invoice Number as part of the clearance process."
+        },
+        {
+            "question": "Why is the 'Marked as Clear' button not visible?",
+            "answer": "This happens if you do not have the EDIT_COLLECTED_FEE permission or if the transaction is already COMPLETED or DELETED."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Transaction status remains pending after clicking Mark as Clear.",
+            "solution": "Refresh the Fees Payment History page, or check with your network administrator to confirm the status update request went through."
+        }
+    ],
+    "related_actions": [
+        "View Payment History List",
+        "Edit Payment History"
+    ]
+}

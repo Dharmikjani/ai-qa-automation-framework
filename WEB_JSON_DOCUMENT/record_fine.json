@@ -1,0 +1,150 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_collection.record_fine",
+    "module": "Fees Collection",
+    "feature": "Collect Payments",
+    "action": "Record Fine",
+    "summary": "Record a manual student fine using the Add Fine Drawer on the Student Details page.",
+    "purpose": "Allows administrators and authorized staff to apply penalties and fines to a student's ledger.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the required fine management permissions.",
+        "The target student details page must be active."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Add Fine Drawer",
+            "description": "Navigate to the student's details page and click the option to open the Add Fine Drawer."
+        },
+        {
+            "step": 2,
+            "title": "Enter Fine Details",
+            "description": "Input the Fine Reason / Description explaining why the penalty is charged."
+        },
+        {
+            "step": 3,
+            "title": "Enter Amount",
+            "description": "Input the Amount to Charge. The system restricts this input to numeric digits only."
+        },
+        {
+            "step": 4,
+            "title": "Submit Fine",
+            "description": "Click Submit. The fine is added, and the Outstanding Fine Amount updates immediately in the student's ledger."
+        }
+    ],
+    "validation": [
+        "Fine Reason / Description is required.",
+        "Amount to Charge is required and must contain numeric digits only."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Collection module, verify dependent modules: User Management (Student Profile), Fees Configuration, Offers & Discounts, and Accounting / Ledger Invoices."
+    ],
+    "notes": [
+        "Adding a fine immediately increases the student's outstanding balance.",
+        "The newly added fine will appear as a separate entry in the student's transaction log and ledger."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin record fines?",
+            "answer": "Yes, School master Admin can record fines."
+        },
+        {
+            "question": "Can Teacher record fines?",
+            "answer": "No, Teacher cannot record fines."
+        },
+        {
+            "question": "Can Class Teacher record fines?",
+            "answer": "No, Class Teacher cannot record fines."
+        },
+        {
+            "question": "Can Authorized Staff record fines?",
+            "answer": "Yes, Authorized Staff with fine recording permission can record fines."
+        },
+        {
+            "question": "Can Students record fines?",
+            "answer": "No, Students cannot record fines."
+        },
+        {
+            "question": "Can Parents record fines?",
+            "answer": "No, Parents cannot record fines."
+        },
+        {
+            "question": "Where is the fine creation option located?",
+            "answer": "It is located in the Add Fine Drawer on the Student Details page."
+        },
+        {
+            "question": "What information is needed to record a fine?",
+            "answer": "You must provide a Fine Reason / Description and the Amount to Charge."
+        },
+        {
+            "question": "What validation applies to the fine amount input?",
+            "answer": "Only numeric digits are allowed in the Amount to Charge field; decimals or special characters are blocked."
+        },
+        {
+            "question": "Does recording a fine update the student's balance immediately?",
+            "answer": "Yes, after a successful submission, the fine is added, and the Outstanding Fine Amount is updated immediately."
+        },
+        {
+            "question": "Can I record a fine with a negative amount?",
+            "answer": "No, the system only accepts positive numeric digits for charging fines. Adjustments or wave-offs should be used to reduce balances."
+        },
+        {
+            "question": "Can a parent view the recorded fine details?",
+            "answer": "Yes, parents can view outstanding fine amounts and reasons in their read-only ledger details page."
+        },
+        {
+            "question": "Is there a limit on how much fine can be charged?",
+            "answer": "There is no system cap, but the amount entered must consist only of valid numeric digits."
+        },
+        {
+            "question": "Does recording a fine generate a payment receipt?",
+            "answer": "No, it only generates a charge invoice or ledger entry. A receipt is generated only when the fine is paid."
+        },
+        {
+            "question": "What changes must be verified in User Management if Fees Collection is modified?",
+            "answer": "Verify Standard, Division, GR Number, Roll Number, and Parent details in the Student Profile."
+        },
+        {
+            "question": "What changes must be verified in Fees Configuration if Fees Collection is modified?",
+            "answer": "Verify Payment Methods, Late Fee calculations, and Deposit Bank Accounts."
+        },
+        {
+            "question": "What changes must be verified in Offers & Discounts if Fees Collection is modified?",
+            "answer": "Verify applied Offers, Discounts, and fee calculations."
+        },
+        {
+            "question": "What changes must be verified in Accounting/Ledger Invoices if Fees Collection is modified?",
+            "answer": "Verify payment entries, ledger updates, and invoice generation."
+        },
+        {
+            "question": "Can I remove or cancel a fine after recording it?",
+            "answer": "Recorded fines cannot be directly edited or deleted. An authorized user must use the 'Authorize Wave-Off' action to adjust the fine balance."
+        },
+        {
+            "question": "Can I add multiple fines to the same student in one day?",
+            "answer": "Yes, you can submit the Add Fine Drawer multiple times to record separate fine incidents."
+        },
+        {
+            "question": "Is a notification sent to parents when a fine is recorded?",
+            "answer": "No , show fine in their dashbord fee detailes module."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Fine option is missing on the details page.",
+            "solution": "Verify that your account has the correct administrative permissions to manage student fines."
+        },
+        {
+            "issue": "Submission fails with an invalid amount error.",
+            "solution": "Check the Amount to Charge input. Ensure it contains only numeric digits and no letters, symbols, or formatting spaces."
+        }
+    ],
+    "related_actions": [
+        "View Fees Collection List",
+        "Authorize Wave-Off"
+    ]
+}

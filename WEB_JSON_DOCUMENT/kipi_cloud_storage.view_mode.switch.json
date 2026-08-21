@@ -1,0 +1,149 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.view_mode.switch",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Dashboard",
+    "action": "Storage Grid View/List View Switch",
+    "summary": "Switch between Grid View and List View to display folders and files in different formats inside KIPI Cloud Storage.",
+    "purpose": "Allows users to change the storage display format based on their preferred viewing style while managing files and folders.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The Storage Dashboard must be available.",
+        "Folders or files must be available in the selected storage location.",
+        "The user must access storage content from the available dashboard navigation entry point.",
+        "A Teacher can switch view modes only for accessible personal storage or assigned institute storage areas.",
+        "Authorized Staff can switch view modes only for assigned institute storage areas.",
+        "School master Admin can switch view modes according to available storage access."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Dashboard",
+            "description": "Access the storage dashboard displaying available folders and files."
+        },
+        {
+            "step": 3,
+            "title": "View Current Display Mode",
+            "description": "Check the currently selected storage display mode."
+        },
+        {
+            "step": 4,
+            "title": "Select Grid View or List View",
+            "description": "Choose the required display format from available view options."
+        },
+        {
+            "step": 5,
+            "title": "Load Selected View",
+            "description": "The system updates the storage display according to the selected view mode."
+        },
+        {
+            "step": 6,
+            "title": "Manage Storage Content",
+            "description": "View and perform available actions on folders and files according to permissions."
+        }
+    ],
+    "validation": [
+        "The selected view mode must be available.",
+        "Storage content must load correctly after switching view mode.",
+        "Displayed folders and files must follow user permissions.",
+        "Available actions must remain consistent in both views.",
+        "View mode changes must not modify storage content."
+    ],
+    "warnings": [
+        "Changing view mode only changes display format and does not modify files or folders.",
+        "Users can only view content they have permission to access.",
+        "View mode availability depends on KIPI Cloud Storage functionality.",
+        "Switching views does not change storage permissions."
+    ],
+    "notes": [
+        "KIPI Cloud Storage supports Grid View and List View.",
+        "Grid View displays folders and files as cards with icons and details.",
+        "List View displays folders and files in a table format.",
+        "List View includes Name, Type, Size, and Actions information.",
+        "Users can switch views according to their preference.",
+        "Storage permissions and available actions remain unchanged after switching views.",
+        "Teacher Personal Storage and Institute Storage follow separate access rules."
+    ],
+    "faq": [
+        {
+            "question": "What is Storage Grid View/List View Switch?",
+            "answer": "It allows users to change how folders and files are displayed in KIPI Cloud Storage."
+        },
+        {
+            "question": "What view modes are available?",
+            "answer": "Users can switch between Grid View and List View."
+        },
+        {
+            "question": "What is Grid View?",
+            "answer": "Grid View displays folders and files as cards with icons and details."
+        },
+        {
+            "question": "What is List View?",
+            "answer": "List View displays folders and files in a table format with Name, Type, Size, and Actions."
+        },
+        {
+            "question": "Does switching view mode change files?",
+            "answer": "No. It only changes the display format."
+        },
+        {
+            "question": "Who can switch storage views?",
+            "answer": "Users with KIPI Cloud Storage access can switch views according to their available storage access."
+        },
+        {
+            "question": "Can teachers use both view modes?",
+            "answer": "Yes. Teachers can switch views for accessible storage areas."
+        },
+        {
+            "question": "Does view mode affect permissions?",
+            "answer": "No. Permissions remain unchanged."
+        },
+        {
+            "question": "Can School Admin use Grid and List View?",
+            "answer": "Yes. School Admin can use available view modes while managing storage."
+        },
+        {
+            "question": "Why can't I switch view mode?",
+            "answer": "Verify Storage Dashboard availability and KIPI Cloud Storage access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "View switch option is not visible.",
+            "solution": "Verify that the user has access to KIPI Cloud Storage and Storage Dashboard."
+        },
+        {
+            "issue": "Grid View is not loading.",
+            "solution": "Refresh the storage dashboard and verify available storage content."
+        },
+        {
+            "issue": "List View is not displaying details.",
+            "solution": "Verify file and folder information availability."
+        },
+        {
+            "issue": "Storage content changes after switching view.",
+            "solution": "Refresh the view and verify storage synchronization."
+        },
+        {
+            "issue": "User cannot access storage view.",
+            "solution": "Verify storage permissions and assigned access areas."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "Search Storage",
+        "Navigate Folder Hierarchy",
+        "View Teacher Personal Storage",
+        "View Institute Storage",
+        "Bulk Select Storage Files"
+    ]
+}

@@ -1,0 +1,257 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.assign_designation",
+    "module": "Manage User Roles",
+    "feature": "Designation Assignment",
+    "action": "Assign Designation",
+    "summary": "Allows authorized administrators to assign designations to users based on their User Type and institute configuration.",
+    "purpose": "Helps schools/institutes define user responsibilities and positions by assigning appropriate designations.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with Designation Assign Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Designation Assign Permission.",
+        "Target user must exist.",
+        "Designation records must be available.",
+        "Designation must be configured for selected User Type."
+    ],
+    "access_rules": [
+        {
+            "condition": "Designation Assign Permission Available",
+            "result": "User can assign designation."
+        },
+        {
+            "condition": "Designation Assign Permission Not Available",
+            "result": "Designation assignment action is restricted."
+        }
+    ],
+    "designation_availability_rules": [
+        {
+            "condition": "Selected User Type",
+            "result": "System displays designations available for that User Type."
+        },
+        {
+            "condition": "Institute Configuration",
+            "result": "Only institute-configured designations are available."
+        },
+        {
+            "condition": "Created Designation Records",
+            "result": "Custom designations appear in the assignment dropdown."
+        }
+    ],
+    "designation_information": [
+        {
+            "field": "Designation Name",
+            "description": "Displays available user responsibility or position."
+        },
+        {
+            "field": "User Type",
+            "description": "Defines which user category can use the designation."
+        },
+        {
+            "field": "Designation Category",
+            "description": "Defines designation grouping."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage User Roles",
+            "description": "Administrator opens the Manage User Roles module."
+        },
+        {
+            "step": 2,
+            "title": "Select User Type",
+            "description": "Administrator selects required user category."
+        },
+        {
+            "step": 3,
+            "title": "Select User",
+            "description": "Administrator selects the user for designation assignment."
+        },
+        {
+            "step": 4,
+            "title": "Open Change Role Option",
+            "description": "Administrator opens the user role management action."
+        },
+        {
+            "step": 5,
+            "title": "Select Designation",
+            "description": "Administrator selects required designation from dropdown."
+        },
+        {
+            "step": 6,
+            "title": "Submit Changes",
+            "description": "Administrator submits designation assignment."
+        },
+        {
+            "step": 7,
+            "title": "Update Designation",
+            "description": "System updates user's assigned designation."
+        }
+    ],
+    "designation_assignment_flow": [
+        {
+            "action": "Select User",
+            "result": "Current user role and designation information is displayed."
+        },
+        {
+            "action": "Open Designation Dropdown",
+            "result": "Available designations for selected User Type are displayed."
+        },
+        {
+            "action": "Choose Designation",
+            "result": "Selected designation is prepared for assignment."
+        },
+        {
+            "action": "Submit Update",
+            "result": "Designation is assigned successfully after validation."
+        }
+    ],
+    "supported_user_types": [
+        "Teacher",
+        "Student",
+        "Institute Admin",
+        "Parent"
+    ],
+    "designation_rules": [
+        {
+            "rule": "User Type Based Availability",
+            "description": "Designation options depend on selected User Type."
+        },
+        {
+            "rule": "Institute Specific Designation",
+            "description": "Only designations configured for the institute are available."
+        },
+        {
+            "rule": "Permission Controlled Assignment",
+            "description": "Only authorized users can assign designations."
+        }
+    ],
+    "approval_workflow": {
+        "supported": true,
+        "description": "Designation changes may require approval based on institute configuration.",
+        "flow": [
+            {
+                "step": 1,
+                "action": "Administrator updates designation",
+                "result": "System checks approval requirement."
+            },
+            {
+                "step": 2,
+                "action": "Approval Required",
+                "result": "Approval request is created."
+            },
+            {
+                "step": 3,
+                "action": "Approver Reviews",
+                "result": "Designation update waits for approval."
+            },
+            {
+                "step": 4,
+                "action": "Approved",
+                "result": "Designation is assigned to user."
+            }
+        ]
+    },
+    "direct_update_flow": {
+        "condition": "Approval Not Required",
+        "result": [
+            "Designation is updated immediately.",
+            "User profile reflects new designation."
+        ]
+    },
+    "validation": [
+        "User must have Designation Assign Permission.",
+        "Selected designation must belong to selected User Type.",
+        "Designation must exist in institute configuration.",
+        "Designation update should reflect correctly.",
+        "Approval must complete before applying changes when enabled."
+    ],
+    "warnings": [
+        "Unauthorized users cannot assign designations.",
+        "Incorrect designation assignment may affect user responsibilities.",
+        "Designation from another User Type should not be selectable.",
+        "Approval-required updates should not apply before approval."
+    ],
+    "notes": [
+        "Designations define user responsibilities and positions.",
+        "Designation availability depends on User Type configuration.",
+        "Custom designations are created through Designation Management.",
+        "Designation assignment does not directly change permissions.",
+        "Role and designation management work together for user responsibility control."
+    ],
+    "faq": [
+        {
+            "question": "What is Assign Designation?",
+            "answer": "It allows authorized administrators to assign a designation to a user."
+        },
+        {
+            "question": "Who can assign designations?",
+            "answer": "Only users with Designation Assign Permission can assign designations."
+        },
+        {
+            "question": "Are all designations available for every user?",
+            "answer": "No, designations depend on selected User Type and institute configuration."
+        },
+        {
+            "question": "Can a Teacher receive a Student designation?",
+            "answer": "No, designation availability is controlled by User Type."
+        },
+        {
+            "question": "Where do designations come from?",
+            "answer": "Designations are created and managed through Designation Management."
+        },
+        {
+            "question": "Can designation changes require approval?",
+            "answer": "Yes, if approval workflow is enabled."
+        },
+        {
+            "question": "Are designation changes applied immediately?",
+            "answer": "Yes, when approval is not required."
+        },
+        {
+            "question": "Does assigning designation change permissions?",
+            "answer": "No, permissions are controlled through roles and permissions."
+        },
+        {
+            "question": "Can users without permission assign designations?",
+            "answer": "No, designation assignment access is restricted."
+        },
+        {
+            "question": "Why is a designation not visible?",
+            "answer": "Verify User Type, institute configuration, and designation availability."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Assign Designation option is unavailable.",
+            "solution": "Verify Designation Assign Permission."
+        },
+        {
+            "issue": "Required designation is not displayed.",
+            "solution": "Verify selected User Type and designation configuration."
+        },
+        {
+            "issue": "Designation update failed.",
+            "solution": "Verify designation record and approval configuration."
+        },
+        {
+            "issue": "Designation applied to wrong user.",
+            "solution": "Verify selected user before submitting changes."
+        },
+        {
+            "issue": "Approval request not generated.",
+            "solution": "Verify approval workflow settings."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Change User Role",
+        "Add New Designation",
+        "Designation Permission Based Access",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

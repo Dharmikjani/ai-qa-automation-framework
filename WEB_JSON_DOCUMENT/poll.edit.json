@@ -1,0 +1,136 @@
+{
+    "application": "WEB_APP",
+    "code": "poll.edit",
+    "module": "Poll Management",
+    "feature": "Edit Poll",
+    "action": "Edit Poll",
+    "summary": "Modify details of an existing poll, excluding its options.",
+    "purpose": "Allows authorized users to correct mistakes, adjust target audiences, or extend the expiry time of a poll.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the required permission to edit polls.",
+        "The poll to be edited must already exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate the Poll",
+            "description": "Find the poll you want to edit from the Poll List."
+        },
+        {
+            "step": 2,
+            "title": "Open Edit Form",
+            "description": "Click the Edit option or icon next to the selected poll."
+        },
+        {
+            "step": 3,
+            "title": "Modify Allowed Fields",
+            "description": "Update User Types, Participating Standards, Participating Batches, Poll Question, Poll Description, Maximum Selection Limit, Expiry Date, or Expiry Time."
+        },
+        {
+            "step": 4,
+            "title": "Save Changes",
+            "description": "Click the Save or Update button to apply the modifications."
+        }
+    ],
+    "validation": [
+        "Poll Options cannot be modified under any circumstances.",
+        "Poll Question remains required.",
+        "Expiry Date and Expiry Time must be set in the future.",
+        "The user must have permission to edit polls."
+    ],
+    "warnings": [
+        "Changing target standards or batches mid-poll may alter the participating user group and vote distribution.",
+        "Saving updates will propagate modifications throughout the system immediately."
+    ],
+    "notes": [
+        "After saving, the updated information is reflected throughout the module."
+    ],
+    "faq": [
+        {
+            "question": "Can I edit poll options after a poll is created?",
+            "answer": "No. Poll Options cannot be modified after the poll has been created."
+        },
+        {
+            "question": "Which fields can be edited in a poll?",
+            "answer": "You can update User Types, Participating Standards, Batches, Question, Description, Maximum Selection Limit, Expiry Date, and Expiry Time."
+        },
+        {
+            "question": "Who can edit polls?",
+            "answer": "Authorized School Master Admins, Teachers, Class Teachers and Authorized Staff."
+        },
+        {
+            "question": "Can Students or Parents edit polls?",
+            "answer": "No. Students and Parents cannot edit polls."
+        },
+        {
+            "question": "What happens if I edit the expiry time of a running poll?",
+            "answer": "The duration of the poll will adjust, extending or shortening the voting period accordingly."
+        },
+        {
+            "question": "Can I edit an expired poll?",
+            "answer": "Typically, edits are restricted to running polls, but expiry extensions may be permitted depending on system settings."
+        },
+        {
+            "question": "Does editing a poll clear existing votes?",
+            "answer": "No. Existing votes are preserved, but changing the target audience might restrict new voting."
+        },
+        {
+            "question": "Why is the edit button missing?",
+            "answer": "Ensure you are using an account with edit permissions and that editing is allowed for the selected poll."
+        },
+        {
+            "question": "Can I change the maximum selection limit?",
+            "answer": "Yes. You can increase or decrease the maximum number of choices a user can make."
+        },
+        {
+            "question": "What happens to the poll list after saving changes?",
+            "answer": "The updated details are applied immediately and reflect on all participants' dashboards."
+        },
+        {
+            "question": "Is description modification allowed?",
+            "answer": "Yes. You can edit or add a description to provide more context."
+        },
+        {
+            "question": "Can I cancel edits mid-way?",
+            "answer": "Yes. Close the edit dialog without clicking save to discard all changes."
+        },
+        {
+            "question": "Does updating target user types affect current participants?",
+            "answer": "Yes. If a user type is removed, members of that group will lose access to the poll."
+        },
+        {
+            "question": "Why did my time validation fail?",
+            "answer": "Ensure the updated Expiry Date and Time are scheduled in the future relative to the current server time."
+        },
+        {
+            "question": "How are teachers notified of edits?",
+            "answer": "Changes reflect dynamically on the poll details and list pages."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to modify the poll options.",
+            "solution": "This is expected behavior. If you need to change options, delete the poll and create a new one."
+        },
+        {
+            "issue": "Error saving new expiry date.",
+            "solution": "Ensure that the selected date and time are set in the future."
+        },
+        {
+            "issue": "Changes are not reflecting for users.",
+            "solution": "Refresh the page or ask participants to reload their dashboards to pull updated details."
+        }
+    ],
+    "related_actions": [
+        "Create Poll",
+        "Delete Poll",
+        "View Poll Results",
+        "View Poll List"
+    ]
+}

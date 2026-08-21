@@ -1,0 +1,182 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.generate.individual",
+  "module": "Certificate Management",
+  "feature": "Generate Certificates",
+  "action": "Generate Individual Certificate",
+  "summary": "Generate a certificate for an individual eligible student by selecting the required certificate type and entering the certificate-specific information.",
+  "purpose": "Allows authorized users to issue a certificate to a single student by completing the required certificate details. The generated certificate is saved in the certificate history and a PDF copy is automatically created.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate certificates.",
+    "The Certificate Management module must be accessible.",
+    "The selected student must be eligible for certificate generation.",
+    "At least one active certificate template must be available.",
+    "The required certificate type must be selected.",
+    "All mandatory certificate fields must be completed before submission.",
+    "A School master Admin can generate certificates for eligible students across the school.",
+    "An Authorized Admin Staff member can generate certificates according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate Management",
+      "description": "Navigate to the Certificate Management module."
+    },
+    {
+      "step": 2,
+      "title": "Open Generate Certificates",
+      "description": "Open the Generate Certificates page."
+    },
+    {
+      "step": 3,
+      "title": "Select Student",
+      "description": "Locate and select the eligible student for whom the certificate needs to be generated."
+    },
+    {
+      "step": 4,
+      "title": "Choose Certificate Type",
+      "description": "Select the required certificate type from the available list."
+    },
+    {
+      "step": 5,
+      "title": "Enter Certificate Details",
+      "description": "Complete all dynamic certificate fields displayed based on the selected certificate template."
+    },
+    {
+      "step": 6,
+      "title": "Review Information",
+      "description": "Verify the selected student, certificate type, and all entered details."
+    },
+    {
+      "step": 7,
+      "title": "Generate Certificate",
+      "description": "Click Submit or Generate to create the certificate."
+    },
+    {
+      "step": 8,
+      "title": "View Generated Certificate",
+      "description": "The system generates the certificate, creates a PDF automatically, opens it in a new browser window, and saves it in Certificate History."
+    }
+  ],
+  "validation": [
+    "The selected student must be eligible for certificate generation.",
+    "Certificate Type is mandatory.",
+    "All mandatory dynamic fields must be completed.",
+    "Required text fields cannot be left blank.",
+    "Required date fields must contain valid dates.",
+    "Boolean fields are displayed as toggle switches.",
+    "The user must have permission to generate certificates."
+  ],
+  "warnings": [
+    "Verify the selected student before generating the certificate.",
+    "Ensure the correct certificate type is selected.",
+    "Certificate generation cannot be completed until all mandatory fields are filled.",
+    "Incorrect certificate information may require generating a new certificate.",
+    "Generated certificates are stored in Certificate History."
+  ],
+  "notes": [
+    "Certificate fields are loaded dynamically based on the selected certificate template.",
+    "Different certificate types may display different input fields.",
+    "A PDF copy of the certificate is automatically generated.",
+    "The generated certificate opens in a new browser window.",
+    "Every generated certificate is stored in Certificate History for future reference."
+  ],
+  "faq": [
+    {
+      "question": "What is Generate Individual Certificate?",
+      "answer": "It allows authorized users to generate a certificate for a single eligible student."
+    },
+    {
+      "question": "Who can generate an individual certificate?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can generate individual certificates."
+    },
+    {
+      "question": "Can I generate a certificate for any student?",
+      "answer": "No. Certificates can only be generated for eligible students."
+    },
+    {
+      "question": "Is selecting a certificate type mandatory?",
+      "answer": "Yes. A certificate type must be selected before generating the certificate."
+    },
+    {
+      "question": "Why do different certificate types display different fields?",
+      "answer": "The fields are loaded dynamically based on the certificate template configured by the Super Admin."
+    },
+    {
+      "question": "Are all certificate fields mandatory?",
+      "answer": "Only fields configured as mandatory must be completed."
+    },
+    {
+      "question": "What happens after clicking Generate?",
+      "answer": "The certificate is generated, a PDF is created automatically, the PDF opens in a new window, and the certificate is saved in Certificate History."
+    },
+    {
+      "question": "Can I download the generated certificate?",
+      "answer": "Yes. The generated PDF opens automatically and can be downloaded."
+    },
+    {
+      "question": "Can I regenerate the certificate later?",
+      "answer": "Yes. Previously generated certificates can be opened again from Certificate History."
+    },
+    {
+      "question": "Where is the generated certificate stored?",
+      "answer": "Every generated certificate is stored in Certificate History."
+    },
+    {
+      "question": "Can School Master Admin generate certificates for all students?",
+      "answer": "Yes. School Master Admin can generate certificates for eligible students across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff generate certificates?",
+      "answer": "Yes. Authorized Admin Staff can generate certificates according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers generate certificates?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can generate certificates."
+    },
+    {
+      "question": "Can I edit the certificate before generating it?",
+      "answer": "Yes. All entered information can be reviewed and modified before submission."
+    },
+    {
+      "question": "What happens if mandatory fields are missing?",
+      "answer": "The system prevents certificate generation until all mandatory fields are completed."
+    },
+    {
+      "question": "Does generating a certificate modify student information?",
+      "answer": "No. Certificate generation creates a certificate record without modifying the student's information."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to generate the certificate.",
+      "solution": "Verify that all mandatory fields have been completed and the student is eligible."
+    },
+    {
+      "issue": "Certificate type is not available.",
+      "solution": "Ensure that an active certificate template exists for the required certificate type."
+    },
+    {
+      "issue": "Dynamic fields are not displayed.",
+      "solution": "Select a certificate type to load the configured certificate template."
+    },
+    {
+      "issue": "PDF does not open after generation.",
+      "solution": "Check your browser's pop-up settings and allow pop-ups for the application."
+    },
+    {
+      "issue": "Generated certificate is not available in Certificate History.",
+      "solution": "Refresh the Certificate History page and verify that the certificate was generated successfully."
+    }
+  ],
+  "related_actions": [
+    "Generate Bulk Certificates",
+    "View Eligible Students for Certificate Generation",
+    "Search Eligible Students",
+    "Filter Eligible Students",
+    "View Certificate History",
+    "View Certificate Details",
+    "Open Generated Certificate"
+  ]
+}

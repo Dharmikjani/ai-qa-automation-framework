@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.administrative.staff.import",
+  "module": "Complete School Information",
+  "feature": "Administrative Staff Information",
+  "action": "Import Administrative Staff",
+  "summary": "Import multiple administrative staff records into the school using a supported import file.",
+  "purpose": "Allows authorized users to upload administrative staff information in bulk through an import file, reducing manual data entry and ensuring faster onboarding of administrative staff records.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to import Administrative Staff Information.",
+    "The school profile must already exist.",
+    "A valid administrative staff import template or file must be available.",
+    "A School master Admin can import administrative staff records.",
+    "An Authorized Admin Staff member can import administrative staff records according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Administrative Staff Information",
+      "description": "Navigate to the Administrative Staff Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Import Administrative Staff",
+      "description": "Select the Import Administrative Staff option."
+    },
+    {
+      "step": 4,
+      "title": "Upload Import File",
+      "description": "Choose the completed administrative staff import file from your device."
+    },
+    {
+      "step": 5,
+      "title": "Validate Import Data",
+      "description": "Review the validation results and resolve any reported errors if necessary."
+    },
+    {
+      "step": 6,
+      "title": "Import Administrative Staff",
+      "description": "Click Import or Submit to create the administrative staff records."
+    }
+  ],
+  "validation": [
+    "The user must have permission to import Administrative Staff Information.",
+    "A valid import file must be selected.",
+    "The uploaded file must follow the supported import format.",
+    "Mandatory administrative staff fields must contain valid values.",
+    "Administrative staff records should be imported successfully."
+  ],
+  "warnings": [
+    "Import only files prepared using the supported template.",
+    "Incorrect data may cause some records to fail validation.",
+    "Duplicate administrative staff records may be rejected based on system rules.",
+    "Verify the imported data before confirming the import."
+  ],
+  "notes": [
+    "Administrative staff information can be imported in bulk.",
+    "Only valid records are imported successfully.",
+    "Invalid records should be corrected and imported again.",
+    "Imported administrative staff become available throughout the application.",
+    "Only authorized users can perform administrative staff imports."
+  ],
+  "faq": [
+    {
+      "question": "What is Import Administrative Staff?",
+      "answer": "It allows authorized users to import multiple administrative staff records using a supported import file."
+    },
+    {
+      "question": "Who can import administrative staff?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can import administrative staff."
+    },
+    {
+      "question": "Can I import multiple administrative staff members at once?",
+      "answer": "Yes. Multiple administrative staff records can be imported in a single operation."
+    },
+    {
+      "question": "Do I need to use the import template?",
+      "answer": "Yes. The import file should follow the supported template or format."
+    },
+    {
+      "question": "What happens if the file contains errors?",
+      "answer": "The system validates the uploaded file and reports validation errors before completing the import."
+    },
+    {
+      "question": "Can I correct errors and import again?",
+      "answer": "Yes. Correct the file and upload it again."
+    },
+    {
+      "question": "Are duplicate administrative staff records allowed?",
+      "answer": "Duplicate records may be rejected according to the system's validation rules."
+    },
+    {
+      "question": "When are imported administrative staff available?",
+      "answer": "Successfully imported administrative staff become available immediately after the import is completed."
+    },
+    {
+      "question": "Does importing administrative staff affect existing records?",
+      "answer": "Only the records included in the import process are processed according to system rules."
+    },
+    {
+      "question": "Can I cancel the import before submission?",
+      "answer": "Yes. Users can cancel the import before confirming it."
+    },
+    {
+      "question": "Can School Master Admin import administrative staff?",
+      "answer": "Yes. School Master Admin has full permission to import administrative staff records."
+    },
+    {
+      "question": "Can Authorized Admin Staff import administrative staff?",
+      "answer": "Yes. Authorized Admin Staff can import administrative staff records according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers import administrative staff records?",
+      "answer": "No. Teachers do not have permission to import administrative staff records."
+    },
+    {
+      "question": "Can Students import administrative staff records?",
+      "answer": "No. Students have view-only access to school information."
+    },
+    {
+      "question": "Can Parents import administrative staff records?",
+      "answer": "No. Parents have view-only access to school information."
+    },
+    {
+      "question": "What happens after the import is completed?",
+      "answer": "Successfully validated administrative staff records are added to the school's Administrative Staff Information."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to import administrative staff.",
+      "solution": "Verify that the uploaded file follows the supported import format and contains valid data."
+    },
+    {
+      "issue": "Import option is not available.",
+      "solution": "Verify that your account has permission to import administrative staff records."
+    },
+    {
+      "issue": "Some administrative staff records failed to import.",
+      "solution": "Review the validation errors, correct the invalid records, and import the file again."
+    },
+    {
+      "issue": "Uploaded file is rejected.",
+      "solution": "Ensure that the file is in the supported format and matches the required template."
+    },
+    {
+      "issue": "Imported administrative staff are not displayed.",
+      "solution": "Refresh the page after the import process completes successfully."
+    }
+  ],
+  "related_actions": [
+    "View Administrative Staff List",
+    "View Administrative Staff Details",
+    "Search Administrative Staff",
+    "Filter Administrative Staff",
+    "Import Teacher",
+    "View Complete School Information"
+  ]
+}

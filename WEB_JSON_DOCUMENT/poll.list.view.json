@@ -1,0 +1,136 @@
+{
+    "application": "WEB_APP",
+    "code": "poll.list.view",
+    "module": "Poll Management",
+    "feature": "View Poll List",
+    "action": "View Poll List",
+    "summary": "View and search the list of running or expired polls with applicable role-based filters.",
+    "purpose": "Provides users a central location to access polls, review durations, filter by creation ownership, and navigate to participation or results.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Student",
+        "Parent"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the school system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Poll List Screen",
+            "description": "Navigate to the Poll Management module from the application dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Search Polls",
+            "description": "Use the search bar to locate specific polls by question text."
+        },
+        {
+            "step": 3,
+            "title": "Apply Filters",
+            "description": "Select Running or Expired tabs. If authorized, apply 'Created By Me' or 'Created For Me' filters."
+        },
+        {
+            "step": 4,
+            "title": "Open Poll Details",
+            "description": "Click on any poll entry in the list to view detailed information."
+        }
+    ],
+    "validation": [
+        "Role-based visibility: Filter options are displayed depending on the user's role.",
+        "School Master Admin does not have Created By Me or Created For Me filters.",
+        "Students and Parents do not have Created By Me or Created For Me filters."
+    ],
+    "warnings": [
+        "Ensure search keywords are typed correctly to get accurate results.",
+        "Ensure the proper tab (Running vs Expired) is active when locating a poll."
+    ],
+    "notes": [
+        "The list displays polls created by the School Master Admin when logged in as Admin.",
+        "Teachers and other staff can filter by creation details to manage their own polls."
+    ],
+    "faq": [
+        {
+            "question": "What is the Poll List page?",
+            "answer": "It is the page that displays all polls available to the logged-in user."
+        },
+        {
+            "question": "Who can view the Poll List?",
+            "answer": "All school users including Admins, Teachers, Staff, Students, and Parents can view the list."
+        },
+        {
+            "question": "Can Students filter polls by Created By Me?",
+            "answer": "No. Students and Parents do not have Created By Me or Created For Me filters."
+        },
+        {
+            "question": "Can School Master Admins filter polls by Created By Me?",
+            "answer": "No. School Master Admin does not have Created By Me or Created For Me filters. The list displays polls created by the School Master Admin."
+        },
+        {
+            "question": "How do I search for a poll?",
+            "answer": "Use the search bar on the list page to find polls matching your query."
+        },
+        {
+            "question": "What is the difference between Running and Expired polls?",
+            "answer": "Running polls are active for voting, while Expired polls are closed for voting but visible for results or reference."
+        },
+        {
+            "question": "Do Teachers have Created By Me filters?",
+            "answer": "Yes. Teachers, Class Teachers, and Staff can filter by 'Created By Me' and 'Created For Me'."
+        },
+        {
+            "question": "Why can't I see a specific poll in the list?",
+            "answer": "Make sure you are looking under the correct tab (Running or Expired) and that your account is part of the target audience."
+        },
+        {
+            "question": "Can I view the details of an expired poll?",
+            "answer": "Yes, clicking on an expired poll opens its details and results screen."
+        },
+        {
+            "question": "Does the poll list refresh automatically?",
+            "answer": "Refreshing the browser page ensures the latest poll states and lists are loaded."
+        },
+        {
+            "question": "How is the list sorted?",
+            "answer": "Polls are typically sorted by creation date or expiry date, showing newer polls first."
+        },
+        {
+            "question": "What details are shown on the list page cards?",
+            "answer": "You can see the poll question, category, status (Running/Expired), and expiry timer."
+        },
+        {
+            "question": "Can I vote directly from the list page?",
+            "answer": "No, you must click on the poll to open the details page and cast your vote."
+        },
+        {
+            "question": "Is viewing the list restricted by permissions?",
+            "answer": "Yes, you must have access to the Poll Management module to view the list."
+        },
+        {
+            "question": "Can Parents view running polls?",
+            "answer": "Yes, parents can view running polls that have been assigned to them."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Poll List is not loading.",
+            "solution": "Check your network connection or refresh the browser session."
+        },
+        {
+            "issue": "Created By Me filter is not visible.",
+            "solution": "This is expected if you are logged in as an Admin, Student, or Parent. Use the search bar to locate your polls."
+        },
+        {
+            "issue": "Newly created poll does not appear.",
+            "solution": "Refresh the list page to sync with database updates."
+        }
+    ],
+    "related_actions": [
+        "Create Poll",
+        "Participate in Poll",
+        "View Poll Results"
+    ]
+}

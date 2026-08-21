@@ -1,0 +1,119 @@
+{
+    "application": "WEB_APP",
+    "code": "leave.history.view",
+    "module": "Leave History",
+    "feature": "View Leave Records",
+    "action": "View Leave History",
+    "summary": "See a list of old leave requests and who approved them.",
+    "purpose": "To keep track of past leave requests and their final status.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "You must have permission to view leave history."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Leave History",
+            "description": "Go to the Leave History page."
+        },
+        {
+            "step": 2,
+            "title": "Search or Filter",
+            "description": "Search by teacher name or filter by Full Day/Half Day."
+        },
+        {
+            "step": 3,
+            "title": "Check Records",
+            "description": "Look at the list to see dates, status, and who approved or rejected it."
+        },
+        {
+            "step": 4,
+            "title": "View Details",
+            "description": "Click on a record to see more details."
+        }
+    ],
+    "validation": [
+        "Shows if a leave is Pending, Accepted, or Rejected."
+    ],
+    "warnings": [
+        "You can only see records you have permission for."
+    ],
+    "notes": [
+        "If a leave is decided, it will show the name of the person who approved or rejected it."
+    ],
+    "faq": [
+        {
+            "question": "I am a student. Where can I see my leave history?",
+            "answer": "No, students do not use the Leave module."
+        },
+        {
+            "question": "I'm a parent. How can I see the leave history for my child?",
+            "answer": "No, parents do not use the Leave module."
+        },
+        {
+            "question": "As a teacher, can I view my past leave requests?",
+            "answer": "Yes, teachers can see their history if they have the right permissions."
+        },
+        {
+            "question": "Can I, as an admin, see the leave history for all teachers?",
+            "answer": "Yes, admins can see the leave history for the entire school."
+        },
+        {
+            "question": "What exactly is the Leave History list?",
+            "answer": "It is a complete record of all your past leave requests."
+        },
+        {
+            "question": "What kind of information will I find in the history list?",
+            "answer": "You will find the teacher's name, the type of leave, duration, dates, and the final status."
+        },
+        {
+            "question": "How do I find the history of a specific teacher?",
+            "answer": "You can use the search bar to search specifically by their name."
+        },
+        {
+            "question": "Is there a way for me to filter the history to show only half days?",
+            "answer": "Yes, you can filter by Full Day or Half Day."
+        },
+        {
+            "question": "Will it tell me who approved or rejected a leave request?",
+            "answer": "Yes, it shows the exact name of the person who accepted or rejected it."
+        },
+        {
+            "question": "What are the different statuses that can show up in the history?",
+            "answer": "It will show whether the leave is Pending, Accepted, or Rejected."
+        },
+        {
+            "question": "I am a Parent. Can I view leave history?",
+            "answer": "No, Parents do not have access to view leave history."
+        },
+        {
+            "question": "I am a Teacher. Can I view leave history?",
+            "answer": "Yes, Teachers have access to view leave history."
+        },
+        {
+            "question": "I am a Class teacher. Can I view leave history?",
+            "answer": "Yes, Class teachers have access to view leave history."
+        },
+        {
+            "question": "I am a School master Admin. Can I view leave history?",
+            "answer": "Yes, School master Admins have access to view leave history."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view leave history?",
+            "answer": "No, Authorized Admin Staffs do not have access to view leave history."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't see the person who approved it.",
+            "solution": "If the leave is still Pending, no one has approved it yet."
+        }
+    ],
+    "related_actions": [
+        "Leave Requests",
+        "Add Leave (Teacher)"
+    ]
+}

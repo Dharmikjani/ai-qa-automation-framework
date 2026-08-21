@@ -1,0 +1,189 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.school_report.configure",
+  "module": "Generate Reports",
+  "feature": "School Report Configuration",
+  "action": "Configure School Report",
+  "summary": "Configure a School Report by selecting the required School Report Type and providing any additional information required for report generation.",
+  "purpose": "Allows authorized users to configure institute-related reports by selecting the appropriate School Report Type and completing additional report parameters such as Teacher selection and Date Range where applicable.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "School Reports must be selected as the Report Type.",
+    "School Report Types must be available in the system.",
+    "If applicable, Teachers must exist in the system.",
+    "If applicable, Start Date and End Date must be provided."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select School Reports",
+      "description": "Choose School Reports as the Report Type."
+    },
+    {
+      "step": 3,
+      "title": "Select School Report Type",
+      "description": "Choose the required School Report such as Daily Book, Fee History, School Fee Collection, or User Leave History."
+    },
+    {
+      "step": 4,
+      "title": "Provide Additional Information",
+      "description": "Complete any additional fields displayed for the selected School Report, such as Teacher selection and Date Range where applicable."
+    },
+    {
+      "step": 5,
+      "title": "Review Configuration",
+      "description": "Verify the selected School Report Type and all configured report parameters."
+    },
+    {
+      "step": 6,
+      "title": "Generate Report",
+      "description": "Generate the report using the configured School Report settings."
+    }
+  ],
+  "validation": [
+    "School Reports must be selected as the Report Type.",
+    "School Report Type is mandatory.",
+    "Start Date is required for applicable reports.",
+    "End Date is required for applicable reports.",
+    "Teacher selection is required only for applicable reports.",
+    "All mandatory fields must be completed before generating the report."
+  ],
+  "warnings": [
+    "Different School Report Types display different configuration fields.",
+    "Verify the selected School Report Type before generating the report.",
+    "Only the configured report parameters are used to generate the report.",
+    "Changing the School Report Type refreshes the available configuration options."
+  ],
+  "notes": [
+    "Available School Report Types include Daily Book, Fee History, School Fee Collection, and User Leave History.",
+    "Some School Reports require Teacher selection.",
+    "Some School Reports require a Start Date and End Date.",
+    "The generated report includes only the data matching the configured parameters."
+  ],
+  "faq": [
+    {
+      "question": "What is Configure School Report?",
+      "answer": "It allows users to configure School Reports before generating institute-related reports."
+    },
+    {
+      "question": "Which School Reports can be configured?",
+      "answer": "Daily Book, Fee History, School Fee Collection, and User Leave History."
+    },
+    {
+      "question": "When is School Report Configuration available?",
+      "answer": "After selecting School Reports as the Report Type."
+    },
+    {
+      "question": "Is School Report Type mandatory?",
+      "answer": "Yes. A School Report Type must be selected before generating the report."
+    },
+    {
+      "question": "Do all School Reports require Teacher selection?",
+      "answer": "No. Teacher selection is required only for applicable reports such as Daily Book and User Leave History."
+    },
+    {
+      "question": "Do all School Reports require a Date Range?",
+      "answer": "No. Start Date and End Date are required only for applicable reports."
+    },
+    {
+      "question": "Can I change the School Report Type before generating the report?",
+      "answer": "Yes. Users can select another School Report Type before generating the report."
+    },
+    {
+      "question": "What happens after selecting a School Report Type?",
+      "answer": "The system displays any additional fields required for the selected report."
+    },
+    {
+      "question": "What happens after completing the configuration?",
+      "answer": "The report can be generated using the configured School Report parameters."
+    },
+    {
+      "question": "Can I modify the configuration later?",
+      "answer": "Yes. Report configuration can be updated before generating the report."
+    },
+    {
+      "question": "Can School Master Admin configure School Reports?",
+      "answer": "Yes. School Master Admin can configure School Reports."
+    },
+    {
+      "question": "Can Authorized Admin Staff configure School Reports?",
+      "answer": "Yes. Authorized Admin Staff can configure School Reports if they have the required permission."
+    },
+    {
+      "question": "Can Teacher configure School Reports?",
+      "answer": "No. Teachers cannot configure School Reports."
+    },
+    {
+      "question": "Can Class Teacher configure School Reports?",
+      "answer": "No. Class Teachers cannot configure School Reports."
+    },
+    {
+      "question": "Can Student configure School Reports?",
+      "answer": "No. Students cannot configure School Reports."
+    },
+    {
+      "question": "Can Parent configure School Reports?",
+      "answer": "No. Parents cannot configure School Reports."
+    },
+    {
+      "question": "Can I configure a School Report before generating it?",
+      "answer": "Yes. You can configure a School Report by selecting a School Report Type and completing any required report parameters."
+    },
+    {
+      "question": "Can I change the School Report Type before generating the report?",
+      "answer": "Yes. You can select a different School Report Type before generating the report."
+    },
+    {
+      "question": "Can all School Report Types require the same information?",
+      "answer": "No. Different School Report Types may require different information, such as Teacher selection or a Date Range."
+    },
+    {
+      "question": "Can I generate a School Report without completing the required fields?",
+      "answer": "No. All mandatory fields for the selected School Report Type must be completed before the report can be generated."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "School Report Type is not displayed.",
+      "solution": "Verify that School Reports have been selected as the Report Type."
+    },
+    {
+      "issue": "Additional report fields are missing.",
+      "solution": "Select the appropriate School Report Type that requires those fields."
+    },
+    {
+      "issue": "Unable to generate the School Report.",
+      "solution": "Verify that all mandatory fields have been completed."
+    },
+    {
+      "issue": "Teacher selection is unavailable.",
+      "solution": "Teacher selection is available only for applicable School Reports."
+    },
+    {
+      "issue": "Generate Report button is disabled.",
+      "solution": "Complete all mandatory School Report configuration fields before generating the report."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

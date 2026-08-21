@@ -1,0 +1,91 @@
+{
+    "application": "WEB_APP",
+    "code": "inquiry.edit",
+    "module": "Inquiry",
+    "feature": "Edit Inquiry",
+    "action": "Update Existing Inquiry",
+    "summary": "Update information for an existing admission inquiry.",
+    "purpose": "To allow school staff to modify and complete missing details of an inquiry.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The inquiry must exist.",
+        "User must have the required permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Edit Mode",
+            "description": "Select the option to edit the details of an existing inquiry."
+        },
+        {
+            "step": 2,
+            "title": "Modify Information",
+            "description": "Update Student Information, Academic Information, Guardian Information, Address Information, Previous School Information, or Referral Information."
+        },
+        {
+            "step": 3,
+            "title": "Save Changes",
+            "description": "Save the changes to apply them to the inquiry."
+        }
+    ],
+    "validation": [
+        "Updated information must be saved to reflect throughout the module."
+    ],
+    "warnings": [
+        "Unsaved modifications will be lost."
+    ],
+    "notes": [
+        "Completing all required information here will enable the Import Student option."
+    ],
+    "faq": [
+        {
+            "question": "Who can update an existing inquiry?",
+            "answer": "Users with the required permissions."
+        },
+        {
+            "question": "What information can be modified during edit?",
+            "answer": "Student Information, Academic Information, Guardian Information, Address Information, Previous School Information, and Referral Information."
+        },
+        {
+            "question": "What happens after saving the changes?",
+            "answer": "The updated information is reflected throughout the Inquiry module."
+        },
+        {
+            "question": "I am a Student. Can I update existing inquiry?",
+            "answer": "No, Students do not have access to update existing inquiry."
+        },
+        {
+            "question": "I am a Parent. Can I update existing inquiry?",
+            "answer": "No, Parents do not have access to update existing inquiry."
+        },
+        {
+            "question": "I am a Teacher. Can I update existing inquiry?",
+            "answer": "No, Teachers do not have access to update existing inquiry."
+        },
+        {
+            "question": "I am a Class teacher. Can I update existing inquiry?",
+            "answer": "No, Class teachers do not have access to update existing inquiry."
+        },
+        {
+            "question": "I am a School master Admin. Can I update existing inquiry?",
+            "answer": "Yes, School master Admins have access to update existing inquiry."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I update existing inquiry?",
+            "answer": "Yes, Authorized Admin Staffs have access to update existing inquiry."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Changes are not reflected in the Inquiry module.",
+            "solution": "Ensure that the changes were successfully saved."
+        }
+    ],
+    "related_actions": [
+        "View Inquiry Details",
+        "Enroll Inquiry as Student"
+    ]
+}

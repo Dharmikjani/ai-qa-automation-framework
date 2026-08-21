@@ -1,0 +1,158 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.delete_file",
+    "module": "KIPI Cloud Storage",
+    "feature": "File Management",
+    "action": "Delete Institute Storage File",
+    "summary": "Delete files from School/Institute Storage according to assigned permissions.",
+    "purpose": "Allows authorized users to permanently remove unnecessary files from shared institute storage while maintaining permission-based storage control.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have Delete File permission in Institute Storage.",
+        "Institute Storage access must be granted to the user.",
+        "The selected file must exist inside an accessible institute storage folder.",
+        "The user must have permission to delete the selected file.",
+        "A Teacher can delete files only inside assigned institute storage areas.",
+        "Authorized Staff can delete files only inside assigned institute storage areas.",
+        "School master Admin can delete files across institute storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area based on assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Select File",
+            "description": "Select the institute storage file that needs to be deleted."
+        },
+        {
+            "step": 4,
+            "title": "Choose Delete Option",
+            "description": "Select the Delete action from available file actions."
+        },
+        {
+            "step": 5,
+            "title": "Review Confirmation Message",
+            "description": "Review the delete confirmation message before permanently removing the file."
+        },
+        {
+            "step": 6,
+            "title": "Confirm File Deletion",
+            "description": "Confirm the delete action to permanently remove the selected file."
+        },
+        {
+            "step": 7,
+            "title": "Verify File Removal",
+            "description": "Confirm that the deleted file is removed from the institute storage structure."
+        }
+    ],
+    "validation": [
+        "The user must have Delete File permission.",
+        "The selected file must exist.",
+        "The file must belong to an accessible institute storage area.",
+        "Delete confirmation must be completed before removal.",
+        "Deletion must follow Institute Storage permission rules."
+    ],
+    "warnings": [
+        "Deleted files are permanently removed from storage.",
+        "Users should verify the selected file before confirming deletion.",
+        "Deleting shared files may affect users who have access to that storage area.",
+        "Delete action cannot be performed without required permissions.",
+        "Deleted files cannot be accessed after removal."
+    ],
+    "notes": [
+        "Institute Storage files are managed through permission-based access.",
+        "File deletion requires appropriate permission.",
+        "A confirmation dialog is displayed before deleting files.",
+        "Deleted files are permanently removed from storage.",
+        "School Admin can manage deletion according to full storage control permissions.",
+        "Teacher and Authorized Staff deletion access depends on assigned rights.",
+        "Teacher Personal Storage and Institute Storage operate independently.",
+        "Deleting files updates storage usage calculation."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Institute Storage File?",
+            "answer": "It allows authorized users to permanently remove files from School/Institute Storage."
+        },
+        {
+            "question": "Who can delete institute storage files?",
+            "answer": "School Admin, Teachers, and Authorized Staff can delete files if Delete File permission is assigned."
+        },
+        {
+            "question": "Can every teacher delete institute files?",
+            "answer": "No. Teachers can delete only files inside assigned institute storage areas."
+        },
+        {
+            "question": "Can Authorized Staff delete institute files?",
+            "answer": "Yes, if Delete File permission is granted for the assigned storage area."
+        },
+        {
+            "question": "Is confirmation required before deleting a file?",
+            "answer": "Yes. The system displays a confirmation message before permanently deleting the file."
+        },
+        {
+            "question": "Can deleted institute files be restored?",
+            "answer": "No. Deleted files are permanently removed from storage."
+        },
+        {
+            "question": "Can School Admin delete any institute file?",
+            "answer": "Yes. School Admin can delete files according to full storage control permissions."
+        },
+        {
+            "question": "Does deleting a file affect Teacher Personal Storage?",
+            "answer": "No. Teacher Personal Storage and Institute Storage are separate systems."
+        },
+        {
+            "question": "Does deleting a file free storage space?",
+            "answer": "Yes. Deleted files reduce the used storage capacity."
+        },
+        {
+            "question": "Why can't I delete an institute storage file?",
+            "answer": "Verify Delete File permission and file access rights."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete option is not visible.",
+            "solution": "Verify that the user has Delete File permission in Institute Storage."
+        },
+        {
+            "issue": "File deletion fails.",
+            "solution": "Verify file access, permission settings, and confirmation completion."
+        },
+        {
+            "issue": "Deleted file is still visible.",
+            "solution": "Refresh the storage view and verify deletion completion."
+        },
+        {
+            "issue": "Teacher cannot delete institute files.",
+            "solution": "Verify that Delete File permission is assigned for the storage area."
+        },
+        {
+            "issue": "Authorized Staff cannot delete files.",
+            "solution": "Verify assigned institute storage permissions."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Upload Institute Storage File",
+        "Preview Institute Storage File",
+        "Copy Institute Storage File Link",
+        "Move Institute Storage File",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control"
+    ]
+}

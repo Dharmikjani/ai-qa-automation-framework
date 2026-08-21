@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.dashboard.list_view",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Dashboard",
+    "action": "View Storage List View",
+    "summary": "Display folders and files in a list format with detailed information such as name, type, size, and available actions.",
+    "purpose": "Allows users to manage and review storage content through a structured table view based on their assigned storage access and permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to the selected storage area.",
+        "Folders or files must exist within the user's accessible storage.",
+        "List View option must be available in Storage Dashboard.",
+        "A Teacher can view List View only for their own personal storage unless additional permission is granted.",
+        "Authorized Staff can view List View only for assigned institute storage areas.",
+        "School master Admin can view List View for accessible teacher and institute storage areas according to permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module."
+        },
+        {
+            "step": 2,
+            "title": "Access Storage Dashboard",
+            "description": "Open the storage dashboard displaying available folders and files."
+        },
+        {
+            "step": 3,
+            "title": "Select List View",
+            "description": "Switch the storage display mode to List View."
+        },
+        {
+            "step": 4,
+            "title": "View Storage Details",
+            "description": "View folders and files displayed in table format with Name, Type, Size, and Actions."
+        },
+        {
+            "step": 5,
+            "title": "Perform Available Actions",
+            "description": "Perform permitted actions on files and folders according to assigned permissions."
+        }
+    ],
+    "validation": [
+        "The user must have storage access permission.",
+        "List View option must be available.",
+        "Only authorized folders and files should be displayed.",
+        "Displayed actions must follow assigned permissions.",
+        "Storage content must belong to the user's accessible storage area."
+    ],
+    "warnings": [
+        "List View only changes the display format and does not modify storage data.",
+        "Users cannot access restricted folders or files through List View.",
+        "Available actions depend on assigned permissions.",
+        "Teacher Personal Storage remains isolated from other users."
+    ],
+    "notes": [
+        "List View displays storage content in table format.",
+        "The table includes Name, Type, Size, and Available Actions.",
+        "Users can switch between Grid View and List View.",
+        "List View is available for both Teacher Personal Storage and School/Institute Storage.",
+        "Storage actions are controlled through role-based permissions.",
+        "Folder hierarchy navigation continues through breadcrumbs."
+    ],
+    "faq": [
+        {
+            "question": "What is Storage List View?",
+            "answer": "Storage List View displays folders and files in a table format with detailed information."
+        },
+        {
+            "question": "Who can use List View?",
+            "answer": "Users with KIPI Cloud Storage access permission can use List View according to their access rights."
+        },
+        {
+            "question": "What information is displayed in List View?",
+            "answer": "List View displays Name, Type, Size, and available actions."
+        },
+        {
+            "question": "Can I perform file actions from List View?",
+            "answer": "Yes. Users can perform actions available according to their permissions."
+        },
+        {
+            "question": "Does List View provide additional access?",
+            "answer": "No. List View only changes the display format and does not change access permissions."
+        },
+        {
+            "question": "Can teachers see another teacher's files in List View?",
+            "answer": "No. Teacher Personal Storage is isolated unless explicit access is granted."
+        },
+        {
+            "question": "Can School Admin manage files from List View?",
+            "answer": "Yes. School Admin can manage accessible storage areas according to full permissions."
+        },
+        {
+            "question": "Can Authorized Staff view all institute files?",
+            "answer": "No. Authorized Staff can access only assigned institute storage areas."
+        },
+        {
+            "question": "Can I switch between Grid View and List View?",
+            "answer": "Yes. Users can switch between both storage display formats."
+        },
+        {
+            "question": "Why are actions missing in List View?",
+            "answer": "Actions are displayed according to the permissions assigned to the user."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "List View option is not visible.",
+            "solution": "Verify that the user has access to KIPI Cloud Storage."
+        },
+        {
+            "issue": "Files or folders are missing in List View.",
+            "solution": "Verify storage permissions and ensure the content exists in the accessible storage area."
+        },
+        {
+            "issue": "Actions are unavailable in List View.",
+            "solution": "Verify that required permissions are assigned for those actions."
+        },
+        {
+            "issue": "Incorrect storage content is displayed.",
+            "solution": "Verify user role, storage type, and permission configuration."
+        },
+        {
+            "issue": "Unable to switch to List View.",
+            "solution": "Refresh the Storage Dashboard and verify system availability."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "View Storage Grid View",
+        "Navigate Folder Hierarchy",
+        "Search Storage",
+        "View Storage Permissions",
+        "Create New Folder",
+        "Upload File"
+    ]
+}

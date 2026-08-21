@@ -1,0 +1,143 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.personal_storage.view",
+    "module": "KIPI Cloud Storage",
+    "feature": "Teacher Personal Storage",
+    "action": "View Teacher Personal Storage",
+    "summary": "View teacher-specific personal storage containing private folders and files managed by an individual teacher.",
+    "purpose": "Allows teachers to securely access and manage their own isolated storage space where personal folders and files are stored separately from other users.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The teacher account must be active.",
+        "Teacher Personal Storage must be available for the user.",
+        "The system must identify the user as the owner of the personal storage.",
+        "A Teacher can access only their own personal storage.",
+        "Another Teacher cannot access this personal storage unless explicit sharing permission is provided.",
+        "School master Admin can access teacher storage only according to granted system-level override permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module."
+        },
+        {
+            "step": 2,
+            "title": "Identify Personal Storage Access",
+            "description": "The system identifies the teacher's personal storage based on the logged-in user."
+        },
+        {
+            "step": 3,
+            "title": "Open Teacher Personal Storage",
+            "description": "Access the teacher-specific isolated storage area."
+        },
+        {
+            "step": 4,
+            "title": "View Personal Folders and Files",
+            "description": "View folders and files created or uploaded by the teacher."
+        },
+        {
+            "step": 5,
+            "title": "Manage Available Content",
+            "description": "Perform available storage actions based on assigned permissions."
+        }
+    ],
+    "validation": [
+        "The user must have access to Teacher Personal Storage.",
+        "The system must verify storage ownership.",
+        "Only the owner's personal storage content should be displayed.",
+        "Other users must not access private teacher files without permission.",
+        "Available actions must follow storage permissions."
+    ],
+    "warnings": [
+        "Teacher Personal Storage is completely isolated from other teachers.",
+        "A teacher cannot access another teacher's personal storage.",
+        "Shared visibility does not automatically provide content access.",
+        "School or institute users cannot access personal storage without explicit override permission."
+    ],
+    "notes": [
+        "Each teacher has a separate personal storage space.",
+        "Teacher-created folders are private by default.",
+        "Teachers fully manage their own personal storage.",
+        "Teacher Personal Storage and School/Institute Storage are separate systems.",
+        "Personal storage can contain folders, files, documents, images, and supported content.",
+        "Storage actions depend on assigned permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Teacher Personal Storage?",
+            "answer": "Teacher Personal Storage is an individual storage area where each teacher manages their own private files and folders."
+        },
+        {
+            "question": "Who can access Teacher Personal Storage?",
+            "answer": "The teacher who owns the storage can access it. Additional access requires explicit permission."
+        },
+        {
+            "question": "Can one teacher access another teacher's personal storage?",
+            "answer": "No. Teacher Personal Storage is isolated and private by default."
+        },
+        {
+            "question": "Can teachers create folders in personal storage?",
+            "answer": "Yes. Teachers can create and manage their own personal folders."
+        },
+        {
+            "question": "Can teachers upload files to personal storage?",
+            "answer": "Yes. Teachers can upload and manage files within their own storage area."
+        },
+        {
+            "question": "Can School Admin access teacher personal storage?",
+            "answer": "School Admin can access teacher storage only when appropriate system-level override permission is granted."
+        },
+        {
+            "question": "Is Teacher Personal Storage shared with institute storage?",
+            "answer": "No. Teacher Personal Storage and School/Institute Storage operate independently."
+        },
+        {
+            "question": "Can another user see my personal folder name?",
+            "answer": "Only if it is explicitly shared. Visibility does not provide access to folder contents."
+        },
+        {
+            "question": "What happens when a teacher creates a folder?",
+            "answer": "The folder remains private inside the teacher's personal storage by default."
+        },
+        {
+            "question": "Why can't I access another teacher's storage?",
+            "answer": "Because personal storage is isolated and requires explicit permission for access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Teacher personal storage is not visible.",
+            "solution": "Verify that the user has KIPI Cloud Storage access and an active teacher account."
+        },
+        {
+            "issue": "Teacher cannot open personal storage.",
+            "solution": "Verify storage permission and ownership mapping."
+        },
+        {
+            "issue": "Another teacher can access private files.",
+            "solution": "Review sharing settings and storage permission configuration."
+        },
+        {
+            "issue": "School Admin cannot access teacher storage.",
+            "solution": "Verify whether system-level override permission is granted."
+        },
+        {
+            "issue": "Personal storage actions are unavailable.",
+            "solution": "Verify assigned permissions for the required storage actions."
+        }
+    ],
+    "related_actions": [
+        "Create Personal Folder",
+        "Upload Personal Storage File",
+        "Rename Personal Folder",
+        "Move Personal Files/Folders",
+        "Delete Personal Files/Folders",
+        "View Institute Storage",
+        "View Storage Permissions"
+    ]
+}

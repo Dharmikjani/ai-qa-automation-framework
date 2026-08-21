@@ -1,0 +1,154 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.marksheet.configuration.exam_weightage",
+    "module": "Exam Management",
+    "feature": "Marksheet Configuration",
+    "action": "Configure Exam Weightage",
+    "summary": "Configure the percentage contribution of each selected examination towards the final examination result.",
+    "purpose": "Allows authorized users to define how much each selected examination contributes to the final marks by assigning weightage percentages for the selected assessment types.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage marksheet configurations.",
+        "A marksheet configuration must already exist or be in the process of creation.",
+        "A standard must be selected.",
+        "At least one assessment type must be selected under 'Marks Calculated From'.",
+        "The selected examinations must be available for weightage configuration.",
+        "A Teacher can configure exam weightage only for the standards assigned to them.",
+        "A Class Teacher can configure exam weightage only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Marksheet Configuration",
+            "description": "Navigate to the Exam Management module and open the Marksheet Configuration screen."
+        },
+        {
+            "step": 2,
+            "title": "Create or Edit Configuration",
+            "description": "Open an existing marksheet configuration or create a new one."
+        },
+        {
+            "step": 3,
+            "title": "Select Assessment Types",
+            "description": "Choose the assessment types that will contribute to the final examination marks, such as Practical, Internal Marks, or Main Exam."
+        },
+        {
+            "step": 4,
+            "title": "Review Available Examinations",
+            "description": "The system displays the examinations associated with the selected assessment types."
+        },
+        {
+            "step": 5,
+            "title": "Enter Weightage Percentage",
+            "description": "Specify the percentage contribution for each displayed examination."
+        },
+        {
+            "step": 6,
+            "title": "Verify Weightage Values",
+            "description": "Review all entered percentages to ensure they follow the institution's examination policy."
+        },
+        {
+            "step": 7,
+            "title": "Save Configuration",
+            "description": "Click Save or Submit to store the configured examination weightage."
+        }
+    ],
+    "validation": [
+        "At least one assessment type must be selected.",
+        "Each selected examination must have a valid weightage percentage.",
+        "Weightage values must be numeric.",
+        "Weightage percentages must not be negative.",
+        "Weightage values must follow the application's configured validation rules.",
+        "Only authorized users can configure examination weightage."
+    ],
+    "warnings": [
+        "Incorrect weightage percentages may produce inaccurate final examination results.",
+        "Verify every percentage before saving the configuration.",
+        "Changes to examination weightage affect future marksheet calculations.",
+        "Ensure the configured weightage complies with the school's academic policy.",
+        "Review the selected examinations carefully before assigning percentages."
+    ],
+    "notes": [
+        "Weightage determines how much each examination contributes to the final marks.",
+        "Only examinations selected through the assessment types are available for configuration.",
+        "Weightage configuration is stored as part of the marksheet configuration.",
+        "The configured percentages are used during final marksheet generation.",
+        "Weightage values can be modified later if editing is permitted."
+    ],
+    "faq": [
+        {
+            "question": "What is Exam Weightage?",
+            "answer": "Exam Weightage defines how much each examination contributes to the student's final examination result."
+        },
+        {
+            "question": "Who can configure exam weightage?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can configure examination weightage."
+        },
+        {
+            "question": "Why is exam weightage required?",
+            "answer": "It ensures that different examinations contribute to the final result according to the institution's evaluation policy."
+        },
+        {
+            "question": "Can multiple examinations have different weightage values?",
+            "answer": "Yes. Each examination can have its own percentage contribution."
+        },
+        {
+            "question": "What happens if I do not enter weightage?",
+            "answer": "The marksheet configuration cannot be completed until all required weightage values are provided."
+        },
+        {
+            "question": "Can I update the weightage after saving?",
+            "answer": "Yes. Authorized users can modify the configured weightage if editing is permitted."
+        },
+        {
+            "question": "Which examinations are displayed for weightage configuration?",
+            "answer": "Only examinations associated with the selected assessment types are displayed."
+        },
+        {
+            "question": "Does changing weightage affect previously generated marksheets?",
+            "answer": "Previously generated marksheets are generally unaffected unless they are regenerated using the updated configuration."
+        },
+        {
+            "question": "Can weightage be configured for Practical, Internal Marks, and Main Exam?",
+            "answer": "Yes. Weightage can be assigned to all selected assessment types available in the configuration."
+        },
+        {
+            "question": "What happens after the examination weightage is saved?",
+            "answer": "The configured percentages become part of the marksheet configuration and are used during final marksheet generation."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The examination list is empty.",
+            "solution": "Verify that assessment types have been selected and examinations are available."
+        },
+        {
+            "issue": "Unable to save the configured weightage.",
+            "solution": "Ensure all displayed examinations have valid percentage values and all mandatory fields are completed."
+        },
+        {
+            "issue": "The required examination is not displayed.",
+            "solution": "Confirm that the examination exists and is associated with the selected assessment type."
+        },
+        {
+            "issue": "Weightage validation error is displayed.",
+            "solution": "Review the entered percentage values and ensure they comply with the application's validation rules."
+        },
+        {
+            "issue": "The Save button remains disabled.",
+            "solution": "Complete all required weightage entries before attempting to save."
+        }
+    ],
+    "related_actions": [
+        "Create Marksheet Configuration",
+        "Configure Marksheet Arrangement",
+        "Generate Final Exam Marksheet",
+        "Edit Marksheet Configuration",
+        "Delete Marksheet Configuration"
+    ]
+}

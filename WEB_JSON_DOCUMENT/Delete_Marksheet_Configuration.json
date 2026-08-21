@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.marksheet.configuration.delete",
+    "module": "Exam Management",
+    "feature": "Marksheet Configuration",
+    "action": "Delete Marksheet Configuration",
+    "summary": "Delete an existing marksheet configuration that is no longer required.",
+    "purpose": "Allows authorized users to permanently remove a marksheet configuration from the system when it is obsolete, incorrectly created, or no longer required for final marksheet generation.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to delete marksheet configurations.",
+        "The marksheet configuration must already exist.",
+        "The configuration must be eligible for deletion according to the system rules.",
+        "The user should verify that the configuration is no longer required before deleting it.",
+        "A Teacher can delete marksheet configurations only for the standards assigned to them.",
+        "A Class Teacher can delete marksheet configurations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Marksheet Configuration",
+            "description": "Navigate to the Exam Management module and open the Marksheet Configuration screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Configuration",
+            "description": "Find the marksheet configuration that needs to be removed."
+        },
+        {
+            "step": 3,
+            "title": "Click Delete",
+            "description": "Click the Delete icon corresponding to the selected marksheet configuration."
+        },
+        {
+            "step": 4,
+            "title": "Review Confirmation",
+            "description": "Read the confirmation message to verify that the correct configuration has been selected."
+        },
+        {
+            "step": 5,
+            "title": "Confirm Deletion",
+            "description": "Click Confirm or Delete to permanently remove the marksheet configuration."
+        },
+        {
+            "step": 6,
+            "title": "Configuration Removed",
+            "description": "The system permanently deletes the selected marksheet configuration from the application."
+        }
+    ],
+    "validation": [
+        "The marksheet configuration must exist.",
+        "The user must have permission to delete marksheet configurations.",
+        "User confirmation is required before deletion.",
+        "The configuration must satisfy the system's deletion rules.",
+        "Only eligible configurations can be deleted."
+    ],
+    "warnings": [
+        "Deleting a marksheet configuration is a permanent action.",
+        "The deleted configuration cannot be recovered through the application.",
+        "Ensure the configuration is no longer required before deleting it.",
+        "Deleting a configuration may affect future final marksheet generation if it is currently being used.",
+        "Verify the selected configuration carefully before confirming deletion."
+    ],
+    "notes": [
+        "Only authorized users can delete marksheet configurations.",
+        "Previously generated marksheets are generally not affected by deleting a configuration.",
+        "A deleted configuration must be recreated if it is needed again.",
+        "Deletion removes the entire configuration, including its weightage and marksheet arrangement settings.",
+        "The system may restrict deletion if the configuration is currently in use."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Marksheet Configuration?",
+            "answer": "It allows authorized users to permanently remove an existing marksheet configuration from the system."
+        },
+        {
+            "question": "Who can delete a marksheet configuration?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can delete marksheet configurations."
+        },
+        {
+            "question": "Is deleting a marksheet configuration permanent?",
+            "answer": "Yes. Once deleted, the configuration cannot be restored through the application."
+        },
+        {
+            "question": "Will I receive a confirmation before deletion?",
+            "answer": "Yes. The system asks for confirmation before permanently deleting the configuration."
+        },
+        {
+            "question": "Can I recover a deleted marksheet configuration?",
+            "answer": "No. A deleted configuration must be created again if it is required in the future."
+        },
+        {
+            "question": "Will deleting a configuration affect previously generated marksheets?",
+            "answer": "Previously generated marksheets are generally unaffected unless they are regenerated."
+        },
+        {
+            "question": "Can I delete a configuration that is currently being used?",
+            "answer": "Depending on the application's rules, the system may prevent deletion if the configuration is actively used."
+        },
+        {
+            "question": "Why can't I see the Delete option?",
+            "answer": "The Delete option may not be available because of insufficient permissions or system restrictions."
+        },
+        {
+            "question": "What happens after the configuration is deleted?",
+            "answer": "The configuration is permanently removed and is no longer available for final marksheet generation."
+        },
+        {
+            "question": "What should I verify before deleting a marksheet configuration?",
+            "answer": "Ensure the correct configuration has been selected and that it is no longer required for future marksheet generation."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Delete button is not visible.",
+            "solution": "Verify that your account has permission to delete marksheet configurations."
+        },
+        {
+            "issue": "Unable to delete the configuration.",
+            "solution": "Ensure the configuration is eligible for deletion and is not restricted by the application."
+        },
+        {
+            "issue": "The configuration still appears after deletion.",
+            "solution": "Refresh the page or reopen the Marksheet Configuration screen to load the latest data."
+        },
+        {
+            "issue": "An access denied message is displayed.",
+            "solution": "Contact the system administrator to verify your user permissions."
+        },
+        {
+            "issue": "The wrong configuration was deleted.",
+            "solution": "The deleted configuration cannot be restored. Create a new configuration with the required settings."
+        }
+    ],
+    "related_actions": [
+        "Create Marksheet Configuration",
+        "Edit Marksheet Configuration",
+        "Configure Exam Weightage",
+        "Configure Marksheet Arrangement",
+        "Generate Final Exam Marksheet"
+    ]
+}

@@ -1,0 +1,237 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.change_impact.analysis",
+    "module": "Canteen Menu",
+    "feature": "Change Impact Analysis",
+    "action": "Canteen Menu Change Impact Analysis",
+    "summary": "Verify all connected modules and user-facing areas after changes are made in the Canteen Menu module.",
+    "purpose": "Ensures that menu creation, updates, multi-date assignments, calendar views, permissions, and student-parent visibility work correctly after module changes.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "Changes must be applied or planned within the Canteen Menu module.",
+        "Connected user modules must be available for verification.",
+        "User roles and permissions must be configured."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Identify Canteen Menu Changes",
+            "description": "Identify changes such as menu creation, editing, multi-date assignment, permission updates, or calendar changes."
+        },
+        {
+            "step": 2,
+            "title": "Verify Calendar View",
+            "description": "Verify monthly calendar displays correct dates, working days, and menus."
+        },
+        {
+            "step": 3,
+            "title": "Verify Menu Creation",
+            "description": "Verify newly added menus appear on assigned working dates."
+        },
+        {
+            "step": 4,
+            "title": "Verify Menu Updates",
+            "description": "Verify edited menus reflect correctly on assigned dates."
+        },
+        {
+            "step": 5,
+            "title": "Verify Multi-Date Assignment",
+            "description": "Verify common menus are assigned and updated correctly across multiple working days."
+        },
+        {
+            "step": 6,
+            "title": "Verify Non-Working Day Rules",
+            "description": "Verify non-working days display N/A and cannot be edited."
+        },
+        {
+            "step": 7,
+            "title": "Verify Student View",
+            "description": "Login as student and verify canteen menu visibility."
+        },
+        {
+            "step": 8,
+            "title": "Verify Parent View",
+            "description": "Login as parent and verify canteen menu visibility."
+        },
+        {
+            "step": 9,
+            "title": "Verify Permission Access",
+            "description": "Verify users can access only permitted menu actions."
+        }
+    ],
+    "affected_modules": [
+        {
+            "module": "Student Login",
+            "impact": "Students should be able to view updated published canteen menus with read-only access."
+        },
+        {
+            "module": "Parent Login",
+            "impact": "Parents should be able to view their child's school canteen menu with read-only access."
+        },
+        {
+            "module": "School Administration",
+            "impact": "Authorized users should manage menus according to assigned permissions."
+        },
+        {
+            "module": "Canteen Menu Calendar",
+            "impact": "Calendar should reflect created and updated menu assignments."
+        },
+        {
+            "module": "Permission Management",
+            "impact": "User actions should follow configured permissions."
+        }
+    ],
+    "validation": [
+        "Monthly calendar should load correctly.",
+        "Working day menus should display correctly.",
+        "Non-working days should display N/A.",
+        "Added menus should appear on selected dates.",
+        "Edited menus should update correctly.",
+        "Multi-date menus should apply to all selected dates.",
+        "Students should have view-only access.",
+        "Parents should have view-only access.",
+        "Unauthorized users should not manage menus.",
+        "Permission changes should apply correctly."
+    ],
+    "test_scenarios": [
+        {
+            "scenario": "Add Canteen Menu",
+            "verify": [
+                "Menu created successfully",
+                "Menu appears on selected working dates",
+                "Calendar displays updated menu"
+            ]
+        },
+        {
+            "scenario": "Edit Canteen Menu",
+            "verify": [
+                "Menu changes saved successfully",
+                "Updated data appears on calendar",
+                "Student and parent views show updated menu"
+            ]
+        },
+        {
+            "scenario": "Multi-Date Menu Assignment",
+            "verify": [
+                "Multiple working dates can be selected",
+                "Same menu appears on all selected dates",
+                "Updates apply correctly"
+            ]
+        },
+        {
+            "scenario": "Permission Change",
+            "verify": [
+                "Allowed actions are visible",
+                "Restricted actions are hidden",
+                "Unauthorized access is blocked"
+            ]
+        }
+    ],
+    "warnings": [
+        "Menu changes directly affect student and parent views.",
+        "Incorrect permissions may allow unauthorized menu updates.",
+        "Date changes may impact multiple working days.",
+        "Non-working day restrictions must remain active.",
+        "Calendar and user views should be verified after changes."
+    ],
+    "notes": [
+        "Canteen Menu is connected with Student and Parent applications.",
+        "Any menu-related changes should be tested across all connected areas.",
+        "Regression testing is required after module updates.",
+        "Permission-based actions must be verified after changes.",
+        "Calendar, menu assignment, and visibility workflows should be validated."
+    ],
+    "faq": [
+        {
+            "question": "What is Canteen Menu Change Impact Analysis?",
+            "answer": "It verifies the effect of Canteen Menu changes across connected modules."
+        },
+        {
+            "question": "Which modules are affected by Canteen Menu changes?",
+            "answer": "Student Login, Parent Login, School Administration, Calendar View, and Permissions are affected."
+        },
+        {
+            "question": "Should student view be tested after changes?",
+            "answer": "Yes. Students should be able to view updated menus."
+        },
+        {
+            "question": "Should parent view be tested after changes?",
+            "answer": "Yes. Parents should be able to view updated menus."
+        },
+        {
+            "question": "Should permissions be tested?",
+            "answer": "Yes. User actions should follow assigned permissions."
+        },
+        {
+            "question": "Should non-working days be verified?",
+            "answer": "Yes. N/A display and edit restrictions should remain unchanged."
+        },
+        {
+            "question": "Do menu updates affect calendar view?",
+            "answer": "Yes. Calendar should display updated menu information."
+        },
+        {
+            "question": "Do deleted or removed dates affect menus?",
+            "answer": "Yes. Assigned dates should be verified after updates."
+        },
+        {
+            "question": "Who performs impact verification?",
+            "answer": "Authorized school users responsible for Canteen Menu management."
+        },
+        {
+            "question": "Is regression testing required?",
+            "answer": "Yes. All connected workflows should be verified after changes."
+        },
+        {
+            "question": "Can Student perform Canteen Menu Change Impact Analysis?",
+            "answer": "No, Student cannot access the Change Impact Analysis module."
+        },
+        {
+            "question": "Can Parent perform Canteen Menu Change Impact Analysis?",
+            "answer": "No, Parent cannot access the Change Impact Analysis module."
+        },
+        {
+            "question": "Can Teacher perform Canteen Menu Change Impact Analysis?",
+            "answer": "No, Teacher cannot access the Change Impact Analysis module."
+        },
+        {
+            "question": "Can Class Teacher perform Canteen Menu Change Impact Analysis?",
+            "answer": "No, Class Teacher cannot access the Change Impact Analysis module."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Student cannot see updated menu.",
+            "solution": "Verify menu publication and student access."
+        },
+        {
+            "issue": "Parent cannot see updated menu.",
+            "solution": "Verify student linking and menu availability."
+        },
+        {
+            "issue": "Menu appears on incorrect dates.",
+            "solution": "Verify date assignment configuration."
+        },
+        {
+            "issue": "Unauthorized user can edit menus.",
+            "solution": "Review permission configuration."
+        },
+        {
+            "issue": "Calendar does not show updated menu.",
+            "solution": "Refresh calendar and verify saved menu records."
+        }
+    ],
+    "related_actions": [
+        "View Canteen Menu Calendar",
+        "Add Canteen Menu",
+        "Edit Canteen Menu",
+        "Multi-Date Menu Assignment",
+        "Update Multi-Date Menu",
+        "Student View Canteen Menu",
+        "Parent View Canteen Menu",
+        "Canteen Menu Permission Based Access"
+    ]
+}

@@ -1,0 +1,166 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.delete",
+    "module": "Designation",
+    "feature": "Designation Management",
+    "action": "Delete Designation",
+    "summary": "Delete custom designations from the selected school/institute.",
+    "purpose": "Allows authorized users to remove custom designations that are no longer required.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "User must have Delete Designations permission.",
+        "Selected designation must exist.",
+        "Selected designation must be a custom designation."
+    ],
+    "permission_required": {
+        "permission": "Delete Designations",
+        "description": "Allows users to delete custom designations."
+    },
+    "deletion_rules": [
+        {
+            "condition": "Custom Designation",
+            "result": "Designation can be deleted after confirmation."
+        },
+        {
+            "condition": "Master Designation",
+            "result": "System-created master designations cannot be deleted."
+        }
+    ],
+    "confirmation_flow": {
+        "required": true,
+        "description": "System displays a confirmation dialog before deleting the designation."
+    },
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "Navigate to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Validate Delete Permission",
+            "description": "System checks Delete Designations permission."
+        },
+        {
+            "step": 3,
+            "title": "Select Custom Designation",
+            "description": "Select the designation that needs to be removed."
+        },
+        {
+            "step": 4,
+            "title": "Click Delete Action",
+            "description": "Initiate the designation deletion process."
+        },
+        {
+            "step": 5,
+            "title": "Confirm Deletion",
+            "description": "Confirm deletion from the confirmation dialog."
+        },
+        {
+            "step": 6,
+            "title": "Remove Designation",
+            "description": "System removes the selected custom designation."
+        },
+        {
+            "step": 7,
+            "title": "Refresh Designation List",
+            "description": "Updated designation list is displayed."
+        }
+    ],
+    "validation": [
+        "Only users with Delete Designations permission can delete designations.",
+        "Selected designation must exist.",
+        "Master designations cannot be deleted.",
+        "Confirmation should be required before deletion.",
+        "Deleted designation should be removed from the designation list.",
+        "Other designations should remain unaffected."
+    ],
+    "warnings": [
+        "Users without Delete Designations permission cannot delete designations.",
+        "Deleted custom designations cannot be managed from the designation list.",
+        "Master designations are protected from deletion.",
+        "Incorrect deletion may affect designation management."
+    ],
+    "notes": [
+        "Delete Designation applies only to custom designations.",
+        "System-created master designations cannot be removed.",
+        "Deletion requires user confirmation.",
+        "Updated designation list reflects the deletion.",
+        "Access is controlled through role-based permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Delete Designation?",
+            "answer": "It allows authorized users to remove custom designations."
+        },
+        {
+            "question": "Who can delete a designation?",
+            "answer": "Users with Delete Designations permission can delete custom designations."
+        },
+        {
+            "question": "Can a user delete a designation without Delete Designations permission?",
+            "answer": "No, users without Delete Designations permission cannot delete designations."
+        },
+        {
+            "question": "Can master designations be deleted?",
+            "answer": "No, system-created master designations cannot be deleted."
+        },
+        {
+            "question": "Is confirmation required before deletion?",
+            "answer": "Yes, the system displays a confirmation dialog before deleting a designation."
+        },
+        {
+            "question": "Which designations can be deleted?",
+            "answer": "Only institute/school-created custom designations can be deleted."
+        },
+        {
+            "question": "What happens after deleting a designation?",
+            "answer": "The designation is removed and the designation list is refreshed."
+        },
+        {
+            "question": "Can deleted designations appear in the designation list?",
+            "answer": "No, deleted designations are removed from the list."
+        },
+        {
+            "question": "Why can't I delete a designation?",
+            "answer": "Verify Delete Designations permission and confirm the designation is not a master designation."
+        },
+        {
+            "question": "Does deleting one designation affect other designations?",
+            "answer": "No, only the selected custom designation is removed."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete option is not visible.",
+            "solution": "Verify Delete Designations permission."
+        },
+        {
+            "issue": "Designation cannot be deleted.",
+            "solution": "Verify the designation is custom and not a master designation."
+        },
+        {
+            "issue": "Deletion confirmation is not displayed.",
+            "solution": "Verify delete confirmation flow configuration."
+        },
+        {
+            "issue": "Deleted designation is still visible.",
+            "solution": "Refresh the designation list and verify deletion completion."
+        },
+        {
+            "issue": "Unauthorized user can delete designation.",
+            "solution": "Review role-based permission configuration."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Add Designation",
+        "Edit Designation",
+        "View Master Designations",
+        "Designation Permission Based Access"
+    ]
+}

@@ -1,0 +1,162 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.gallery.images.upload",
+  "module": "School Profile",
+  "feature": "Photo Gallery",
+  "action": "Upload Gallery Images",
+  "summary": "Upload images to the School Photo Gallery so they can be displayed as part of the school's profile.",
+  "purpose": "Allows authorized users to upload school-related images that showcase the campus, events, activities, and facilities through the School Profile Photo Gallery.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff", "Teachers"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to manage the Photo Gallery.",
+    "The school profile must already exist.",
+    "The image files to be uploaded must be available.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions.",
+    "A Teacher can upload gallery images for the school according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Photo Gallery",
+      "description": "Navigate to the Photo Gallery section."
+    },
+    {
+      "step": 3,
+      "title": "Click Upload Images",
+      "description": "Select the Upload Images option."
+    },
+    {
+      "step": 4,
+      "title": "Select Images",
+      "description": "Choose one or more image files from your device."
+    },
+    {
+      "step": 5,
+      "title": "Review Selected Images",
+      "description": "Verify the selected images before uploading."
+    },
+    {
+      "step": 6,
+      "title": "Upload Images",
+      "description": "Click Upload or Save to add the selected images to the School Photo Gallery."
+    }
+  ],
+  "validation": [
+    "The user must have permission to upload gallery images.",
+    "At least one image must be selected before uploading.",
+    "Only supported image formats should be accepted.",
+    "The uploaded images should be associated with the School Photo Gallery."
+  ],
+  "warnings": [
+    "Only valid image files should be uploaded.",
+    "Uploaded images become visible in the School Photo Gallery after successful upload.",
+    "Review the selected images carefully before uploading.",
+    "Uploading inappropriate images may affect the school's public profile."
+  ],
+  "notes": [
+    "Gallery images help showcase the school's campus, activities, and events.",
+    "Multiple images can be uploaded during the same operation.",
+    "Uploaded images are displayed in the School Photo Gallery.",
+    "Authorized users can manage uploaded gallery images later.",
+    "Uploading images does not affect other School Profile information."
+  ],
+  "faq": [
+    {
+      "question": "What is Upload Gallery Images?",
+      "answer": "It allows authorized users to upload images to the School Photo Gallery."
+    },
+    {
+      "question": "Who can upload gallery images?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can upload gallery images."
+    },
+    {
+      "question": "Can I upload multiple images at once?",
+      "answer": "Yes. Multiple gallery images can be uploaded in a single operation."
+    },
+    {
+      "question": "Where are uploaded images displayed?",
+      "answer": "Uploaded images are displayed in the School Photo Gallery."
+    },
+    {
+      "question": "Can I review images before uploading?",
+      "answer": "Yes. Selected images can be reviewed before uploading."
+    },
+    {
+      "question": "Can I upload images for school events?",
+      "answer": "Yes. Gallery images can represent school events, activities, facilities, and campus photographs."
+    },
+    {
+      "question": "Can uploaded images be managed later?",
+      "answer": "Yes. Authorized users can manage or delete uploaded gallery images."
+    },
+    {
+      "question": "Does uploading images update the School Profile immediately?",
+      "answer": "Yes. Successfully uploaded images become part of the School Photo Gallery."
+    },
+    {
+      "question": "Can I upload images without permission?",
+      "answer": "No. Only authorized users can upload gallery images."
+    },
+    {
+      "question": "What happens if no image is selected?",
+      "answer": "The upload cannot proceed until at least one image is selected."
+    },
+
+    {
+      "question": "Can School Master Admin upload gallery images?",
+      "answer": "Yes. School Master Admin has full permission to upload gallery images."
+    },
+    {
+      "question": "Can Authorized Admin Staff upload gallery images?",
+      "answer": "Yes. Authorized Admin Staff can upload gallery images according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers upload gallery images?",
+      "answer": "Yes. Teachers can upload gallery images according to their assigned permissions."
+    },
+    {
+      "question": "Can Students upload gallery images?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents upload gallery images?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to upload images.",
+      "solution": "Verify that at least one image is selected and that you have permission to manage the Photo Gallery."
+    },
+    {
+      "issue": "Selected images are not uploaded.",
+      "solution": "Ensure the selected image files are supported and try uploading again."
+    },
+    {
+      "issue": "Uploaded images are not visible.",
+      "solution": "Refresh the Photo Gallery after the upload completes successfully."
+    },
+    {
+      "issue": "Access denied while uploading images.",
+      "solution": "Verify that your account has permission to manage the School Photo Gallery."
+    },
+    {
+      "issue": "Upload process failed.",
+      "solution": "Retry the upload after verifying the selected image files."
+    }
+  ],
+  "related_actions": [
+    "Create Photo Album",
+    "View Photo Gallery",
+    "Delete Gallery Images",
+    "Manage Album Content",
+    "View School Profile"
+  ]
+}

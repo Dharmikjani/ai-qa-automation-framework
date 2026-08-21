@@ -1,0 +1,99 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.status_rules",
+    "module": "Bank Account",
+    "feature": "Account Status Management",
+    "action": "View Bank Account Availability and Status Rules",
+    "summary": "Rules and business logic governing bank account statuses (Active vs Inactive) and their availability.",
+    "purpose": "Explains how account statuses affect visibility and usage across dependent financial modules.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have access to the Bank Account module to observe these rules in action."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Understand Active Status",
+            "description": "Active bank accounts are fully available for selection in modules that require bank account mapping."
+        },
+        {
+            "step": 2,
+            "title": "Understand Inactive Status",
+            "description": "Inactive bank accounts are hidden and should not be available for selection in financial modules."
+        },
+        {
+            "step": 3,
+            "title": "Manage Status",
+            "description": "Administrators can toggle between Active and Inactive without deleting account records."
+        }
+    ],
+    "validation": [
+        "Only valid and approved accounts should remain active for financial transactions.",
+        "Inactive accounts are filtered out from dependent module dropdowns."
+    ],
+    "warnings": [
+        "Ensure an account is not currently processing settlements before deactivating it."
+    ],
+    "notes": [
+        "Status management allows for secure suspension of an account without data loss."
+    ],
+    "faq": [
+        {
+            "question": "What is the difference between an Active and Inactive account?",
+            "answer": "Active accounts can be used for transactions and mappings; Inactive accounts cannot."
+        },
+        {
+            "question": "Why can't I select an account in Fees Configuration?",
+            "answer": "The account might be marked as Inactive."
+        },
+        {
+            "question": "Who can change an account's status?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Should I delete an account or deactivate it?",
+            "answer": "Deactivate it if you want to keep its transaction history but stop its future usage."
+        },
+        {
+            "question": "Does deactivating an account log me out of the bank?",
+            "answer": "No, this only affects the account's availability within the school management software."
+        },
+        {
+            "question": "Where can I see an account's status?",
+            "answer": "In the centralized Bank Account List."
+        },
+        {
+            "question": "Are inactive accounts permanently disabled?",
+            "answer": "No, they can be reactivated at any time."
+        },
+        {
+            "question": "What happens if a default account is deactivated?",
+            "answer": "Automated settlements may fail until a new default account is set."
+        },
+        {
+            "question": "Can I have zero active accounts?",
+            "answer": "Yes, but financial modules will not be able to process payments."
+        },
+        {
+            "question": "Do teachers know if an account is inactive?",
+            "answer": "Inactive accounts simply will not appear as options for them."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Account missing from mapping lists.",
+            "solution": "Check the Bank Account List to ensure the account status is Active."
+        },
+        {
+            "issue": "Cannot change status.",
+            "solution": "Ensure you have the required administrative permissions."
+        }
+    ],
+    "related_actions": [
+        "Activate Bank Account",
+        "Deactivate Bank Account"
+    ]
+}

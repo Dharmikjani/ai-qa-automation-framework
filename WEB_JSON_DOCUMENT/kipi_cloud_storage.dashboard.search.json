@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.dashboard.search",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Dashboard",
+    "action": "Search Storage",
+    "summary": "Search folders and files within available storage access to quickly locate required content.",
+    "purpose": "Allows users to find required folders and files inside KIPI Cloud Storage based on their accessible storage areas and permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to the storage area where search is performed.",
+        "Files and folders must exist within the user's accessible storage.",
+        "Search results must be restricted according to assigned storage permissions.",
+        "A Teacher can search only within their own personal storage unless additional permission is granted.",
+        "Authorized Staff can search only within assigned institute storage areas.",
+        "School master Admin can search within accessible institute and teacher storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module."
+        },
+        {
+            "step": 2,
+            "title": "Open Search Option",
+            "description": "Click the search option available in the Storage Dashboard."
+        },
+        {
+            "step": 3,
+            "title": "Enter Search Keyword",
+            "description": "Enter the folder or file name keyword that needs to be searched."
+        },
+        {
+            "step": 4,
+            "title": "Process Search Request",
+            "description": "The system searches available folders and files within the user's permitted storage areas."
+        },
+        {
+            "step": 5,
+            "title": "View Search Results",
+            "description": "View matching folders and files with available details and permitted actions."
+        }
+    ],
+    "validation": [
+        "The user must have storage access permission.",
+        "Search should be performed only within accessible storage areas.",
+        "Search results must follow user role and permission rules.",
+        "Only authorized files and folders should be displayed.",
+        "Search keyword should be valid."
+    ],
+    "warnings": [
+        "Search results depend on the user's storage access permissions.",
+        "Private teacher storage content cannot be accessed through search without permission.",
+        "Users cannot discover restricted files or folders outside their access scope.",
+        "Deleted files or unavailable content will not appear in search results."
+    ],
+    "notes": [
+        "Search Storage helps users quickly locate required folders and files.",
+        "Search works within available storage access.",
+        "Storage permissions continue to apply during search operations.",
+        "Search results display available files and folders according to user rights.",
+        "Teacher Personal Storage and School/Institute Storage remain separate during search.",
+        "Search functionality supports both personal and permission-based storage systems."
+    ],
+    "faq": [
+        {
+            "question": "What is Search Storage?",
+            "answer": "Search Storage allows users to quickly find folders and files available within their storage access."
+        },
+        {
+            "question": "Who can use Storage Search?",
+            "answer": "Users with KIPI Cloud Storage access permission can use the search functionality."
+        },
+        {
+            "question": "Can I search files that I cannot access?",
+            "answer": "No. Search results only display files and folders available according to your permissions."
+        },
+        {
+            "question": "Can a teacher search another teacher's personal storage?",
+            "answer": "No. Teacher Personal Storage is isolated and cannot be searched without explicit permission."
+        },
+        {
+            "question": "What can I search in KIPI Cloud Storage?",
+            "answer": "Users can search available folders and files stored within their accessible storage areas."
+        },
+        {
+            "question": "Does search work in both storage systems?",
+            "answer": "Yes. Search works according to access rights in Teacher Personal Storage and School/Institute Storage."
+        },
+        {
+            "question": "Why is my file not appearing in search results?",
+            "answer": "Verify that the file exists and that you have permission to access its storage location."
+        },
+        {
+            "question": "Can Authorized Staff search institute storage?",
+            "answer": "Yes. Authorized Staff can search only within institute storage areas assigned to them."
+        },
+        {
+            "question": "Can School Admin search teacher folders?",
+            "answer": "Yes. School Admin can search teacher folders according to full access permissions."
+        },
+        {
+            "question": "Does search change file or folder permissions?",
+            "answer": "No. Search only helps locate available content and does not modify access permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Search does not return expected files.",
+            "solution": "Verify that the file exists and that you have permission to access the storage location."
+        },
+        {
+            "issue": "Search option is not available.",
+            "solution": "Verify that the user has access to KIPI Cloud Storage."
+        },
+        {
+            "issue": "Restricted files are appearing in results.",
+            "solution": "Verify storage permission configuration."
+        },
+        {
+            "issue": "Search is unable to find a folder.",
+            "solution": "Verify the folder name and confirm that the folder is within accessible storage."
+        },
+        {
+            "issue": "User cannot search storage.",
+            "solution": "Verify user role and storage access permissions."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "View Storage Grid View",
+        "View Storage List View",
+        "Navigate Folder Hierarchy",
+        "View Teacher Personal Storage",
+        "View Institute Storage",
+        "View Storage Permissions"
+    ]
+}

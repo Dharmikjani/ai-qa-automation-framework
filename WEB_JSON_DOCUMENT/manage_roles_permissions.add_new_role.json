@@ -1,0 +1,218 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.add_new_role",
+    "module": "Manage Roles & Permissions",
+    "feature": "Role Management",
+    "action": "Add New Role",
+    "summary": "Allows authorized users to create new custom roles with specific permission configurations.",
+    "purpose": "Provides flexibility to define organization-specific roles and assign required module, feature, and action permissions.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Role Create Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Role Create Permission.",
+        "Permission configuration data must be available.",
+        "Required modules and features must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "Role Create Permission Available",
+            "result": "User can create new custom roles."
+        },
+        {
+            "condition": "Role Create Permission Not Available",
+            "result": "Add New Role access is restricted."
+        }
+    ],
+    "role_type": {
+        "created_role": "Custom Role",
+        "description": "Roles created by administrators can have customized permissions."
+    },
+    "add_role_flow": [
+        {
+            "step": 1,
+            "title": "Click Add New Role",
+            "description": "Authorized user clicks Add New Role option."
+        },
+        {
+            "step": 2,
+            "title": "Open Role Creation Page",
+            "description": "System opens role creation form."
+        },
+        {
+            "step": 3,
+            "title": "Configure Role Details",
+            "description": "User provides required role information."
+        },
+        {
+            "step": 4,
+            "title": "Select Permissions",
+            "description": "User selects required modules, features, and actions."
+        },
+        {
+            "step": 5,
+            "title": "Submit Role",
+            "description": "User submits role creation request."
+        },
+        {
+            "step": 6,
+            "title": "Create Role",
+            "description": "System validates and creates the custom role."
+        },
+        {
+            "step": 7,
+            "title": "Update Role List",
+            "description": "Newly created role appears in role selection panel."
+        }
+    ],
+    "role_configuration": {
+        "description": "User configures permissions while creating a new role.",
+        "permission_levels": [
+            {
+                "level": "Module",
+                "description": "Select required system modules."
+            },
+            {
+                "level": "Feature",
+                "description": "Select features available under modules."
+            },
+            {
+                "level": "Action",
+                "description": "Select allowed actions for features."
+            }
+        ]
+    },
+    "permission_selection": {
+        "structure": {
+            "Module": {
+                "Feature": [
+                    "Actions"
+                ]
+            }
+        },
+        "example": {
+            "module": "Student Management",
+            "features": [
+                {
+                    "feature": "Manage Student",
+                    "actions": [
+                        "View",
+                        "Add",
+                        "Edit",
+                        "Delete"
+                    ]
+                }
+            ]
+        }
+    },
+    "after_creation": [
+        {
+            "result": "Role Availability",
+            "description": "New custom role becomes available in role list."
+        },
+        {
+            "result": "Permission Availability",
+            "description": "Configured permissions are assigned to the new role."
+        },
+        {
+            "result": "User Assignment",
+            "description": "Role can be assigned to users according to role management rules."
+        }
+    ],
+    "validation": [
+        "User must have Role Create Permission.",
+        "Role name should be required.",
+        "Duplicate role names should be prevented.",
+        "At least required permissions should be selected.",
+        "Selected permissions should belong to valid modules and features.",
+        "Custom role should be created successfully."
+    ],
+    "warnings": [
+        "Unauthorized users cannot create roles.",
+        "Incorrect permissions may provide excessive access.",
+        "Custom roles should not duplicate existing roles.",
+        "Sensitive permissions should be assigned carefully."
+    ],
+    "notes": [
+        "Only custom roles can be created through this flow.",
+        "Default system roles are managed separately.",
+        "Created roles support customized permission assignment.",
+        "Role permissions control user module and action access.",
+        "Role creation does not automatically assign the role to users."
+    ],
+    "faq": [
+        {
+            "question": "What is Add New Role?",
+            "answer": "It allows authorized users to create custom roles with selected permissions."
+        },
+        {
+            "question": "Who can create new roles?",
+            "answer": "Users with Role Create Permission can create custom roles."
+        },
+        {
+            "question": "Are created roles default roles?",
+            "answer": "No, newly created roles are custom roles."
+        },
+        {
+            "question": "What permissions can be assigned to a role?",
+            "answer": "Modules, features, and actions can be assigned as permissions."
+        },
+        {
+            "question": "Can users create roles without permission?",
+            "answer": "No, Role Create Permission is required."
+        },
+        {
+            "question": "Can duplicate role names be created?",
+            "answer": "No, duplicate role validation should prevent duplicate roles."
+        },
+        {
+            "question": "Can a created role be edited later?",
+            "answer": "Yes, custom roles can be edited based on permission access."
+        },
+        {
+            "question": "Does creating a role assign it automatically?",
+            "answer": "No, role assignment is managed separately."
+        },
+        {
+            "question": "Where does the new role appear after creation?",
+            "answer": "The new role appears in the role selection panel."
+        },
+        {
+            "question": "Why was role creation unsuccessful?",
+            "answer": "Verify permission access, required fields, and permission configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add New Role option is not visible.",
+            "solution": "Verify Role Create Permission."
+        },
+        {
+            "issue": "Role creation failed.",
+            "solution": "Verify required role information and permission selection."
+        },
+        {
+            "issue": "Duplicate role error displayed.",
+            "solution": "Create a role with a unique name."
+        },
+        {
+            "issue": "Permissions are not available during role creation.",
+            "solution": "Verify module, feature, and action configuration."
+        },
+        {
+            "issue": "Created role is not visible.",
+            "solution": "Refresh role list and verify role creation status."
+        }
+    ],
+    "related_actions": [
+        "View Roles & Permissions",
+        "Role Selection Panel",
+        "View Role Permissions",
+        "Edit Role Permissions",
+        "Delete Role",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

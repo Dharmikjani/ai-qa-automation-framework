@@ -1,0 +1,212 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.storage.purchase.complete",
+    "module": "KIPI Wallet",
+    "feature": "Storage Management",
+    "action": "Complete Storage Purchase Process",
+    "summary": "Complete the storage purchase process by deducting required credits and adding purchased KIPI Cloud Storage to the user's wallet.",
+    "purpose": "Allows users to successfully complete storage purchases and update their available cloud storage capacity.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Storage purchase order must be created.",
+        "User must have sufficient KIPI Credits.",
+        "Storage quantity must be valid.",
+        "Wallet service must be available."
+    ],
+    "payment_method": {
+        "type": "Credit Based Purchase",
+        "description": "Storage purchase amount is deducted from user's available KIPI Credits."
+    },
+    "order_details": [
+        {
+            "field": "Storage Quantity",
+            "description": "Displays selected storage capacity."
+        },
+        {
+            "field": "Required Credits",
+            "description": "Displays credits required for storage purchase."
+        },
+        {
+            "field": "Final Amount",
+            "description": "Displays final storage purchase amount."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Review Storage Order Details",
+            "description": "User verifies selected storage quantity and required credits."
+        },
+        {
+            "step": 2,
+            "title": "Submit Storage Purchase",
+            "description": "User confirms storage purchase request."
+        },
+        {
+            "step": 3,
+            "title": "Validate Credit Balance",
+            "description": "System checks whether user has enough credits."
+        },
+        {
+            "step": 4,
+            "title": "Deduct Credits",
+            "description": "System deducts required credits from user's wallet."
+        },
+        {
+            "step": 5,
+            "title": "Add Storage Capacity",
+            "description": "System adds purchased storage to user's account."
+        },
+        {
+            "step": 6,
+            "title": "Create Storage Transaction",
+            "description": "System creates storage purchase transaction record."
+        },
+        {
+            "step": 7,
+            "title": "Update Storage Balance",
+            "description": "Updated storage capacity is displayed in Wallet."
+        }
+    ],
+    "purchase_status_flow": [
+        {
+            "status": "Successful",
+            "result": [
+                "Credits are deducted.",
+                "Storage capacity is added.",
+                "Transaction history is updated."
+            ]
+        },
+        {
+            "status": "Failed",
+            "result": [
+                "Credits are not deducted.",
+                "Storage is not added.",
+                "Transaction status is updated accordingly."
+            ]
+        },
+        {
+            "status": "Insufficient Credits",
+            "result": [
+                "Purchase request is rejected.",
+                "Storage balance remains unchanged."
+            ]
+        }
+    ],
+    "storage_update_rules": [
+        {
+            "condition": "Successful Purchase",
+            "result": "Purchased storage is added to total storage capacity."
+        },
+        {
+            "condition": "Failed Purchase",
+            "result": "Storage capacity remains unchanged."
+        }
+    ],
+    "credit_deduction_rules": [
+        {
+            "condition": "Sufficient Credits",
+            "result": "Required credits are deducted from wallet."
+        },
+        {
+            "condition": "Insufficient Credits",
+            "result": "Credit deduction is not performed."
+        }
+    ],
+    "validation": [
+        "User must have sufficient credits.",
+        "Storage quantity must be valid.",
+        "Credits should be deducted only after successful purchase confirmation.",
+        "Storage should be added only after successful credit deduction.",
+        "Transaction record should be created.",
+        "Updated storage balance should display correctly."
+    ],
+    "warnings": [
+        "Do not add storage if credit deduction fails.",
+        "Do not deduct credits if storage purchase fails.",
+        "Duplicate storage transactions should be prevented.",
+        "Users cannot manually update storage capacity."
+    ],
+    "notes": [
+        "Storage purchase uses KIPI Credits as payment.",
+        "Successful purchase increases user's cloud storage capacity.",
+        "Storage transactions are recorded in wallet history.",
+        "Balance updates happen automatically after successful processing.",
+        "Storage ownership remains user-wise."
+    ],
+    "faq": [
+        {
+            "question": "What is Complete Storage Purchase Process?",
+            "answer": "It completes storage purchase by deducting credits and adding storage capacity to the user's account."
+        },
+        {
+            "question": "How is storage purchased?",
+            "answer": "Storage is purchased using available KIPI Credits."
+        },
+        {
+            "question": "When are credits deducted?",
+            "answer": "Credits are deducted after successful storage purchase confirmation."
+        },
+        {
+            "question": "When is storage added?",
+            "answer": "Storage is added after successful credit deduction."
+        },
+        {
+            "question": "Can storage be added without enough credits?",
+            "answer": "No, storage purchase requires sufficient credits."
+        },
+        {
+            "question": "What happens if storage purchase fails?",
+            "answer": "Credits are not deducted and storage is not added."
+        },
+        {
+            "question": "Is transaction history updated after purchase?",
+            "answer": "Yes, a storage purchase transaction is created."
+        },
+        {
+            "question": "Can users manually increase storage?",
+            "answer": "No, storage capacity changes only through purchase or redemption."
+        },
+        {
+            "question": "Can one purchase create duplicate storage?",
+            "answer": "No, duplicate storage updates should be prevented."
+        },
+        {
+            "question": "Why is purchased storage not visible?",
+            "answer": "Verify credit deduction and storage transaction completion."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Credits deducted but storage not added.",
+            "solution": "Verify storage update process and transaction status."
+        },
+        {
+            "issue": "Storage purchase failed.",
+            "solution": "Verify credit balance and storage purchase details."
+        },
+        {
+            "issue": "Incorrect storage balance displayed.",
+            "solution": "Refresh storage information and verify transaction records."
+        },
+        {
+            "issue": "Duplicate storage added.",
+            "solution": "Review storage purchase transaction handling."
+        },
+        {
+            "issue": "Transaction record missing.",
+            "solution": "Verify storage transaction creation process."
+        }
+    ],
+    "related_actions": [
+        "Buy Storage",
+        "View Storage Balance",
+        "View Storage Usage Limit",
+        "Send Storage",
+        "Redeem Storage",
+        "Wallet Change Impact Analysis"
+    ]
+}

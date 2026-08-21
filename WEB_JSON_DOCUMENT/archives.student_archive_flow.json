@@ -1,0 +1,254 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.student_archive_flow",
+    "module": "Archives",
+    "feature": "Archive Records",
+    "action": "Student Archive Flow",
+    "summary": "Defines the process through which student records become available in Archives and are managed until academic mapping is completed.",
+    "purpose": "Manages student records during academic transition, migration, and pending academic placement workflows.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with Archive Management Permissions"
+    ],
+    "pre_conditions": [
+        "Student record must exist.",
+        "Institute academic year configuration must be available.",
+        "Academic migration or cloning process must be initiated."
+    ],
+    "access_rules": [
+        {
+            "condition": "Archive Permission Available",
+            "result": "User can view and manage archived student records."
+        },
+        {
+            "condition": "Archive Permission Not Available",
+            "result": "Archive operations are restricted."
+        }
+    ],
+    "overview": {
+        "description": "Student records move into Archives when they are not yet active in the selected academic year.",
+        "main_purpose": [
+            "Academic year transition",
+            "Student data migration",
+            "Pending academic mapping",
+            "Additional student processing"
+        ]
+    },
+    "archive_entry_conditions": [
+        {
+            "condition": "Student Data Cloned For New Academic Year",
+            "result": "Student record is prepared and may appear in Archives."
+        },
+        {
+            "condition": "Academic Mapping Pending",
+            "result": "Student record remains in archive/draft state until placement."
+        },
+        {
+            "condition": "Additional Student Imported",
+            "result": "Imported student may appear in Archives for further processing."
+        }
+    ],
+    "student_archive_process": [
+        {
+            "step": 1,
+            "title": "Student Data Preparation",
+            "description": "Student academic information is prepared through migration, cloning, or import process."
+        },
+        {
+            "step": 2,
+            "title": "Academic Mapping Validation",
+            "description": "System checks whether student has complete academic placement information."
+        },
+        {
+            "step": 3,
+            "title": "Move To Archive",
+            "description": "Students with pending mapping are maintained as archive records."
+        },
+        {
+            "step": 4,
+            "title": "Archive Record Availability",
+            "description": "Authorized users can view archived student records."
+        },
+        {
+            "step": 5,
+            "title": "Student Movement",
+            "description": "Admin moves students to required academic structure."
+        },
+        {
+            "step": 6,
+            "title": "Activate Academic Mapping",
+            "description": "Student becomes available in the new academic year structure."
+        }
+    ],
+    "archive_record_identification": {
+        "status": "Draft",
+        "description": "Archive students are identified using draft status until academic mapping is completed."
+    },
+    "archive_data_management": {
+        "managed_by": [
+            "Institute",
+            "Academic Year",
+            "Board",
+            "Medium",
+            "Standard",
+            "Batch / Division"
+        ],
+        "record_type": "Student Archive Record"
+    },
+    "connection_with_clone_to_next_year": {
+        "description": "Clone To Next Year prepares student academic mapping information required for archive movement.",
+        "flow": [
+            "Select target academic year.",
+            "Select User Institute Meta cloning option.",
+            "Execute clone process.",
+            "Prepare student academic mapping."
+        ]
+    },
+    "connection_with_convert_into_new_year": {
+        "description": "Conversion process makes cloned academic data available in the new academic year.",
+        "flow": [
+            "Select target academic year.",
+            "Clone required data.",
+            "Convert Into New Year.",
+            "Student records become available for movement."
+        ]
+    },
+    "connection_with_add_student_import": {
+        "description": "Additional student records imported from government sources can enter archive workflow.",
+        "supported_sources": [
+            "UDISE",
+            "SS Gujarat"
+        ],
+        "flow": [
+            "Import student data.",
+            "Validate existing records.",
+            "Create additional student records.",
+            "Complete academic mapping through Archives."
+        ]
+    },
+    "student_movement_dependency": {
+        "required_information": [
+            "Target Academic Year",
+            "Target Board",
+            "Target Medium",
+            "Target Standard",
+            "Target Batch"
+        ],
+        "updated_data": [
+            "User Institute Meta",
+            "Academic Mapping",
+            "Batch Assignment"
+        ]
+    },
+    "validation": [
+        "Only pending or inactive student records should enter Archives.",
+        "Archive records should maintain correct academic year mapping.",
+        "Student movement should update academic information correctly.",
+        "Completed student mapping should remove pending archive status.",
+        "Institute-wise student data isolation should be maintained."
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Archive Flow Processing",
+            "result": [
+                "Display processing state.",
+                "Prevent duplicate migration actions."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Archive Students Available",
+            "result": [
+                "Display no archive records message.",
+                "Allow user to continue other archive operations."
+            ]
+        }
+    ],
+    "warnings": [
+        "Incorrect academic mapping can place students in wrong classes.",
+        "Student movement should be verified before completion.",
+        "Archive records should not be deleted before migration completion.",
+        "Cloning and conversion changes can affect student availability."
+    ],
+    "notes": [
+        "Archives acts as temporary storage for pending student academic placement.",
+        "Draft status identifies archive records.",
+        "Student movement completes the academic transition process.",
+        "Clone To Next Year and Add Student Import integrate with Archives.",
+        "Archive workflow supports yearly academic migration."
+    ],
+    "faq": [
+        {
+            "question": "When does a student enter Archives?",
+            "answer": "A student enters Archives when academic mapping is pending or migration processing is incomplete."
+        },
+        {
+            "question": "Why are students stored in Archives?",
+            "answer": "Archives temporarily stores records until they are placed in the correct academic structure."
+        },
+        {
+            "question": "What status identifies archive students?",
+            "answer": "Archive students are identified using draft status."
+        },
+        {
+            "question": "Does Archives create new students?",
+            "answer": "Archives manages pending records; student creation can happen through import or student management flows."
+        },
+        {
+            "question": "How are students activated after Archives?",
+            "answer": "Students become available after successful academic mapping and movement."
+        },
+        {
+            "question": "Is Clone To Next Year connected with Archives?",
+            "answer": "Yes, cloning prepares academic mapping information used during transition."
+        },
+        {
+            "question": "Can imported students appear in Archives?",
+            "answer": "Yes, additional imported students may require archive processing."
+        },
+        {
+            "question": "What information is updated after movement?",
+            "answer": "User Institute Meta, academic mapping, and batch assignment are updated."
+        },
+        {
+            "question": "Can unauthorized users manage archive flow?",
+            "answer": "No, archive actions are permission controlled."
+        },
+        {
+            "question": "What is the purpose of Student Archive Flow?",
+            "answer": "It manages student transition from pending archive records to active academic placement."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Student is not visible in Archives.",
+            "solution": "Verify migration status, academic mapping, and archive conditions."
+        },
+        {
+            "issue": "Student remains in Archives after movement.",
+            "solution": "Verify academic mapping update and movement completion."
+        },
+        {
+            "issue": "Wrong academic structure assigned.",
+            "solution": "Verify target board, medium, standard, and batch selection."
+        },
+        {
+            "issue": "Imported student is not processed.",
+            "solution": "Verify import data and academic mapping requirements."
+        },
+        {
+            "issue": "Clone data is not available for movement.",
+            "solution": "Verify User Institute Meta cloning and conversion process."
+        }
+    ],
+    "related_actions": [
+        "View Archive Student List",
+        "Academic Year Selection",
+        "Archive Filters",
+        "Move Student To New Academic Structure",
+        "Clone To Next Year Integration",
+        "Archives Change Impact Analysis"
+    ]
+}

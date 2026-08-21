@@ -1,0 +1,236 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.module_level_permission",
+    "module": "Manage Roles & Permissions",
+    "feature": "Permission Configuration",
+    "action": "Module Level Permission",
+    "summary": "Manages and displays permissions assigned at the module level for a selected role.",
+    "purpose": "Allows administrators to control which system modules are accessible for a specific role.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Permission View Access",
+        "Users with Permission Update Access"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have required permission access.",
+        "Role must be selected.",
+        "Available modules must be configured."
+    ],
+    "access_rules": [
+        {
+            "condition": "Permission View Access Available",
+            "result": "User can view module-level permissions."
+        },
+        {
+            "condition": "Permission Update Access Available",
+            "result": "User can modify module-level permissions."
+        },
+        {
+            "condition": "Permission Access Not Available",
+            "result": "Module permission management is restricted."
+        }
+    ],
+    "module_permission_structure": {
+        "description": "Module level is the highest level in permission hierarchy.",
+        "hierarchy": [
+            "Module",
+            "Feature",
+            "Action"
+        ],
+        "format": "Module → Feature → Actions"
+    },
+    "module_level_definition": {
+        "description": "A module represents a major functional area of the application.",
+        "examples": [
+            "Student Management",
+            "Attendance Management",
+            "Fee Management",
+            "User Management"
+        ]
+    },
+    "module_permission_flow": [
+        {
+            "step": 1,
+            "title": "Select Role",
+            "description": "User selects a role from the Role Selection Panel."
+        },
+        {
+            "step": 2,
+            "title": "Load Module Permissions",
+            "description": "System loads modules assigned to the selected role."
+        },
+        {
+            "step": 3,
+            "title": "Display Modules",
+            "description": "System displays available modules in expandable format."
+        },
+        {
+            "step": 4,
+            "title": "View Module Details",
+            "description": "User expands module to view related features and actions."
+        }
+    ],
+    "module_display": {
+        "fields": [
+            {
+                "field": "Module Name",
+                "description": "Displays assigned module name."
+            },
+            {
+                "field": "Module Status",
+                "description": "Displays availability status if configured."
+            }
+        ]
+    },
+    "module_expansion": {
+        "enabled": true,
+        "behavior": [
+            "User can expand module section.",
+            "Related features are displayed.",
+            "Assigned actions are available under features."
+        ]
+    },
+    "module_permission_assignment": {
+        "description": "Controls whether a role can access a specific module.",
+        "rules": [
+            {
+                "condition": "Module Assigned",
+                "result": "Role can access module features according to assigned permissions."
+            },
+            {
+                "condition": "Module Not Assigned",
+                "result": "Module access is unavailable for the role."
+            }
+        ]
+    },
+    "permission_dependency": {
+        "depends_on": [
+            "Feature Level Permission",
+            "Action Level Permission"
+        ],
+        "description": "Module access works with lower-level feature and action permissions."
+    },
+    "examples": [
+        {
+            "module": "Student Management",
+            "features": [
+                "Student List",
+                "Student Profile"
+            ],
+            "actions": [
+                "View",
+                "Add",
+                "Edit",
+                "Delete"
+            ]
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Modules Loading",
+            "result": [
+                "Display loading placeholders.",
+                "Prevent incorrect permission display."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Module Permission Available",
+            "result": "No assigned modules are displayed for the selected role."
+        }
+    ],
+    "validation": [
+        "Only authorized users can view module permissions.",
+        "Selected role modules should load correctly.",
+        "Only assigned modules should be displayed.",
+        "Module permissions should match role configuration.",
+        "Module access should not bypass feature and action permissions."
+    ],
+    "warnings": [
+        "Granting module access may expose multiple features.",
+        "Incorrect module permission assignment can affect security.",
+        "Module removal may impact user access.",
+        "Permission changes should be reviewed carefully."
+    ],
+    "notes": [
+        "Modules are the top-level permission grouping.",
+        "Module access controls availability of application sections.",
+        "Feature and action permissions depend on module availability.",
+        "Only authorized users should modify module permissions.",
+        "Role permissions follow Module → Feature → Actions hierarchy."
+    ],
+    "faq": [
+        {
+            "question": "What is Module Level Permission?",
+            "answer": "It controls which application modules are available for a selected role."
+        },
+        {
+            "question": "What is the permission hierarchy?",
+            "answer": "Permissions follow Module → Feature → Actions structure."
+        },
+        {
+            "question": "Who can view module permissions?",
+            "answer": "Users with permission view access can view module permissions."
+        },
+        {
+            "question": "Who can update module permissions?",
+            "answer": "Users with permission update access can modify module permissions."
+        },
+        {
+            "question": "What happens when a module is assigned?",
+            "answer": "The role can access that module based on configured features and actions."
+        },
+        {
+            "question": "What happens when a module is removed?",
+            "answer": "The role loses access to that module."
+        },
+        {
+            "question": "Can a role access features without module permission?",
+            "answer": "No, module permission is the highest permission level."
+        },
+        {
+            "question": "Why is a module not visible?",
+            "answer": "Verify role assignment and module permission configuration."
+        },
+        {
+            "question": "Does viewing module permission change access?",
+            "answer": "No, viewing only displays existing configuration."
+        },
+        {
+            "question": "Can module permissions affect users?",
+            "answer": "Yes, role module permissions control available application sections."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Module list is not loading.",
+            "solution": "Verify role selection and module configuration."
+        },
+        {
+            "issue": "Incorrect modules are displayed.",
+            "solution": "Verify role-module permission mapping."
+        },
+        {
+            "issue": "User cannot access assigned module.",
+            "solution": "Verify feature and action permissions."
+        },
+        {
+            "issue": "Module permission update failed.",
+            "solution": "Verify permission update access."
+        },
+        {
+            "issue": "Unauthorized user can modify modules.",
+            "solution": "Review Permission Update Permission configuration."
+        }
+    ],
+    "related_actions": [
+        "View Role Permissions",
+        "Feature Level Permission",
+        "Action Level Permission",
+        "Edit Role Permissions",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

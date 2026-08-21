@@ -1,0 +1,121 @@
+{
+    "application": "WEB_APP",
+    "code": "subject.group.edit",
+    "module": "Manage Subject Groups",
+    "feature": "Subject Group Management",
+    "action": "Edit Optional Subject Group",
+    "summary": "Modify the name, assigned subjects, or selection rules of an existing subject group.",
+    "purpose": "Provides flexibility to update academic structures and correct mistakes in subject bundling.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "The subject group must already exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Group",
+            "description": "Locate the existing subject group and click edit."
+        },
+        {
+            "step": 2,
+            "title": "Update Details",
+            "description": "Modify the Group Name, add/remove subjects, or change the Maximum Selectable Subjects."
+        },
+        {
+            "step": 3,
+            "title": "Save Changes",
+            "description": "Save the updated configuration."
+        }
+    ],
+    "validation": [
+        "Previously assigned subjects remain selected during edit.",
+        "Subjects assigned to other groups remain unavailable for selection."
+    ],
+    "warnings": [
+        "Editing a group after students have made their selections may cause data conflicts."
+    ],
+    "notes": [
+        "Updated information is reflected immediately across the system after saving."
+    ],
+    "faq": [
+        {
+            "question": "Can I remove a subject from a group?",
+            "answer": "Yes, by editing the group and deselecting the subject."
+        },
+        {
+            "question": "What happens to a subject when I remove it from a group?",
+            "answer": "It returns to the ungrouped Primary Subjects list for that Standard."
+        },
+        {
+            "question": "Can I change the maximum selectable number?",
+            "answer": "Yes, you can update the rule, but be cautious if subject allocation has already started."
+        },
+        {
+            "question": "Who has permission to edit?",
+            "answer": "Administrators and authorized staff with the required permissions."
+        },
+        {
+            "question": "Does editing a group affect past student selections?",
+            "answer": "It might cause data conflicts if subject allocation has already begun, so proceed with caution."
+        },
+        {
+            "question": "Can I change the group name?",
+            "answer": "Yes, the group name can be updated at any time."
+        },
+        {
+            "question": "Can I edit a group to remove all its subjects?",
+            "answer": "No, a group must contain at least one subject to be valid."
+        },
+        {
+            "question": "Will students be notified if I change the group?",
+            "answer": "No, the system does not send automatic notifications for backend structural changes."
+        },
+        {
+            "question": "Are changes saved automatically while I edit?",
+            "answer": "No, you must explicitly click Save to apply your changes."
+        },
+        {
+            "question": "Can I edit multiple groups at the same time?",
+            "answer": "No, you can only edit one subject group at a time."
+        },
+        {
+            "question": "I am a Student. Can I edit optional subject group?",
+            "answer": "No, Students do not have access to edit optional subject group."
+        },
+        {
+            "question": "I am a Parent. Can I edit optional subject group?",
+            "answer": "No, Parents do not have access to edit optional subject group."
+        },
+        {
+            "question": "I am a Teacher. Can I edit optional subject group?",
+            "answer": "Yes, Teachers have access to edit optional subject group."
+        },
+        {
+            "question": "I am a Class teacher. Can I edit optional subject group?",
+            "answer": "Yes, Class teachers have access to edit optional subject group."
+        },
+        {
+            "question": "I am a School master Admin. Can I edit optional subject group?",
+            "answer": "Yes, School master Admins have access to edit optional subject group."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I edit optional subject group?",
+            "answer": "Yes, Authorized Admin Staffs have access to edit optional subject group."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot add a specific subject during edit.",
+            "solution": "The subject is likely assigned to another group. You must remove it from the other group first."
+        }
+    ],
+    "related_actions": [
+        "Create Optional Subject Group",
+        "Delete Optional Subject Group"
+    ]
+}

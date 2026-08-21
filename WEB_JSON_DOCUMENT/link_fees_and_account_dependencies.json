@@ -1,0 +1,73 @@
+{
+    "application": "WEB_APP",
+    "code": "link.fees.account.dependencies",
+    "module": "Link Fees and Account",
+    "feature": "Module Dependencies",
+    "action": "View Link Fees and Account Dependencies",
+    "summary": "Overview of how the Link Fees and Account module interacts with other system modules.",
+    "purpose": "Helps administrators understand where the data comes from and which modules rely on these fee mapping configurations.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User should understand the basic workflow of fee management."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Understand Data Sources",
+            "description": "The module depends on the 'Bank Accounts Module' to retrieve active school bank accounts for mapping."
+        },
+        {
+            "step": 2,
+            "title": "Understand Usage in General File Module",
+            "description": "The 'General File Module' uses these linked fee types and bank accounts to generate accurate receipts and fee-related records."
+        },
+        {
+            "step": 3,
+            "title": "Understand Usage in Fees Collection",
+            "description": "The 'Fees Collection Module' uses these mappings to route fee collection transactions directly to the configured bank accounts."
+        }
+    ],
+    "validation": [
+        "Changes in this module immediately impact the routing of transactions in the Fees Collection Module."
+    ],
+    "warnings": [
+        "Do not alter these mappings without consulting the finance department, as it affects live settlements."
+    ],
+    "notes": [
+        "This module acts as the central hub connecting fee definitions to real-world banking."
+    ],
+    "faq": [
+        {
+            "question": "Where do the bank accounts come from?",
+            "answer": "They are retrieved from the Bank Accounts Module."
+        },
+        {
+            "question": "What happens in the Fees Collection Module if I change a mapping?",
+            "answer": "Future fee collections will automatically be routed to the newly mapped bank account."
+        },
+        {
+            "question": "How does this affect receipts?",
+            "answer": "The General File Module uses this linking information to generate accurate fee receipts and records."
+        },
+        {
+            "question": "Can I process fees without this mapping?",
+            "answer": "No, the Fees Collection Module depends on these rules to know where to send the money."
+        },
+        {
+            "question": "What if an active fee type is not linked?",
+            "answer": "It may cause errors during fee collection, as the system won't know which bank account to credit."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Fees Collection is failing for a specific fee.",
+            "solution": "Verify in this module that the fee is correctly linked to an active bank account."
+        }
+    ],
+    "related_actions": [
+        "Link Fee to Bank Account"
+    ]
+}

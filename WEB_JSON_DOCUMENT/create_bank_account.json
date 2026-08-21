@@ -1,0 +1,110 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.create",
+    "module": "Bank Account",
+    "feature": "Bank Account Management",
+    "action": "Create Bank Account",
+    "summary": "Create a new bank account by entering necessary banking details and address.",
+    "purpose": "Allows administrators to add new school bank accounts used for fee collections and financial transactions.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage bank accounts."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Add Bank Account",
+            "description": "Navigate to the Add Bank Account screen to initiate the creation process."
+        },
+        {
+            "step": 2,
+            "title": "Enter Bank Details",
+            "description": "Input the Account Holder Name, IFSC Code, Bank Name, Bank Branch Name, and Account Number."
+        },
+        {
+            "step": 3,
+            "title": "Enter Address",
+            "description": "Provide address information. Location details are automatically displayed based on the configured pincode."
+        },
+        {
+            "step": 4,
+            "title": "Use School Profile",
+            "description": "Optionally enable the 'Use School Profile' check to automatically populate branding information from the configured School Profile."
+        },
+        {
+            "step": 5,
+            "title": "Save Bank Account",
+            "description": "Save the information to register the bank account in the system."
+        }
+    ],
+    "validation": [
+        "Mandatory bank details (Account Holder Name, IFSC, Bank Name, Branch, Account Number) must be provided.",
+        "Pincode must be valid for the system to display location details."
+    ],
+    "warnings": [
+        "Ensure all details are accurate, as this account will be used for fee collections and financial processing."
+    ],
+    "notes": [
+        "When the Use School Profile check is enabled, branding information is pulled automatically.",
+        "Newly created accounts will appear in the centralized Bank Account List."
+    ],
+    "faq": [
+        {
+            "question": "How do I create a bank account?",
+            "answer": "Navigate to the Add Bank Account screen and enter the required bank and address details."
+        },
+        {
+            "question": "What information is needed to create a bank account?",
+            "answer": "You need the Account Holder Name, IFSC Code, Bank Name, Bank Branch Name, Account Number, and Address."
+        },
+        {
+            "question": "Who can create a bank account?",
+            "answer": "Only School master Admin and Authorized Staff with the correct permissions."
+        },
+        {
+            "question": "What does the 'Use School Profile' option do?",
+            "answer": "It automatically populates branding information using the details configured in the School Profile."
+        },
+        {
+            "question": "How is the location populated?",
+            "answer": "Location details are automatically displayed based on the pincode you configure."
+        },
+        {
+            "question": "Where does the bank account go after creation?",
+            "answer": "It is saved and displayed in the centralized Bank Account List."
+        },
+        {
+            "question": "Can a newly created account be used immediately?",
+            "answer": "Yes, as long as it is set to an Active status."
+        },
+        {
+            "question": "Is it mandatory to enter the IFSC code?",
+            "answer": "Yes, IFSC code is required for bank detail configuration."
+        },
+        {
+            "question": "Can I add multiple bank accounts?",
+            "answer": "Yes, you can create multiple bank accounts for the school."
+        },
+        {
+            "question": "Why is my pincode not showing the location?",
+            "answer": "Ensure the pincode entered is valid and correctly formatted."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Bank Account screen is not visible.",
+            "solution": "Verify that your user role (e.g., Authorized Staff) has the required permissions to manage bank accounts."
+        },
+        {
+            "issue": "Location details are not appearing automatically.",
+            "solution": "Check if the entered pincode is correct. If the issue persists, enter the address manually if allowed."
+        }
+    ],
+    "related_actions": [
+        "View Bank Account List",
+        "Edit Bank Account"
+    ]
+}

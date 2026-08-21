@@ -1,0 +1,143 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.personal_storage.access_rule",
+    "module": "KIPI Cloud Storage",
+    "feature": "Teacher Personal Storage",
+    "action": "View Personal Storage Access Rules",
+    "summary": "View access rules and restrictions applied to Teacher Personal Storage.",
+    "purpose": "Allows users and administrators to understand how Teacher Personal Storage access is controlled, including privacy, isolation, and permission-based access rules.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to storage permission information.",
+        "The teacher personal storage rules must be configured in the system.",
+        "A Teacher can view access rules applicable to their own personal storage.",
+        "Authorized Staff can view access rules according to assigned permission scope.",
+        "School master Admin can view complete storage access rules according to administrative permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module."
+        },
+        {
+            "step": 2,
+            "title": "Open Personal Storage Information",
+            "description": "Access Teacher Personal Storage information and access settings."
+        },
+        {
+            "step": 3,
+            "title": "View Access Rules",
+            "description": "Review rules applied to personal storage access and visibility."
+        },
+        {
+            "step": 4,
+            "title": "Review Storage Isolation Rules",
+            "description": "View restrictions related to teacher-wise storage separation."
+        },
+        {
+            "step": 5,
+            "title": "Review Permission Rules",
+            "description": "Understand actions allowed based on assigned permissions."
+        }
+    ],
+    "validation": [
+        "The user must have permission to view storage access rules.",
+        "Displayed rules must match the user's role and access scope.",
+        "Personal storage isolation rules must be applied correctly.",
+        "Unauthorized users must not view restricted access information."
+    ],
+    "warnings": [
+        "Teacher Personal Storage is strictly user-specific.",
+        "Another teacher cannot access personal storage without explicit permission.",
+        "Folder visibility does not provide content access permission.",
+        "School or institute users cannot access personal storage without system-level override permission."
+    ],
+    "notes": [
+        "Each teacher has a separate isolated personal storage space.",
+        "Teacher-created folders are private by default.",
+        "A teacher can only view and manage their own personal storage.",
+        "Another teacher may see that a folder exists only if explicitly shared, but cannot open or access its contents.",
+        "School Admin can access teacher storage according to system-level permissions.",
+        "Teacher Personal Storage and School/Institute Storage operate independently.",
+        "Storage actions are controlled through role-based permissions."
+    ],
+    "faq": [
+        {
+            "question": "What are Personal Storage Access Rules?",
+            "answer": "Personal Storage Access Rules define who can view and manage Teacher Personal Storage."
+        },
+        {
+            "question": "Why is Teacher Personal Storage isolated?",
+            "answer": "Teacher Personal Storage is isolated to protect personal files and maintain user-wise storage privacy."
+        },
+        {
+            "question": "Can another teacher access my personal storage?",
+            "answer": "No. Another teacher cannot access your personal storage unless explicit permission is provided."
+        },
+        {
+            "question": "Can another teacher see my folder?",
+            "answer": "A teacher may see folder existence only if explicitly shared, but cannot access contents without permission."
+        },
+        {
+            "question": "Can School Admin access teacher personal storage?",
+            "answer": "School Admin can access teacher storage only according to system-level override permissions."
+        },
+        {
+            "question": "Can Authorized Staff access teacher personal storage?",
+            "answer": "Authorized Staff cannot access personal storage unless the required permission is granted."
+        },
+        {
+            "question": "Are personal storage permissions different from institute storage?",
+            "answer": "Yes. Teacher Personal Storage is user-specific, while Institute Storage is permission-based."
+        },
+        {
+            "question": "Can access rules change file ownership?",
+            "answer": "No. Access rules control visibility and actions but do not change ownership."
+        },
+        {
+            "question": "Why can't I access another user's storage?",
+            "answer": "The storage is isolated and you do not have required permission."
+        },
+        {
+            "question": "Who controls personal storage permissions?",
+            "answer": "Storage access is controlled through system roles and assigned permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot view personal storage rules.",
+            "solution": "Verify that the user has permission to view storage access information."
+        },
+        {
+            "issue": "Unauthorized user can access personal storage.",
+            "solution": "Review storage permission and isolation configuration."
+        },
+        {
+            "issue": "Teacher cannot access own personal storage.",
+            "solution": "Verify teacher account status and storage access permissions."
+        },
+        {
+            "issue": "School Admin cannot access teacher storage.",
+            "solution": "Verify system-level override permission configuration."
+        },
+        {
+            "issue": "Access rules are not displayed correctly.",
+            "solution": "Review role and permission mapping."
+        }
+    ],
+    "related_actions": [
+        "View Teacher Personal Storage",
+        "Create Personal Folder",
+        "Upload Personal Storage File",
+        "Rename Personal Folder",
+        "Move Personal Files/Folders",
+        "Delete Personal Files/Folders",
+        "View Storage Permissions"
+    ]
+}

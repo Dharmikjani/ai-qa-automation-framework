@@ -1,0 +1,97 @@
+{
+    "application": "WEB_APP",
+    "code": "type.management.activate_subtype",
+    "module": "Type Management",
+    "feature": "Subtype Management",
+    "action": "Activate Subtype",
+    "summary": "Activate an inactive subtype to make it available for selection in related modules.",
+    "purpose": "Ensures that required subtypes (both default and custom) are visible and usable when creating records in other modules.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "User must have permission to access Type Management.",
+        "The subtype must currently be inactive."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Type Management",
+            "description": "Open the Type Management module."
+        },
+        {
+            "step": 2,
+            "title": "Find Inactive Subtype",
+            "description": "Locate the specific inactive subtype under its corresponding Type."
+        },
+        {
+            "step": 3,
+            "title": "Activate",
+            "description": "Toggle or click to activate the subtype."
+        }
+    ],
+    "validation": [
+        "Both default and custom subtypes can be activated.",
+        "Once activated, the subtype must instantly become available for selection in related modules."
+    ],
+    "warnings": [
+        "Activating a subtype makes it an available option for all users creating records in that module."
+    ],
+    "notes": [
+        "This is an effective way to control which options are presented to users during data entry."
+    ],
+    "faq": [
+        {
+            "question": "Can I activate a default subtype?",
+            "answer": "Yes, default subtypes can be activated."
+        },
+        {
+            "question": "Can I activate a custom subtype?",
+            "answer": "Yes, custom subtypes can also be activated."
+        },
+        {
+            "question": "What happens when I activate a subtype?",
+            "answer": "It becomes available for selection in dropdowns across related modules."
+        },
+        {
+            "question": "Who can activate subtypes?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "If I activate a 'Sick Leave' subtype, where does it appear?",
+            "answer": "It will appear in Leave Management when a user tries to create a new leave request."
+        },
+        {
+            "question": "Does activating a subtype affect existing records?",
+            "answer": "No, it only affects new records being created."
+        },
+        {
+            "question": "Can I activate multiple subtypes at once?",
+            "answer": "You typically activate them individually from the list."
+        },
+        {
+            "question": "Is activation permanent?",
+            "answer": "No, you can deactivate it at any time."
+        },
+        {
+            "question": "Why isn't my activated subtype showing up?",
+            "answer": "Ensure you are checking the correct related module, or refresh the page."
+        },
+        {
+            "question": "Can a teacher activate a subtype?",
+            "answer": "No, only administrative users have access to Type Management."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Subtype is active but not showing in the module.",
+            "solution": "Verify that you are checking the correct module (e.g., Exam Term Type in Exam Management) and refresh your browser."
+        }
+    ],
+    "related_actions": [
+        "Deactivate Subtype"
+    ]
+}

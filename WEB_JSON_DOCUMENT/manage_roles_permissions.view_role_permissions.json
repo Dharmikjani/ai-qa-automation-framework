@@ -1,0 +1,235 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.view_role_permissions",
+    "module": "Manage Roles & Permissions",
+    "feature": "Permission Configuration",
+    "action": "View Role Permissions",
+    "summary": "Displays the assigned permissions of a selected role including modules, features, and allowed actions.",
+    "purpose": "Allows authorized users to review role access configuration before making permission changes.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Role View Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Role View Permission.",
+        "At least one role must be available.",
+        "Selected role permission data must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "Role View Permission Available",
+            "result": "User can view role permissions."
+        },
+        {
+            "condition": "Role View Permission Not Available",
+            "result": "Permission details are restricted."
+        }
+    ],
+    "permission_structure": {
+        "description": "Permissions are organized in hierarchical format.",
+        "hierarchy": [
+            {
+                "level": "Module",
+                "description": "Top-level permission group."
+            },
+            {
+                "level": "Feature",
+                "description": "Feature available under a module."
+            },
+            {
+                "level": "Action",
+                "description": "Allowed operations under a feature."
+            }
+        ],
+        "format": "Module → Feature → Actions"
+    },
+    "view_role_permission_flow": [
+        {
+            "step": 1,
+            "title": "Open Manage Roles & Permissions",
+            "description": "Authorized user opens the module."
+        },
+        {
+            "step": 2,
+            "title": "Select Role",
+            "description": "User selects a role from Role Selection Panel."
+        },
+        {
+            "step": 3,
+            "title": "Load Assigned Permissions",
+            "description": "System fetches permissions assigned to selected role."
+        },
+        {
+            "step": 4,
+            "title": "Display Permission Configuration",
+            "description": "System displays modules, features, and actions."
+        },
+        {
+            "step": 5,
+            "title": "Review Permissions",
+            "description": "User reviews assigned access configuration."
+        }
+    ],
+    "permission_display": {
+        "module_level": {
+            "description": "Displays assigned modules for selected role.",
+            "example": [
+                "Student Management",
+                "Attendance Management",
+                "Fee Management"
+            ]
+        },
+        "feature_level": {
+            "description": "Displays features available inside selected modules.",
+            "example": [
+                "Student List",
+                "Student Profile"
+            ]
+        },
+        "action_level": {
+            "description": "Displays allowed actions for selected features.",
+            "example": [
+                "View",
+                "Add",
+                "Edit",
+                "Delete"
+            ]
+        }
+    },
+    "expandable_sections": {
+        "enabled": true,
+        "behavior": [
+            "Users can expand modules.",
+            "Users can view available features.",
+            "Users can view assigned actions."
+        ]
+    },
+    "permission_loading_behavior": [
+        {
+            "condition": "Permissions Loading",
+            "result": [
+                "Display loading placeholders.",
+                "Prevent incorrect permission display."
+            ]
+        },
+        {
+            "condition": "Permissions Loaded",
+            "result": "Display permission hierarchy."
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Permissions Available",
+            "result": "Display: No permissions found for this role."
+        }
+    ],
+    "role_permission_examples": [
+        {
+            "module": "Student Management",
+            "features": [
+                {
+                    "feature": "Manage Student",
+                    "actions": [
+                        "View",
+                        "Add",
+                        "Edit",
+                        "Delete"
+                    ]
+                }
+            ]
+        }
+    ],
+    "validation": [
+        "Selected role should load correct permissions.",
+        "Only assigned modules should be displayed.",
+        "Only assigned features should be displayed.",
+        "Only allowed actions should be displayed.",
+        "Unauthorized users should not view permission details."
+    ],
+    "warnings": [
+        "Permission visibility can expose access configuration.",
+        "Incorrect role-permission mapping may cause security issues.",
+        "Permission changes should be performed only by authorized users."
+    ],
+    "notes": [
+        "Viewing permissions does not modify role configuration.",
+        "Permissions define available modules, features, and actions.",
+        "Role permissions are displayed based on selected role.",
+        "Custom and default roles can have different permission configurations.",
+        "Editing permissions is handled separately through Edit Role Permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is View Role Permissions?",
+            "answer": "It displays permissions assigned to a selected role."
+        },
+        {
+            "question": "Who can view role permissions?",
+            "answer": "Users with Role View Permission can view role permissions."
+        },
+        {
+            "question": "How are permissions displayed?",
+            "answer": "Permissions are displayed as Module → Feature → Actions."
+        },
+        {
+            "question": "What information is shown for a role?",
+            "answer": "Assigned modules, features, and allowed actions are displayed."
+        },
+        {
+            "question": "Can users edit permissions from view mode?",
+            "answer": "No, viewing permissions does not modify configuration."
+        },
+        {
+            "question": "What happens if a role has no permissions?",
+            "answer": "The system displays 'No permissions found for this role.'"
+        },
+        {
+            "question": "Can default roles permissions be viewed?",
+            "answer": "Yes, if the user has required access."
+        },
+        {
+            "question": "Can custom role permissions be viewed?",
+            "answer": "Yes, assigned permissions of custom roles can be viewed."
+        },
+        {
+            "question": "Why are permissions not displayed?",
+            "answer": "Verify selected role, permission configuration, and access rights."
+        },
+        {
+            "question": "Does viewing permissions affect user access?",
+            "answer": "No, viewing only displays existing permission settings."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Permission list is not loading.",
+            "solution": "Verify selected role and permission service availability."
+        },
+        {
+            "issue": "Incorrect permissions are displayed.",
+            "solution": "Verify role-permission mapping."
+        },
+        {
+            "issue": "Module expansion is not working.",
+            "solution": "Verify expandable permission component configuration."
+        },
+        {
+            "issue": "No permissions message displayed incorrectly.",
+            "solution": "Verify selected role permission records."
+        },
+        {
+            "issue": "Unauthorized user can view permissions.",
+            "solution": "Review Role View Permission validation."
+        }
+    ],
+    "related_actions": [
+        "View Roles & Permissions",
+        "Role Selection Panel",
+        "Edit Role Permissions",
+        "Delete Role",
+        "Reset Default Roles",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,151 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.seating_arrangement.edit",
+    "module": "Exam Management",
+    "feature": "Seating Arrangement",
+    "action": "Edit Seating Arrangement",
+    "summary": "Modify an existing examination seating arrangement by updating the classroom, student capacity, standard, division, or roll number range.",
+    "purpose": "Allows authorized users to update seating arrangements when examination room allocations, classroom capacity, or student assignments need to be changed before the examination.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit seating arrangements.",
+        "The seating arrangement must already exist.",
+        "The examination must be available.",
+        "The selected classroom must be active.",
+        "The seating arrangement must be eligible for modification according to the system rules.",
+        "A Teacher can edit seating arrangements only for the standards assigned to them.",
+        "A Class Teacher can edit seating arrangements only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Seating Arrangement",
+            "description": "Navigate to the Exam Management module and open the Seating Arrangement screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Seating Arrangement",
+            "description": "Find the seating arrangement that needs to be updated."
+        },
+        {
+            "step": 3,
+            "title": "Click Edit",
+            "description": "Click the Edit icon corresponding to the selected seating arrangement."
+        },
+        {
+            "step": 4,
+            "title": "Update Arrangement Details",
+            "description": "Modify the examination, classroom, student capacity, standard, division, or roll number range as required."
+        },
+        {
+            "step": 5,
+            "title": "Review the Changes",
+            "description": "Verify the updated seating arrangement details before saving."
+        },
+        {
+            "step": 6,
+            "title": "Save Changes",
+            "description": "Click Update or Save to apply the modified seating arrangement."
+        }
+    ],
+    "validation": [
+        "The seating arrangement must exist.",
+        "A valid classroom must be selected.",
+        "Student capacity is mandatory.",
+        "Standard and Division must be selected.",
+        "From Roll Number and To Roll Number are required.",
+        "From Roll Number must be less than or equal to To Roll Number.",
+        "Student capacity must support the selected roll number range.",
+        "Only authorized users can edit seating arrangements."
+    ],
+    "warnings": [
+        "Changing the classroom may reassign students to a different examination room.",
+        "Ensure the updated classroom has sufficient seating capacity.",
+        "Verify the updated roll number range before saving.",
+        "Avoid overlapping roll number ranges with other seating arrangements.",
+        "Review all modifications carefully before updating."
+    ],
+    "notes": [
+        "Only editable seating arrangements can be modified.",
+        "Updated seating arrangements become effective immediately after saving.",
+        "Changes affect future examination seating assignments.",
+        "Student assignments are recalculated according to the updated roll number range.",
+        "User permissions determine whether editing is allowed."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Seating Arrangement?",
+            "answer": "It allows authorized users to modify an existing examination seating arrangement."
+        },
+        {
+            "question": "Who can edit seating arrangements?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can edit seating arrangements."
+        },
+        {
+            "question": "Can I change the classroom after creating a seating arrangement?",
+            "answer": "Yes. The assigned classroom can be updated if the seating arrangement is eligible for editing."
+        },
+        {
+            "question": "Can I change the student capacity?",
+            "answer": "Yes. The classroom capacity can be modified according to examination requirements."
+        },
+        {
+            "question": "Can I update the roll number range?",
+            "answer": "Yes. The From Roll Number and To Roll Number can be updated if required."
+        },
+        {
+            "question": "Will editing automatically reassign students?",
+            "answer": "Yes. Student assignments are updated according to the revised roll number range and classroom details."
+        },
+        {
+            "question": "Can I edit the Standard or Division?",
+            "answer": "Yes. Standard and Division can be modified if editing is permitted."
+        },
+        {
+            "question": "Can I edit the seating arrangement after the examination starts?",
+            "answer": "Editing depends on the application's rules and examination status."
+        },
+        {
+            "question": "What happens after the seating arrangement is updated?",
+            "answer": "The system saves the updated arrangement and uses it for future examination seating assignments."
+        },
+        {
+            "question": "What should I verify before saving the updated arrangement?",
+            "answer": "Verify the classroom, student capacity, Standard, Division, and roll number range to ensure the arrangement is accurate."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Edit button is not visible.",
+            "solution": "Verify that your account has permission to edit seating arrangements."
+        },
+        {
+            "issue": "Unable to save the updated seating arrangement.",
+            "solution": "Ensure all mandatory fields are completed and the roll number range satisfies the validation rules."
+        },
+        {
+            "issue": "The selected classroom is unavailable.",
+            "solution": "Choose another active classroom that is available for the examination."
+        },
+        {
+            "issue": "Student capacity validation fails.",
+            "solution": "Increase the classroom capacity or reduce the selected roll number range."
+        },
+        {
+            "issue": "The updated seating arrangement is not reflected.",
+            "solution": "Refresh the Seating Arrangement screen to load the latest saved information."
+        }
+    ],
+    "related_actions": [
+        "Create Seating Arrangement",
+        "Delete Seating Arrangement",
+        "View Seating Arrangement",
+        "View Exam Timetable",
+        "Generate Final Exam Marksheet"
+    ]
+}

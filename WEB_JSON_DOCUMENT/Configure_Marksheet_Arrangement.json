@@ -1,0 +1,164 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.marksheet.configuration.arrangement",
+    "module": "Exam Management",
+    "feature": "Marksheet Configuration",
+    "action": "Configure Marksheet Arrangement",
+    "summary": "Configure how subjects are displayed and evaluated in the final examination marksheet by defining total marks, passing marks, applicable exam types, and subject arrangement.",
+    "purpose": "Allows authorized users to customize the structure of the final marksheet by configuring subject-wise details that are used during marksheet generation and final result calculation.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage marksheet configurations.",
+        "A marksheet configuration must already exist or be in the process of creation.",
+        "A standard must be selected.",
+        "Subjects must be available for the selected standard.",
+        "Exam weightage configuration should be completed before arranging the marksheet.",
+        "A Teacher can configure marksheet arrangements only for the standards assigned to them.",
+        "A Class Teacher can configure marksheet arrangements only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Marksheet Configuration",
+            "description": "Navigate to the Exam Management module and open the Marksheet Configuration screen."
+        },
+        {
+            "step": 2,
+            "title": "Open Marksheet Arrangement",
+            "description": "Scroll to the Marksheet Arrangement section of the selected configuration."
+        },
+        {
+            "step": 3,
+            "title": "Review Available Subjects",
+            "description": "The system displays all available subjects along with their calculated total marks."
+        },
+        {
+            "step": 4,
+            "title": "Enter Marksheet Total",
+            "description": "Specify the total marks that should be displayed for each subject in the final marksheet."
+        },
+        {
+            "step": 5,
+            "title": "Configure Passing Marks",
+            "description": "Enter the minimum passing marks required for each subject."
+        },
+        {
+            "step": 6,
+            "title": "Select Applicable Exam Type",
+            "description": "Choose the examination type that should be used for each subject."
+        },
+        {
+            "step": 7,
+            "title": "Remove Subjects if Required",
+            "description": "Remove subjects that should not appear in the final marksheet configuration."
+        },
+        {
+            "step": 8,
+            "title": "Review Subject Configuration",
+            "description": "Verify the configured totals, passing marks, exam types, and subject list."
+        },
+        {
+            "step": 9,
+            "title": "Save Arrangement",
+            "description": "Click Save or Submit to store the configured marksheet arrangement."
+        }
+    ],
+    "validation": [
+        "At least one subject must be available in the arrangement.",
+        "Marksheet Total is mandatory for every subject.",
+        "Passing Marks are mandatory for every subject.",
+        "Passing Marks cannot exceed the Marksheet Total.",
+        "An Exam Type must be selected for each subject.",
+        "Only authorized users can configure the marksheet arrangement."
+    ],
+    "warnings": [
+        "Incorrect total or passing marks may produce inaccurate examination results.",
+        "Removing a subject excludes it from the generated marksheet.",
+        "Verify all subject configurations before saving.",
+        "Changes to the arrangement affect future marksheet generation.",
+        "Ensure the configuration follows the school's examination policy."
+    ],
+    "notes": [
+        "The calculated total marks are displayed automatically by the system.",
+        "Users can customize the displayed marksheet total if required.",
+        "Each subject can have its own passing marks.",
+        "Subjects can be removed from the marksheet configuration without affecting the master subject records.",
+        "The configured arrangement is used during final marksheet generation."
+    ],
+    "faq": [
+        {
+            "question": "What is Marksheet Arrangement?",
+            "answer": "It is the configuration that defines how subjects appear and are evaluated in the final examination marksheet."
+        },
+        {
+            "question": "Who can configure the marksheet arrangement?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can configure the marksheet arrangement."
+        },
+        {
+            "question": "Can I change the total marks for a subject?",
+            "answer": "Yes. Users can enter the Marksheet Total for each subject according to the institution's requirements."
+        },
+        {
+            "question": "Can I configure different passing marks for each subject?",
+            "answer": "Yes. Passing marks can be configured individually for every subject."
+        },
+        {
+            "question": "Can I remove a subject from the marksheet?",
+            "answer": "Yes. Subjects can be removed from the configuration if they should not appear in the final marksheet."
+        },
+        {
+            "question": "Does removing a subject delete it from the system?",
+            "answer": "No. It only removes the subject from the current marksheet configuration."
+        },
+        {
+            "question": "Why do I need to select an Exam Type?",
+            "answer": "The Exam Type determines which assessment is considered for that subject during marksheet generation."
+        },
+        {
+            "question": "Can I modify the arrangement after saving?",
+            "answer": "Yes. Authorized users can edit the arrangement whenever modifications are required."
+        },
+        {
+            "question": "Does this configuration affect generated marksheets?",
+            "answer": "Yes. Future marksheets generated using this configuration will follow the configured arrangement."
+        },
+        {
+            "question": "What happens after the arrangement is saved?",
+            "answer": "The marksheet configuration becomes ready for use during final examination marksheet generation."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "No subjects are displayed.",
+            "solution": "Verify that subjects are assigned to the selected standard."
+        },
+        {
+            "issue": "Unable to save the arrangement.",
+            "solution": "Ensure all mandatory fields including Marksheet Total, Passing Marks, and Exam Type are completed."
+        },
+        {
+            "issue": "Passing Marks validation fails.",
+            "solution": "Ensure the Passing Marks value does not exceed the configured Marksheet Total."
+        },
+        {
+            "issue": "The Save button is disabled.",
+            "solution": "Complete all required subject configurations before saving."
+        },
+        {
+            "issue": "The configured arrangement is not reflected in the generated marksheet.",
+            "solution": "Regenerate the marksheet after saving the updated configuration."
+        }
+    ],
+    "related_actions": [
+        "Create Marksheet Configuration",
+        "Configure Exam Weightage",
+        "Generate Final Exam Marksheet",
+        "Edit Marksheet Configuration",
+        "Delete Marksheet Configuration"
+    ]
+}

@@ -1,0 +1,117 @@
+{
+    "application": "WEB_APP",
+    "code": "rules.view",
+    "module": "Rules & Regulations",
+    "feature": "Rule Management",
+    "action": "View all rules",
+    "summary": "View all school policies, rules, and guidelines configured in the system.",
+    "purpose": "Enables all school members (including admins, teachers, staff, students, and parents) to read and remain informed about school rules.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Students",
+        "Parents"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the school portal."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Rules & Regulations Screen",
+            "description": "Navigate to the Rules & Regulations module from the main portal navigation menu or sidebar."
+        },
+        {
+            "step": 2,
+            "title": "Browse Rules",
+            "description": "Read through the list of published school rules, displaying Rule Title and Description."
+        }
+    ],
+    "validation": [],
+    "warnings": [],
+    "notes": [
+        "All created and active rules are immediately available and visible across the school."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin view rules?",
+            "answer": "Yes, School master Admin can view rules."
+        },
+        {
+            "question": "Can Teacher view rules?",
+            "answer": "Yes, Teacher can view rules."
+        },
+        {
+            "question": "Can Class Teacher view rules?",
+            "answer": "Yes, Class Teacher can view rules."
+        },
+        {
+            "question": "Can Authorized Staff view rules?",
+            "answer": "Yes, Authorized Staff can view rules."
+        },
+        {
+            "question": "Can Students view rules?",
+            "answer": "Yes, Students can view rules."
+        },
+        {
+            "question": "Can Parents view rules?",
+            "answer": "Yes, Parents can view rules."
+        },
+        {
+            "question": "What details are visible when viewing a rule?",
+            "answer": "The screen displays the Rule Title and Description for each entry."
+        },
+        {
+            "question": "Where can I access the Rules & Regulations module?",
+            "answer": "You can access it from the main portal menu or sidebar under school policies."
+        },
+        {
+            "question": "Are rules updated in real-time when edited?",
+            "answer": "Yes, once an administrator edits and saves a rule, the updated description is immediately reflected to all users."
+        },
+        {
+            "question": "Can I search for specific rules by keyword?",
+            "answer": "Yes, you can use the built-in search filter to search rules by title or keyword."
+        },
+        {
+            "question": "Does this view show deleted rules?",
+            "answer": "No, once a rule is deleted, it is permanently removed and will not display in this list."
+        },
+        {
+            "question": "Can students edit the rules from this page?",
+            "answer": "No, viewing is a read-only action. Editing is strictly limited to administrators and authorized staff."
+        },
+        {
+            "question": "Are there different categories for rules?",
+            "answer": "Rules are listed chronologically, but you can search or filter them to find specific categories like academic, dress code, or behavior guidelines."
+        },
+        {
+            "question": "Is there a limit on how many rules can be viewed?",
+            "answer": "No, all published rules are loaded and display on the screen."
+        },
+        {
+            "question": "How do I know when a rule was created?",
+            "answer": "If configured, the creation date and time may be shown alongside the rule title."
+        },
+        {
+            "question": "Do I need special permissions to view the rules?",
+            "answer": "No, all registered accounts of the school have read-only access to view published rules."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The rules list is empty.",
+            "solution": "Verify if the school administration has created and published any rules yet, or refresh your browser."
+        },
+        {
+            "issue": "Access Denied error when loading the page.",
+            "solution": "Ensure you are logged in with a valid registered school account and refresh your portal session."
+        }
+    ],
+    "related_actions": [
+        "Create New Rule",
+        "Edit Rule"
+    ]
+}

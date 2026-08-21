@@ -1,0 +1,148 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.service.edit",
+    "module": "Service Fees",
+    "feature": "Fee Structure Management",
+    "action": "Edit Service Fee Structure",
+    "summary": "Modify an existing service fee structure's details, required/optional settings, gender exemptions, caste rules, and payment terms.",
+    "purpose": "Allows administrators to update service fee structures mid-year to reflect changes in pricing policies, category groupings, or date parameters, propagating updates to the Assign Service Fees module for optional entries.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage fees.",
+        "The fee structure to be modified must already exist in the database.",
+        "The academic year start and end dates must be active."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Fee Structure",
+            "description": "Find the service fee structure you want to modify from the Service Fees list."
+        },
+        {
+            "step": 2,
+            "title": "Open Edit Screen",
+            "description": "Click the Edit button to load the configuration form with saved details."
+        },
+        {
+            "step": 3,
+            "title": "Update Required/Non-Required Status",
+            "description": "Update the fee requirement classification between Required and Non-Required (Optional)."
+        },
+        {
+            "step": 4,
+            "title": "Update Applicability and Variations",
+            "description": "Modify the 'Not Applicable for Girls' setting, or update Category/Caste Wise fee amounts."
+        },
+        {
+            "step": 5,
+            "title": "Update Terms and Installments",
+            "description": "Modify Payment Terms, installment amounts, or due dates. If required, regenerate due dates using the Common Due Date tool."
+        },
+        {
+            "step": 6,
+            "title": "Save Modifications",
+            "description": "Click Save or Update to apply the changes to the service fee structure."
+        }
+    ],
+    "validation": [
+        "Fee Type must remain Active.",
+        "Required classification status must be set.",
+        "All updated installment due dates must reside within the active academic year boundary.",
+        "Caste and Category amounts must sum up to the total modified fee value."
+    ],
+    "warnings": [
+        "Modifying fee amounts mid-year will affect current and future student ledger balances.",
+        "Enabling or disabling 'Not Applicable for Girls' will instantly recalculate term balances for female students.",
+        "Any changes made to Non-Required Service Fees in this module are immediately reflected in the Assign Service Fees module."
+    ],
+    "notes": [
+        "Payment Terms and structures are updated academic year-wise.",
+        "Changes to optional service fees propagate to student collections and due bills in the Assign Service Fees module immediately."
+    ],
+    "faq": [
+        {
+            "question": "Can I edit an existing service fee structure?",
+            "answer": "Yes. Authorized users can edit properties, caste amounts, required status, and installment dates of saved fee structures."
+        },
+        {
+            "question": "Can I change the Fee Type of a saved fee structure?",
+            "answer": "Yes, but you can only choose from active Fee Types configured in the Link Account Module."
+        },
+        {
+            "question": "What happens if I edit category-wise amounts?",
+            "answer": "The system updates the terms amount and fee dues according to the modified Category/Caste configuration."
+        },
+        {
+            "question": "Who can edit service fee structures?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Does updating a fee affect past payments?",
+            "answer": "No. Past payments are recorded, but outstanding balances and future installments are adjusted."
+        },
+        {
+            "question": "Can I edit installment due dates?",
+            "answer": "Yes, you can manually select new due dates or regenerate them using the Common Due Date setup."
+        },
+        {
+            "question": "What is the restriction on editing due dates?",
+            "answer": "All updated installment due dates must be scheduled within the start and end dates of the academic year."
+        },
+        {
+            "question": "What happens if I disable 'Not Applicable for Girls'?",
+            "answer": "The fee amount will immediately apply to female students, and the terms and collection stats will update."
+        },
+        {
+            "question": "Are edits local to one standard?",
+            "answer": "Yes, edits are applied to the fee structure configured for the specific selected standard."
+        },
+        {
+            "question": "Can I change the Payment Term (e.g. from Monthly to Yearly)?",
+            "answer": "Yes, but doing so will require you to reconfigure the installment amounts and due dates."
+        },
+        {
+            "question": "Will students see the updated fee immediately?",
+            "answer": "Yes, updated fee structures reflect on student portals and ledger views immediately."
+        },
+        {
+            "question": "Why is the edit option disabled?",
+            "answer": "Ensure your user account has the required fee management permissions."
+        },
+        {
+            "question": "How does the system validate edited installment values?",
+            "answer": "It checks that the sum of the installments matches the total fee defined for each category."
+        },
+        {
+            "question": "Can I change the Required flag to Non-Required during edit?",
+            "answer": "Yes. If changed to Non-Required, the fee is no longer automatically assigned to students and moves to the Assign Service Fees module."
+        },
+        {
+            "question": "Do edits to optional fees show up in Assign Service Fees?",
+            "answer": "Yes, any changes made to Non-Required Service Fees in the General Fees module are reflected in the Assign Service Fees module."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot select a previously active Fee Type.",
+            "solution": "Check if the Fee Type was deactivated in the Link Account Module. It must be active to be used."
+        },
+        {
+            "issue": "Date validation error on save.",
+            "solution": "Ensure all modified due dates fall within the academic year's start and end dates."
+        },
+        {
+            "issue": "Optional fees are not appearing in Assign Service Fees.",
+            "solution": "Verify that the fee is configured as Non-Required and saved successfully."
+        }
+    ],
+    "related_actions": [
+        "Create Service Fee Structure",
+        "Delete Service Fee Structure",
+        "View Service Fee Structure"
+    ]
+}

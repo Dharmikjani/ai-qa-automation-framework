@@ -1,0 +1,129 @@
+{
+    "application": "WEB_APP",
+    "code": "setup.academic_transition.clone_to_next_year",
+    "module": "Academic Transition",
+    "feature": "Clone to Next Year",
+    "action": "Clone Data to Next Academic Year",
+    "summary": "Clone the current year's data into the next academic year.",
+    "purpose": "To easily transition settings and data from the current academic year to the upcoming academic year without recreating everything manually.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have administrative setup permissions.",
+        "The target academic year must be created in the system beforehand."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Module",
+            "description": "Go to Setup → Academic Transition → Clone to Next Year."
+        },
+        {
+            "step": 2,
+            "title": "Select Target Year",
+            "description": "Select the Target Academic Year from the dropdown list."
+        },
+        {
+            "step": 3,
+            "title": "Select Data",
+            "description": "In the 'Select Data to Clone' section, enable the toggle for the modules you want to clone."
+        },
+        {
+            "step": 4,
+            "title": "Save Selection",
+            "description": "Click the 'Clone Data' button to save your module selection. This enables the final conversion button."
+        },
+        {
+            "step": 5,
+            "title": "Convert into Next Year",
+            "description": "Click the 'Convert into Next Year' button at the top-right corner to finalize and clone the data."
+        }
+    ],
+    "validation": [
+        "The 'Convert into Next Year' button remains disabled until you click 'Clone Data' to save your selection."
+    ],
+    "warnings": [
+        "Ensure you have selected the correct target academic year before proceeding.",
+        "Verify all selected modules before converting, as cloning large amounts of data cannot be easily undone."
+    ],
+    "notes": [
+        "This process only clones configurations and data as defined by the selected modules, not live transactional records like daily attendance."
+    ],
+    "faq": [
+        {
+            "question": "How do I access the Clone to Next Year feature?",
+            "answer": "Go to Setup, select Academic Transition, and click on Clone to Next Year."
+        },
+        {
+            "question": "What is the purpose of the 'Clone Data' button?",
+            "answer": "The Clone Data button saves your selected modules. You must click it before you can actually convert the data."
+        },
+        {
+            "question": "Why is the 'Convert into Next Year' button disabled?",
+            "answer": "It remains disabled until you make your module selections and click the 'Clone Data' button first."
+        },
+        {
+            "question": "Can I choose which specific data gets cloned?",
+            "answer": "Yes, you can use the toggles in the 'Select Data to Clone' section to pick specific modules."
+        },
+        {
+            "question": "Does cloning data delete the current year's data?",
+            "answer": "No, it copies the configuration and relevant data into the next academic year. Your current year is safe."
+        },
+        {
+            "question": "What should I do if the target academic year is missing?",
+            "answer": "You need to create the new academic year in the system settings before using the clone tool."
+        },
+        {
+            "question": "Can I clone data more than once?",
+            "answer": "Usually, you only do this once during the transition. Doing it multiple times might cause duplicates depending on the module."
+        },
+        {
+            "question": "Does this clone all student marks and daily attendance?",
+            "answer": "No, it primarily clones structural data like fee setups, subjects, and types, not historical student performance."
+        },
+        {
+            "question": "Where is the 'Convert into Next Year' button located?",
+            "answer": "It is available at the top-right corner of the page."
+        },
+        {
+            "question": "What happens after I click 'Convert into Next Year'?",
+            "answer": "The system processes your request and copies the selected data into the target academic year."
+        },
+        {
+            "question": "I am a Student. Can I clone data to next academic year?",
+            "answer": "No, Students do not have access to clone data to next academic year."
+        },
+        {
+            "question": "I am a Parent. Can I clone data to next academic year?",
+            "answer": "No, Parents do not have access to clone data to next academic year."
+        },
+        {
+            "question": "I am a Teacher. Can I clone data to next academic year?",
+            "answer": "No, Teachers do not have access to clone data to next academic year."
+        },
+        {
+            "question": "I am a Class teacher. Can I clone data to next academic year?",
+            "answer": "No, Class teachers do not have access to clone data to next academic year."
+        },
+        {
+            "question": "I am a School master Admin. Can I clone data to next academic year?",
+            "answer": "Yes, School master Admins have access to clone data to next academic year."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I clone data to next academic year?",
+            "answer": "Yes, Authorized Admin Staffs have access to clone data to next academic year."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The 'Convert into Next Year' button is disabled.",
+            "solution": "Make sure you have selected at least one module and clicked the 'Clone Data' button to save the selection."
+        }
+    ],
+    "related_actions": [
+        "Academic Year Management"
+    ]
+}

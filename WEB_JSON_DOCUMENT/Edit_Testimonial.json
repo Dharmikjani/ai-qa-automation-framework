@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.testimonials.edit",
+  "module": "Complete School Information",
+  "feature": "Testimonials & Reviews",
+  "action": "Edit Testimonial",
+  "summary": "Edit an existing testimonial submitted for the selected school.",
+  "purpose": "Allows eligible users to update their previously submitted testimonial message and rating before or according to the system's configured editing rules. Updated testimonials remain subject to administrator review and visibility rules.",
+  "who_can_use": ["Student", "Parent", "Teacher"],
+  "pre_conditions": [
+    "The Testimonials & Reviews feature must be available.",
+    "The user must be authenticated.",
+    "The user must have permission to edit testimonials.",
+    "The testimonial must belong to the logged-in user.",
+    "The testimonial must already exist."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Testimonials & Reviews",
+      "description": "Navigate to the Testimonials & Reviews section."
+    },
+    {
+      "step": 2,
+      "title": "Select Testimonial",
+      "description": "Locate and open the testimonial that needs to be updated."
+    },
+    {
+      "step": 3,
+      "title": "Click Edit",
+      "description": "Select the Edit Testimonial option."
+    },
+    {
+      "step": 4,
+      "title": "Update Information",
+      "description": "Modify the testimonial message and/or star rating."
+    },
+    {
+      "step": 5,
+      "title": "Review Changes",
+      "description": "Verify the updated testimonial information before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the testimonial."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit the testimonial.",
+    "The testimonial must belong to the selected school.",
+    "The testimonial message is required.",
+    "A valid star rating must be selected.",
+    "The updated testimonial should be saved successfully."
+  ],
+  "warnings": [
+    "Updating a testimonial may require administrator review based on the configured workflow.",
+    "Only Active testimonials are displayed on the School Profile.",
+    "Review the updated testimonial carefully before saving.",
+    "Changes become effective only after they are successfully saved."
+  ],
+  "notes": [
+    "Users can edit only their own testimonials.",
+    "The updated testimonial remains associated with the submitting user.",
+    "The latest saved testimonial information is displayed throughout the application.",
+    "The updated rating is displayed in read-only mode after saving.",
+    "The testimonial's visibility on the School Profile depends on its Active status."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Testimonial?",
+      "answer": "It allows eligible users to update their previously submitted testimonial and rating."
+    },
+    {
+      "question": "Who can edit a testimonial?",
+      "answer": "Students, Parents, and Teachers can edit their own testimonials if permitted by the system."
+    },
+    {
+      "question": "Can I edit someone else's testimonial?",
+      "answer": "No. Users can edit only their own testimonials."
+    },
+    {
+      "question": "Can I update my rating?",
+      "answer": "Yes. The star rating can be updated if editing is permitted."
+    },
+    {
+      "question": "Can I update only the testimonial message?",
+      "answer": "Yes. Users can update the testimonial message as allowed by the system."
+    },
+    {
+      "question": "Will the updated testimonial appear immediately on the School Profile?",
+      "answer": "Only testimonials with Active status are displayed on the School Profile."
+    },
+    {
+      "question": "Will editing change the testimonial status?",
+      "answer": "The testimonial status follows the system's configured workflow and administrator actions."
+    },
+    {
+      "question": "Can I cancel the changes before saving?",
+      "answer": "Yes. Users can discard changes before saving."
+    },
+    {
+      "question": "What happens after saving the updated testimonial?",
+      "answer": "The updated testimonial is stored and becomes subject to the configured visibility and review process."
+    },
+    {
+      "question": "Can I edit my testimonial multiple times?",
+      "answer": "Yes. This depends on the system's configured editing rules."
+    },
+    {
+      "question": "Can Students edit testimonials?",
+      "answer": "Yes. Students can edit their own testimonials."
+    },
+    {
+      "question": "Can Parents edit testimonials?",
+      "answer": "Yes. Parents can edit their own testimonials."
+    },
+    {
+      "question": "Can Teachers edit testimonials?",
+      "answer": "Yes. Teachers can edit their own testimonials."
+    },
+    {
+      "question": "Can School Master Admin edit user testimonials?",
+      "answer": "No. School Master Admin manages testimonial status but is not intended to edit user-submitted testimonial content."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit user testimonials?",
+      "answer": "No. Authorized Admin Staff manages testimonial status but is not intended to edit user-submitted testimonial content."
+    },
+    {
+      "question": "Why is my updated testimonial not visible on the School Profile?",
+      "answer": "Only Active testimonials are displayed on the School Profile."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save the updated testimonial.",
+      "solution": "Verify that all required fields have been completed and a valid rating has been selected."
+    },
+    {
+      "issue": "Edit option is unavailable.",
+      "solution": "Verify that you have permission to edit the testimonial and that it belongs to your account."
+    },
+    {
+      "issue": "Updated testimonial is not displayed.",
+      "solution": "Refresh the page after successfully saving the testimonial."
+    },
+    {
+      "issue": "Updated testimonial is not visible on the School Profile.",
+      "solution": "Only testimonials with Active status are displayed on the School Profile."
+    },
+    {
+      "issue": "Rating cannot be updated.",
+      "solution": "Verify that rating updates are permitted and select a valid star rating before saving."
+    }
+  ],
+  "related_actions": [
+    "Add Testimonial",
+    "View Testimonials",
+    "View Testimonial Details",
+    "Activate Testimonial",
+    "Deactivate Testimonial",
+    "View Testimonials on School Profile"
+  ]
+}

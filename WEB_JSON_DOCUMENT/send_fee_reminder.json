@@ -1,0 +1,145 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_reminders.send",
+    "module": "Fees Reminder",
+    "feature": "Reminder Listing",
+    "action": "Send Manual Reminder",
+    "summary": "Select one or more students from the listing page and send manual fee reminder emails to their associated parents.",
+    "purpose": "Enables administrators to send immediate, on-demand fee reminder emails to parent accounts for selected students.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "At least one reminder template must be configured and set as default.",
+        "The selected student profiles must have linked parent email addresses."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Students",
+            "description": "Browse the Fees Reminder list, search students by name, and check the checkbox next to one or more students."
+        },
+        {
+            "step": 2,
+            "title": "Verify Send Button State",
+            "description": "Observe that the 'Send Reminder' button becomes enabled only after at least one student is selected."
+        },
+        {
+            "step": 3,
+            "title": "Send Reminders",
+            "description": "Click the 'Send Reminder' button. The system compiles the emails (replacing template keywords with student data) and sends them to the associated parents."
+        }
+    ],
+    "validation": [
+        "At least one student checkbox must be checked to enable the Send Reminder button.",
+        "Predefined keywords are validated and replaced with student-specific values before dispatch."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Reminder module, verify dependent items: Student Fee Records, Fee Collection, and Reminder Settings. Verify that fee reminders are sent correctly to the selected students."
+    ],
+    "notes": [
+        "Reminders are sent immediately upon clicking the button, independent of the automated daily scheduler.",
+        "This action sends the reminder to the parent's registered email address."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin send manual reminders?",
+            "answer": "Yes, School master Admin can send manual reminders."
+        },
+        {
+            "question": "Can Teacher send manual reminders?",
+            "answer": "No, Teacher cannot send manual reminders."
+        },
+        {
+            "question": "Can Class Teacher send manual reminders?",
+            "answer": "No, Class Teacher cannot send manual reminders."
+        },
+        {
+            "question": "Can Authorized Staff send manual reminders?",
+            "answer": "Yes, Authorized Staff with required permissions can send manual reminders."
+        },
+        {
+            "question": "Can Students send manual reminders?",
+            "answer": "No, Students cannot send manual reminders."
+        },
+        {
+            "question": "Can Parents send manual reminders?",
+            "answer": "No, Parents cannot send manual reminders."
+        },
+        {
+            "question": "How do I send a fee reminder manually?",
+            "answer": "Select one or more students using the checkboxes on the Fees Reminder list and click the 'Send Reminder' button."
+        },
+        {
+            "question": "Is the 'Send Reminder' button always active?",
+            "answer": "No, the button is disabled by default and becomes enabled only when at least one student checkbox is checked."
+        },
+        {
+            "question": "Who receives the manual reminder?",
+            "answer": "The reminder is sent as an email to the parent associated with the selected student."
+        },
+        {
+            "question": "Can I select multiple students at once to send reminders?",
+            "answer": "Yes, you can check multiple student checkboxes (or use the select-all option) to send reminders in bulk."
+        },
+        {
+            "question": "Does manual sending bypass the automated frequency schedule?",
+            "answer": "Yes, manual reminders are processed and dispatched immediately on-demand when you click the button."
+        },
+        {
+            "question": "Which template is used for manual reminders?",
+            "answer": "The system uses the default template configured for the student's current outstanding fee stage (e.g. Due Soon, Late Payment)."
+        },
+        {
+            "question": "What happens if a selected student does not have an associated parent email?",
+            "answer": "The system will skip sending to that student and log a warning indicating that the parent email is missing."
+        },
+        {
+            "question": "What changes must be verified in Student Fee Records if this module is modified?",
+            "answer": "Verify that the student's remaining amount and due dates are correctly evaluated in the reminder."
+        },
+        {
+            "question": "What changes must be verified in Fee Collection if this module is modified?",
+            "answer": "Verify that paid students are excluded from receiving reminders."
+        },
+        {
+            "question": "What changes must be verified in Reminder Settings if this module is modified?",
+            "answer": "Verify that the default templates contain correct messages and active keywords."
+        },
+        {
+            "question": "Can I customize the email content for a specific student before sending?",
+            "answer": "No, manual reminders use the predefined template keywords and cannot be customized individually before dispatch."
+        },
+        {
+            "question": "Is there a limit on the number of students I can select for bulk reminders?",
+            "answer": "There is no system limit, though large batches may take a few moments to queue and dispatch completely."
+        },
+        {
+            "question": "Will sending a reminder update the reminder count or date on the list?",
+            "answer": "Yes, once sent, the last sent date and time log will update for the selected students on the listing screen."
+        },
+        {
+            "question": "Does manual sending affect the automated 5:00 AM checks?",
+            "answer": "No, manual sending is an on-demand trigger and does not alter the recurring background schedule checks."
+        },
+        {
+            "question": "Can I resend a reminder to the same parent on the same day?",
+            "answer": "Yes, manual sending allows you to trigger reminders whenever required, although it is recommended to avoid sending duplicates."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Send Reminder button remains disabled after checking a student.",
+            "solution": "Ensure the checkbox is fully selected. If the issue persists, refresh the page and verify that your user account has correct permissions."
+        },
+        {
+            "issue": "Parents report not receiving the reminder email.",
+            "solution": "Verify the parent's email address in User Management, and check if the email was directed to their spam/junk folder."
+        }
+    ],
+    "related_actions": [
+        "View Fees Reminders",
+        "Configure Reminder Settings"
+    ]
+}

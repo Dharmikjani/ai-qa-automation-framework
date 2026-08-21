@@ -1,0 +1,124 @@
+{
+    "application": "WEB_APP",
+    "code": "task.details.view",
+    "module": "Task Management",
+    "feature": "Task Details",
+    "action": "View and Update Task Details",
+    "summary": "See complete task information and update its status.",
+    "purpose": "To provide full context on what needs to be done and allow users to progress the task.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff",
+        "Teacher"
+    ],
+    "pre_conditions": [
+        "The task must have been created and assigned."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Task Details",
+            "description": "Click on a task from the Task List."
+        },
+        {
+            "step": 2,
+            "title": "Review Information",
+            "description": "Read the assigned user, collaborators, title, description, and dates."
+        },
+        {
+            "step": 3,
+            "title": "Update Status",
+            "description": "Change the Current Status to Open, Working, Completed, or Rejected as progress is made."
+        },
+        {
+            "step": 4,
+            "title": "Edit Task",
+            "description": "If you have permissions and the task is not yet completed, you can edit the details."
+        }
+    ],
+    "validation": [
+        "Tasks cannot be edited after they are marked as Completed."
+    ],
+    "warnings": [
+        "Only mark a task as completed when all requirements in the description are met."
+    ],
+    "notes": [
+        "The current status is visible to all collaborators."
+    ],
+    "faq": [
+        {
+            "question": "What information is shown in the task details?",
+            "answer": "It shows the assigned user, collaborators, title, description, start date, deadline, and current status."
+        },
+        {
+            "question": "Who can edit a task?",
+            "answer": "Admins, or the assigned user if permitted, as long as it isn't completed."
+        },
+        {
+            "question": "Can I change the status of a task from this page?",
+            "answer": "Yes, you can update the status directly from the details screen."
+        },
+        {
+            "question": "What statuses can I choose from?",
+            "answer": "Open, Working, Completed, or Rejected."
+        },
+        {
+            "question": "Can I edit a task that is completed?",
+            "answer": "No, you can only edit a task if it is not completed."
+        },
+        {
+            "question": "Who can see the task details?",
+            "answer": "The assigned user, any collaborators, and the school administrators."
+        },
+        {
+            "question": "Can I add more collaborators later?",
+            "answer": "Yes, admins or managers can edit the task to add more people."
+        },
+        {
+            "question": "What if I need to reject a task?",
+            "answer": "You can change the status to 'Rejected'."
+        },
+        {
+            "question": "Does the system track when the status is updated?",
+            "answer": "Yes, updates are logged to keep everyone on the same page."
+        },
+        {
+            "question": "Where can I discuss the task?",
+            "answer": "You can use the task conversation section for communication."
+        },
+        {
+            "question": "I am a Student. Can I view and update task details?",
+            "answer": "No, Students do not have access to view and update task details."
+        },
+        {
+            "question": "I am a Parent. Can I view and update task details?",
+            "answer": "No, Parents do not have access to view and update task details."
+        },
+        {
+            "question": "I am a Teacher. Can I view and update task details?",
+            "answer": "Yes, Teachers have access to view and update task details."
+        },
+        {
+            "question": "I am a Class teacher. Can I view and update task details?",
+            "answer": "Yes, Class teachers have access to view and update task details."
+        },
+        {
+            "question": "I am a School master Admin. Can I view and update task details?",
+            "answer": "Yes, School master Admins have access to view and update task details."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view and update task details?",
+            "answer": "Yes, Authorized Admin Staffs have access to view and update task details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't edit the task.",
+            "solution": "Check if the task status is already set to Completed, which prevents further edits."
+        }
+    ],
+    "related_actions": [
+        "View Task List",
+        "Task Conversation"
+    ]
+}

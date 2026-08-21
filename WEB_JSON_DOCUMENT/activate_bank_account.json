@@ -1,0 +1,99 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.activate",
+    "module": "Bank Account",
+    "feature": "Account Status Management",
+    "action": "Activate Bank Account",
+    "summary": "Activate a previously deactivated bank account to make it available for financial transactions.",
+    "purpose": "Ensures that only valid and approved accounts are available for financial operations and selection in dependent modules.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage bank account statuses.",
+        "The bank account must currently be in an inactive state."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "View Bank Account List",
+            "description": "Navigate to the Bank Account List."
+        },
+        {
+            "step": 2,
+            "title": "Select Inactive Account",
+            "description": "Identify the inactive bank account you wish to reactivate."
+        },
+        {
+            "step": 3,
+            "title": "Activate Account",
+            "description": "Change the status to 'Active' to enable the account for use."
+        }
+    ],
+    "validation": [
+        "Active accounts become immediately available for selection in Link Account Module and Fees Configuration."
+    ],
+    "warnings": [
+        "Only activate accounts that are fully verified and approved by the school."
+    ],
+    "notes": [
+        "Managing account availability via activation/deactivation is safer than deleting account records."
+    ],
+    "faq": [
+        {
+            "question": "What does activating a bank account mean?",
+            "answer": "It makes the account available for selection and processing in financial modules."
+        },
+        {
+            "question": "Who can activate a bank account?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Where can active accounts be used?",
+            "answer": "Active accounts can be selected in the Fees Configuration and Link Account modules."
+        },
+        {
+            "question": "Can I activate an account immediately after creating it?",
+            "answer": "Yes, new accounts can be set to active upon creation or activated later."
+        },
+        {
+            "question": "Why would I need to activate an account?",
+            "answer": "If an account was temporarily deactivated (e.g., during auditing), you must activate it to resume using it."
+        },
+        {
+            "question": "Does activating an account make it the default?",
+            "answer": "No, setting an account as default is a separate action."
+        },
+        {
+            "question": "How do I know if an account is active?",
+            "answer": "The status is displayed in the centralized Bank Account List."
+        },
+        {
+            "question": "Can I activate a deleted account?",
+            "answer": "No, deleted accounts cannot be activated. You must recreate them."
+        },
+        {
+            "question": "Does activating notify anyone?",
+            "answer": "The system does not send a notification, but it immediately updates the availability."
+        },
+        {
+            "question": "Is there a limit on how many active accounts a school can have?",
+            "answer": "No, you can have multiple active bank accounts."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot activate the account.",
+            "solution": "Check your permissions or confirm if the account is already active."
+        },
+        {
+            "issue": "Active account not showing in Fees Configuration.",
+            "solution": "Refresh the dependent module. Ensure the account's active status was saved correctly."
+        }
+    ],
+    "related_actions": [
+        "Deactivate Bank Account",
+        "Set Default Bank Account"
+    ]
+}

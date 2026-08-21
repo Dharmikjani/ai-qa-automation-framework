@@ -1,0 +1,299 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.import_from_government_data",
+    "module": "Archives",
+    "feature": "Student Data Integration",
+    "action": "Import From Government Data (UDISE / SS Gujarat)",
+    "summary": "Allows schools/institutes to import student records from government education datasets and process additional student information through Archives.",
+    "purpose": "Provides a controlled workflow for importing government student data and completing academic mapping for imported students.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with Student Import Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have Student Import Permission.",
+        "Government data source configuration must be available.",
+        "Institute mapping must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "Student Import Permission Available",
+            "result": "User can import government student data."
+        },
+        {
+            "condition": "Student Import Permission Not Available",
+            "result": "Import operation is restricted."
+        }
+    ],
+    "overview": {
+        "description": "Imports student records from supported government datasets into the institute system.",
+        "supported_sources": [
+            "UDISE",
+            "SS Gujarat",
+            "Additional Government Datasets"
+        ],
+        "main_usage": [
+            "Student data migration",
+            "Additional student onboarding",
+            "Government data synchronization"
+        ]
+    },
+    "supported_import_sources": [
+        {
+            "source": "UDISE",
+            "description": "Imports student records available from UDISE government data."
+        },
+        {
+            "source": "SS Gujarat",
+            "description": "Imports student records available from SS Gujarat data source."
+        },
+        {
+            "source": "Additional Government Dataset",
+            "description": "Supports importing additional student information from configured sources."
+        }
+    ],
+    "government_data_import_flow": [
+        {
+            "step": 1,
+            "title": "Select Data Source",
+            "description": "Administrator selects government data source."
+        },
+        {
+            "step": 2,
+            "title": "Fetch Student Data",
+            "description": "System retrieves available student information."
+        },
+        {
+            "step": 3,
+            "title": "Validate Student Records",
+            "description": "System validates imported student information."
+        },
+        {
+            "step": 4,
+            "title": "Check Existing Students",
+            "description": "System checks duplicate or existing student records."
+        },
+        {
+            "step": 5,
+            "title": "Create Student Records",
+            "description": "Valid student records are added to the system."
+        },
+        {
+            "step": 6,
+            "title": "Check Academic Mapping",
+            "description": "System verifies academic placement information."
+        },
+        {
+            "step": 7,
+            "title": "Move Pending Records To Archives",
+            "description": "Students requiring academic mapping become available in Archives."
+        }
+    ],
+    "student_import_validation": [
+        {
+            "validation": "Duplicate Student Check",
+            "purpose": "Prevents duplicate student creation."
+        },
+        {
+            "validation": "Institute Mapping Check",
+            "purpose": "Ensures imported students belong to correct institute."
+        },
+        {
+            "validation": "Academic Mapping Check",
+            "purpose": "Identifies students requiring archive processing."
+        },
+        {
+            "validation": "Required Field Validation",
+            "purpose": "Ensures mandatory student information is available."
+        }
+    ],
+    "imported_student_handling": {
+        "description": "Imported students are processed based on academic mapping availability.",
+        "scenarios": [
+            {
+                "condition": "Complete Academic Mapping Available",
+                "result": "Student can become active in academic structure."
+            },
+            {
+                "condition": "Academic Mapping Pending",
+                "result": "Student record is managed through Archives."
+            }
+        ]
+    },
+    "archive_integration": {
+        "description": "Archives manages imported students requiring further academic placement.",
+        "flow": [
+            "Import government student data.",
+            "Create student records.",
+            "Identify pending academic mapping.",
+            "Display students in Archives.",
+            "Move students to required academic structure."
+        ]
+    },
+    "student_data_mapping": {
+        "mapped_information": [
+            "Student Profile",
+            "Institute Information",
+            "Academic Year",
+            "Board",
+            "Medium",
+            "Standard",
+            "Batch / Division"
+        ]
+    },
+    "existing_student_handling": {
+        "description": "Existing student records remain unchanged during additional imports.",
+        "rules": [
+            "Do not create duplicate records.",
+            "Maintain existing student information.",
+            "Add only valid new records."
+        ]
+    },
+    "loading_behavior": [
+        {
+            "condition": "Government Data Fetching",
+            "result": [
+                "Display loading indicator.",
+                "Prevent duplicate import requests."
+            ]
+        },
+        {
+            "condition": "Import Processing",
+            "result": [
+                "Display processing state.",
+                "Show import progress."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Government Data Available",
+            "result": [
+                "Display no records available message."
+            ]
+        },
+        {
+            "condition": "No Additional Students Found",
+            "result": [
+                "Display import empty state."
+            ]
+        }
+    ],
+    "error_handling": [
+        {
+            "error": "Government Data Fetch Failed",
+            "behavior": "Display data retrieval error."
+        },
+        {
+            "error": "Invalid Import Data",
+            "behavior": "Reject invalid records and show validation details."
+        },
+        {
+            "error": "Duplicate Student Found",
+            "behavior": "Skip duplicate records."
+        },
+        {
+            "error": "Import Permission Failed",
+            "behavior": "Restrict import operation."
+        }
+    ],
+    "security_rules": [
+        "Only authorized users can import student data.",
+        "Government data access should follow institute permissions.",
+        "Imported student information should be validated.",
+        "Sensitive student information should remain protected."
+    ],
+    "validation": [
+        "Imported records should match selected institute.",
+        "Duplicate students should not be created.",
+        "Academic mapping should be verified.",
+        "Archive records should be created only for pending students.",
+        "Imported data should maintain data integrity."
+    ],
+    "warnings": [
+        "Incorrect imported data can affect student records.",
+        "Academic mapping must be completed before activation.",
+        "Large imports may require processing time.",
+        "Government source data should be verified before import."
+    ],
+    "notes": [
+        "Government import supports student onboarding and migration.",
+        "UDISE and SS Gujarat are supported data sources.",
+        "Archives manages students requiring academic placement.",
+        "Existing student records remain protected.",
+        "Import workflow integrates with student movement."
+    ],
+    "faq": [
+        {
+            "question": "What is Import From Government Data?",
+            "answer": "It imports student records from government education datasets."
+        },
+        {
+            "question": "Which sources are supported?",
+            "answer": "UDISE, SS Gujarat, and configured additional government datasets are supported."
+        },
+        {
+            "question": "Why do imported students appear in Archives?",
+            "answer": "Because their academic mapping may require completion."
+        },
+        {
+            "question": "Does import create duplicate students?",
+            "answer": "No, duplicate validation prevents duplicate records."
+        },
+        {
+            "question": "Can imported students become active immediately?",
+            "answer": "Only students with complete academic mapping can become active."
+        },
+        {
+            "question": "Who can import government data?",
+            "answer": "Users with Student Import Permission can perform imports."
+        },
+        {
+            "question": "What happens to existing students?",
+            "answer": "Existing student records remain unchanged."
+        },
+        {
+            "question": "What happens when academic mapping is missing?",
+            "answer": "Student records are processed through Archives."
+        },
+        {
+            "question": "Can additional government datasets be supported?",
+            "answer": "Yes, additional configured sources can be integrated."
+        },
+        {
+            "question": "Why did import fail?",
+            "answer": "Verify source data, permissions, and import configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Government data is not loading.",
+            "solution": "Verify source configuration and data availability."
+        },
+        {
+            "issue": "Duplicate students detected.",
+            "solution": "Verify existing student records before import."
+        },
+        {
+            "issue": "Imported students are not visible in Archives.",
+            "solution": "Verify academic mapping status."
+        },
+        {
+            "issue": "Import permission denied.",
+            "solution": "Verify Student Import Permission."
+        },
+        {
+            "issue": "Student mapping is incomplete.",
+            "solution": "Process students through Archives movement flow."
+        }
+    ],
+    "related_actions": [
+        "Connection With Add Student Module",
+        "Student Archive Flow",
+        "Student Movement From Archives",
+        "Move Student To New Academic Structure",
+        "Archives Change Impact Analysis"
+    ]
+}

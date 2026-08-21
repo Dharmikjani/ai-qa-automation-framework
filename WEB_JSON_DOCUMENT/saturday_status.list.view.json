@@ -1,0 +1,126 @@
+{
+    "application": "WEB_APP",
+    "code": "saturday_status.list.view",
+    "module": "Saturday Status",
+    "feature": "Saturday configuration",
+    "action": "View Saturday Status",
+    "summary": "View Saturday Status configurations, filtering by shifts, slots, and user types.",
+    "purpose": "Provides authorized school users with an overview of all Saturday week-off rules configured for students, teachers, and admin staff.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the school system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Saturday Status Page",
+            "description": "Navigate to the Saturday Status module from the menu."
+        },
+        {
+            "step": 2,
+            "title": "Apply Filters",
+            "description": "Filter the list by School Shift or Shift Slot to narrow down results."
+        },
+        {
+            "step": 3,
+            "title": "Review Configured Records",
+            "description": "View configured Saturday Status details grouped by User Type (Teacher, Student, Admin Staff)."
+        }
+    ],
+    "validation": [
+        "Only valid Saturday Status records are displayed.",
+        "User Type groups must separate configurations cleanly."
+    ],
+    "warnings": [
+        "Viewing is read-only. Modifying configurations requires add, edit, or delete permissions."
+    ],
+    "notes": [
+        "Saturday Status records display details like Shift, Slot, User Type, Standard, and Week Off Pattern."
+    ],
+    "faq": [
+        {
+            "question": "What is the Saturday Status page?",
+            "answer": "It is a page that displays all configured Saturday week-offs grouped by user type."
+        },
+        {
+            "question": "Who can view the Saturday Status list?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Can Students view this list?",
+            "answer": "No. Students and Parents do not have access to the Saturday Status configuration list."
+        },
+        {
+            "question": "What filters are available on the list?",
+            "answer": "You can filter by School Shift and Shift Slot."
+        },
+        {
+            "question": "Under which User Types are records grouped?",
+            "answer": "Records are grouped under Teacher, Student, and Admin Staff."
+        },
+        {
+            "question": "What does a Saturday Status record show?",
+            "answer": "It displays the School Shift, Shift Slot, User Type, Standards, and selected Week Off Pattern."
+        },
+        {
+            "question": "How do I see week-offs for a specific slot?",
+            "answer": "Select the School Shift first, then apply the Shift Slot filter."
+        },
+        {
+            "question": "Why is a Saturday not highlighted on my list?",
+            "answer": "The list page shows rule summaries; individual calendar displays are shown in Upcoming Schedules."
+        },
+        {
+            "question": "Can I search for specific standards in the list?",
+            "answer": "You can locate them by looking under the User Type groups or applying shift/slot filters."
+        },
+        {
+            "question": "Does the list display inactive configurations?",
+            "answer": "Only active Saturday Status configurations are saved and displayed."
+        },
+        {
+            "question": "What happens if a shift slot has Saturday disabled?",
+            "answer": "You cannot configure new Saturday Statuses, but existing ones might still be viewed or deleted."
+        },
+        {
+            "question": "Can Class Teachers view Saturday configurations?",
+            "answer": "Yes, they can view configurations for their assigned slots and standards."
+        },
+        {
+            "question": "Are changes updated in the list instantly?",
+            "answer": "Yes, adding, editing, or deleting updates the list immediately."
+        },
+        {
+            "question": "Does the list display custom standard names?",
+            "answer": "Yes, standard numbers/names are loaded directly from school settings."
+        },
+        {
+            "question": "Can I print the Saturday Status list?",
+            "answer": "Depending on browser options, you can print the page or copy table details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "List page is loading empty.",
+            "solution": "Verify that your filters match existing configurations, or clear filters to view all records."
+        },
+        {
+            "issue": "Cannot view details for a specific standard.",
+            "solution": "Ensure that the configuration was successfully saved under the target user type."
+        },
+        {
+            "issue": "Access denied warning displays.",
+            "solution": "Verify that your user role has permission to access the Saturday Status module."
+        }
+    ],
+    "related_actions": [
+        "Create Saturday Status",
+        "Edit Saturday Status",
+        "Delete Saturday Status"
+      ]
+}

@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.timetable.view",
+    "module": "Exam Management",
+    "feature": "Exam Timetable",
+    "action": "View Exam Timetable",
+    "summary": "View the complete subject-wise examination schedule for a selected exam, including exam dates, timings, subjects, and preparatory leave information.",
+    "purpose": "Allows authorized users to review the complete examination timetable for one or more standards, ensuring students, teachers, and administrators have accurate scheduling information before examinations.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Exam Timetable.",
+        "A bulk exam or individual exam must already exist.",
+        "At least one subject should be scheduled to view timetable details.",
+        "The selected academic year must be active.",
+        "A Teacher can view exam timetables only for the standards assigned to them.",
+        "A Class teacher can view exam timetables only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Exam Management module from the main navigation menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Exam Timetable",
+            "description": "Select the Exam Timetable option from the available features."
+        },
+        {
+            "step": 3,
+            "title": "Select the Examination",
+            "description": "Choose the required examination whose timetable you want to view."
+        },
+        {
+            "step": 4,
+            "title": "View Scheduled Subjects",
+            "description": "Review the list of scheduled subjects along with their exam dates, timings, and assigned standards."
+        },
+        {
+            "step": 5,
+            "title": "Review Preparatory Leave",
+            "description": "Check any preparatory leave assigned before examination dates."
+        },
+        {
+            "step": 6,
+            "title": "Manage the Timetable",
+            "description": "Use the available actions to add subjects, edit schedules, delete schedules, or assign preparatory leave based on your permissions."
+        }
+    ],
+    "validation": [
+        "The selected examination must exist.",
+        "The user must have permission to access the timetable.",
+        "Only scheduled subjects are displayed in the timetable.",
+        "Available management actions depend on the user's assigned permissions."
+    ],
+    "warnings": [
+        "Viewing the timetable does not modify any examination data.",
+        "Changes made through Edit or Delete actions immediately affect the examination schedule.",
+        "Verify exam dates and timings carefully before communicating the timetable to students.",
+        "Preparatory leave should be reviewed before publishing the final timetable."
+    ],
+    "notes": [
+        "The timetable displays subject-wise examination schedules for the selected examination.",
+        "Preparatory leave is displayed along with examination dates where applicable.",
+        "Users can manage the timetable directly from this screen if they have the required permissions.",
+        "The timetable serves as the central location for scheduling and reviewing examinations."
+    ],
+    "faq": [
+        {
+            "question": "What is the Exam Timetable?",
+            "answer": "The Exam Timetable displays the complete subject-wise examination schedule for a selected examination."
+        },
+        {
+            "question": "Who can view the Exam Timetable?",
+            "answer": "Users with the required Exam Management permissions can access and view the timetable."
+        },
+        {
+            "question": "What information is shown in the timetable?",
+            "answer": "The timetable displays subjects, examination dates, timings, assigned standards, and preparatory leave information."
+        },
+        {
+            "question": "Can I view multiple subjects in the timetable?",
+            "answer": "Yes. All scheduled subjects for the selected examination are displayed."
+        },
+        {
+            "question": "Can I edit the timetable from this screen?",
+            "answer": "Yes. Authorized users can edit scheduled examinations directly from the timetable."
+        },
+        {
+            "question": "Can I add new subjects from the timetable?",
+            "answer": "Yes. Users with the appropriate permissions can add subjects to an existing examination."
+        },
+        {
+            "question": "Does the timetable display preparatory leave?",
+            "answer": "Yes. Any configured preparatory leave is displayed on the timetable."
+        },
+        {
+            "question": "Can I delete a scheduled examination from the timetable?",
+            "answer": "Yes. Users with delete permission can remove scheduled examinations."
+        },
+        {
+            "question": "Why is a subject not visible in the timetable?",
+            "answer": "The subject may not have been scheduled yet or may have been removed from the examination."
+        },
+        {
+            "question": "Does viewing the timetable change any examination information?",
+            "answer": "No. Viewing the timetable is a read-only operation unless a management action such as Edit or Delete is performed."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The timetable is empty.",
+            "solution": "Verify that subjects have been scheduled for the selected examination."
+        },
+        {
+            "issue": "Unable to access the Exam Timetable.",
+            "solution": "Ensure your account has permission to access the Exam Timetable feature."
+        },
+        {
+            "issue": "A scheduled subject is missing.",
+            "solution": "Verify that the subject has been added to the examination and that no filters are applied."
+        },
+        {
+            "issue": "Preparatory leave is not displayed.",
+            "solution": "Check whether preparatory leave has been configured for the selected examination dates."
+        },
+        {
+            "issue": "Edit or Delete actions are unavailable.",
+            "solution": "The actions may be restricted by your user permissions or the current examination status."
+        }
+    ],
+    "related_actions": [
+        "Create Bulk Exam",
+        "Edit Bulk Exam",
+        "Schedule Subject Exam",
+        "Edit Scheduled Exam",
+        "Delete Scheduled Exam",
+        "Add Subject to Exam",
+        "Add Standard Preparatory Leave",
+        "Add All Standards Preparatory Leave"
+    ]
+}

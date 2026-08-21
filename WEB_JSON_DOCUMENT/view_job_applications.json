@@ -1,0 +1,118 @@
+{
+    "application": "WEB_APP",
+    "code": "job_application.school.view",
+    "module": "Job Applications",
+    "feature": "School Job Application Management",
+    "action": "View and Filter Job Applications",
+    "summary": "View, search, and filter job applications submitted by teachers to the school, and download applicant resumes.",
+    "purpose": "Enables school admins and authorized staff to review applicant details, filter by academic structures, and manage the incoming applicant pool.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must be logged in as School master Admin or staff with view permissions for recruitment/job applications."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Job Applications List",
+            "description": "Navigate to the Job Applications module from the administration panel."
+        },
+        {
+            "step": 2,
+            "title": "Apply Search and Filters",
+            "description": "Enter the Teacher Name or Mobile Number in the search bar, or select the Academic Structure (Board, Medium, Section, Stream, Standard) and Application Date Range filters."
+        },
+        {
+            "step": 3,
+            "title": "Review Profile and Download Resume",
+            "description": "Examine candidate information (experience, qualification, DOB) and click the 'Download Resume' button to download the applicant's resume."
+        }
+    ],
+    "validation": [
+        "Search results and lists update automatically based on active filters."
+    ],
+    "warnings": [
+        "Ensure downloaded resume files are handled securely in accordance with data privacy regulations."
+    ],
+    "notes": [
+        "The candidate details display qualifications, experience, standard, subject, DOB, and application date."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin view job applications?",
+            "answer": "Yes, School master Admin can view job applications."
+        },
+        {
+            "question": "Can Teacher view job applications?",
+            "answer": "Yes, Teachers can view their own application details from their profile, but cannot view applications submitted by other teachers from the school admin panel."
+        },
+        {
+            "question": "Can Class Teacher view job applications?",
+            "answer": "Yes, Class Teachers can view their own application details from their profile, but cannot view applications submitted by other teachers from the school admin panel."
+        },
+        {
+            "question": "Can Authorized Staff view job applications?",
+            "answer": "Yes, Authorized Staff with required recruitment permissions can view job applications."
+        },
+        {
+            "question": "Can Students view job applications?",
+            "answer": "No, Students cannot view job applications."
+        },
+        {
+            "question": "Can Parents view job applications?",
+            "answer": "No, Parents cannot view job applications."
+        },
+        {
+            "question": "What candidate details are shown in the job applications list?",
+            "answer": "The list displays the teacher's name, mobile number, email, target standards, subjects, total experience, qualification, date of birth, and application date."
+        },
+        {
+            "question": "How do I download a teacher's resume?",
+            "answer": "Click the 'Download Resume' button next to the teacher's record if they uploaded a resume during the application process."
+        },
+        {
+            "question": "Can I search for applications by mobile number?",
+            "answer": "Yes, you can search the applicant list using either the teacher's name or their mobile number."
+        },
+        {
+            "question": "Which academic structure filters are available in this module?",
+            "answer": "You can filter applications by Board, Medium, Section, Stream, and Standard."
+        },
+        {
+            "question": "Can we filter job applications by date?",
+            "answer": "Yes, you can use the Application Date Range filter to view applications received during a specific time period."
+        },
+        {
+            "question": "Does the system automatically update the list when a filter is chosen?",
+            "answer": "Yes, the application list is automatically updated based on the selected filters without needing page refreshes."
+        },
+        {
+            "question": "What happens if a teacher did not upload a resume?",
+            "answer": "The resume download option will be disabled or not visible for that candidate."
+        },
+        {
+            "question": "Can I change the status of an application to Shortlisted?",
+            "answer": "Yes, if status management is implemented, changing status must reflect immediately in the teacher's login dashboard."
+        },
+        {
+            "question": "Do teachers get notified if I view their application?",
+            "answer": "No, teachers do not receive notifications when a school administrator views or downloads their resume."
+        },
+        {
+            "question": "Who can manage filters and search parameters?",
+            "answer": "School Master Admin and authorized recruitment staff can search and apply filters."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Resume download fails or file is corrupt.",
+            "solution": "Verify your internet connection and try downloading again. If the issue persists, the uploaded resume file might be invalid."
+        }
+    ],
+    "related_actions": [
+        "Delete Application (School)",
+        "Apply for Job (Teacher)"
+    ]
+}

@@ -1,0 +1,158 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.bulk.delete_files_folders",
+    "module": "KIPI Cloud Storage",
+    "feature": "Bulk Actions",
+    "action": "Bulk Delete Storage Files/Folders",
+    "summary": "Delete multiple selected files and folders together from KIPI Cloud Storage based on assigned permissions.",
+    "purpose": "Allows users to remove multiple unnecessary files and folders in a single operation while maintaining storage permission controls.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have Delete permission for files/folders.",
+        "The user must have access to the storage location containing selected items.",
+        "Multiple files or folders must be selected before performing bulk delete.",
+        "Delete confirmation must be completed before permanent removal.",
+        "A Teacher can delete files/folders only from accessible personal storage or assigned institute storage areas.",
+        "Authorized Staff can delete files/folders only from assigned institute storage areas.",
+        "School master Admin can delete files/folders according to full storage access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Location",
+            "description": "Navigate to the folder containing files and folders that need to be deleted."
+        },
+        {
+            "step": 3,
+            "title": "Select Multiple Items",
+            "description": "Select multiple files and folders using bulk selection."
+        },
+        {
+            "step": 4,
+            "title": "Choose Bulk Delete Action",
+            "description": "Select the Delete option from available bulk actions."
+        },
+        {
+            "step": 5,
+            "title": "Review Delete Confirmation",
+            "description": "Review the selected items and deletion confirmation message before proceeding."
+        },
+        {
+            "step": 6,
+            "title": "Confirm Bulk Delete",
+            "description": "Confirm the action to permanently delete selected files and folders."
+        },
+        {
+            "step": 7,
+            "title": "Verify Removal",
+            "description": "Confirm that deleted files and folders are removed from the storage structure."
+        }
+    ],
+    "validation": [
+        "At least one file or folder must be selected.",
+        "The user must have Delete permission.",
+        "Selected items must belong to accessible storage areas.",
+        "Delete confirmation must be completed.",
+        "Bulk deletion must follow storage permission rules.",
+        "Storage usage must update after successful deletion."
+    ],
+    "warnings": [
+        "Bulk delete permanently removes multiple files and folders.",
+        "Deleted folders also remove their files and sub-folders.",
+        "Users should carefully review selected items before deletion.",
+        "Deleted content cannot be accessed after removal.",
+        "Bulk delete may affect multiple users who have access to shared storage content."
+    ],
+    "notes": [
+        "Bulk Delete helps users remove multiple unnecessary storage items efficiently.",
+        "Users can delete multiple files, folders, or both together.",
+        "A confirmation message is displayed before permanent deletion.",
+        "Deleted content is removed from storage permanently.",
+        "Storage usage is recalculated after successful deletion.",
+        "Teacher Personal Storage and Institute Storage follow separate access rules.",
+        "School Admin can perform bulk delete according to full storage control permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Bulk Delete Storage Files/Folders?",
+            "answer": "It allows users to permanently delete multiple selected files and folders together."
+        },
+        {
+            "question": "Who can perform bulk delete?",
+            "answer": "School Admin, Teachers, and Authorized Staff can perform bulk delete if Delete permission is assigned."
+        },
+        {
+            "question": "Can teachers delete files from all storage areas?",
+            "answer": "No. Teachers can delete only files and folders from accessible storage locations."
+        },
+        {
+            "question": "Can files and folders be deleted together?",
+            "answer": "Yes. Users can select and delete multiple files and folders in one operation."
+        },
+        {
+            "question": "Is confirmation required before bulk deletion?",
+            "answer": "Yes. The system displays a confirmation message before permanently deleting selected items."
+        },
+        {
+            "question": "What happens when a folder is deleted in bulk?",
+            "answer": "The folder and all files and sub-folders inside it are permanently removed."
+        },
+        {
+            "question": "Can deleted files be restored?",
+            "answer": "No. Deleted files and folders are permanently removed from storage."
+        },
+        {
+            "question": "Does bulk delete free storage space?",
+            "answer": "Yes. Deleted files and folders reduce used storage capacity."
+        },
+        {
+            "question": "Can School Admin perform bulk delete?",
+            "answer": "Yes. School Admin can perform bulk delete according to full storage permissions."
+        },
+        {
+            "question": "Why can't I perform bulk delete?",
+            "answer": "Verify Delete permission, selected items, and storage access rights."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Bulk Delete option is not visible.",
+            "solution": "Verify that the user has Delete permission for files/folders."
+        },
+        {
+            "issue": "Bulk delete operation fails.",
+            "solution": "Verify selected item permissions and storage access."
+        },
+        {
+            "issue": "Some selected items were not deleted.",
+            "solution": "Check whether the user has delete permission for all selected files and folders."
+        },
+        {
+            "issue": "Storage usage is not updated after deletion.",
+            "solution": "Refresh storage information and verify deletion completion."
+        },
+        {
+            "issue": "Deleted items are still visible.",
+            "solution": "Refresh the storage view and verify synchronization."
+        }
+    ],
+    "related_actions": [
+        "Bulk Select Storage Files",
+        "Bulk Move Storage Files/Folders",
+        "Delete Personal Files/Folders",
+        "Delete Institute Storage File",
+        "Delete Institute Storage Folder",
+        "View Storage Dashboard",
+        "View Storage Limit and Usage"
+    ]
+}

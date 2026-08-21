@@ -1,0 +1,176 @@
+{
+  "application": "WEB_APP",
+  "code": "division.naming_rules.view",
+  "module": "Manage Division",
+  "feature": "Division Configuration",
+  "action": "View Division Naming Rules",
+  "summary": "View the rules used by the system to automatically generate unique division names for each Standard.",
+  "purpose": "Allows authorized users to understand how division names are generated, why they remain unique within each Standard, and why duplicate or manually entered division names are not permitted.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to create or manage divisions.",
+    "Standards must already exist in the system.",
+    "A valid Shift Type and Slot must be selected.",
+    "The selected Standard must be eligible for division creation."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Select Shift Type",
+      "description": "Choose the required Shift Type."
+    },
+    {
+      "step": 3,
+      "title": "Select Slot",
+      "description": "Select the required Slot for the selected Shift Type."
+    },
+    {
+      "step": 4,
+      "title": "Review Available Division Names",
+      "description": "View the available division labels displayed for each Standard, such as A, B, C, and D."
+    },
+    {
+      "step": 5,
+      "title": "Configure Division Count",
+      "description": "Select the required Division Count and allow the system to assign unique division names automatically."
+    }
+  ],
+  "validation": [
+    "Division names are generated automatically by the system.",
+    "Division names remain unique within each Standard.",
+    "Duplicate division names cannot be created.",
+    "Users cannot manually specify division names during creation."
+  ],
+  "warnings": [
+    "Division names are assigned automatically based on the selected Division Count.",
+    "Duplicate division names are not allowed within the same Standard.",
+    "Verify the division configuration before submission.",
+    "Automatically generated division names should not be modified outside the system."
+  ],
+  "notes": [
+    "The system generates unique division names using the available division labels.",
+    "Common division labels include A, B, C, and D.",
+    "Division names are created automatically during division creation.",
+    "The generated names ensure uniqueness within each Standard."
+  ],
+  "faq": [
+    {
+      "question": "What are Division Naming Rules?",
+      "answer": "They define how the system automatically generates unique division names for each Standard."
+    },
+    {
+      "question": "How are division names generated?",
+      "answer": "The system automatically generates division names using available labels such as A, B, C, and D."
+    },
+    {
+      "question": "Can I manually enter a division name?",
+      "answer": "No. Division names are generated automatically by the system."
+    },
+    {
+      "question": "Can duplicate division names exist?",
+      "answer": "No. Duplicate division names are not allowed within the same Standard."
+    },
+    {
+      "question": "Are division names unique?",
+      "answer": "Yes. Every division name is unique within its Standard."
+    },
+    {
+      "question": "What happens when additional divisions are created?",
+      "answer": "The system automatically assigns the next available unique division name."
+    },
+    {
+      "question": "Can Division A exist in different Standards?",
+      "answer": "Yes. Division names must be unique within the same Standard."
+    },
+    {
+      "question": "Can I rename an automatically generated division during creation?",
+      "answer": "No. Division names are assigned automatically by the system."
+    },
+    {
+      "question": "Why does the system generate division names automatically?",
+      "answer": "Automatic naming ensures consistency and prevents duplicate division names."
+    },
+    {
+      "question": "What happens if a duplicate division name is detected?",
+      "answer": "The system prevents duplicate division names from being created."
+    },
+    {
+      "question": "Can School Master Admin view Division Naming Rules?",
+      "answer": "Yes. School Master Admin can view Division Naming Rules."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Division Naming Rules?",
+      "answer": "Yes. Authorized Admin Staff can view Division Naming Rules if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view Division Naming Rules?",
+      "answer": "No. Teachers cannot view Division Naming Rules."
+    },
+    {
+      "question": "Can Class Teacher view Division Naming Rules?",
+      "answer": "No. Class Teachers cannot view Division Naming Rules."
+    },
+    {
+      "question": "Can Student view Division Naming Rules?",
+      "answer": "No. Students cannot view Division Naming Rules."
+    },
+    {
+      "question": "Can Parent view Division Naming Rules?",
+      "answer": "No. Parents cannot view Division Naming Rules."
+    },
+    {
+      "question": "Can I manually enter a Division name?",
+      "answer": "No. Division names are generated automatically by the system."
+    },
+    {
+      "question": "Can duplicate Division names be created?",
+      "answer": "No. Division names remain unique within each Standard."
+    },
+
+    {
+      "question": "Can the system automatically assign Division names?",
+      "answer": "Yes. The system automatically assigns unique Division names such as A, B, C, and D based on the selected Division Count."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Division names are not generated.",
+      "solution": "Verify that a valid Division Count has been selected and submit the configuration."
+    },
+    {
+      "issue": "Duplicate division name error.",
+      "solution": "The system automatically prevents duplicate names. Review the division configuration and try again."
+    },
+    {
+      "issue": "Unable to enter a division name manually.",
+      "solution": "This is expected because division names are generated automatically."
+    },
+    {
+      "issue": "Unexpected division name is assigned.",
+      "solution": "The system assigns the next available unique division label for the selected Standard."
+    },
+    {
+      "issue": "Unable to view division naming information.",
+      "solution": "Verify that you have permission to access the Manage Division module."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

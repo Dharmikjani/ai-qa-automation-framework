@@ -1,0 +1,220 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.user_list.pagination_sorting",
+    "module": "Manage User Roles",
+    "feature": "User Role Management",
+    "action": "User List Pagination & Sorting",
+    "summary": "Provides pagination and sorting functionality for managing large user records in the Manage User Roles module.",
+    "purpose": "Allows administrators to efficiently navigate, organize, and view user records before performing role or designation updates.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with User Role View Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have User Role View Permission.",
+        "User Type must be selected.",
+        "User list must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "User Role View Permission Available",
+            "result": "User can use pagination and sorting features."
+        },
+        {
+            "condition": "User Role View Permission Not Available",
+            "result": "User list access is restricted."
+        }
+    ],
+    "pagination": {
+        "description": "Pagination manages large user records by dividing them into multiple pages.",
+        "features": [
+            {
+                "feature": "Page Navigation",
+                "description": "Administrator can move between available user list pages."
+            },
+            {
+                "feature": "Records Per Page",
+                "description": "Administrator can change the number of records displayed per page."
+            },
+            {
+                "feature": "Current Page Indicator",
+                "description": "System displays the currently selected page."
+            }
+        ]
+    },
+    "sorting": {
+        "description": "Sorting allows administrators to organize user records based on available table fields.",
+        "supported_fields": [
+            "Name",
+            "Role",
+            "Designation",
+            "Email",
+            "Mobile Number"
+        ],
+        "sorting_options": [
+            "Ascending Order",
+            "Descending Order"
+        ]
+    },
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage User Roles",
+            "description": "Administrator opens the Manage User Roles module."
+        },
+        {
+            "step": 2,
+            "title": "Select User Type",
+            "description": "Administrator selects required user category."
+        },
+        {
+            "step": 3,
+            "title": "Load User List",
+            "description": "System displays available users."
+        },
+        {
+            "step": 4,
+            "title": "Navigate Pages",
+            "description": "Administrator moves between user list pages."
+        },
+        {
+            "step": 5,
+            "title": "Change Records Per Page",
+            "description": "Administrator selects required page size."
+        },
+        {
+            "step": 6,
+            "title": "Apply Sorting",
+            "description": "Administrator selects a field to sort user records."
+        },
+        {
+            "step": 7,
+            "title": "View Organized User List",
+            "description": "System displays sorted and paginated user records."
+        }
+    ],
+    "pagination_behavior": [
+        {
+            "condition": "Multiple User Records Available",
+            "result": "Pagination controls are displayed."
+        },
+        {
+            "condition": "Records Less Than Page Limit",
+            "result": "All records are displayed without additional pages."
+        },
+        {
+            "condition": "No User Records Available",
+            "result": "Empty state is displayed."
+        }
+    ],
+    "sorting_behavior": [
+        {
+            "condition": "User Selects Column Sorting",
+            "result": "Records are reordered according to selected field."
+        },
+        {
+            "condition": "Sorting Changed",
+            "result": "User list refreshes with updated order."
+        }
+    ],
+    "search_combination": {
+        "supported": true,
+        "description": "Pagination and sorting work with searched user results.",
+        "rules": [
+            "Search results should maintain pagination.",
+            "Sorting should apply to filtered records.",
+            "Page count should update after search filtering."
+        ]
+    },
+    "validation": [
+        "Pagination should display correct user records.",
+        "Records per page selection should work correctly.",
+        "Sorting should apply only to available fields.",
+        "Sorted records should display accurate order.",
+        "User data should remain unchanged during sorting."
+    ],
+    "warnings": [
+        "Pagination should not expose users from other institutes.",
+        "Sorting should not modify user information.",
+        "Search and pagination states should remain consistent.",
+        "Unauthorized users should not access user lists."
+    ],
+    "notes": [
+        "Pagination improves performance for large user datasets.",
+        "Sorting helps administrators quickly locate required users.",
+        "Pagination and sorting are view-only operations.",
+        "Role and designation updates are performed through separate actions."
+    ],
+    "faq": [
+        {
+            "question": "What is User List Pagination?",
+            "answer": "It divides large user records into multiple pages for easier management."
+        },
+        {
+            "question": "Who can use pagination and sorting?",
+            "answer": "Users with User Role View Permission can use these features."
+        },
+        {
+            "question": "Can administrators change records per page?",
+            "answer": "Yes, administrators can change the number of records displayed per page."
+        },
+        {
+            "question": "Which fields support sorting?",
+            "answer": "Available fields like Name, Role, Designation, Email, and Mobile Number support sorting."
+        },
+        {
+            "question": "Does sorting change user data?",
+            "answer": "No, sorting only changes the display order."
+        },
+        {
+            "question": "Does pagination work with search?",
+            "answer": "Yes, pagination works with filtered search results."
+        },
+        {
+            "question": "What happens if no users are available?",
+            "answer": "The system displays an empty state message."
+        },
+        {
+            "question": "Can unauthorized users use pagination?",
+            "answer": "No, access depends on User Role View Permission."
+        },
+        {
+            "question": "Why is the user list not loading pages?",
+            "answer": "Verify user records, permissions, and pagination configuration."
+        },
+        {
+            "question": "Why is sorting not working?",
+            "answer": "Verify selected sorting field and available table configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Pagination pages are incorrect.",
+            "solution": "Verify user count calculation and pagination settings."
+        },
+        {
+            "issue": "Records per page change is not working.",
+            "solution": "Verify pagination configuration."
+        },
+        {
+            "issue": "Sorting displays incorrect order.",
+            "solution": "Verify sorting field mapping."
+        },
+        {
+            "issue": "Search result pagination is incorrect.",
+            "solution": "Verify search and pagination integration."
+        },
+        {
+            "issue": "Unauthorized user can view paginated records.",
+            "solution": "Review User Role View Permission."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Search User",
+        "Change User Role",
+        "Assign Designation",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

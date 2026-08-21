@@ -1,0 +1,133 @@
+{
+    "application": "WEB_APP",
+    "code": "board_ranker.add",
+    "module": "Past Year Records",
+    "feature": "Board Rankers",
+    "action": "Add Board Ranker",
+    "summary": "Add a Board Ranker to the academic performance records of a standard, including photograph, name, rank, and board percentage details.",
+    "purpose": "Enables schools to showcase and maintain a list of top-performing board rankers for Standard 10, Standard 12 Science, and Standard 12 General.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "Board Result information must be available for the selected standard.",
+        "The academic year accordion must be in edit or data entry mode."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Board Rankers Form",
+            "description": "Click on the 'Add Board Ranker' button under the target standard (Standard 10, Standard 12 Science, or Standard 12 General)."
+        },
+        {
+            "step": 2,
+            "title": "Upload Photograph",
+            "description": "Upload the student's passport-sized photograph file."
+        },
+        {
+            "step": 3,
+            "title": "Fill Student Details",
+            "description": "Enter the Student Name, Board Rank, and Board Percentage."
+        },
+        {
+            "step": 4,
+            "title": "Save Ranker Details",
+            "description": "Click the Add/Save button to add the student to the list of Board Rankers."
+        }
+    ],
+    "validation": [
+        "Student Name is required.",
+        "Board Rank is required and must be a positive integer.",
+        "Board Percentage is required and must be a valid number between 0.00% and 100.00%."
+    ],
+    "warnings": [
+        "Ensure the uploaded photograph is clear and meets standard file size/type requirements (e.g. JPG, PNG)."
+    ],
+    "notes": [
+        "Multiple Board Rankers can be added for each standard."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin add Board Rankers?",
+            "answer": "Yes, School master Admin can add Board Rankers."
+        },
+        {
+            "question": "Can Teacher add Board Rankers?",
+            "answer": "Yes, Teacher can add Board Rankers."
+        },
+        {
+            "question": "Can Class Teacher add Board Rankers?",
+            "answer": "Yes, Class Teacher can add Board Rankers."
+        },
+        {
+            "question": "Can Authorized Staff add Board Rankers?",
+            "answer": "Yes, Authorized Staff can add Board Rankers."
+        },
+        {
+            "question": "Can Students add Board Rankers?",
+            "answer": "No, Students cannot add Board Rankers."
+        },
+        {
+            "question": "Can Parents add Board Rankers?",
+            "answer": "No, Parents cannot add Board Rankers."
+        },
+        {
+            "question": "What information is needed to add a Board Ranker?",
+            "answer": "You need the student's photograph (upload), Student Name, Board Rank, and Board Percentage."
+        },
+        {
+            "question": "Can I add multiple Board Rankers for a single standard?",
+            "answer": "Yes, multiple Board Rankers can be added for each standard (Standard 10, Standard 12 Science, and Standard 12 General)."
+        },
+        {
+            "question": "Is uploading a student photograph mandatory?",
+            "answer": "Yes, uploading the student's photograph is required to complete the Board Ranker profile."
+        },
+        {
+            "question": "Are Board Rankers tied to specific academic years?",
+            "answer": "Yes, Board Rankers are managed separately within each past academic year's accordion."
+        },
+        {
+            "question": "What image file formats are supported for the student photograph?",
+            "answer": "Supported file formats are standard web images: JPG, JPEG, and PNG."
+        },
+        {
+            "question": "Can a student with a low percentage be added as a Board Ranker?",
+            "answer": "The system validates that the board percentage must be a valid number between 0 and 100, but the school sets its own eligibility criteria for rankers."
+        },
+        {
+            "question": "Is there a maximum limit on the number of Board Rankers I can save?",
+            "answer": "No, there is no system-imposed limit on the number of board rankers that can be added to a standard."
+        },
+        {
+            "question": "Can I add Board Rankers for non-board standards like Standard 9 or 11?",
+            "answer": "No, the module only displays and allows board rankers for Standard 10, Standard 12 Science, and Standard 12 General."
+        },
+        {
+            "question": "Does the system support tie-breaker ranks (e.g. two students sharing Rank 1)?",
+            "answer": "Yes, you can enter the same Board Rank number for multiple students if they achieved the same rank."
+        },
+        {
+            "question": "Must the student name exist in the current student directory to add them as a ranker?",
+            "answer": "No, since it is a historical record, student names are typed in manually and do not need to link with the active student database."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Photograph upload fails.",
+            "solution": "Verify the image file format (PNG/JPG) and ensure its file size does not exceed the allowed limit."
+        },
+        {
+            "issue": "Validation error: 'Board Percentage must be between 0 and 100'.",
+            "solution": "Double-check the entered board percentage value to ensure it falls within the valid range."
+        }
+    ],
+    "related_actions": [
+        "Edit Board Ranker",
+        "Delete Board Ranker",
+        "Edit Past Year Records"
+    ]
+}

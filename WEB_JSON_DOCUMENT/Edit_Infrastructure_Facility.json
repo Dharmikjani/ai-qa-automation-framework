@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.infrastructure.facility.edit",
+  "module": "Complete School Information",
+  "feature": "Co-Infrastructure",
+  "action": "Edit Infrastructure Facility",
+  "summary": "Update the details of an existing infrastructure facility maintained under the school's Co-Infrastructure information.",
+  "purpose": "Allows authorized users to modify existing infrastructure facility information so that accurate and up-to-date facility details are maintained throughout the Complete School Information module.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Co-Infrastructure.",
+    "The school profile must already exist.",
+    "At least one infrastructure facility must already exist.",
+    "A School master Admin can manage Co-Infrastructure.",
+    "An Authorized Admin Staff member can manage Co-Infrastructure according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Co-Infrastructure",
+      "description": "Navigate to the Co-Infrastructure section."
+    },
+    {
+      "step": 3,
+      "title": "Select Infrastructure Facility",
+      "description": "Choose the infrastructure facility that needs to be updated."
+    },
+    {
+      "step": 4,
+      "title": "Click Edit",
+      "description": "Select the Edit option for the chosen infrastructure facility."
+    },
+    {
+      "step": 5,
+      "title": "Update Facility Details",
+      "description": "Modify the required information such as facility name, category, description, capacity, availability, and other configured details."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the infrastructure facility."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Co-Infrastructure.",
+    "The selected infrastructure facility must exist.",
+    "Required facility information must be completed before saving.",
+    "The updated information must be valid.",
+    "The facility should be updated successfully."
+  ],
+  "warnings": [
+    "Updating infrastructure facility information affects the school's Co-Infrastructure records.",
+    "Verify the updated facility information before saving.",
+    "Only authorized users can edit infrastructure facilities.",
+    "Changes become effective immediately after they are successfully saved."
+  ],
+  "notes": [
+    "Infrastructure facility information can be updated whenever required.",
+    "The latest saved facility information is displayed throughout the application.",
+    "Only authorized users can edit infrastructure facilities.",
+    "Changes are reflected immediately after saving.",
+    "Updating infrastructure information may affect the school's profile completion progress."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Infrastructure Facility?",
+      "answer": "It allows authorized users to update the information of an existing infrastructure facility."
+    },
+    {
+      "question": "Who can edit infrastructure facilities?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can edit infrastructure facilities."
+    },
+    {
+      "question": "What information can be updated?",
+      "answer": "Users can update the facility name, category, description, capacity, availability, and other configured facility information."
+    },
+    {
+      "question": "Can I edit any infrastructure facility?",
+      "answer": "Yes. Authorized users can edit any existing infrastructure facility."
+    },
+    {
+      "question": "Can I review the changes before saving?",
+      "answer": "Yes. Users should review the updated information before saving."
+    },
+    {
+      "question": "When do the changes become visible?",
+      "answer": "The updated facility information becomes available immediately after it is successfully saved."
+    },
+    {
+      "question": "Can I cancel the changes before saving?",
+      "answer": "Yes. Users can discard unsaved changes before saving."
+    },
+    {
+      "question": "Does editing a facility affect Profile Completion?",
+      "answer": "Yes. Updating Co-Infrastructure information may affect the school's profile completion progress."
+    },
+    {
+      "question": "Does editing a facility affect other modules?",
+      "answer": "Yes. Updated infrastructure facility information is reflected wherever Co-Infrastructure information is displayed."
+    },
+    {
+      "question": "Why can't I edit an infrastructure facility?",
+      "answer": "Verify that the facility exists and that you have permission to manage Co-Infrastructure."
+    },
+    {
+      "question": "Can School Master Admin edit infrastructure facilities?",
+      "answer": "Yes. School Master Admin has full permission to edit infrastructure facilities."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit infrastructure facilities?",
+      "answer": "Yes. Authorized Admin Staff can edit infrastructure facilities according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers edit infrastructure facilities?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students edit infrastructure facilities?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents edit infrastructure facilities?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after an infrastructure facility is updated?",
+      "answer": "The updated infrastructure facility information is saved and displayed throughout the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save the infrastructure facility.",
+      "solution": "Verify that all required fields have been completed with valid information."
+    },
+    {
+      "issue": "Edit Infrastructure Facility option is not available.",
+      "solution": "Verify that your account has permission to manage Co-Infrastructure."
+    },
+    {
+      "issue": "Updated facility information is not displayed.",
+      "solution": "Refresh the page after successfully saving the changes."
+    },
+    {
+      "issue": "Access denied while editing an infrastructure facility.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some facility information cannot be updated.",
+      "solution": "Ensure that all mandatory fields contain valid information before submitting."
+    }
+  ],
+  "related_actions": [
+    "View Co-Infrastructure",
+    "Add Infrastructure Facility",
+    "Delete Infrastructure Facility",
+    "View Building Information",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

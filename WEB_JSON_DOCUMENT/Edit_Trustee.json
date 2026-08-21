@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.trustee.edit",
+  "module": "Complete School Information",
+  "feature": "Trustee Information",
+  "action": "Edit Trustee",
+  "summary": "Update the information of an existing trustee associated with the school's trust or governing body.",
+  "purpose": "Allows authorized users to modify trustee records to ensure that the latest and accurate trustee information is maintained throughout the Complete School Information module.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to edit Trustee Information.",
+    "The school profile must already exist.",
+    "At least one trustee record must already exist.",
+    "A School master Admin can manage the complete Trustee Information.",
+    "An Authorized Admin Staff member can manage the Trustee Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trustee Information",
+      "description": "Select the Trustee Information section."
+    },
+    {
+      "step": 3,
+      "title": "Select Trustee",
+      "description": "Choose the trustee record that needs to be updated."
+    },
+    {
+      "step": 4,
+      "title": "Click Edit",
+      "description": "Click the Edit option to modify the trustee information."
+    },
+    {
+      "step": 5,
+      "title": "Update Trustee Information",
+      "description": "Modify the required trustee details such as name, designation, contact information, address, and other available fields."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the trustee record."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit Trustee Information.",
+    "The selected trustee record must exist.",
+    "Required trustee information must be completed before saving.",
+    "The updated information must be valid."
+  ],
+  "warnings": [
+    "Updating trustee information affects the information displayed throughout the application.",
+    "Review the updated trustee information carefully before saving.",
+    "Only authorized users can edit trustee records.",
+    "Changes become effective after they are successfully saved."
+  ],
+  "notes": [
+    "Trustee information can be updated whenever required.",
+    "The latest saved trustee information is displayed throughout the application.",
+    "Only authorized users can edit trustee records.",
+    "Changes are reflected in the Complete School Information module after saving.",
+    "Profile Completion Progress may be updated after successful changes."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Trustee?",
+      "answer": "It allows authorized users to update the information of an existing trustee."
+    },
+    {
+      "question": "Who can edit trustee information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can edit trustee information."
+    },
+    {
+      "question": "What information can be updated?",
+      "answer": "Users can update the trustee's name, designation, contact information, address, and other available details."
+    },
+    {
+      "question": "Can I change the trustee's contact information?",
+      "answer": "Yes. Authorized users can update the trustee's contact details."
+    },
+    {
+      "question": "Can I change the trustee's designation?",
+      "answer": "Yes. The trustee's designation can be updated."
+    },
+    {
+      "question": "Can I review the changes before saving?",
+      "answer": "Yes. Users should review the updated trustee information before saving."
+    },
+    {
+      "question": "When do the changes become visible?",
+      "answer": "The updated trustee information becomes available after it is successfully saved."
+    },
+    {
+      "question": "Does editing trustee information affect Profile Completion?",
+      "answer": "Yes. Updating pending trustee information may affect the profile completion progress."
+    },
+    {
+      "question": "Can I cancel the changes before saving?",
+      "answer": "Yes. Users can discard unsaved changes before saving."
+    },
+    {
+      "question": "Does editing trustee information affect other modules?",
+      "answer": "Yes. Updated trustee information is reflected wherever trustee details are displayed."
+    },
+    {
+      "question": "Can School Master Admin edit trustees?",
+      "answer": "Yes. School Master Admin has full permission to edit trustee records."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit trustees?",
+      "answer": "Yes. Authorized Admin Staff can edit trustee records according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers edit trustees?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students edit trustees?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents edit trustees?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after trustee information is updated?",
+      "answer": "The latest trustee information is saved and displayed throughout the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save trustee information.",
+      "solution": "Verify that all required fields have been completed with valid information."
+    },
+    {
+      "issue": "Edit option is not available.",
+      "solution": "Verify that your account has permission to edit Trustee Information."
+    },
+    {
+      "issue": "Updated trustee information is not displayed.",
+      "solution": "Refresh the page after successfully saving the changes."
+    },
+    {
+      "issue": "Access denied while editing trustee information.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some trustee fields cannot be edited.",
+      "solution": "Only editable fields configured by the system can be modified."
+    }
+  ],
+  "related_actions": [
+    "View Trustee Information",
+    "Add Trustee",
+    "View Trust Information",
+    "View Complete School Information",
+    "View Profile Completion Progress",
+    "Edit Trust Information"
+  ]
+}

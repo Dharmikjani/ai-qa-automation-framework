@@ -1,0 +1,180 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.partial_standard_selection.view",
+  "module": "Generate Reports",
+  "feature": "Standard & Division Selection",
+  "action": "View Partial Standard Selection",
+  "summary": "View how the system indicates a partially selected Standard when only some of its Divisions are selected.",
+  "purpose": "Allows authorized users to understand the partial selection behavior used while selecting Standards and Divisions for report generation, making it easy to identify Standards with only some Divisions selected.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "Student Reports or Teacher Reports must be selected as the Report Type.",
+    "The Standards & Divisions selection window must be available.",
+    "Standards and Divisions must exist in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Standards & Divisions",
+      "description": "Open the Select Standard & Division window from the report filters."
+    },
+    {
+      "step": 2,
+      "title": "Select a Standard",
+      "description": "Expand the required Standard to view its available Divisions."
+    },
+    {
+      "step": 3,
+      "title": "Select Individual Divisions",
+      "description": "Select only some of the Divisions under the Standard."
+    },
+    {
+      "step": 4,
+      "title": "Review Partial Selection",
+      "description": "Observe that the Standard checkbox changes to an indeterminate state to indicate a partial selection."
+    },
+    {
+      "step": 5,
+      "title": "Save Selection",
+      "description": "Click Save to apply the selected Standards and Divisions to the report filters."
+    }
+  ],
+  "validation": [
+    "The Standard checkbox displays an indeterminate state when only some Divisions are selected.",
+    "Selecting all Divisions changes the Standard to a fully selected state.",
+    "Deselecting all Divisions clears the Standard selection.",
+    "Selected Standards and Divisions are applied after clicking Save."
+  ],
+  "warnings": [
+    "A partially selected Standard indicates that only some Divisions are included.",
+    "Review the selected Divisions before saving.",
+    "The generated report includes only the selected Divisions."
+  ],
+  "notes": [
+    "The indeterminate state is used only to indicate a partial Division selection.",
+    "Partial selection helps users identify Standards that do not have all Divisions selected.",
+    "The Standard itself is not fully selected until all Divisions are selected.",
+    "The selected Standards and Divisions are applied after saving."
+  ],
+  "faq": [
+    {
+      "question": "What is Partial Standard Selection?",
+      "answer": "It indicates that only some Divisions of a Standard have been selected."
+    },
+    {
+      "question": "What does the indeterminate checkbox mean?",
+      "answer": "It means only some Divisions under the Standard are selected."
+    },
+    {
+      "question": "When does the Standard become partially selected?",
+      "answer": "When only some of its Divisions are selected."
+    },
+    {
+      "question": "Will the report include all Divisions of the Standard?",
+      "answer": "No. Only the selected Divisions are included."
+    },
+    {
+      "question": "How do I fully select a Standard?",
+      "answer": "Select all Divisions under the Standard or select the Standard checkbox."
+    },
+    {
+      "question": "Can I deselect individual Divisions after selecting a Standard?",
+      "answer": "Yes. Deselecting one or more Divisions changes the Standard to an indeterminate state."
+    },
+    {
+      "question": "Does partial selection affect other Standards?",
+      "answer": "No. It applies only to the selected Standard."
+    },
+    {
+      "question": "Can multiple Standards be partially selected?",
+      "answer": "Yes. Each Standard independently displays its own selection state."
+    },
+    {
+      "question": "What happens after clicking Save?",
+      "answer": "The selected Standards and Divisions are applied to the report filters."
+    },
+    {
+      "question": "Why is my Standard checkbox not fully checked?",
+      "answer": "Because only some Divisions under that Standard have been selected."
+    },
+    {
+      "question": "Can School Master Admin view Partial Standard Selection?",
+      "answer": "Yes. School Master Admin can view and use Partial Standard Selection while configuring report filters."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Partial Standard Selection?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can view and use Partial Standard Selection."
+    },
+    {
+      "question": "Can Teacher view Partial Standard Selection?",
+      "answer": "No. Teachers cannot access the Generate Reports module or Partial Standard Selection."
+    },
+    {
+      "question": "Can Class Teacher view Partial Standard Selection?",
+      "answer": "No. Class Teachers cannot access the Generate Reports module or Partial Standard Selection."
+    },
+    {
+      "question": "Can Student view Partial Standard Selection?",
+      "answer": "No. Students cannot access the Generate Reports module or Partial Standard Selection."
+    },
+    {
+      "question": "Can Parent view Partial Standard Selection?",
+      "answer": "No. Parents cannot access the Generate Reports module or Partial Standard Selection."
+    },
+    {
+      "question": "What does a partially selected Standard indicate?",
+      "answer": "It indicates that only some Divisions under the Standard have been selected for the report."
+    },
+    {
+      "question": "How can I change a partially selected Standard to a fully selected Standard?",
+      "answer": "Select all Divisions under the Standard or select the Standard checkbox to include every Division."
+    },
+    {
+      "question": "Does a partially selected Standard include unselected Divisions in the report?",
+      "answer": "No. Only the selected Divisions are included in the generated report."
+    },
+    {
+      "question": "Can multiple Standards display a partial selection at the same time?",
+      "answer": "Yes. Each Standard independently displays its own selection state based on the selected Divisions."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Standard checkbox shows a partial selection.",
+      "solution": "This indicates that only some Divisions are selected. Select all Divisions if a full selection is required."
+    },
+    {
+      "issue": "Expected Divisions are not included in the report.",
+      "solution": "Verify that all required Divisions are selected before saving."
+    },
+    {
+      "issue": "Unable to change the Standard selection state.",
+      "solution": "Review the selected Divisions and adjust them as required."
+    },
+    {
+      "issue": "Selected Divisions are not applied.",
+      "solution": "Click Save after completing the selection."
+    },
+    {
+      "issue": "Generated report contains fewer records than expected.",
+      "solution": "Verify that all required Divisions were selected before generating the report."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

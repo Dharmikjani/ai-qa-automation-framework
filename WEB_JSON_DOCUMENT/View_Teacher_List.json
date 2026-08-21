@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.teacher.list.view",
+  "module": "Complete School Information",
+  "feature": "Teacher Information",
+  "action": "View Teacher List",
+  "summary": "View the list of teachers associated with the school.",
+  "purpose": "Allows users to view all teachers available in the school along with their basic profile and professional information in a centralized list.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Teacher Information.",
+    "The school profile must already exist.",
+    "At least one teacher record should be available.",
+    "A School master Admin can view the complete Teacher List.",
+    "An Authorized Admin Staff member can view the Teacher List according to their assigned permissions.",
+    "Teachers can view the Teacher List.",
+    "Students can view the Teacher List.",
+    "Parents can view the Teacher List."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Teacher Information",
+      "description": "Navigate to the Teacher Information section."
+    },
+    {
+      "step": 3,
+      "title": "View Teacher List",
+      "description": "The system displays the list of teachers available for the school."
+    },
+    {
+      "step": 4,
+      "title": "Review Teacher Information",
+      "description": "Review the displayed teacher details such as name, designation, department, subject, contact information, and other available information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Teacher Information.",
+    "The school profile must exist.",
+    "Only active and available teacher records should be displayed according to system configuration.",
+    "Viewing the Teacher List does not modify any records."
+  ],
+  "warnings": [
+    "The Teacher List is displayed in read-only mode.",
+    "Only configured teacher records are displayed.",
+    "Users cannot modify teacher information from the Teacher List.",
+    "Viewing the Teacher List does not update any records."
+  ],
+  "notes": [
+    "The Teacher List displays all available teacher records for the school.",
+    "Displayed information reflects the latest saved teacher records.",
+    "Only authorized users can edit teacher information.",
+    "Students and Parents have view-only access.",
+    "Viewing the Teacher List is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is the Teacher List?",
+      "answer": "The Teacher List displays all teachers associated with the school."
+    },
+    {
+      "question": "Who can view the Teacher List?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view the Teacher List."
+    },
+    {
+      "question": "What information is displayed in the Teacher List?",
+      "answer": "The list displays available teacher details such as name, designation, department, subject, contact information, and other configured information."
+    },
+    {
+      "question": "Can I edit teacher information from the Teacher List?",
+      "answer": "No. The Teacher List is available in read-only mode."
+    },
+    {
+      "question": "Can I view all teachers?",
+      "answer": "Yes. The system displays all available teacher records according to your permissions."
+    },
+    {
+      "question": "Can I view teacher contact information?",
+      "answer": "Yes. Configured contact details are displayed if available."
+    },
+    {
+      "question": "Why are some teachers not displayed?",
+      "answer": "Only available teacher records and permitted information are displayed."
+    },
+    {
+      "question": "Does the Teacher List update automatically?",
+      "answer": "Yes. The displayed list reflects the latest saved teacher records."
+    },
+    {
+      "question": "Does viewing the Teacher List modify any records?",
+      "answer": "No. Viewing the Teacher List is a read-only operation."
+    },
+    {
+      "question": "Can I print or export the Teacher List?",
+      "answer": "The availability of print or export options depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin view the complete Teacher List?",
+      "answer": "Yes. School Master Admin can view the complete Teacher List."
+    },
+    {
+      "question": "Can Authorized Admin Staff view the Teacher List?",
+      "answer": "Yes. Authorized Admin Staff can view the Teacher List according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view the Teacher List?",
+      "answer": "Yes. Teachers can view the Teacher List."
+    },
+    {
+      "question": "Can Students view the Teacher List?",
+      "answer": "Yes. Students can view the Teacher List."
+    },
+    {
+      "question": "Can Parents view the Teacher List?",
+      "answer": "Yes. Parents can view the Teacher List."
+    },
+    {
+      "question": "Where can I find the list of school teachers?",
+      "answer": "The complete Teacher List is available in the Teacher Information section of the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Teacher List is not displayed.",
+      "solution": "Verify that teacher records exist and that you have permission to access Teacher Information."
+    },
+    {
+      "issue": "Some teachers are missing.",
+      "solution": "Only available teacher records are displayed according to system configuration and permissions."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page to load the latest teacher records."
+    },
+    {
+      "issue": "Unable to access the Teacher List.",
+      "solution": "Verify that your account has permission to view Teacher Information."
+    },
+    {
+      "issue": "Teacher information is incomplete.",
+      "solution": "Complete or update the teacher records through the Teacher Information management screens."
+    }
+  ],
+  "related_actions": [
+    "Import Teacher",
+    "View Teacher Details",
+    "Search Teacher",
+    "Filter Teacher",
+    "View Complete School Information",
+    "View Administrative Staff List"
+  ]
+}

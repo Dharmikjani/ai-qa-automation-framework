@@ -1,0 +1,148 @@
+{
+    "application": "WEB_APP",
+    "code": "holiday.create",
+    "module": "Holiday",
+    "feature": "Holiday Management",
+    "action": "Create Holiday",
+    "summary": "Create a new holiday by providing the holiday details such as holiday name, holiday type, start date, and end date.",
+    "purpose": "Allows authorized users to create holidays that are visible to all users associated with the school, ensuring accurate academic planning and holiday management.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to create holidays.",
+        "The academic year must be active.",
+        "An active Holiday Type must exist in Type Management.",
+        "The holiday details must be available before creation.",
+        "The start date and end date must be valid.",
+        "A Teacher can create holidays only for the standards assigned to them.",
+        "A Class Teacher can create holidays only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Holiday Management",
+            "description": "Navigate to the Holiday module and open the Holiday Management screen."
+        },
+        {
+            "step": 2,
+            "title": "Click Create",
+            "description": "Click the Create or Add Holiday button to open the holiday creation form."
+        },
+        {
+            "step": 3,
+            "title": "Enter Holiday Details",
+            "description": "Provide the Holiday Name, Holiday Type, Start Date, and End Date."
+        },
+        {
+            "step": 4,
+            "title": "Select Holiday Type",
+            "description": "Choose an active Holiday Type from the Holiday Type dropdown."
+        },
+        {
+            "step": 5,
+            "title": "Review Holiday Information",
+            "description": "Verify all entered holiday information before submitting."
+        },
+        {
+            "step": 6,
+            "title": "Save Holiday",
+            "description": "Click Submit or Save to create the holiday successfully."
+        }
+    ],
+    "validation": [
+        "Holiday Name is required.",
+        "Holiday Type is required.",
+        "Only active Holiday Types are available for selection.",
+        "Start Date is required.",
+        "End Date is required.",
+        "The End Date should not be earlier than the Start Date.",
+        "The user must have permission to create holidays."
+    ],
+    "warnings": [
+        "The created holiday becomes visible to all users associated with the school.",
+        "Verify the holiday dates carefully before saving.",
+        "Only active Holiday Types can be selected.",
+        "Incorrect holiday information may affect school schedules and calendars.",
+        "Review all entered information before submitting."
+    ],
+    "notes": [
+        "Holiday Types are loaded from Type Management → Holiday Type.",
+        "Only active Holiday Types are displayed in the Holiday Type dropdown.",
+        "After successful creation, the holiday is available to all school users.",
+        "Created holidays are reflected across the school wherever holidays are displayed.",
+        "Holiday details can be updated later by authorized users if required."
+    ],
+    "faq": [
+        {
+            "question": "What is Create Holiday?",
+            "answer": "Create Holiday allows authorized users to add a new holiday for the school."
+        },
+        {
+            "question": "Who can create a holiday?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with the required permissions can create holidays."
+        },
+        {
+            "question": "What information is required to create a holiday?",
+            "answer": "Holiday Name, Holiday Type, Start Date, and End Date are required."
+        },
+        {
+            "question": "Where does the Holiday Type list come from?",
+            "answer": "The Holiday Type dropdown displays active Holiday Types configured in Type Management."
+        },
+        {
+            "question": "Can I select an inactive Holiday Type?",
+            "answer": "No. Only active Holiday Types are available for selection."
+        },
+        {
+            "question": "Who can view the created holiday?",
+            "answer": "The created holiday is visible to all users associated with the school."
+        },
+        {
+            "question": "Can I edit the holiday after creating it?",
+            "answer": "Yes. Authorized users can edit the holiday if required."
+        },
+        {
+            "question": "Can I delete the holiday later?",
+            "answer": "Yes. Authorized users can delete the holiday if it is no longer required."
+        },
+        {
+            "question": "What happens after creating a holiday?",
+            "answer": "The holiday is successfully created and becomes available throughout the school wherever holidays are displayed."
+        },
+        {
+            "question": "Why can't I create a holiday?",
+            "answer": "Verify that all mandatory fields are completed, an active Holiday Type is selected, and you have the required permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save the holiday.",
+            "solution": "Verify that all mandatory fields are completed and valid."
+        },
+        {
+            "issue": "Holiday Type is not displayed.",
+            "solution": "Ensure that an active Holiday Type exists in Type Management."
+        },
+        {
+            "issue": "The Save button is disabled.",
+            "solution": "Complete all required holiday information before saving."
+        },
+        {
+            "issue": "Access denied while creating a holiday.",
+            "solution": "Verify that your account has permission to create holidays."
+        },
+        {
+            "issue": "The created holiday is not visible.",
+            "solution": "Refresh the application and verify that the holiday was created successfully."
+        }
+    ],
+    "related_actions": [
+        "Edit Holiday",
+        "Delete Holiday",
+        "View Holiday Visibility"
+    ]
+}

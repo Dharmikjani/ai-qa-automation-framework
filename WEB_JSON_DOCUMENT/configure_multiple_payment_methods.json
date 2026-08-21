@@ -1,0 +1,99 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.configure_multiple_payment_methods",
+    "module": "Fee Configuration",
+    "feature": "Payment Method Configuration",
+    "action": "Configure Multiple Payment Methods",
+    "summary": "Set up and manage multiple payment methods simultaneously for school-wide fee collection.",
+    "purpose": "Allows the school to offer various payment options to parents and streamline settlement by mapping each method to the appropriate bank account.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have permissions to modify Fee Configuration."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Configuration",
+            "description": "Open the Fee Configuration module."
+        },
+        {
+            "step": 2,
+            "title": "Select Methods",
+            "description": "Enable multiple required methods (e.g., Cash, Cheque, UPI, PDC)."
+        },
+        {
+            "step": 3,
+            "title": "Map Accounts",
+            "description": "For each non-cash method enabled, select an active School Bank Account to link."
+        },
+        {
+            "step": 4,
+            "title": "Save Configuration",
+            "description": "Save to apply all payment methods globally across the system."
+        }
+    ],
+    "validation": [
+        "All enabled methods (except Cash) must have a valid active bank account selected before saving."
+    ],
+    "warnings": [
+        "Misconfiguring bank accounts for multiple methods can result in settlements going to the wrong accounts."
+    ],
+    "notes": [
+        "The system allows mapping different bank accounts to different payment methods, or the same account to multiple methods."
+    ],
+    "faq": [
+        {
+            "question": "Can I offer Cash, Cheque, and UPI at the same time?",
+            "answer": "Yes, you can configure multiple payment methods simultaneously."
+        },
+        {
+            "question": "Can I map UPI and Cheque to the same bank account?",
+            "answer": "Yes, you can select the same active school bank account for both."
+        },
+        {
+            "question": "Do I need to map a bank account for every method?",
+            "answer": "You must map a bank account for Cheque, UPI, and PDC. Cash does not require one."
+        },
+        {
+            "question": "Who can manage these multiple configurations?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "What happens if I forget to map a bank account for UPI?",
+            "answer": "The system will require you to map it before allowing you to save the configuration."
+        },
+        {
+            "question": "Are these payment methods applied school-wide?",
+            "answer": "Yes, these configurations apply across the entire Fee Management system."
+        },
+        {
+            "question": "How are multiple payment methods displayed during collection?",
+            "answer": "They are shown as options in a dropdown or selection list during student fee collection."
+        },
+        {
+            "question": "Is PDC supported alongside regular Cheque?",
+            "answer": "Yes, PDC is supported as an independent payment method."
+        },
+        {
+            "question": "Can I turn off just one method later?",
+            "answer": "Yes, you can easily disable a single payment method without affecting the others."
+        },
+        {
+            "question": "Why is the bank account dropdown empty for one of the methods?",
+            "answer": "Ensure that there are active bank accounts available in the system."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save the overall configuration.",
+            "solution": "Ensure that every enabled method (except Cash) has a bank account linked."
+        }
+    ],
+    "related_actions": [
+        "Enable Payment Method",
+        "Link Bank Account"
+    ]
+}

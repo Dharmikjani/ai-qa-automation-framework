@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.trustee.view",
+  "module": "Complete School Information",
+  "feature": "Trustee Information",
+  "action": "View Trustee Information",
+  "summary": "View the trustee information associated with the school, including the trustee's profile and contact details.",
+  "purpose": "Allows users to view the trustee information maintained for the school without making any modifications.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Trustee Information.",
+    "The school profile must already exist.",
+    "Trustee Information must be configured.",
+    "A School master Admin can view the complete Trustee Information.",
+    "An Authorized Admin Staff member can view the Trustee Information according to their assigned permissions.",
+    "Teachers can view the Trustee Information.",
+    "Students can view the Trustee Information.",
+    "Parents can view the Trustee Information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trustee Information",
+      "description": "Select the Trustee Information section."
+    },
+    {
+      "step": 3,
+      "title": "View Trustee Details",
+      "description": "Review the available trustee details such as trustee name, designation, contact information, address, and other configured information."
+    },
+    {
+      "step": 4,
+      "title": "Review Information",
+      "description": "Verify the displayed Trustee Information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Trustee Information.",
+    "The school profile must exist.",
+    "Only the latest saved Trustee Information should be displayed.",
+    "Viewing Trustee Information does not modify any records."
+  ],
+  "warnings": [
+    "Trustee Information is displayed in read-only mode.",
+    "Only configured Trustee Information is displayed.",
+    "Users cannot edit Trustee Information from this screen.",
+    "Viewing Trustee Information does not update any records."
+  ],
+  "notes": [
+    "Trustee Information displays the configured details of the trustee associated with the school.",
+    "The displayed information reflects the latest saved configuration.",
+    "Only authorized users can edit Trustee Information through the appropriate management screens.",
+    "Students and Parents have view-only access.",
+    "Viewing Trustee Information is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Trustee Information?",
+      "answer": "Trustee Information displays the details of the trustee associated with the school."
+    },
+    {
+      "question": "Who can view Trustee Information?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Trustee Information."
+    },
+    {
+      "question": "What details are available in Trustee Information?",
+      "answer": "The section displays the trustee's configured details such as name, designation, contact information, address, and other available information."
+    },
+    {
+      "question": "Can I edit Trustee Information from this page?",
+      "answer": "No. Trustee Information is available in read-only mode."
+    },
+    {
+      "question": "Can I view the trustee's contact information?",
+      "answer": "Yes. Configured contact details are displayed."
+    },
+    {
+      "question": "Can I view the trustee's designation?",
+      "answer": "Yes. The trustee's designation is displayed if configured."
+    },
+    {
+      "question": "Why are some trustee details missing?",
+      "answer": "Only configured Trustee Information is displayed."
+    },
+    {
+      "question": "Does Trustee Information update automatically?",
+      "answer": "Yes. The displayed information reflects the latest saved configuration."
+    },
+    {
+      "question": "Does viewing Trustee Information modify any records?",
+      "answer": "No. Viewing Trustee Information is a read-only operation."
+    },
+    {
+      "question": "Can I print or download Trustee Information?",
+      "answer": "The availability of print or download options depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin view complete Trustee Information?",
+      "answer": "Yes. School Master Admin can view the complete Trustee Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Trustee Information?",
+      "answer": "Yes. Authorized Admin Staff can view Trustee Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Trustee Information?",
+      "answer": "Yes. Teachers have view access to Trustee Information."
+    },
+    {
+      "question": "Can Students view Trustee Information?",
+      "answer": "Yes. Students have view-only access to Trustee Information."
+    },
+    {
+      "question": "Can Parents view Trustee Information?",
+      "answer": "Yes. Parents have view-only access to Trustee Information."
+    },
+    {
+      "question": "Where can I find the trustee details associated with the school?",
+      "answer": "The trustee details are available in the Trustee Information section of the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Trustee Information is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to access the Complete School Information module."
+    },
+    {
+      "issue": "Some trustee details are missing.",
+      "solution": "Only configured Trustee Information is displayed."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page to load the latest saved Trustee Information."
+    },
+    {
+      "issue": "Unable to access Trustee Information.",
+      "solution": "Verify that your account has permission to view Complete School Information."
+    },
+    {
+      "issue": "Trustee Information is incomplete.",
+      "solution": "Complete the missing Trustee Information through the appropriate management screens."
+    }
+  ],
+  "related_actions": [
+    "Add Trustee Information",
+    "Edit Trustee Information",
+    "View Trust Information",
+    "View Complete School Information",
+    "View Profile Completion Progress",
+    "View School Information"
+  ]
+}

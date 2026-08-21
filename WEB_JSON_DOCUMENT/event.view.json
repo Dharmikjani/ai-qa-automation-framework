@@ -1,0 +1,103 @@
+{
+    "application": "WEB_APP",
+    "code": "event.view",
+    "module": "Event",
+    "feature": "Event Management",
+    "action": "View Event",
+    "summary": "View details of school events in planners, custom calendars, and upcoming schedules.",
+    "purpose": "Enables all school associated users (including students, parents, teachers, and staff) to stay informed about scheduled school activities, dates, and times.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Students",
+        "Parents"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the school portal."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Planner or Calendar",
+            "description": "Navigate to the Planner, Custom Calendar, or Upcoming Schedules screen from the user dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Select Event",
+            "description": "Browse active schedules and click on the desired event to open and view details."
+        }
+    ],
+    "validation": [
+        "The event must be active and marked as visible to the user's role."
+    ],
+    "warnings": [
+        "Viewing is a read-only operation.",
+        "Verify your device timezone to ensure event start and end times display accurately."
+    ],
+    "notes": [
+        "Created, updated, activated, and deactivated events are reflected correctly in the calendar and planners for all school users."
+    ],
+    "faq": [
+        {
+            "question": "Who can view school events?",
+            "answer": "All school associated users including Students, Parents, Teachers, and Staff can view events."
+        },
+        {
+            "question": "Where can I see scheduled events?",
+            "answer": "Events are displayed in the Planner, Custom Calendar, and Upcoming Schedules screens."
+        },
+        {
+            "question": "Can Students and Parents edit event details?",
+            "answer": "No, viewing is a read-only action. Editing is restricted to authorized school personnel."
+        },
+        {
+            "question": "Why is my calendar empty?",
+            "answer": "Ensure you are connected to the network, and verify if any events have been scheduled for your batch/division."
+        },
+        {
+            "question": "Will updated events show automatically?",
+            "answer": "Yes, updated events are refreshed and updated dynamically in the calendar views."
+        },
+        {
+            "question": "How are deactivated events handled?",
+            "answer": "Deactivated events are automatically hidden from all user calendars and upcoming schedules."
+        },
+        {
+            "question": "Is there a search filter for events?",
+            "answer": "Yes, calendar screens usually allow filtering by week, month, or category."
+        },
+        {
+            "question": "Do I need special permissions to view events?",
+            "answer": "No, all registered students, parents, and school staff can view active events."
+        },
+        {
+            "question": "Can I download the event calendar?",
+            "answer": "Depending on portal features, you may be able to sync the calendar with your personal devices."
+        },
+        {
+            "question": "What details are visible when viewing an event?",
+            "answer": "The Event Name, Start Date, Start Time, and End Time details are displayed."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Event is not showing on the student calendar.",
+            "solution": "Ensure that the event was created successfully by administrators and that it is active."
+        },
+        {
+            "issue": "Times displayed for events seem incorrect.",
+            "solution": "Check your device timezone settings and verify that the school's timezone matches."
+        },
+        {
+            "issue": "Unable to access the calendar screen.",
+            "solution": "Refresh your browser page, or log out and log back in to renew your session."
+        }
+    ],
+    "related_actions": [
+        "Create Event",
+        "Edit Event",
+        "Delete Event"
+    ]
+}

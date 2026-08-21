@@ -1,0 +1,137 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.service.view",
+    "module": "Service Fees",
+    "feature": "Fee Structure Management",
+    "action": "View Service Fee Structure",
+    "summary": "View configured service fee structures, required/optional settings, gender exemptions, caste rules, and installment schedules for different standards.",
+    "purpose": "Provides authorized school users and students/parents with details on service fees, required vs optional statuses, installment due dates, and applicable amounts.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Student",
+        "Parent"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the school portal.",
+        "A Teacher can view fee structures only for the standards assigned to them.",
+        "A Class Teacher can view fee structures only for the division/batches assigned to them.",
+        "Students and Parents can view only the fee structures applicable to their specific class and profile."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Fees Module",
+            "description": "Navigate to the Service Fees or Bill section on your dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Select Standard/Filters",
+            "description": "If administrative staff, filter by Standard, Category, or Academic Year. Students and Parents will see their pre-filtered active bills automatically."
+        },
+        {
+            "step": 3,
+            "title": "View Fee Details",
+            "description": "Review the details of fee types, required/non-required classifications, category/caste amounts, installment distributions, and due dates."
+        }
+    ],
+    "validation": [
+        "Only active fee structures for the selected academic year are displayed.",
+        "Students and parents are restricted to viewing only their own applicable fees."
+    ],
+    "warnings": [
+        "Viewing is a read-only action. Any modifications must be done via the Edit Service Fee Structure action."
+    ],
+    "notes": [
+        "Terms amount is shown according to the student's Category/Caste configuration.",
+        "If 'Not Applicable for Girls' is active, female student profiles will not display this fee.",
+        "Required fees are automatically mapped to students, whereas Non-Required optional fees are mapped manually in the Assign Service Fees module."
+    ],
+    "faq": [
+        {
+            "question": "Who can view service fee structures?",
+            "answer": "Admins, Teachers, Staff, and also Students and Parents for their own applicable fees."
+        },
+        {
+            "question": "Can I see installment due dates here?",
+            "answer": "Yes, all configured installment due dates and amounts are visible."
+        },
+        {
+            "question": "Why is a fee not showing for a female student?",
+            "answer": "The fee may have 'Not Applicable for Girls' enabled, which automatically excludes them."
+        },
+        {
+            "question": "Are category-wise fee details visible?",
+            "answer": "Yes, the view displays the correct amount mapped to your specific caste/category combination."
+        },
+        {
+            "question": "Can I make a payment from the view fee screen?",
+            "answer": "Yes, if payment gateways are integrated, you can proceed to pay from the bill view."
+        },
+        {
+            "question": "How are installments shown?",
+            "answer": "They are listed sequentially with their respective amounts and due dates."
+        },
+        {
+            "question": "Can I view fees for past academic years?",
+            "answer": "Yes, by changing the Academic Year filter in the view parameters."
+        },
+        {
+            "question": "Do Class Teachers have standard view limits?",
+            "answer": "Yes. Class Teachers can view fee structures only for the division/batches assigned to them."
+        },
+        {
+            "question": "Is the results display updated in real-time?",
+            "answer": "Yes, any changes made to the structures are reflected instantly in the view."
+        },
+        {
+            "question": "Can Students see the total school fee collections?",
+            "answer": "No. Students and Parents can only view their own individual fee requirements."
+        },
+        {
+            "question": "What does terms amount show?",
+            "answer": "It shows the installment-wise breakdown of the total fee due."
+        },
+        {
+            "question": "Why is the fee type dropdown empty?",
+            "answer": "There may be no active fee structures configured for the selected standard."
+        },
+        {
+            "question": "Do Parents see the same details as Students?",
+            "answer": "Yes, parents view the same active bills and due dates configured for their child."
+        },
+        {
+            "question": "Can I export my fee schedule?",
+            "answer": "Depending on system UI options, you can print or download the fee schedule details."
+        },
+        {
+            "question": "How are caste discounts displayed?",
+            "answer": "Discounts are applied directly, showing the adjusted amount configured for that caste category."
+        },
+        {
+            "question": "Are optional/Non-Required fees visible in my dashboard?",
+            "answer": "Students and Parents only view optional fees that have been manually assigned to them via the Assign Service Fees module."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "My fee amount seems incorrect.",
+            "solution": "Verify that your profile caste and category are updated correctly in the student registration details."
+        },
+        {
+            "issue": "A student cannot see their fee details.",
+            "solution": "Verify that the fee structure has been published for their standard and academic year."
+        },
+        {
+            "issue": "Optional fee is not showing on student profile.",
+            "solution": "Verify that the optional service fee was successfully assigned to the student in the Assign Service Fees module."
+        }
+    ],
+    "related_actions": [
+        "Create Service Fee Structure",
+        "Edit Service Fee Structure",
+        "Delete Service Fee Structure"
+    ]
+}

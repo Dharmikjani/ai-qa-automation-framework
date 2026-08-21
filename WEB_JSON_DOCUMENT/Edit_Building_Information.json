@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.building.edit",
+  "module": "Complete School Information",
+  "feature": "Building Information",
+  "action": "Edit Building Information",
+  "summary": "Update the building information associated with the school, including infrastructure and building-related details.",
+  "purpose": "Allows authorized users to modify the existing building information so that accurate and up-to-date infrastructure details are maintained throughout the Complete School Information module.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to edit Building Information.",
+    "The school profile must already exist.",
+    "Building Information must already be available.",
+    "A School master Admin can manage the complete Building Information.",
+    "An Authorized Admin Staff member can manage the Building Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Building Information",
+      "description": "Select the Building Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Edit",
+      "description": "Click the Edit option to modify the existing Building Information."
+    },
+    {
+      "step": 4,
+      "title": "Update Building Information",
+      "description": "Modify the required building details such as infrastructure information, facilities, address, and other available fields."
+    },
+    {
+      "step": 5,
+      "title": "Review Changes",
+      "description": "Verify the updated Building Information before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the Building Information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit Building Information.",
+    "Required building information must be completed before saving.",
+    "The updated information must be valid.",
+    "The changes should be saved successfully."
+  ],
+  "warnings": [
+    "Updating Building Information affects the information displayed throughout the application.",
+    "Review all updated building information carefully before saving.",
+    "Only authorized users can edit Building Information.",
+    "Changes become effective after they are successfully saved."
+  ],
+  "notes": [
+    "Building Information can be updated whenever authorized users need to maintain infrastructure records.",
+    "The latest saved Building Information is displayed throughout the application.",
+    "Only authorized users can edit Building Information.",
+    "Changes are reflected in the Complete School Information module after saving.",
+    "Profile Completion Progress may be updated after successful changes."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Building Information?",
+      "answer": "It allows authorized users to update the existing building and infrastructure information associated with the school."
+    },
+    {
+      "question": "Who can edit Building Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can edit Building Information."
+    },
+    {
+      "question": "What information can be updated?",
+      "answer": "Users can update infrastructure details, building information, facilities, address, and other available building details."
+    },
+    {
+      "question": "Can I update infrastructure information?",
+      "answer": "Yes. Authorized users can update the school's infrastructure information."
+    },
+    {
+      "question": "Can I update building facilities?",
+      "answer": "Yes. Building facilities can be updated if required."
+    },
+    {
+      "question": "Are all fields editable?",
+      "answer": "Only editable fields configured by the system can be modified."
+    },
+    {
+      "question": "When do the changes become visible?",
+      "answer": "The updated Building Information becomes available after it is successfully saved."
+    },
+    {
+      "question": "Does editing Building Information update Profile Completion Progress?",
+      "answer": "Yes. The profile completion status may change if pending information is completed."
+    },
+    {
+      "question": "Can I cancel my changes before saving?",
+      "answer": "Yes. Users can discard unsaved changes before saving."
+    },
+    {
+      "question": "Does editing Building Information affect other modules?",
+      "answer": "Yes. Updated Building Information is reflected wherever building details are displayed."
+    },
+    {
+      "question": "Can School Master Admin edit Building Information?",
+      "answer": "Yes. School Master Admin has full permission to edit Building Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit Building Information?",
+      "answer": "Yes. Authorized Admin Staff can edit Building Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers edit Building Information?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students edit Building Information?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents edit Building Information?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after Building Information is updated?",
+      "answer": "The latest Building Information is saved and displayed throughout the application wherever building details are used."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save Building Information.",
+      "solution": "Verify that all required fields have been completed and contain valid information."
+    },
+    {
+      "issue": "Edit option is not available.",
+      "solution": "Verify that your account has permission to edit Building Information."
+    },
+    {
+      "issue": "Updated Building Information is not displayed.",
+      "solution": "Refresh the page after successfully saving the changes."
+    },
+    {
+      "issue": "Access denied while editing Building Information.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some fields cannot be edited.",
+      "solution": "Only fields configured as editable by the system can be modified."
+    }
+  ],
+  "related_actions": [
+    "View Building Information",
+    "Add Building Information",
+    "View Complete School Information",
+    "View School Information",
+    "View Trust Information",
+    "View Profile Completion Progress"
+  ]
+}

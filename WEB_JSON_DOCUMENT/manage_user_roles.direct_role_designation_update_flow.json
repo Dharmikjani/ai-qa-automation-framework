@@ -1,0 +1,217 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.direct_role_designation_update_flow",
+    "module": "Manage User Roles",
+    "feature": "Role & Designation Update",
+    "action": "Direct Role & Designation Update Flow",
+    "summary": "Allows authorized administrators to immediately apply role and designation changes when approval workflow is not required.",
+    "purpose": "Provides a faster update process for user access and responsibilities when institute approval settings allow direct updates.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with Role Update Permission",
+        "Users with Designation Assign Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Required update permission must be available.",
+        "Approval workflow must be disabled or not required.",
+        "Target user must exist.",
+        "Valid role/designation data must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Role Update Permission Available",
+            "result": "User can update user role directly."
+        },
+        {
+            "condition": "Designation Assign Permission Available",
+            "result": "User can update designation directly."
+        },
+        {
+            "condition": "Approval Required",
+            "result": "Direct update is not allowed and approval flow is triggered."
+        }
+    ],
+    "direct_update_conditions": [
+        {
+            "condition": "Approval Workflow Disabled",
+            "result": "Changes are applied immediately."
+        },
+        {
+            "condition": "Approval Workflow Not Configured",
+            "result": "Changes are applied directly after validation."
+        },
+        {
+            "condition": "Approval Workflow Enabled",
+            "result": "Request is sent through approval workflow."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage User Roles",
+            "description": "Administrator opens the Manage User Roles module."
+        },
+        {
+            "step": 2,
+            "title": "Select User Type",
+            "description": "Administrator selects required user category."
+        },
+        {
+            "step": 3,
+            "title": "Select User",
+            "description": "Administrator selects the user whose role/designation needs update."
+        },
+        {
+            "step": 4,
+            "title": "Open Change Role Option",
+            "description": "Administrator opens role and designation update action."
+        },
+        {
+            "step": 5,
+            "title": "Select New Role or Designation",
+            "description": "Administrator selects required role or designation."
+        },
+        {
+            "step": 6,
+            "title": "Submit Update",
+            "description": "Administrator submits the changes."
+        },
+        {
+            "step": 7,
+            "title": "Validate Request",
+            "description": "System validates permissions and selected values."
+        },
+        {
+            "step": 8,
+            "title": "Apply Changes",
+            "description": "System updates user role/designation immediately."
+        }
+    ],
+    "role_update_process": [
+        {
+            "action": "Change Role",
+            "result": "User receives updated access according to new role."
+        },
+        {
+            "action": "Update Permissions",
+            "result": "Available modules and features update automatically."
+        }
+    ],
+    "designation_update_process": [
+        {
+            "action": "Change Designation",
+            "result": "User responsibility information is updated."
+        },
+        {
+            "action": "Refresh User Profile",
+            "result": "Updated designation is displayed."
+        }
+    ],
+    "immediate_update_impact": [
+        {
+            "impact": "Module Access",
+            "description": "User module visibility changes based on assigned role."
+        },
+        {
+            "impact": "Feature Access",
+            "description": "Available actions update according to permissions."
+        },
+        {
+            "impact": "Designation Display",
+            "description": "Updated responsibility appears across the system."
+        }
+    ],
+    "validation": [
+        "User must have required permissions.",
+        "Selected role must be valid.",
+        "Selected designation must match User Type.",
+        "Approval check must be completed before direct update.",
+        "Changes should reflect immediately after successful update.",
+        "User access should update according to new role permissions."
+    ],
+    "warnings": [
+        "Direct updates should not bypass enabled approval workflow.",
+        "Unauthorized users cannot update roles or designations.",
+        "Incorrect role assignment may provide unwanted access.",
+        "Designation should not be assigned to unsupported User Type."
+    ],
+    "notes": [
+        "Direct update flow is used when approval is not required.",
+        "Role changes affect user permissions and module access.",
+        "Designation changes update user responsibility information.",
+        "All updates remain permission controlled.",
+        "Approval workflow takes priority when enabled."
+    ],
+    "faq": [
+        {
+            "question": "What is Direct Role & Designation Update Flow?",
+            "answer": "It allows authorized users to immediately update roles and designations without approval."
+        },
+        {
+            "question": "When are direct updates applied?",
+            "answer": "Direct updates are applied when approval workflow is disabled or not required."
+        },
+        {
+            "question": "Who can perform direct role updates?",
+            "answer": "Users with Role Update Permission can perform direct role updates."
+        },
+        {
+            "question": "Who can perform direct designation updates?",
+            "answer": "Users with Designation Assign Permission can update designations."
+        },
+        {
+            "question": "Do direct role changes update permissions immediately?",
+            "answer": "Yes, user access updates after successful role change."
+        },
+        {
+            "question": "Can direct update bypass approval settings?",
+            "answer": "No, enabled approval workflow must be followed."
+        },
+        {
+            "question": "Does designation change affect permissions?",
+            "answer": "No, designation defines responsibility while role controls permissions."
+        },
+        {
+            "question": "Can users update roles without permission?",
+            "answer": "No, permission validation is required."
+        },
+        {
+            "question": "Why was my update sent for approval?",
+            "answer": "Approval workflow is enabled for the selected change."
+        },
+        {
+            "question": "Why is user access not updated?",
+            "answer": "Verify successful role update and permission refresh."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Direct update option is unavailable.",
+            "solution": "Verify update permissions and approval workflow settings."
+        },
+        {
+            "issue": "Role updated but access not changed.",
+            "solution": "Verify role-permission mapping and user session refresh."
+        },
+        {
+            "issue": "Designation update failed.",
+            "solution": "Verify designation availability and User Type mapping."
+        },
+        {
+            "issue": "Approval request created instead of direct update.",
+            "solution": "Check approval workflow configuration."
+        },
+        {
+            "issue": "Unauthorized user updated role.",
+            "solution": "Review Role Update Permission settings."
+        }
+    ],
+    "related_actions": [
+        "Change User Role",
+        "Assign Designation",
+        "Approval Based Role & Designation Update",
+        "Permission Based Access",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

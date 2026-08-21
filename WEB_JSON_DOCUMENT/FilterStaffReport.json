@@ -1,0 +1,138 @@
+{
+  "application": "WEB_APP",
+  "code": "staff_report.filter",
+  "module": "Staff Report",
+  "feature": "Staff Report",
+  "action": "Filter Staff Report",
+  "summary": "Filter the staff report using multiple criteria to display only the required teaching or administrative staff records.",
+  "purpose": "Allows authorized users to refine staff reports by applying one or more filters such as User Type, Academic Hierarchy, Gender, Social Category, Religion, Staff Status, and Designation, enabling faster analysis and easier access to relevant staff information.",
+  "who_can_use": ["School master Admin", "Authorized Staff"],
+  "pre_conditions": [
+    "The user must have permission to view staff reports.",
+    "Staff records must exist in the system.",
+    "The report filters must be available.",
+    "If Teacher is selected as the User Type, the academic hierarchy should exist.",
+    "The user must have access to the selected report filters."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Staff Report",
+      "description": "Navigate to the Reports section and open the Staff Report page."
+    },
+    {
+      "step": 2,
+      "title": "Select User Type",
+      "description": "Choose either Teacher or Admin Staff as the User Type."
+    },
+    {
+      "step": 3,
+      "title": "Apply Required Filters",
+      "description": "Select one or more filters such as Section, Stream, Standard, Division, Gender, Social Category, Religion, Staff Status, and Designation."
+    },
+    {
+      "step": 4,
+      "title": "Generate Filtered Report",
+      "description": "Click the Generate Report button to display staff records matching the selected filters."
+    },
+    {
+      "step": 5,
+      "title": "Review Filtered Results",
+      "description": "Verify that the displayed staff records match the selected filter criteria."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access staff reports.",
+    "User Type must be selected.",
+    "Teacher supports academic hierarchy filters.",
+    "Admin Staff does not support academic hierarchy filters.",
+    "Only valid filter values can be selected.",
+    "The report displays only records matching the selected filters."
+  ],
+  "warnings": [
+    "Applying multiple filters may significantly reduce the number of displayed records.",
+    "Academic hierarchy filters are available only for Teacher reports.",
+    "Verify the selected filters before generating the report.",
+    "Changing any filter requires regenerating the report."
+  ],
+  "notes": [
+    "Multiple filters can be applied simultaneously.",
+    "Filters help generate more specific staff reports.",
+    "The generated report reflects the currently selected filter combination.",
+    "Filtered reports support sorting, pagination, and PDF export."
+  ],
+  "faq": [
+    {
+      "question": "What is Filter Staff Report?",
+      "answer": "It allows users to generate staff reports using one or more filtering criteria."
+    },
+    {
+      "question": "Which filters are available?",
+      "answer": "User Type, Section, Stream, Standard, Division, Gender, Social Category, Religion, Staff Status, and Designation."
+    },
+    {
+      "question": "Can I apply multiple filters together?",
+      "answer": "Yes. Multiple filters can be applied simultaneously."
+    },
+    {
+      "question": "Is User Type mandatory?",
+      "answer": "Yes. The report is generated based on the selected User Type."
+    },
+    {
+      "question": "Why are Section, Stream, Standard, and Division filters hidden?",
+      "answer": "These filters are available only when Teacher is selected as the User Type."
+    },
+    {
+      "question": "Can I filter by Staff Status?",
+      "answer": "Yes. Reports can be filtered using Accepted, Pending, Left, or Archive staff statuses."
+    },
+    {
+      "question": "Can I filter by Designation?",
+      "answer": "Yes. Designation is one of the available report filters."
+    },
+    {
+      "question": "Can I filter reports by Gender or Religion?",
+      "answer": "Yes. Both Gender and Religion are available report filters."
+    },
+    {
+      "question": "What happens after applying filters?",
+      "answer": "The system displays only staff records matching the selected filter criteria."
+    },
+    {
+      "question": "Can I change filters after generating the report?",
+      "answer": "Yes. Modify the required filters and generate the report again."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No staff records are displayed.",
+      "solution": "Verify that the selected filters match existing staff records."
+    },
+    {
+      "issue": "Academic hierarchy filters are missing.",
+      "solution": "Select Teacher as the User Type to display academic hierarchy filters."
+    },
+    {
+      "issue": "The generated report contains unexpected records.",
+      "solution": "Review the selected filters and regenerate the report."
+    },
+    {
+      "issue": "Unable to apply report filters.",
+      "solution": "Verify that your account has permission to access Staff Reports."
+    },
+    {
+      "issue": "Required filter values are unavailable.",
+      "solution": "Ensure the corresponding master data exists and is active."
+    }
+  ],
+  "related_actions": [
+    "Generate Staff Report",
+    "View Staff Report",
+    "Reset Staff Report Filters",
+    "Sort Staff Report",
+    "Export Staff Report",
+    "View User Type Information",
+    "View Staff Status Information",
+    "View Staff Report Details"
+  ]
+}

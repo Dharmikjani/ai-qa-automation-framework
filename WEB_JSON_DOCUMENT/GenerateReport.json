@@ -1,0 +1,125 @@
+{
+  "application": "WEB_APP",
+  "code": "reports.generate",
+  "module": "Reports",
+  "feature": "Report Filters",
+  "action": "Generate Report",
+  "summary": "Generate fee reports by applying the required filters and display the matching records in a tabular format.",
+  "purpose": "Allows authorized users to generate fee-related reports using available filters to analyze fee collections and pending dues efficiently.",
+  "who_can_use": ["School master Admin", "Authorized Staff", "Fee Collector"],
+  "pre_conditions": [
+    "The user must have permission to view reports.",
+    "Report data must be available in the system.",
+    "The academic year must be active."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Reports Module",
+      "description": "Navigate to the Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select Report",
+      "description": "Choose either the Fee Collection Report or Pending Till Today Report."
+    },
+    {
+      "step": 3,
+      "title": "Apply Filters",
+      "description": "Select the required filters such as Date Range, Payment Method, Standard, Division, and Fee Name based on the selected report."
+    },
+    {
+      "step": 4,
+      "title": "Click Generate Report",
+      "description": "Click the Generate Report button to retrieve the filtered data."
+    },
+    {
+      "step": 5,
+      "title": "View Report",
+      "description": "Review the generated report displayed in the table."
+    },
+    {
+      "step": 6,
+      "title": "Analyze Results",
+      "description": "Sort the records or proceed with exporting the report if required."
+    }
+  ],
+  "validation": [
+    "The user must have permission to generate reports.",
+    "Selected filter values must be valid.",
+    "The selected Standard and Division must exist.",
+    "The selected Date Range must be valid."
+  ],
+  "warnings": [
+    "Applying incorrect filters may result in incomplete report data.",
+    "The generated report displays only records matching the selected filters.",
+    "Large datasets may take additional time to load."
+  ],
+  "notes": [
+    "Different reports support different filter combinations.",
+    "Reports are generated using the latest available data.",
+    "Generated reports can be exported as a PDF if the user has export permission."
+  ],
+  "faq": [
+    {
+      "question": "What is Generate Report?",
+      "answer": "It generates a report based on the selected filters."
+    },
+    {
+      "question": "Who can generate reports?",
+      "answer": "School Master Admins, Authorized Staff, and Fee Collectors with the required permissions."
+    },
+    {
+      "question": "Which reports can be generated?",
+      "answer": "Fee Collection Report and Pending Till Today Report."
+    },
+    {
+      "question": "Can I apply multiple filters?",
+      "answer": "Yes. Multiple filters can be applied before generating the report."
+    },
+    {
+      "question": "Can I generate a report without selecting filters?",
+      "answer": "Yes. The system displays all available records when filters are not mandatory."
+    },
+    {
+      "question": "Can I filter by Standard and Division?",
+      "answer": "Yes. Standard and Division filters are available where applicable."
+    },
+    {
+      "question": "Can I filter by Fee Name?",
+      "answer": "Yes. Fee Name can be selected as a filter."
+    },
+    {
+      "question": "Can I sort the generated report?",
+      "answer": "Yes. Available sorting options depend on the selected report."
+    },
+    {
+      "question": "Can I export the generated report?",
+      "answer": "Yes. Generated reports can be exported as a PDF."
+    },
+    {
+      "question": "Does generating a report modify any data?",
+      "answer": "No. Report generation is a read-only operation."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No records are displayed.",
+      "solution": "Verify the selected filters and generate the report again."
+    },
+    {
+      "issue": "Unable to generate the report.",
+      "solution": "Confirm that your account has permission and that report data is available."
+    },
+    {
+      "issue": "The report contains unexpected results.",
+      "solution": "Review the selected filters and regenerate the report."
+    }
+  ],
+  "related_actions": [
+    "View Fee Collection Report",
+    "View Pending Till Today Report",
+    "Reset Report Filters",
+    "Export Report"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.validate",
+  "module": "Complete School Information",
+  "feature": "School Information",
+  "action": "Validate School Information",
+  "summary": "Validate the complete school information to ensure all mandatory details are complete, accurate, and ready for publishing or operational use.",
+  "purpose": "Allows authorized users to verify that all required school profile sections have valid information, identify missing or invalid data, and ensure the school profile meets the required validation criteria.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to validate School Information.",
+    "The school profile must already exist.",
+    "At least one School Information section must be available.",
+    "A School master Admin can validate the complete School Information.",
+    "An Authorized Admin Staff member can validate School Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Click Validate",
+      "description": "Select the Validate School Information option."
+    },
+    {
+      "step": 3,
+      "title": "Run Validation",
+      "description": "The system checks all configured school information against the required validation rules."
+    },
+    {
+      "step": 4,
+      "title": "Review Validation Results",
+      "description": "Review validation messages, missing information, invalid entries, warnings, and successful validations."
+    },
+    {
+      "step": 5,
+      "title": "Correct Validation Issues",
+      "description": "Update the identified school information where required."
+    },
+    {
+      "step": 6,
+      "title": "Revalidate Information",
+      "description": "Run validation again until all required validation checks are successfully completed."
+    }
+  ],
+  "validation": [
+    "The user must have permission to validate School Information.",
+    "The school profile must exist.",
+    "Mandatory school information must be completed.",
+    "Configured validation rules must be satisfied.",
+    "Validation results should accurately identify missing or invalid information."
+  ],
+  "warnings": [
+    "Incomplete School Information may prevent profile completion or publishing.",
+    "Invalid information should be corrected before proceeding.",
+    "Only authorized users can perform School Information validation.",
+    "Validation does not automatically modify or save School Information."
+  ],
+  "notes": [
+    "Validation checks all configured School Information sections.",
+    "Validation identifies missing mandatory fields and invalid information.",
+    "Users should resolve all validation errors before publishing or finalizing the school profile.",
+    "Validation can be performed multiple times whenever information is updated.",
+    "Validation is a verification process and does not modify existing records."
+  ],
+  "faq": [
+    {
+      "question": "What is Validate School Information?",
+      "answer": "It verifies that the school's information is complete, valid, and satisfies all required validation rules."
+    },
+    {
+      "question": "Who can validate School Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can validate School Information."
+    },
+    {
+      "question": "What does validation check?",
+      "answer": "Validation checks mandatory fields, configured information, data completeness, and other system validation rules."
+    },
+    {
+      "question": "Does validation modify School Information?",
+      "answer": "No. Validation only checks the information and reports any issues."
+    },
+    {
+      "question": "Can I validate incomplete School Information?",
+      "answer": "Yes. The system reports any missing or invalid information that requires attention."
+    },
+    {
+      "question": "Can I validate multiple times?",
+      "answer": "Yes. Validation can be performed whenever School Information is updated."
+    },
+    {
+      "question": "What happens if validation fails?",
+      "answer": "The system displays validation errors or warnings that should be corrected before continuing."
+    },
+    {
+      "question": "Can I correct errors after validation?",
+      "answer": "Yes. Authorized users can update the information and run validation again."
+    },
+    {
+      "question": "Does validation improve Profile Completion?",
+      "answer": "Validation itself does not improve Profile Completion, but correcting identified issues may increase the completion percentage."
+    },
+    {
+      "question": "Can validation identify missing sections?",
+      "answer": "Yes. The validation process identifies missing mandatory information and incomplete sections."
+    },
+    {
+      "question": "Can School Master Admin validate School Information?",
+      "answer": "Yes. School Master Admin has full permission to validate School Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff validate School Information?",
+      "answer": "Yes. Authorized Admin Staff can validate School Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers validate School Information?",
+      "answer": "No. Teachers do not have permission to validate complete School Information."
+    },
+    {
+      "question": "Can Students validate School Information?",
+      "answer": "No. Students do not have permission to validate complete School Information."
+    },
+    {
+      "question": "Can Parents validate School Information?",
+      "answer": "No. Parents do not have permission to validate complete School Information."
+    },
+    {
+      "question": "What happens after successful validation?",
+      "answer": "The School Information satisfies the configured validation rules and is ready for the next configured workflow, such as publishing or profile completion."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Validation cannot be started.",
+      "solution": "Verify that you have permission to validate School Information and that the school profile exists."
+    },
+    {
+      "issue": "Validation reports missing information.",
+      "solution": "Complete the required fields and run validation again."
+    },
+    {
+      "issue": "Validation reports invalid information.",
+      "solution": "Correct the invalid values according to the validation requirements."
+    },
+    {
+      "issue": "Unable to access Validate School Information.",
+      "solution": "Verify that your account has permission to perform validation."
+    },
+    {
+      "issue": "Validation continues to fail after updates.",
+      "solution": "Review all validation messages carefully and ensure every mandatory field satisfies the configured validation rules."
+    }
+  ],
+  "related_actions": [
+    "Preview School Information",
+    "Download School Information",
+    "View Complete School Information",
+    "Edit School Information",
+    "View Profile Completion Progress",
+    "Publish School Information"
+  ]
+}

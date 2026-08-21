@@ -1,0 +1,101 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.type.view",
+    "module": "Classroom",
+    "feature": "Classroom Type Management",
+    "action": "View Classroom Types",
+    "summary": "View the list of configured Room Types available for selection in the Classroom module.",
+    "purpose": "Allows administrators to see available room categories loaded from Type Management and verify active statuses.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access Type Management or Classroom configuration."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Classroom Configuration",
+            "description": "Navigate to the Classroom module and open the classroom settings or creation form."
+        },
+        {
+            "step": 2,
+            "title": "Access Room Type Dropdown",
+            "description": "Open the Room Type selection dropdown list to view all active types."
+        }
+    ],
+    "validation": [
+        "Only Active room types appear in the Room Type dropdown."
+    ],
+    "warnings": [
+        "If a room type is missing from the list, check if it has been marked as inactive in Type Management."
+    ],
+    "notes": [
+        "Administrators can create new room types from Type Management → Holiday Type/Room Type.",
+        "Examples of Room Types: Classroom, Science Lab, Computer Lab, Library, Seminar Hall, Staff Room, Activity Room."
+    ],
+    "faq": [
+        {
+            "question": "What is Classroom Type?",
+            "answer": "It is a classification system for classrooms (e.g. Science Lab, Computer Lab) configured in Type Management."
+        },
+        {
+            "question": "Where are Classroom Types managed?",
+            "answer": "They are managed in the Type Management module."
+        },
+        {
+            "question": "Can I add custom Classroom Types?",
+            "answer": "Yes, new room types can be created in the Type Management module."
+        },
+        {
+            "question": "Why is my Room Type not appearing in the dropdown?",
+            "answer": "Verify that the Room Type is active in the Type Management module."
+        },
+        {
+            "question": "Who can view Classroom Types?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Can I modify existing Classroom Types?",
+            "answer": "Yes, you can rename or update room types from the Type Management module."
+        },
+        {
+            "question": "How are room types used in classrooms?",
+            "answer": "They help organize rooms for correct assignment (e.g., matching a Science lecture to a Science Lab)."
+        },
+        {
+            "question": "What happens if a room type is deactivated?",
+            "answer": "It will no longer appear in the dropdown list for creating new classrooms or editing existing ones."
+        },
+        {
+            "question": "Are there default Room Types in the system?",
+            "answer": "Yes, standard types like Classroom, Library, and Lab are pre-configured."
+        },
+        {
+            "question": "Do room types affect seating capacities?",
+            "answer": "No, room capacity is configured separately for each individual classroom."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Room Type is missing.",
+            "solution": "Go to Type Management and verify that the specific Room Type exists and its status is marked as Active."
+        },
+        {
+            "issue": "Deactivated room type still showing in existing rooms.",
+            "solution": "Active room types only apply to new selection. Existing room configurations preserve the type unless modified."
+        },
+        {
+            "issue": "Cannot edit Room Types from this screen.",
+            "solution": "Navigate to the Type Management module to perform edits on Room Types."
+        }
+    ],
+    "related_actions": [
+        "Configure Room Properties",
+        "Edit Floor & Classrooms",
+        "View Floor & Classroom List"
+    ]
+}

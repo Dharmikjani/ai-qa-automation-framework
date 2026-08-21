@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.academic_information.view",
+  "module": "School Profile",
+  "feature": "Academic Information",
+  "action": "View Academic Information",
+  "summary": "View the school's configured academic structure, including Board of Education, Medium of Instruction, Standards, and Standard-wise Subjects.",
+  "purpose": "Allows users to view the academic structure configured for the school and understand the Board, Medium, Standards, and Subjects currently associated with the school.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to view Academic Information.",
+    "The school's Basic Information must be saved successfully.",
+    "The Board of Education and Medium of Instruction must be configured.",
+    "Academic Information should be configured for the school.",
+    "A School master Admin can view the complete Academic Information.",
+    "An Authorized Admin Staff member can view Academic Information according to their assigned permissions.",
+    "Teachers can view the school's Academic Information.",
+    "Students can view the school's Academic Information.",
+    "Parents can view the school's Academic Information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Academic Information",
+      "description": "Select the Academic Information section."
+    },
+    {
+      "step": 3,
+      "title": "View Academic Structure",
+      "description": "Review the configured Board of Education, Medium of Instruction, Standards, and Standard-wise Subjects."
+    },
+    {
+      "step": 4,
+      "title": "Review Configuration",
+      "description": "Verify that the displayed academic information matches the school's configured academic structure."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Academic Information.",
+    "The school's Basic Information must be configured.",
+    "The displayed Board of Education and Medium of Instruction should match the configured values.",
+    "Only Standards mapped to the configured Board and Medium should be displayed.",
+    "Only Subjects mapped to the selected Standards should be displayed."
+  ],
+  "warnings": [
+    "Academic Information is displayed in read-only mode.",
+    "Only active academic records configured in the Entity Master Module are displayed.",
+    "Board of Education and Medium of Instruction cannot be modified from this screen.",
+    "Viewing Academic Information does not modify the academic configuration."
+  ],
+  "notes": [
+    "Academic Information is retrieved from the active academic hierarchy configured in the Entity Master Module.",
+    "The academic hierarchy follows the structure: Board → Medium → Standard → Subject.",
+    "Only active and valid Board, Medium, Standard, and Subject mappings are displayed.",
+    "The displayed information reflects the current academic configuration of the school.",
+    "Viewing Academic Information is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Academic Information?",
+      "answer": "Academic Information displays the school's configured Board of Education, Medium of Instruction, Standards, and Standard-wise Subjects."
+    },
+    {
+      "question": "Who can view Academic Information?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Academic Information according to their permissions."
+    },
+    {
+      "question": "What information is displayed in Academic Information?",
+      "answer": "The module displays Board of Education, Medium of Instruction, Standards, and Standard-wise Subjects."
+    },
+    {
+      "question": "Where does the Academic Information come from?",
+      "answer": "The academic structure is retrieved from the active records configured in the Entity Master Module."
+    },
+    {
+      "question": "Can I edit Academic Information from this screen?",
+      "answer": "No. Viewing Academic Information is a read-only operation."
+    },
+    {
+      "question": "Can I view the configured Board of Education?",
+      "answer": "Yes. The configured Board of Education is displayed."
+    },
+    {
+      "question": "Can I view the configured Medium of Instruction?",
+      "answer": "Yes. The configured Medium of Instruction is displayed."
+    },
+    {
+      "question": "Can I view all configured Standards?",
+      "answer": "Yes. Standards mapped to the configured Board and Medium are displayed."
+    },
+    {
+      "question": "Can I view Subjects for each Standard?",
+      "answer": "Yes. Standard-wise Subjects are displayed for the configured Standards."
+    },
+    {
+      "question": "Why are some Standards or Subjects not displayed?",
+      "answer": "Only active and valid mappings configured for the selected Board and Medium are displayed."
+    },
+    {
+      "question": "Can School Master Admin view the complete Academic Information?",
+      "answer": "Yes. School Master Admin can view the complete Academic Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Academic Information?",
+      "answer": "Yes. Authorized Admin Staff can view Academic Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Academic Information?",
+      "answer": "Yes. Teachers have view-only access to Academic Information."
+    },
+    {
+      "question": "Can Students view Academic Information?",
+      "answer": "Yes. Students have view-only access to Academic Information."
+    },
+    {
+      "question": "Can Parents view Academic Information?",
+      "answer": "Yes. Parents have view-only access to Academic Information."
+    },
+    {
+      "question": "Does viewing Academic Information change the school's academic configuration?",
+      "answer": "No. Viewing Academic Information only displays the currently configured academic structure."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Academic Information is not displayed.",
+      "solution": "Verify that the school's Basic Information has been saved and the Board of Education and Medium of Instruction have been configured."
+    },
+    {
+      "issue": "Some Standards are missing.",
+      "solution": "Only Standards mapped to the configured Board and Medium are displayed."
+    },
+    {
+      "issue": "Subjects are not displayed.",
+      "solution": "Verify that Subjects are mapped to the selected Standards in the active academic hierarchy."
+    },
+    {
+      "issue": "Academic Information appears outdated.",
+      "solution": "Refresh the page to load the latest configured academic information."
+    },
+    {
+      "issue": "Unable to access Academic Information.",
+      "solution": "Verify that you have permission to access the School Profile module."
+    }
+  ],
+  "related_actions": [
+    "Edit Academic Information",
+    "Configure Board of Education",
+    "Configure Medium of Instruction",
+    "View Board Configuration Status",
+    "View School Profile",
+    "View Basic Information"
+  ]
+}

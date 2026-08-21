@@ -1,0 +1,100 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.floor.delete_rules",
+    "module": "Classroom",
+    "feature": "Floor Deletion",
+    "action": "View Floor Deletion Rules",
+    "summary": "View the business rules and constraints governing the deletion of floors in the school infrastructure.",
+    "purpose": "Informs administrators of system rules that prevent floor deletion when classrooms are present, ensuring data integrity and preventing accidental deletions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to view the classroom management module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Floor Accordion List",
+            "description": "Navigate to the Classroom module to view the configured floors."
+        },
+        {
+            "step": 2,
+            "title": "Check Floor Status",
+            "description": "Observe that floors containing classrooms do not display a Delete icon, while empty floors display the Delete icon."
+        }
+    ],
+    "validation": [
+        "A floor can only be deleted when it contains zero classrooms.",
+        "UI hides the Delete icon automatically if the classroom count is greater than zero."
+    ],
+    "warnings": [
+        "Floor deletion is not permitted until all classrooms have been removed from the target floor."
+    ],
+    "notes": [
+        "These rules prevent orphan classroom records and keep school infrastructure references consistent."
+    ],
+    "faq": [
+        {
+            "question": "What are the rules for deleting a floor?",
+            "answer": "A floor can only be deleted if it contains zero classrooms."
+        },
+        {
+            "question": "Can I bypass the zero classroom rule?",
+            "answer": "No. The system enforces this rule at both the UI level (hiding the Delete icon) and the API level."
+        },
+        {
+            "question": "What happens if a room is inactive?",
+            "answer": "The floor still cannot be deleted. Inactive rooms must be deleted first to make the room count zero."
+        },
+        {
+            "question": "Why does the system prevent deleting floors with rooms?",
+            "answer": "This prevents database inconsistency and invalid mappings in timetables or exam seating schedules."
+        },
+        {
+            "question": "How do I remove classrooms to delete the floor?",
+            "answer": "Edit the floor, delete the classrooms listed under it, save the floor changes, and then delete the floor."
+        },
+        {
+            "question": "Who does this rule apply to?",
+            "answer": "The rule applies to all users (School master Admin, Teacher, Class Teacher, Authorized Staff) trying to delete a floor."
+        },
+        {
+            "question": "Is this rule configured per school?",
+            "answer": "No, it is a global business rule enforced across all school setup instances in the application."
+        },
+        {
+            "question": "Does deactivating a floor exist?",
+            "answer": "No, the system supports floor deletion only. Classrooms can be deactivated individually."
+        },
+        {
+            "question": "What if the Delete icon is missing on an empty floor?",
+            "answer": "Refresh the page or verify that no unsaved classrooms remain in the current session."
+        },
+        {
+            "question": "Does deleting a floor delete classrooms automatically?",
+            "answer": "No, the system prevents automatic cascading deletion of rooms to avoid data loss."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete icon is not visible on a floor I believe is empty.",
+            "solution": "Expand the floor to verify if any classrooms exist. Delete them in edit mode and save first."
+        },
+        {
+            "issue": "The floor deletion API returns an error.",
+            "solution": "Ensure that the classroom count is precisely zero and your account has delete permissions."
+        },
+        {
+            "issue": "Accidentally cleared rooms trying to delete a floor.",
+            "solution": "Ensure you did not click save on empty rooms if you did not intend to delete them permanently."
+        }
+    ],
+    "related_actions": [
+        "Delete Floor",
+        "Edit Floor & Classrooms"
+    ]
+}

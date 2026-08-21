@@ -1,0 +1,131 @@
+{
+    "application": "WEB_APP",
+    "code": "past_year_records.view",
+    "module": "Past Year Records",
+    "feature": "Academic Year Records",
+    "action": "View Past Year Records",
+    "summary": "View past academic performance records and board ranker lists for previous academic years.",
+    "purpose": "Enables authorized staff and administrators to review academic performance records and board rankers for previous academic years, starting from the school's establishment year.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The school establishment year must be configured in the school registration profile to determine the starting academic year.",
+        "The user must be logged in and have permissions to view past year records."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Past Year Records",
+            "description": "Go to the Past Year Records screen from the system navigation menu."
+        },
+        {
+            "step": 2,
+            "title": "Review Accordion List",
+            "description": "Observe the list of past academic years displayed in separate accordions, starting from the school's establishment year up to the previous completed academic year."
+        },
+        {
+            "step": 3,
+            "title": "Expand Academic Year",
+            "description": "Click on a specific academic year accordion to expand it and view details."
+        },
+        {
+            "step": 4,
+            "title": "View Details",
+            "description": "Examine the academic performance records for Standard 10, Standard 12 Science, and Standard 12 General, along with the list of Board Rankers (if available)."
+        }
+    ],
+    "validation": [
+        "The academic year list starts dynamically from the school's configured establishment year."
+    ],
+    "warnings": [
+        "Saved academic records are read-only until an authorized user clicks the Edit button."
+    ],
+    "notes": [
+        "Only one academic year accordion can be edited at any given time.",
+        "Academic years shown are dynamically populated based on the establishment year and the current year."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin view past year records?",
+            "answer": "Yes, School master Admin can view past year records."
+        },
+        {
+            "question": "Can Teacher view past year records?",
+            "answer": "Yes, Teacher can view past year records."
+        },
+        {
+            "question": "Can Class Teacher view past year records?",
+            "answer": "Yes, Class Teacher can view past year records."
+        },
+        {
+            "question": "Can Authorized Staff view past year records?",
+            "answer": "Yes, Authorized Staff can view past year records."
+        },
+        {
+            "question": "Can Students view past year records?",
+            "answer": "No, Students cannot view past year records."
+        },
+        {
+            "question": "Can Parents view past year records?",
+            "answer": "No, Parents cannot view past year records."
+        },
+        {
+            "question": "From which year do the past academic records start?",
+            "answer": "The academic years start from the school's establishment year configured during school registration."
+        },
+        {
+            "question": "How are the past academic years displayed on the screen?",
+            "answer": "Each past academic year is displayed in a separate, collapsible accordion."
+        },
+        {
+            "question": "Can I view multiple academic years' details at once?",
+            "answer": "Yes, you can expand multiple accordions to view their details, but only one academic year can be edited at a time."
+        },
+        {
+            "question": "Which standards are included in the academic performance view?",
+            "answer": "Standard 10, Standard 12 Science, and Standard 12 General are included."
+        },
+        {
+            "question": "What details are displayed under each standard?",
+            "answer": "Total Number of Students, Students Appeared, Passed Students, Failed Students, School Result Percentage, and Board Result Percentage."
+        },
+        {
+            "question": "Is the board result percentage mandatory to be displayed?",
+            "answer": "It is displayed only if Board Result information was entered when the record was saved or edited."
+        },
+        {
+            "question": "Can I print or export past year records from the view screen?",
+            "answer": "Currently, there is no direct export button; the page provides a read-only screen view, though you can use standard browser printing."
+        },
+        {
+            "question": "Does this module show the current active academic year's results?",
+            "answer": "No, this module is strictly designated for past academic years prior to the current active calendar year."
+        },
+        {
+            "question": "What happens to the display if the school establishment year is updated in the profile?",
+            "answer": "The past year records list will dynamically adjust to start from the newly configured establishment year."
+        },
+        {
+            "question": "How do I know if an academic year has saved records?",
+            "answer": "Expanding the accordion will display the finalized academic performance numbers instead of empty input fields."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Past year accordions are missing or do not start from the correct year.",
+            "solution": "Verify that the school's establishment year is correctly set in the school profile registration."
+        },
+        {
+            "issue": "Access Denied message when opening the module.",
+            "solution": "Ensure your user account is assigned an authorized role (School master Admin, Teacher, Class Teacher, or Authorized Staff) with view permissions."
+        }
+    ],
+    "related_actions": [
+        "Add Past Year Records",
+        "Edit Past Year Records"
+    ]
+}

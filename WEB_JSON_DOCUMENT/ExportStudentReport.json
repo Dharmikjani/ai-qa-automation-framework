@@ -1,0 +1,159 @@
+{
+  "application": "WEB_APP",
+  "code": "student_report.export",
+  "module": "Student Report",
+  "feature": "Student Report",
+  "action": "Export Student Report",
+  "summary": "Export the generated Student Report as a PDF containing the same filtered student data displayed in the report table.",
+  "purpose": "Allows authorized users to download the generated Student Report for academic, administrative, and record-keeping purposes while preserving the currently applied report filters.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to export Student Reports.",
+    "The Student Report must be generated before exporting.",
+    "The generated report should contain student records.",
+    "The user must have access to the generated report."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Student Report",
+      "description": "Navigate to the Reports section and open the Student Report page."
+    },
+    {
+      "step": 2,
+      "title": "Generate Report",
+      "description": "Apply the required filters and click Generate Report to display the desired student records."
+    },
+    {
+      "step": 3,
+      "title": "Review Report",
+      "description": "Verify that the displayed report contains the required student information."
+    },
+    {
+      "step": 4,
+      "title": "Click Export",
+      "description": "Click the Export button available on the Student Report page."
+    },
+    {
+      "step": 5,
+      "title": "Download PDF",
+      "description": "The system generates and downloads the Student Report in PDF format."
+    }
+  ],
+  "validation": [
+    "The report must be generated before exporting.",
+    "Only users with export permission can download the report.",
+    "The exported report contains the same filtered data displayed in the report table.",
+    "Only PDF format is supported for report export."
+  ],
+  "warnings": [
+    "Only the currently displayed filtered report is exported.",
+    "Verify the report before exporting.",
+    "Exported reports may contain confidential student information.",
+    "Ensure the report is shared only with authorized personnel."
+  ],
+  "notes": [
+    "The Student Report is exported in PDF format.",
+    "The exported report includes the same filtered data displayed on the screen.",
+    "Sorting and applied filters are reflected in the exported report.",
+    "Exporting the report does not modify any student records."
+  ],
+  "faq": [
+    {
+      "question": "What is Export Student Report?",
+      "answer": "It allows users to download the generated Student Report in PDF format."
+    },
+    {
+      "question": "Who can export the Student Report?",
+      "answer": "Users with the required export permission, such as School Master Admins and Authorized Staff, can export the report."
+    },
+    {
+      "question": "Which export format is supported?",
+      "answer": "The Student Report can be exported only in PDF format."
+    },
+    {
+      "question": "Do I need to generate the report before exporting?",
+      "answer": "Yes. The report must be generated before it can be exported."
+    },
+    {
+      "question": "Will the exported report include applied filters?",
+      "answer": "Yes. The exported report contains the same filtered data displayed in the report table."
+    },
+    {
+      "question": "Can I export an empty report?",
+      "answer": "The report should contain student records before exporting."
+    },
+    {
+      "question": "Does exporting modify the report data?",
+      "answer": "No. Exporting only downloads a copy of the generated report."
+    },
+    {
+      "question": "Can I export sorted reports?",
+      "answer": "Yes. The exported report reflects the current report view, including sorting and filters."
+    },
+    {
+      "question": "Can I export reports multiple times?",
+      "answer": "Yes. Users with the required permission can export reports whenever required."
+    },
+    {
+      "question": "Why can't I export the report?",
+      "answer": "Verify that the report has been generated, contains data, and that your account has export permission."
+    },
+    {
+      "question": "Can School Master Admin export the Student Report?",
+      "answer": "Yes. School Master Admin can export the Student Report."
+    },
+    {
+      "question": "Can Authorized Admin Staff export the Student Report?",
+      "answer": "Yes. Authorized Admin Staff can export the Student Report if they have the required permission."
+    },
+    {
+      "question": "Can Teacher export the Student Report?",
+      "answer": "No. Teachers cannot export the Student Report."
+    },
+    {
+      "question": "Can Class Teacher export the Student Report?",
+      "answer": "No. Class Teachers cannot export the Student Report."
+    },
+    {
+      "question": "Can Student export the Student Report?",
+      "answer": "No. Students cannot export the Student Report."
+    },
+    {
+      "question": "Can Parent export the Student Report?",
+      "answer": "No. Parents cannot export the Student Report."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Export button is not visible.",
+      "solution": "Verify that your account has permission to export Student Reports."
+    },
+    {
+      "issue": "The report is not downloading.",
+      "solution": "Ensure the report has been generated and contains student records before exporting."
+    },
+    {
+      "issue": "The exported PDF is empty.",
+      "solution": "Verify that the generated report contains student data before exporting."
+    },
+    {
+      "issue": "The exported report contains incorrect data.",
+      "solution": "Review the applied filters, regenerate the report, and export it again."
+    },
+    {
+      "issue": "Unable to export the report.",
+      "solution": "Refresh the Student Report page and verify your export permissions."
+    }
+  ],
+  "related_actions": [
+    "Generate Student Report",
+    "View Student Report",
+    "Filter Student Report",
+    "Reset Student Report Filters",
+    "Sort Student Report",
+    "View Student Type Information",
+    "View Inquiry Student Admission Filters",
+    "View Student Report Details"
+  ]
+}

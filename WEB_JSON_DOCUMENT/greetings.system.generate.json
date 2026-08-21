@@ -1,0 +1,138 @@
+{
+    "application": "WEB_APP",
+    "code": "greetings.system.generate",
+    "module": "Greetings Management",
+    "feature": "Greeting Generation",
+    "action": "View Generated Greeting",
+    "summary": "Display personalized greeting cards automatically to students and teachers on birthdays, anniversaries, festivals, or when achieving the highest marks.",
+    "purpose": "A background system feature that matches date and academic criteria to automatically render and personalize greeting templates, improving engagement and celebrating school milestones.",
+    "who_can_use": [
+      "School master Admin",
+      "Teacher",
+      "Class Teacher",
+      "Authorized Staff",
+      "Students",
+      "Parents"
+    ],
+    "pre_conditions": [
+        "The default greeting template must be configured and active for the occasion category.",
+        "For Birthday: The current system date must match the user's Birth Date.",
+        "For Anniversary: The current system date must match the user's Anniversary Date.",
+        "For Highest Marks: A student must achieve the highest marks in an examination."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Trigger Event Occurs",
+            "description": "The user logs into the student or teacher portal on their birthday/anniversary, or accesses the dashboard after an exam results publication."
+        },
+        {
+            "step": 2,
+            "title": "Load Default Template",
+            "description": "The system retrieves the active default template configured for that Greeting Type."
+        },
+        {
+            "step": 3,
+            "title": "Personalize Content",
+            "description": "The system automatically replaces dynamic keywords (@studentname or @teachername) with the actual name of the user."
+        },
+        {
+            "step": 4,
+            "title": "Render Greeting Card",
+            "description": "The personalized greeting card displaying the image, title, and message appears on the user's dashboard screen."
+        }
+    ],
+    "validation": [
+        "If no greeting template is added or marked as default for a category, no greeting card is displayed.",
+        "Recipient names must be dynamically loaded and correct.",
+        "Greeting cards should match the trigger category conditions (e.g. current date vs birthday)."
+    ],
+    "warnings": [
+        "Verify that birth date and anniversary date details in student/staff registration records are accurate.",
+        "If a template contains empty title or message blocks, it will show incomplete card displays."
+    ],
+    "notes": [
+        "Birthday and Anniversary logic applies the same way based on dates.",
+        "Highest marks greeting cards display only when the student secures the highest marks in an exam."
+    ],
+    "faq": [
+        {
+            "question": "How are greetings generated?",
+            "answer": "They are generated automatically by the system when a user logs in on a matching date (birthday/anniversary) or meets academic criteria (highest marks)."
+        },
+        {
+            "question": "What happens if a birthday greeting template is missing?",
+            "answer": "No greeting card will display when the user logs in on their birthday."
+        },
+        {
+            "question": "How does the system personalize the greeting?",
+            "answer": "It scans the template message for @studentname or @teachername and replaces them with the user's registered name."
+        },
+        {
+            "question": "Can Parents see student greetings?",
+            "answer": "Yes, if they log into the Parent Portal, they can view cards generated for their associated child."
+        },
+        {
+            "question": "What triggers the Highest Marks greeting?",
+            "answer": "It is triggered when exam results are published and a student achieves the highest score in the class."
+        },
+        {
+            "question": "Does the anniversary greeting use the same logic as birthdays?",
+            "answer": "Yes, the system compares the current date with the registered anniversary date to display the card."
+        },
+        {
+            "question": "Can I close or dismiss the greeting card?",
+            "answer": "Yes, greeting cards typically display as dismissible pop-ups or dashboard cards."
+        },
+        {
+            "question": "Will a teacher see a birthday greeting?",
+            "answer": "Yes, if a default Birthday template exists, teachers will see it on their birthday."
+        },
+        {
+            "question": "What happens if there are multiple templates for birthdays?",
+            "answer": "The system only uses the single template that is currently marked as default."
+        },
+        {
+            "question": "Is the greeting generated if I log in late in the day?",
+            "answer": "Yes, as long as you log in within the date boundary of the occasion."
+        },
+        {
+            "question": "Are greetings displayed multiple times?",
+            "answer": "Typically, the greeting card is shown once per login session or once on the date of the occasion."
+        },
+        {
+            "question": "Where does the system get birth dates?",
+            "answer": "It reads the user profiles from the registration database."
+        },
+        {
+            "question": "Can I customize the greeting color scheme?",
+            "answer": "The design depends on the uploaded greeting image and template configuration."
+        },
+        {
+            "question": "Are festival greetings automated?",
+            "answer": "Yes, they display to all users on the date configured for the festival."
+        },
+        {
+            "question": "Does deactivating a user stop greeting generation?",
+            "answer": "Yes, inactive users cannot log in and will not trigger greetings."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Greeting card did not appear on birthday.",
+            "solution": "Check your profile birth date configuration, and ensure that a default template is active for birthdays."
+        },
+        {
+            "issue": "Personalized name is incorrect.",
+            "solution": "Verify that the name field in the user profile registration contains the correct spelling."
+        },
+        {
+            "issue": "Greeting card text shows raw '@studentname'.",
+            "solution": "Ensure the template message has the keyword typed in lowercase without extra spaces."
+        }
+    ],
+    "related_actions": [
+        "Create Greeting Template",
+        "View Greeting Templates List"
+    ]
+}

@@ -1,0 +1,115 @@
+{
+    "application": "WEB_APP",
+    "code": "leave.requests.view",
+    "module": "Leave Requests",
+    "feature": "Review and Approve Leave",
+    "action": "View Leave Requests",
+    "summary": "Check and manage leave requests from other teachers.",
+    "purpose": "To let managers or assigned teachers approve or deny time off.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "You must have permission to approve leaves."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Leave Requests",
+            "description": "Go to the Leave Requests page to see the list."
+        },
+        {
+            "step": 2,
+            "title": "Search or Filter",
+            "description": "Search by name or filter by Full Day/Half Day."
+        },
+        {
+            "step": 3,
+            "title": "View Details",
+            "description": "Click on a request to see the reason, dates, and type."
+        },
+        {
+            "step": 4,
+            "title": "Approve or Reject",
+            "description": "Click Approve or Reject to update the leave status."
+        }
+    ],
+    "validation": [
+        "You can only see requests if you have the right permissions."
+    ],
+    "warnings": [
+        "Once approved or rejected, the status updates for the person asking for leave."
+    ],
+    "notes": [
+        "You can filter by Full Day, First Half, or Second Half."
+    ],
+    "faq": [
+        {
+            "question": "I am a student, can I check leave requests here?",
+            "answer": "No, students do not use the Leave module."
+        },
+        {
+            "question": "I am a parent, can I approve my child's leave here?",
+            "answer": "No, parents do not use the Leave module."
+        },
+        {
+            "question": "I'm a teacher. Can I see and approve leave requests for others?",
+            "answer": "Yes, if you have been assigned the permission to review and approve leave requests."
+        },
+        {
+            "question": "As an admin, can I manage these leave requests?",
+            "answer": "Yes, admins can also view and manage leave requests."
+        },
+        {
+            "question": "What information does the Leave Requests list show me?",
+            "answer": "It shows the user's name, their leave type, the dates they want off, and when they submitted the request."
+        },
+        {
+            "question": "How can I quickly find a leave request from a specific person?",
+            "answer": "You can use the search bar to look them up by name."
+        },
+        {
+            "question": "Is there a way to filter the leave requests?",
+            "answer": "Yes, you can filter them to show only Full Day, First Half, or Second Half requests."
+        },
+        {
+            "question": "How do I see more details about why someone is asking for leave?",
+            "answer": "Click on their request to see their user info, leave category, dates, and the reason they provided."
+        },
+        {
+            "question": "What happens after I approve someone's leave?",
+            "answer": "Their request status changes to Approved, and the leave dates are officially granted."
+        },
+        {
+            "question": "What happens if I reject a leave request?",
+            "answer": "The status changes to Rejected, and the leave is not granted."
+        },
+        {
+            "question": "I am a Teacher. Can I view leave requests?",
+            "answer": "Yes, Teachers have access to view leave requests."
+        },
+        {
+            "question": "I am a Class teacher. Can I view leave requests?",
+            "answer": "Yes, Class teachers have access to view leave requests."
+        },
+        {
+            "question": "I am a School master Admin. Can I view leave requests?",
+            "answer": "Yes, School master Admins have access to view leave requests."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view leave requests?",
+            "answer": "No, Authorized Admin Staffs do not have access to view leave requests."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't see the Leave Requests page.",
+            "solution": "You might not have the permission to approve leaves."
+        }
+    ],
+    "related_actions": [
+        "Add Leave (Teacher)",
+        "Leave History"
+    ]
+}

@@ -1,0 +1,148 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.gracing_marks.configure",
+    "module": "Exam Management",
+    "feature": "Gracing Marks Setup",
+    "action": "Configure Gracing Marks",
+    "summary": "Configure the maximum Grace (GR) Marks, Discretionary (DIS) Marks, and the maximum number of failed subjects eligible for grace marks during final result calculation.",
+    "purpose": "Allows authorized users to define the institution's grace marks policy, including automatic Grace Marks, Principal's Discretionary Marks, and the maximum number of failed subjects eligible for passing through grace marks.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage Gracing Marks Setup.",
+        "The academic year must be active.",
+        "The institution's grace marks policy should be finalized.",
+        "The Gracing Marks Setup screen must be accessible.",
+        "A Teacher can configure grace marks only for the standards assigned to them.",
+        "A Class Teacher can configure grace marks only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Gracing Marks Setup",
+            "description": "Navigate to the Exam Management module and open the Gracing Marks Setup screen."
+        },
+        {
+            "step": 2,
+            "title": "Enter Maximum Failed Subjects",
+            "description": "Specify the maximum number of failed subjects in which a student is eligible to receive grace marks."
+        },
+        {
+            "step": 3,
+            "title": "Configure GR Marks",
+            "description": "Enter the maximum Grace (GR) Marks that can be awarded automatically by the system."
+        },
+        {
+            "step": 4,
+            "title": "Configure DIS Marks",
+            "description": "Enter the maximum Discretionary (DIS) Marks that can be awarded manually by the Principal."
+        },
+        {
+            "step": 5,
+            "title": "Review Configuration",
+            "description": "Verify all configured values before saving."
+        },
+        {
+            "step": 6,
+            "title": "Save Configuration",
+            "description": "Click Submit to save the Gracing Marks configuration."
+        }
+    ],
+    "validation": [
+        "Maximum failed subjects is mandatory.",
+        "GR Marks must be entered.",
+        "DIS Marks must be entered.",
+        "Entered values must be valid numeric values.",
+        "Configured values must comply with the institution's examination policy.",
+        "Only authorized users can configure Gracing Marks."
+    ],
+    "warnings": [
+        "Incorrect Gracing Marks configuration may affect final examination results.",
+        "Review all configured values carefully before saving.",
+        "Changes to the configuration affect future result calculations.",
+        "Ensure the configured limits comply with the institution's academic rules.",
+        "Discretionary Marks should only be awarded according to institutional policy."
+    ],
+    "notes": [
+        "GR Marks are awarded automatically by the system according to the configured rules.",
+        "DIS Marks are awarded manually by the Principal.",
+        "The configured limits are used during final examination result calculation.",
+        "The configuration applies to future result processing.",
+        "Only authorized users can modify the Gracing Marks Setup."
+    ],
+    "faq": [
+        {
+            "question": "What is Gracing Marks Setup?",
+            "answer": "Gracing Marks Setup allows the institution to configure Grace Marks, Principal's Discretionary Marks, and the maximum failed subjects eligible for grace."
+        },
+        {
+            "question": "Who can configure Gracing Marks?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can configure Gracing Marks."
+        },
+        {
+            "question": "What are GR Marks?",
+            "answer": "GR Marks are Grace Marks automatically awarded by the system according to the configured rules."
+        },
+        {
+            "question": "What are DIS Marks?",
+            "answer": "DIS Marks are Discretionary Marks that can be awarded manually by the Principal."
+        },
+        {
+            "question": "Why do I need to configure the maximum failed subjects?",
+            "answer": "It determines the maximum number of failed subjects in which a student can receive grace marks to qualify as passed."
+        },
+        {
+            "question": "Are GR Marks applied automatically?",
+            "answer": "Yes. GR Marks are automatically applied according to the configured rules during result calculation."
+        },
+        {
+            "question": "Who can award DIS Marks?",
+            "answer": "DIS Marks are awarded manually by the Principal according to the institution's policy."
+        },
+        {
+            "question": "Can I update the Gracing Marks configuration later?",
+            "answer": "Yes. Authorized users can modify the configuration whenever required."
+        },
+        {
+            "question": "When is the configured Gracing Marks policy used?",
+            "answer": "The configuration is applied during the final examination result calculation."
+        },
+        {
+            "question": "What happens after saving the configuration?",
+            "answer": "The configured GR Marks, DIS Marks, and failed subject limits become available for future result processing."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save the Gracing Marks configuration.",
+            "solution": "Verify that all mandatory fields have been completed with valid numeric values."
+        },
+        {
+            "issue": "The Submit button is disabled.",
+            "solution": "Ensure Maximum Failed Subjects, GR Marks, and DIS Marks have all been entered."
+        },
+        {
+            "issue": "An invalid value error is displayed.",
+            "solution": "Enter valid numeric values that comply with the institution's examination policy."
+        },
+        {
+            "issue": "The configured values are not applied during result calculation.",
+            "solution": "Verify that the latest configuration has been saved successfully before processing results."
+        },
+        {
+            "issue": "Access denied while configuring Gracing Marks.",
+            "solution": "Confirm that your account has permission to manage the Gracing Marks Setup."
+        }
+    ],
+    "related_actions": [
+        "View Exam Results",
+        "Update Principal Marks",
+        "Generate Final Exam Marksheet",
+        "Announce Result",
+        "Add Exam Results"
+    ]
+}

@@ -1,0 +1,142 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.subject_index.view",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "View Full Subject Index",
+    "summary": "View the complete Subject Index including all chapters, topics, and sub-topics to compare planned lecture topics with the complete subject curriculum.",
+    "purpose": "Allows users to switch between Anticipated Topics Only and Full Subject Index views to understand complete curriculum structure and track subject coverage.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The subject must have an assigned Subject Index.",
+        "The academic year must be active.",
+        "Subject Index data must be available for the selected subject.",
+        "A Teacher can view Subject Index information only for the standards and subjects assigned to them.",
+        "A Class Teacher can view Subject Index information only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access subject curriculum information."
+        },
+        {
+            "step": 2,
+            "title": "Select Required Lecture or Subject",
+            "description": "Select the required subject or lecture where Subject Index information is available."
+        },
+        {
+            "step": 3,
+            "title": "Open Subject Index View",
+            "description": "Open the Subject Index section from the lecture details."
+        },
+        {
+            "step": 4,
+            "title": "Switch to Full Subject Index",
+            "description": "Select the Full Subject Index option to view the complete curriculum structure."
+        },
+        {
+            "step": 5,
+            "title": "Review Curriculum Structure",
+            "description": "View complete Chapters, Topics, and Sub Topics available for the subject."
+        }
+    ],
+    "validation": [
+        "The selected subject must have a Subject Index assigned.",
+        "Subject Index data must be available.",
+        "The user must have permission to view Subject Index information.",
+        "Only authorized subject curriculum data should be displayed."
+    ],
+    "warnings": [
+        "Full Subject Index displays the complete curriculum structure, not only planned topics.",
+        "Changes in Subject Index configuration may affect lecture planning information.",
+        "Users can only view Subject Index data according to their assigned permissions.",
+        "Incorrect Subject Index assignment may affect topic tracking and syllabus coverage."
+    ],
+    "notes": [
+        "The Full Subject Index contains complete subject curriculum information.",
+        "Users can switch between Anticipated Topics Only and Full Subject Index views.",
+        "Subject Index includes Chapters, Topics, and Sub Topics.",
+        "Lecture content is displayed from the Subject Index assigned to the lecture.",
+        "Subject Index helps compare planned topics with the complete curriculum.",
+        "Subject Index data supports Lecture Planner, Logbook, and Syllabus Tracking modules."
+    ],
+    "faq": [
+        {
+            "question": "What is Full Subject Index?",
+            "answer": "Full Subject Index displays the complete curriculum structure of a subject including chapters, topics, and sub-topics."
+        },
+        {
+            "question": "Why use Full Subject Index?",
+            "answer": "It helps users compare planned lecture topics with the complete subject curriculum."
+        },
+        {
+            "question": "What information is available in Subject Index?",
+            "answer": "Subject Index contains Chapters, Topics, and Sub Topics."
+        },
+        {
+            "question": "What is the difference between Anticipated Topics Only and Full Subject Index?",
+            "answer": "Anticipated Topics Only shows planned topics, while Full Subject Index shows the complete subject curriculum."
+        },
+        {
+            "question": "Where does lecture content come from?",
+            "answer": "Lecture content comes from the Subject Index assigned to the lecture."
+        },
+        {
+            "question": "Who can view Full Subject Index?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can view Full Subject Index."
+        },
+        {
+            "question": "Can Teachers view all Subject Index data?",
+            "answer": "No. Teachers can view Subject Index information only for assigned standards and subjects."
+        },
+        {
+            "question": "Does Subject Index help track syllabus completion?",
+            "answer": "Yes. Subject Index supports topic completion and syllabus coverage tracking."
+        },
+        {
+            "question": "Why is Subject Index not visible?",
+            "answer": "Verify that the subject has an assigned Subject Index and the user has required permissions."
+        },
+        {
+            "question": "Is Subject Index connected with student syllabus tracking?",
+            "answer": "Yes. Subject Index and completed topics contribute to Student and Parent Syllabus Tracking."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Full Subject Index is not displayed.",
+            "solution": "Verify that a Subject Index is assigned to the selected subject."
+        },
+        {
+            "issue": "Topics or sub-topics are missing.",
+            "solution": "Verify that the Subject Index contains complete curriculum information."
+        },
+        {
+            "issue": "Teacher cannot view Subject Index.",
+            "solution": "Verify that the teacher has access to the assigned standards and subjects."
+        },
+        {
+            "issue": "Incorrect curriculum structure is displayed.",
+            "solution": "Review the Subject Index configuration."
+        },
+        {
+            "issue": "Access denied while viewing Subject Index.",
+            "solution": "Verify user permissions for the Lecture Planner module."
+        }
+    ],
+    "related_actions": [
+        "View Lecture Content",
+        "View Topic Completion Tracking",
+        "Update Topic Completion Status",
+        "View Curriculum Coverage",
+        "View Syllabus Tracking",
+        "View Logbook"
+    ]
+}

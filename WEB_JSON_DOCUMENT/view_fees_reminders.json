@@ -1,0 +1,140 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_reminders.view",
+    "module": "Fees Reminder",
+    "feature": "Reminder Listing",
+    "action": "View Fees Reminders",
+    "summary": "View fee reminder records, search students, apply date filters, and check reminder statuses.",
+    "purpose": "Enables administrators and staff to monitor which fee reminders are scheduled or have been sent to parents.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permissions to view the Fees Reminder module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Fees Reminders",
+            "description": "Navigate to the Fees Reminder module from the school administration menu."
+        },
+        {
+            "step": 2,
+            "title": "Apply Search or Date Filter",
+            "description": "Search students by name or select a specific date to view fee reminder logs and records for that date."
+        },
+        {
+            "step": 3,
+            "title": "Review Student Reminder Status",
+            "description": "Browse the list of students to see outstanding fees and check which reminder templates are applicable."
+        }
+    ],
+    "validation": [],
+    "warnings": [
+        "If changes are made to the Fees Reminder module, verify dependent items: Student Fee Records, Fee Collection, and Reminder Settings. Verify that fee reminders are sent correctly to the selected students."
+    ],
+    "notes": [
+        "At least one reminder template must be created under Reminder Settings before reminders can be processed or viewed on this screen."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin view fee reminders?",
+            "answer": "Yes, School master Admin can view fee reminders."
+        },
+        {
+            "question": "Can Teacher view fee reminders?",
+            "answer": "No, Teacher cannot view fee reminders."
+        },
+        {
+            "question": "Can Class Teacher view fee reminders?",
+            "answer": "No, Class Teacher cannot view fee reminders."
+        },
+        {
+            "question": "Can Authorized Staff view fee reminders?",
+            "answer": "Yes, Authorized Staff can view fee reminders."
+        },
+        {
+            "question": "Can Students view fee reminders?",
+            "answer": "No, Students cannot view fee reminders."
+        },
+        {
+            "question": "Can Parents view fee reminders?",
+            "answer": "No, Parents cannot view fee reminders."
+        },
+        {
+            "question": "What is the primary purpose of the Fees Reminder module?",
+            "answer": "It allows schools to track and configure automated or manual fee reminder messages sent to parents regarding pending balances."
+        },
+        {
+            "question": "How can I search for a student on this page?",
+            "answer": "You can search for students by typing their name in the search bar on the reminder list screen."
+        },
+        {
+            "question": "What does the Date Filter do?",
+            "answer": "The Date Filter allows you to select a specific date to review the fee reminder records and logs dispatched or scheduled for that day."
+        },
+        {
+            "question": "Can I see which reminder template is assigned to a student from this list?",
+            "answer": "Yes, the list indicates the current status and the reminder stage template (e.g. Due Soon, Late Payment) that applies to each student."
+        },
+        {
+            "question": "Will reminders be displayed if no template is configured?",
+            "answer": "Before reminders can be managed, at least one reminder template must be created for the required reminder stage."
+        },
+        {
+            "question": "What are the common reminder stages?",
+            "answer": "The common reminder stages are Due Soon, Due Today, Late Payment, and Over Due."
+        },
+        {
+            "question": "Does this list display paid students?",
+            "answer": "No, it focuses primarily on listing students with pending or outstanding fee balances who require reminders."
+        },
+        {
+            "question": "What dependent areas should be verified if changes are made to the Fees Reminder module?",
+            "answer": "Verify Student Fee Records, Fee Collection, and Reminder Settings configurations, ensuring that fee reminders are sent correctly to selected students."
+        },
+        {
+            "question": "How are automated reminders triggered?",
+            "answer": "Automated reminders are triggered daily at their configured frequency (e.g. 5:00 AM) based on the occurrence days."
+        },
+        {
+            "question": "Can I check the delivery status of a sent reminder?",
+            "answer": "Yes, the logs on the listing page will show whether the reminder was successfully sent to the parent."
+        },
+        {
+            "question": "What contact information is used to send the reminder?",
+            "answer": "The system sends the email reminder to the parent email address associated with the student profile in User Management."
+        },
+        {
+            "question": "Does this screen show reminders for active terms only?",
+            "answer": "Yes, it displays reminders relevant to the outstanding balances of the active academic calendar term."
+        },
+        {
+            "question": "Is a skeleton loader shown when loading the reminders list?",
+            "answer": "Yes, placeholder skeleton lists are displayed during data retrieval."
+        },
+        {
+            "question": "What happens if there are no reminders for a selected date?",
+            "answer": "An empty state illustration is displayed indicating that no reminder records match the criteria."
+        },
+        {
+            "question": "Can I export reminder logs from this view?",
+            "answer": "Yes, if configured, you can download a report of sent and pending reminders."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "No students are displaying in the reminder list even though they have pending fees.",
+            "solution": "Verify that you have configured active templates under Reminder Settings for the corresponding stages (e.g. Due Soon)."
+        },
+        {
+            "issue": "Search results are not updating.",
+            "solution": "Ensure you have typed the student's name correctly and that there is no extra space. Clear the date filter and try again."
+        }
+    ],
+    "related_actions": [
+        "Configure Reminder Settings",
+        "Send Manual Reminder"
+    ]
+}

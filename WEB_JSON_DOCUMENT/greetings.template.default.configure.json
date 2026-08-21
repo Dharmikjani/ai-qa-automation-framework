@@ -1,0 +1,134 @@
+{
+    "application": "WEB_APP",
+    "code": "greetings.template.default.configure",
+    "module": "Greetings Management",
+    "feature": "Greeting Template Management",
+    "action": "Configure Default Template",
+    "summary": "Mark a specific greeting template as the default template for its category.",
+    "purpose": "Allows administrators to define which greeting card template is used by the system when automatically generating and displaying greetings for a specific occasion.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage greetings.",
+        "The template to be set as default must already exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Greetings Module",
+            "description": "Navigate to the Greetings Management module."
+        },
+        {
+            "step": 2,
+            "title": "Select Category",
+            "description": "Select the occasion category (Birthday, Anniversary, Festival, or Highest Marks)."
+        },
+        {
+            "step": 3,
+            "title": "Set Default Template",
+            "description": "Locate the desired template and click 'Mark as Default' or toggle the default status."
+        },
+        {
+            "step": 4,
+            "title": "Confirm Configuration",
+            "description": "Save the settings. The selected template is now configured as the system default for that occasion."
+        }
+    ],
+    "validation": [
+        "Only one template can be selected as default at a time per greeting category.",
+        "The template must exist in the system and match the selected category.",
+        "The user must have permission to manage greetings."
+    ],
+    "warnings": [
+        "Marking a new template as default will automatically de-select the previous default template.",
+        "Ensure the default template contains valid images and text before enabling it."
+    ],
+    "notes": [
+        "The default template is used by the system when displaying greetings to students and teachers on birthdays, anniversaries, festivals, or when achieving highest marks."
+    ],
+    "faq": [
+        {
+            "question": "What is the Default Template feature?",
+            "answer": "It is a configuration that determines which greeting card template is shown to users for a specific category."
+        },
+        {
+            "question": "Can I have multiple default templates in a category?",
+            "answer": "No. Only one template can be selected as default at a time per greeting category."
+        },
+        {
+            "question": "Who can configure the default template?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "What happens if no default template is set?",
+            "answer": "The system will not display any greeting cards for that occasion."
+        },
+        {
+            "question": "Does marking a new template as default remove the old one?",
+            "answer": "Yes. Only one template can be default; selecting a new one automatically de-selects the old one."
+        },
+        {
+            "question": "Does setting a default template require saving?",
+            "answer": "Yes, clicking the toggle or default button immediately updates the database."
+        },
+        {
+            "question": "How are default templates matched?",
+            "answer": "They are matched by the category type (ENUM) such as Birthday, Anniversary, etc."
+        },
+        {
+            "question": "Can I set a default template for Highest Marks?",
+            "answer": "Yes. You can configure a default template to display to students when they get the highest marks in exams."
+        },
+        {
+            "question": "What if the default template has empty fields?",
+            "answer": "The system will prompt validation errors or display incomplete data. Ensure it is complete before saving."
+        },
+        {
+            "question": "Can I configure default templates per standard?",
+            "answer": "Default templates are configured category-wise and apply globally unless sub-filters are active."
+        },
+        {
+            "question": "Can Class Teachers change the default template?",
+            "answer": "Yes, if they have the required permissions."
+        },
+        {
+            "question": "Why is the 'Mark as Default' option disabled?",
+            "answer": "Ensure your account has greetings management permissions."
+        },
+        {
+            "question": "Will the default template update instantly for users online?",
+            "answer": "Yes, the system reads the default template ID in real-time."
+        },
+        {
+            "question": "Can I deactivate a default template without selecting another?",
+            "answer": "No, you must set another template as default or delete the current default template."
+        },
+        {
+            "question": "Does this require image upload?",
+            "answer": "No, you select from existing templates that already contain images."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot set template as default.",
+            "solution": "Verify that your account has the correct permissions and that the template exists."
+        },
+        {
+            "issue": "Old template is still displaying as default.",
+            "solution": "Refresh the page to sync changes and clear browser cache."
+        },
+        {
+            "issue": "System is not showing greetings.",
+            "solution": "Verify that a template is created for the category and that its default status is marked as active."
+        }
+    ],
+    "related_actions": [
+        "Create Greeting Template",
+        "Edit Greeting Template",
+        "View Greeting Templates List"
+    ]
+}

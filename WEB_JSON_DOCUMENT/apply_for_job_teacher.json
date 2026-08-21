@@ -1,0 +1,122 @@
+{
+    "application": "WEB_APP",
+    "code": "job_application.teacher.apply",
+    "module": "Job Applications",
+    "feature": "Teacher Job Application Management",
+    "action": "Apply for Job / Update Application",
+    "summary": "Teachers apply for a job posting at a selected school or update their existing application details.",
+    "purpose": "Enables teachers to submit applications to schools whose offered subjects match their interested subjects in their profile.",
+    "who_can_use": [
+        "Teacher",
+        "Class teacher"
+    ],
+    "pre_conditions": [
+        "The teacher must add their Interested Subjects in their profile.",
+        "The teacher's Interested Subjects must match the subjects offered by the selected school.",
+        "The teacher must not have already joined the target school (if joined, the apply button is hidden).",
+        "The teacher cannot join the school and apply for a job at the same time."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Search school",
+            "description": "Go to the teacher landing dashboard and use the 'school Search' option to find the target school by name."
+        },
+        {
+            "step": 2,
+            "title": "Select Apply for Job",
+            "description": "Open the school's information page. If subjects match, click 'Apply for Job' (or 'Update Job Application' if already applied)."
+        },
+        {
+            "step": 3,
+            "title": "Submit Application Form",
+            "description": "Fill out the job application form, upload your resume if required, and submit. The application is sent to the school's Applied Teachers list."
+        }
+    ],
+    "validation": [
+        "Interested subjects must match the school's subjects for the apply button to appear.",
+        "Cannot apply if the teacher is already joined to that school."
+    ],
+    "warnings": [
+        "Ensure all details are correct as this profile information is visible to the school's hiring administrators."
+    ],
+    "notes": [
+        "If the teacher has already applied, the button text updates to 'Update Job Application'."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin apply for a job as a teacher?",
+            "answer": "No, School master Admin cannot apply for a job as a teacher."
+        },
+        {
+            "question": "Can Teacher apply for a job?",
+            "answer": "Yes, Teacher can search Schools and apply for jobs."
+        },
+        {
+            "question": "Can Class Teacher apply for a job?",
+            "answer": "No, Class Teacher cannot apply for a job (this is done under the teacher portal/landing page before joining)."
+        },
+        {
+            "question": "Can Authorized Staff apply for a job as a teacher?",
+            "answer": "No, Authorized Staff cannot apply for a job as a teacher."
+        },
+        {
+            "question": "Can Students apply for a job?",
+            "answer": "No, Students cannot apply for a job."
+        },
+        {
+            "question": "Can Parents apply for a job?",
+            "answer": "No, Parents cannot apply for a job."
+        },
+        {
+            "question": "Why is the 'Apply for Job' button missing on the school page?",
+            "answer": "This happens if you haven't added Interested Subjects in your profile, if your subjects don't match the school's offered subjects, or if you have already joined that school."
+        },
+        {
+            "question": "Can I apply for a job if I have already joined that school?",
+            "answer": "No, if you have already joined that school, the 'Apply for Job' button will not be displayed."
+        },
+        {
+            "question": "Can I both join a school and apply for a job at the same time?",
+            "answer": "No, both actions cannot be performed for the same school at the same time."
+        },
+        {
+            "question": "Where do I configure my Interested Subjects?",
+            "answer": "You can add and manage your Interested Subjects inside your Teacher profile settings."
+        },
+        {
+            "question": "What happens if I have already applied and click the button again?",
+            "answer": "The option will appear as 'Update Job Application', allowing you to modify your existing submission."
+        },
+        {
+            "question": "Where does my application go after submission?",
+            "answer": "Your application goes directly to the selected school's 'Applied Teachers' list where admins can review it."
+        },
+        {
+            "question": "Can I upload a new resume during the application update?",
+            "answer": "Yes, when updating your application, you can upload a revised resume."
+        },
+        {
+            "question": "Can I search for any school registered in the system?",
+            "answer": "Yes, teachers can search all registered Schools within the KIPI ecosystem by name."
+        },
+        {
+            "question": "How do I access the school Search?",
+            "answer": "It is available directly on the teacher's landing dashboard."
+        },
+        {
+            "question": "Do I get a notification if the school views my application?",
+            "answer": "Currently, no notification is sent when the school views or downloads your resume."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The 'Apply for Job' button is disabled.",
+            "solution": "Go to your profile settings and verify that your Interested Subjects are updated and match the subjects offered by the target school."
+        }
+    ],
+    "related_actions": [
+        "Join school",
+        "Manage Applied Jobs (Teacher)"
+    ]
+}

@@ -1,0 +1,124 @@
+{
+    "application": "WEB_APP",
+    "code": "rules.edit",
+    "module": "Rules & Regulations",
+    "feature": "Rule Management",
+    "action": "Edit Rule",
+    "summary": "Edit and update an existing school rule's title and description details.",
+    "purpose": "Allows administrators to update school policies and ensure guidelines remain current.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have edit permissions.",
+        "The target rule must already exist in the database."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Rule to Edit",
+            "description": "Locate the rule on the list and click the Edit button next to it."
+        },
+        {
+            "step": 2,
+            "title": "Modify details",
+            "description": "Update the Rule Title or Description inside the edit form."
+        },
+        {
+            "step": 3,
+            "title": "Save changes",
+            "description": "Click the Save button. The system updates the rule, and the changes are instantly visible globally."
+        }
+    ],
+    "validation": [
+        "Updated Rule Title is required.",
+        "Updated Description is required."
+    ],
+    "warnings": [
+        "Confirm that modifications are approved by the administration before saving, as they will take effect immediately for all students and staff."
+    ],
+    "notes": [
+        "If you cancel editing, the rule parameters remain at their last saved values."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin edit rules?",
+            "answer": "Yes, School master Admin can edit rules."
+        },
+        {
+            "question": "Can Teacher edit rules?",
+            "answer": "No, Teacher cannot edit rules."
+        },
+        {
+            "question": "Can Class Teacher edit rules?",
+            "answer": "No, Class Teacher cannot edit rules."
+        },
+        {
+            "question": "Can Authorized Staff edit rules?",
+            "answer": "Yes, Authorized Staff with correct permissions can edit rules."
+        },
+        {
+            "question": "Can Students edit rules?",
+            "answer": "No, Students cannot edit rules."
+        },
+        {
+            "question": "Can Parents edit rules?",
+            "answer": "No, Parents cannot edit rules."
+        },
+        {
+            "question": "How do I edit an existing rule?",
+            "answer": "Click the Edit button next to the rule, modify the title or description, and click Save."
+        },
+        {
+            "question": "Are changes to rules saved immediately?",
+            "answer": "Yes, clicking the Save button updates the rule details in the database instantly."
+        },
+        {
+            "question": "What happens if I cancel the editing process?",
+            "answer": "Any changes made in the edit fields will be discarded, and the rule will revert to its original text."
+        },
+        {
+            "question": "Can I change both the title and the description at the same time?",
+            "answer": "Yes, you can edit both fields simultaneously before clicking the Save button."
+        },
+        {
+            "question": "Can I make a rule temporarily inactive instead of editing its text?",
+            "answer": "Currently, the module does not have a separate status toggle. You can modify the description text to indicate it is paused, or delete the rule."
+        },
+        {
+            "question": "Does editing a rule change its original creation timestamp?",
+            "answer": "The system retains the original creation date, but may log the last modified timestamp for administrative tracking."
+        },
+        {
+            "question": "Will students receive a notification when a rule is modified?",
+            "answer": "No, the updated details will just be displayed when they open the Rules & Regulations screen."
+        },
+        {
+            "question": "Why is the Edit option disabled for me?",
+            "answer": "Ensure your user account belongs to an authorized role (School master Admin or Authorized Staff) with active edit permissions."
+        },
+        {
+            "question": "Can I change the title of a rule to match another rule exactly?",
+            "answer": "While allowed, it is not recommended as duplicate titles make navigation and searching difficult."
+        },
+        {
+            "question": "Can I edit rules from a mobile device?",
+            "answer": "Yes, as long as you log in as an administrator on a supported web browser app."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The save button remains disabled.",
+            "solution": "Verify that neither the title nor the description fields are empty."
+        },
+        {
+            "issue": "Changes are not showing up for other users.",
+            "solution": "Advise the other users to refresh their browser pages to load the newly saved rule content."
+        }
+    ],
+    "related_actions": [
+        "View all rules",
+        "Delete a rule"
+    ]
+}

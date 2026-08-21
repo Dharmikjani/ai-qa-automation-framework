@@ -1,0 +1,155 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.topic.edit",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "Edit Lecture Topics",
+    "summary": "Update the latest completed lecture by modifying topic completion details and adding teaching aid information.",
+    "purpose": "Allows the school or teachers to maintain accurate lecture progress by updating completed topics, sub-topics, completion status, and teaching aid details for the latest lecture.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The lecture must already exist in the Lecture Planner.",
+        "Only the latest completed lecture can be updated using Edit Topics.",
+        "The lecture must contain assigned topics from the Subject Index.",
+        "A Teacher can edit lecture topics only for the standards and subjects assigned to them.",
+        "A Class Teacher can edit lecture topics only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access lecture planning information."
+        },
+        {
+            "step": 2,
+            "title": "Select Latest Completed Lecture",
+            "description": "Locate and open the latest completed lecture where topic updates are required."
+        },
+        {
+            "step": 3,
+            "title": "Open Edit Topics Option",
+            "description": "Click the Edit Topics option to update lecture completion information."
+        },
+        {
+            "step": 4,
+            "title": "Update Topic Completion",
+            "description": "Mark Topics as Completed or update the completion status of existing topics."
+        },
+        {
+            "step": 5,
+            "title": "Update Sub Topic Completion",
+            "description": "Mark Sub Topics as Completed according to the lecture progress."
+        },
+        {
+            "step": 6,
+            "title": "Add Teaching Aid Details",
+            "description": "Enter required Teaching Aid details related to the lecture."
+        },
+        {
+            "step": 7,
+            "title": "Save Topic Updates",
+            "description": "Save the updated lecture topic completion information."
+        }
+    ],
+    "validation": [
+        "The selected lecture must exist.",
+        "Only the latest completed lecture can be updated.",
+        "Topics must be available from the assigned Subject Index.",
+        "Topic completion status must be valid.",
+        "The user must have permission to update lecture topics."
+    ],
+    "warnings": [
+        "Editing topics updates lecture completion tracking information.",
+        "Incorrect topic completion updates may affect syllabus and curriculum coverage reports.",
+        "Verify completed topics and sub-topics before saving changes.",
+        "Only authorized users should update lecture progress information."
+    ],
+    "notes": [
+        "Edit Topics is available for updating the latest completed lecture.",
+        "Users can mark Topics and Sub Topics as completed.",
+        "Topic completion data is linked with the lecture.",
+        "Updated topic completion information contributes to curriculum coverage tracking.",
+        "Teaching Aid details help maintain lecture activity records.",
+        "Lecture topic information is connected with Logbook and Syllabus Tracking modules."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Lecture Topics?",
+            "answer": "Edit Lecture Topics allows users to update completion details of the latest completed lecture."
+        },
+        {
+            "question": "Who can edit lecture topics?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can edit lecture topics."
+        },
+        {
+            "question": "Which lecture can be updated using Edit Topics?",
+            "answer": "Only the latest completed lecture can be updated using the Edit Topics option."
+        },
+        {
+            "question": "What information can be updated?",
+            "answer": "Users can update topic completion status, sub-topic completion status, and add Teaching Aid details."
+        },
+        {
+            "question": "Can I mark topics as completed?",
+            "answer": "Yes. Users can mark Topics as Completed through the Edit Topics option."
+        },
+        {
+            "question": "Can I mark sub-topics as completed?",
+            "answer": "Yes. Users can mark Sub Topics as Completed according to lecture progress."
+        },
+        {
+            "question": "Where do lecture topics come from?",
+            "answer": "Lecture topics are displayed from the Subject Index assigned to the lecture."
+        },
+        {
+            "question": "Does editing topics affect syllabus tracking?",
+            "answer": "Yes. Topic completion updates are used for syllabus and curriculum coverage tracking."
+        },
+        {
+            "question": "Can Teachers update all lecture topics?",
+            "answer": "No. Teachers can update only the lecture topics within their assigned access scope."
+        },
+        {
+            "question": "What happens after updating lecture topics?",
+            "answer": "The updated completion information is linked with the lecture and reflected in tracking modules."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit Topics option is not available.",
+            "solution": "Verify that the selected lecture is the latest completed lecture and that you have permission to edit."
+        },
+        {
+            "issue": "Topics are not displayed for editing.",
+            "solution": "Verify that a Subject Index is assigned to the lecture."
+        },
+        {
+            "issue": "Unable to save topic updates.",
+            "solution": "Verify that all required topic completion information is valid."
+        },
+        {
+            "issue": "Updated completion is not reflected.",
+            "solution": "Refresh the Lecture Planner and verify that the changes were saved successfully."
+        },
+        {
+            "issue": "Teacher cannot edit lecture topics.",
+            "solution": "Verify that the teacher has access to the assigned standards and subjects."
+        }
+    ],
+    "related_actions": [
+        "View Lecture Content",
+        "Mark Topic as Completed",
+        "Mark Sub Topic as Completed",
+        "Update Topic Completion Status",
+        "Add Teaching Aid Details",
+        "View Topic Completion Tracking",
+        "View Syllabus Tracking",
+        "View Logbook"
+    ]
+}

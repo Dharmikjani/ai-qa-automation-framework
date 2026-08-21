@@ -1,0 +1,142 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.view",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "View Lecture Planner",
+    "summary": "View lecture planning data including planned lectures, completed topics, and subject index coverage based on selected academic filters.",
+    "purpose": "Allows the school and teachers to monitor lecture-wise planning, track topic completion progress, and review curriculum coverage through the Lecture Planner.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The academic year must be active.",
+        "Lecture planning data must exist for the selected criteria.",
+        "The required Standard, Division, Subject, or Teacher information must be available.",
+        "A Teacher can view lecture planner information only for the standards assigned to them.",
+        "A Class Teacher can view lecture planner information only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module from the Sidebar."
+        },
+        {
+            "step": 2,
+            "title": "Select Required Filters",
+            "description": "Select the required Standard, Division (Batch), Subject, and Teacher to view lecture planning data."
+        },
+        {
+            "step": 3,
+            "title": "Load Lecture Planner Data",
+            "description": "The system displays lecture planning information according to the selected filters."
+        },
+        {
+            "step": 4,
+            "title": "Review Lecture Information",
+            "description": "View planned lectures, completed topics, and subject index coverage displayed in the planner."
+        },
+        {
+            "step": 5,
+            "title": "Analyze Lecture Progress",
+            "description": "Review topic completion and curriculum coverage progress linked with the lectures."
+        }
+    ],
+    "validation": [
+        "The user must have access permission for the Lecture Planner module.",
+        "Selected Standard, Division, Subject, and Teacher filters must be valid.",
+        "Only lecture data available within the academic year should be displayed.",
+        "Lecture planning records must exist for displaying data.",
+        "Users should only access data according to their assigned permissions."
+    ],
+    "warnings": [
+        "Displayed lecture planner data depends on the selected filters.",
+        "If no lecture planning data exists, the planner may not display any records.",
+        "Users cannot view lecture planning information outside their assigned access scope.",
+        "Monthly lecture data is restricted according to the academic year date range."
+    ],
+    "notes": [
+        "The Lecture Planner is used to track lecture-wise topic completion and lecture planning.",
+        "The planner displays planned lectures, completed topics, and subject index coverage.",
+        "Lecture planning information is displayed based on selected Standard, Division, Subject, and Teacher filters.",
+        "Topic completion data is linked with lectures to measure curriculum coverage.",
+        "The current date is highlighted as Today in the lecture schedule view."
+    ],
+    "faq": [
+        {
+            "question": "What is the Lecture Planner?",
+            "answer": "The Lecture Planner is a module used to track lecture-wise topic completion, lecture planning, and curriculum coverage."
+        },
+        {
+            "question": "Who can view the Lecture Planner?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with proper permissions can view the Lecture Planner."
+        },
+        {
+            "question": "What information is displayed in the Lecture Planner?",
+            "answer": "The Lecture Planner displays planned lectures, completed topics, and subject index coverage."
+        },
+        {
+            "question": "Which filters are available in the Lecture Planner?",
+            "answer": "Users can filter lecture planner data using Standard, Division (Batch), Subject, and Teacher."
+        },
+        {
+            "question": "Can Teachers view all lecture planning data?",
+            "answer": "No. Teachers can view only the lecture planning information for the standards assigned to them."
+        },
+        {
+            "question": "Can Class Teachers view all lecture planning data?",
+            "answer": "No. Class Teachers can view only the lecture planning information for their assigned divisions or batches."
+        },
+        {
+            "question": "Does Lecture Planner show completed topics?",
+            "answer": "Yes. The planner displays completed topics linked with lectures."
+        },
+        {
+            "question": "Does Lecture Planner show curriculum coverage?",
+            "answer": "Yes. Subject index coverage and topic completion data are used to track curriculum coverage."
+        },
+        {
+            "question": "Why can't I see lecture planner data?",
+            "answer": "Verify that valid filters are selected, lecture planning data exists, and you have the required permissions."
+        },
+        {
+            "question": "Can I view lecture planning for different months?",
+            "answer": "Yes. Lecture Planner supports month-wise viewing within the academic year date range."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "No lecture planner data is displayed.",
+            "solution": "Verify that the selected Standard, Division, Subject, and Teacher have available lecture planning records."
+        },
+        {
+            "issue": "Unable to access Lecture Planner.",
+            "solution": "Verify that your user account has permission to access the Lecture Planner module."
+        },
+        {
+            "issue": "Incorrect lecture data is displayed.",
+            "solution": "Check the selected filters and reload the Lecture Planner."
+        },
+        {
+            "issue": "Teacher cannot view lecture information.",
+            "solution": "Verify that the teacher is assigned to the required standards."
+        },
+        {
+            "issue": "Monthly lecture information is unavailable.",
+            "solution": "Verify that the selected month falls within the academic year date range."
+        }
+    ],
+    "related_actions": [
+        "Filter Lecture Planner",
+        "View Monthly Lecture Planner",
+        "Navigate Lecture Planner Month",
+        "View Lecture Schedule",
+        "View Lecture Content",
+        "View Topic Completion Tracking"
+    ]
+}

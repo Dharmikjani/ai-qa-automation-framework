@@ -1,0 +1,145 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_collection.view_payment_terms",
+    "module": "Fees Collection",
+    "feature": "Fees Collection List",
+    "action": "View Payment Terms",
+    "summary": "View the detailed installment-wise payment schedule and fee breakdown matrix for a student.",
+    "purpose": "Enables administrators, staff, parents, and students to review installment due dates, paid statuses, discounts, and outstanding overdue balances in a modal popup.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Students",
+        "Parents"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the portal.",
+        "Student fee structure and payment term configuration must exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Student Profile or Ledger",
+            "description": "Locate the student in the Fees Collection list and navigate to their fee details."
+        },
+        {
+            "step": 2,
+            "title": "Click View Payment Terms",
+            "description": "Click the 'View Payment Terms' button to trigger the detailed modal popup."
+        },
+        {
+            "step": 3,
+            "title": "Review Schedule Matrix",
+            "description": "Examine the detailed Columns: Student's Standard Header, Fees Breakdown Table, Installment Columns (1st, 2nd, etc. showing due dates, paid status/amounts, remaining due), Totals Row, and Outstanding Row."
+        }
+    ],
+    "validation": [],
+    "warnings": [
+        "If changes are made to the Fees Collection module, verify dependent modules: User Management (Student Profile), Fees Configuration, Offers & Discounts, and Accounting / Ledger Invoices."
+    ],
+    "notes": [
+        "Outstanding Row displays a dash (-) for future installments where the due date has not yet passed.",
+        "Outstanding Row displays 'Paid' if all installment dates due by the current date are settled.",
+        "The breakdown table displays individual fee heads like Tuition Fee, Exam Fee, etc. with their respective totals."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin view payment terms?",
+            "answer": "Yes, School master Admin can view payment terms."
+        },
+        {
+            "question": "Can Teacher view payment terms?",
+            "answer": "No, Teacher cannot view payment terms."
+        },
+        {
+            "question": "Can Class Teacher view payment terms?",
+            "answer": "No, Class Teacher cannot view payment terms."
+        },
+        {
+            "question": "Can Authorized Staff view payment terms?",
+            "answer": "Yes, Authorized Staff can view payment terms."
+        },
+        {
+            "question": "Can Students view payment terms?",
+            "answer": "Yes, Students can view their own payment terms."
+        },
+        {
+            "question": "Can Parents view payment terms?",
+            "answer": "Yes, Parents can view their associated child's payment terms."
+        },
+        {
+            "question": "What information is displayed in the Payment Terms modal?",
+            "answer": "The modal displays the student's assigned academic standard header, fee breakdown table (fees category, amount, discount, final amount), installment schedule columns with due dates and statuses, remaining to pay, totals, and outstanding overdue rows."
+        },
+        {
+            "question": "What does a dash (-) in the Outstanding Row mean?",
+            "answer": "It indicates that the installment due date is in the future, meaning there is no immediate outstanding overdue balance."
+        },
+        {
+            "question": "When does the Outstanding Row display 'Paid'?",
+            "answer": "It displays 'Paid' if all installments due by the current date have been settled."
+        },
+        {
+            "question": "How are installment columns labeled?",
+            "answer": "They are labeled chronologically (e.g. 1st Installment, 2nd Installment, 3rd Installment) along with their specific due dates."
+        },
+        {
+            "question": "Can parents pay fees directly inside the Payment Terms modal?",
+            "answer": "No, the Payment Terms modal is read-only for reviewing the schedule and status. Payments must be processed through the designated collection flow."
+        },
+        {
+            "question": "Are discounts visible in the breakdown matrix?",
+            "answer": "Yes, the matrix lists the initial total amount, total discount or benefits applied, and the adjusted final amount payable for each fee type."
+        },
+        {
+            "question": "Where does the modal header get the class name from?",
+            "answer": "The header dynamically pulls the student's assigned academic standard from the student database profile."
+        },
+        {
+            "question": "What does the Totals Row show?",
+            "answer": "The Totals Row displays cumulative sums of the total demanded amount, total applied discounts, total adjusted final amount, total due for each installment date, and the overall remaining balance."
+        },
+        {
+            "question": "What changes must be verified in User Management if Fees Collection is modified?",
+            "answer": "Verify Standard, Division, GR Number, Roll Number, and Parent details in the Student Profile."
+        },
+        {
+            "question": "What changes must be verified in Fees Configuration if Fees Collection is modified?",
+            "answer": "Verify Payment Methods, Late Fee calculations, and Deposit Bank Accounts."
+        },
+        {
+            "question": "What changes must be verified in Offers & Discounts if Fees Collection is modified?",
+            "answer": "Verify applied Offers, Discounts, and fee calculations."
+        },
+        {
+            "question": "What changes must be verified in Accounting/Ledger Invoices if Fees Collection is modified?",
+            "answer": "Verify payment entries, ledger updates, and invoice generation."
+        },
+        {
+            "question": "Are individual fee categories like Tuition Fee and Exam Fee listed separately?",
+            "answer": "Yes, each configured fee head is listed as a separate row in the breakdown table matrix."
+        },
+        {
+            "question": "Does this modal display pending cheques?",
+            "answer": "Yes, the payment status of installments will show the cleared amount and pending cheque balances as configured in the ledger."
+        },
+        {
+            "question": "Will future installments show as outstanding?",
+            "answer": "No, future installments do not calculate into the outstanding overdue balance until their due date passes."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "View Payment Terms button is disabled.",
+            "solution": "Ensure that the student has an assigned fee structure and that the structure contains at least one payment installment."
+        },
+        {
+            "issue": "Overdue balance shows incorrectly in the Outstanding Row.",
+            "solution": "Verify that all recent cheque clearances and wave-offs have been completed, and reload the modal."
+        }
+    ],
+    "related_actions": [
+        "View Fees Collection List",
+        "Collect Payments"
+    ]
+}

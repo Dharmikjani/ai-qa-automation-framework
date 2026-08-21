@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.view",
+    "module": "Academic Calendar",
+    "feature": "Academic Calendar View",
+    "action": "View Academic Calendar",
+    "summary": "View the school's academic calendar and apply filters to view holidays, events, online lectures, and exam schedules.",
+    "purpose": "Provides a centralized view of all academic activities, supporting hierarchical filters to view records applicable to selected shifts, slots, standards, and divisions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff",
+        "Students",
+        "Parents"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the school portal.",
+        "Academic hierarchy setup (Shifts, Slots, Standards, Divisions) must exist.",
+        "The Student can view only their assigned Standard and Division.",
+        "The Parent can view only their associated child's Standard and Division."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Academic Calendar",
+            "description": "Navigate to the Academic Calendar screen from the portal sidebar or academics menu."
+        },
+        {
+            "step": 2,
+            "title": "Check Default Records",
+            "description": "Observe that Events, Holidays, and Online Lectures are displayed by default. Note that Exam Schedules are not loaded yet."
+        },
+        {
+            "step": 3,
+            "title": "Apply Hierarchical Filters",
+            "description": "School Master Admins, Teachers, Class Teachers, and Authorized Staff must select the Shift, Slot, Standard, and Division filters to view calendar information for a specific academic hierarchy. Students and Parents are not required to apply these filters because the calendar automatically displays information based on the student's assigned Standard and Division or the parent's associated child."
+        },
+        {
+            "step": 4,
+            "title": "View Filtered Data",
+            "description": "The calendar updates to show the holidays, events, online lectures, and examination schedules specific to the selected hierarchy."
+        }
+    ],
+    "validation": [
+        "Filters must be selected in order: Shift -> Slot -> Standard -> Division.",
+        "Examination schedules are loaded only after required filters are applied.",
+        "Students can view calendar information only for their assigned Standard and Division.",
+        "Parents can view calendar information only for their associated child's Standard and Division."
+    ],
+    "warnings": [
+        "Default calendar view does not show exam schedules to optimize page loading. You must select filters to view them.",
+        "Students and Parents cannot modify or apply academic hierarchy filters."
+    ],
+    "notes": [
+        "A School can have multiple Shifts, containing multiple Slots, which map to assigned Standards and assigned Divisions/Batches.",
+        "Filters are used only for viewing and filtering calendar data, not for editing.",
+        "Hierarchical filters are available only to School Master Admins, Teachers, Class Teachers, and Authorized Staff.",
+        "Students automatically view calendar information for their assigned Standard and Division.",
+        "Parents automatically view calendar information for their associated child's Standard and Division."
+    ],
+    "faq": [
+        {
+            "question": "What is the Academic Calendar?",
+            "answer": "It is a central calendar tool to track holidays, events, online lectures, and exams for the school."
+        },
+        {
+            "question": "Who can view the Academic Calendar?",
+            "answer": "All school users including Admins, Teachers, Staff, Students, and Parents can view it."
+        },
+        {
+            "question": "Why can't I see exam schedules when I open the calendar?",
+            "answer": "By default, exam schedules are not loaded. You must select the Shift, Slot, Standard, and Division filters to view them."
+        },
+        {
+            "question": "How do the calendar filters work?",
+            "answer": "Filters are hierarchical and dependent on each other: selecting a Shift enables Slot selection, which enables Standard selection, which then enables Division selection."
+        },
+        {
+            "question": "What data is displayed by default?",
+            "answer": "Events, Holidays, and Online Lectures are displayed by default."
+        },
+        {
+            "question": "Can I edit an event directly from the filters?",
+            "answer": "No. Filters are only used for viewing and filtering calendar data."
+        },
+        {
+            "question": "Can Students and Parents apply calendar filters?",
+            "answer": "No. Students and Parents are not provided with Shift, Slot, Standard, or Division filters. The Academic Calendar automatically displays information for the student's assigned Standard and Division or the parent's associated child."
+        },
+        {
+            "question": "How do I clear the calendar filters?",
+            "answer": "You can click the reset option or clear selected filter values to return to default views."
+        },
+        {
+            "question": "What records are shown after filtering?",
+            "answer": "Only the holidays, events, online lectures, and exams applicable to the selected academic hierarchy are shown."
+        },
+        {
+            "question": "Can I view multiple shifts at the same time?",
+            "answer": "No, you must select one shift at a time to filter calendar information."
+        },
+        {
+            "question": "Why can't I see the Shift or Slot filters?",
+            "answer": "Students and Parents are not provided with academic hierarchy filters. Calendar information is displayed automatically based on their academic assignment."
+        },
+        {
+            "question": "Can Students view another Standard's Academic Calendar?",
+            "answer": "No. Students can view calendar information only for their assigned Standard and Division."
+        },
+        {
+            "question": "Can Parents view another student's Academic Calendar?",
+            "answer": "No. Parents can view calendar information only for their associated child."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Exam schedules are not appearing.",
+            "solution": "Verify that you have fully completed the hierarchical filter selection (Shift, Slot, Standard, Division)."
+        },
+        {
+            "issue": "Slot dropdown is disabled.",
+            "solution": "Select a Shift first to enable and load the Slot options."
+        },
+        {
+            "issue": "No data is displayed after filtering.",
+            "solution": "Verify that events, holidays, or lectures have been scheduled for the selected Division or Batch."
+        },
+        {
+            "issue": "Shift, Slot, Standard, and Division filters are not visible.",
+            "solution": "Students and Parents are not provided with these filters. Calendar information is automatically displayed for the assigned Standard and Division or the associated child."
+        },
+        {
+            "issue": "A Parent cannot change the displayed Standard.",
+            "solution": "Parents can view calendar information only for their associated child and cannot change the academic hierarchy."
+        }
+    ],
+    "related_actions": [
+        "Add Event",
+        "Add Holiday",
+        "Add Online Lecture",
+        "View Scheduled Exams"
+    ]
+}

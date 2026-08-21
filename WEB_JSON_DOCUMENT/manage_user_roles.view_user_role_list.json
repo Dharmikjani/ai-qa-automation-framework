@@ -1,0 +1,227 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.view_user_role_list",
+    "module": "Manage User Roles",
+    "feature": "User Role Management",
+    "action": "View User Role List",
+    "summary": "Display users with their assigned roles and designations based on selected user type.",
+    "purpose": "Allows authorized administrators to view user role information and manage user responsibilities within the school/institute.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with User Role View Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have permission to view user roles.",
+        "Institute information must be available.",
+        "User records must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "User Role View Permission Available",
+            "result": "User can access and view user role list."
+        },
+        {
+            "condition": "User Role View Permission Not Available",
+            "result": "Access to user role list is restricted."
+        }
+    ],
+    "user_type_filter": {
+        "description": "User Type dropdown is used to filter users.",
+        "available_user_types": [
+            "Teacher",
+            "Student",
+            "Institute Admin",
+            "Parent"
+        ],
+        "source": "System-defined enums"
+    },
+    "user_loading_rules": [
+        {
+            "condition": "User Type Selected",
+            "result": "System loads users belonging to selected user type."
+        },
+        {
+            "condition": "Institute Selected",
+            "result": "System displays users associated with selected institute."
+        },
+        {
+            "condition": "User Status Available",
+            "result": "User status information is displayed."
+        }
+    ],
+    "user_list_fields": [
+        {
+            "field": "Name",
+            "description": "Displays user's full name."
+        },
+        {
+            "field": "Role",
+            "description": "Displays currently assigned role."
+        },
+        {
+            "field": "Designation",
+            "description": "Displays currently assigned designation."
+        },
+        {
+            "field": "Email",
+            "description": "Displays registered email address."
+        },
+        {
+            "field": "Mobile Number",
+            "description": "Displays registered mobile number."
+        },
+        {
+            "field": "Action",
+            "description": "Displays available user actions."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage User Roles Module",
+            "description": "Administrator opens the Manage User Roles module."
+        },
+        {
+            "step": 2,
+            "title": "Select User Type",
+            "description": "Administrator selects required user type from dropdown."
+        },
+        {
+            "step": 3,
+            "title": "Load User List",
+            "description": "System loads users based on selected institute and user type."
+        },
+        {
+            "step": 4,
+            "title": "Display User Roles",
+            "description": "System displays assigned roles and designations."
+        },
+        {
+            "step": 5,
+            "title": "Perform User Actions",
+            "description": "Authorized users can perform available role management actions."
+        }
+    ],
+    "search_functionality": {
+        "available": true,
+        "description": "Allows administrators to quickly find users from selected user type list.",
+        "search_fields": [
+            "Name",
+            "Email",
+            "Mobile Number"
+        ]
+    },
+    "pagination_and_sorting": {
+        "pagination": true,
+        "features": [
+            "Navigate between pages",
+            "Change records per page"
+        ],
+        "sorting": [
+            "Available table fields"
+        ]
+    },
+    "role_information": [
+        {
+            "field": "Assigned Role",
+            "description": "Displays user's current access level."
+        },
+        {
+            "field": "Assigned Designation",
+            "description": "Displays user's current responsibility or position."
+        }
+    ],
+    "validation": [
+        "Only permitted users can view role information.",
+        "User list should load according to selected user type.",
+        "Displayed roles should match user configuration.",
+        "Displayed designations should match assigned designation records.",
+        "Users from other institutes should not be displayed."
+    ],
+    "warnings": [
+        "Users without User Role View Permission cannot access this module.",
+        "Incorrect user filtering may expose wrong user records.",
+        "Role and designation information should remain institute-specific.",
+        "Unauthorized users should not view user access details."
+    ],
+    "notes": [
+        "User roles are displayed based on selected User Type.",
+        "Role and designation information helps administrators manage responsibilities.",
+        "User access depends on assigned roles and permissions.",
+        "The module supports Teacher, Student, Institute Admin, and Parent user types.",
+        "All role management actions are permission controlled."
+    ],
+    "faq": [
+        {
+            "question": "What is View User Role List?",
+            "answer": "It displays users with their assigned roles and designations based on selected user type."
+        },
+        {
+            "question": "Who can view User Role List?",
+            "answer": "Only authorized users with User Role View Permission can access it."
+        },
+        {
+            "question": "Can a user without permission view user roles?",
+            "answer": "No, users without required permission cannot access the User Role List."
+        },
+        {
+            "question": "Which user types are available?",
+            "answer": "Teacher, Student, Institute Admin, and Parent user types are available."
+        },
+        {
+            "question": "What information is displayed in the user list?",
+            "answer": "Name, role, designation, email, mobile number, and available actions are displayed."
+        },
+        {
+            "question": "Can administrators search users?",
+            "answer": "Yes, administrators can search users from the selected user type list."
+        },
+        {
+            "question": "Does the list show users from all institutes?",
+            "answer": "No, users are loaded according to the selected institute."
+        },
+        {
+            "question": "Can users view assigned designations?",
+            "answer": "Yes, assigned designations are displayed in the user list."
+        },
+        {
+            "question": "Can user roles be changed from this page?",
+            "answer": "Authorized users can perform role changes through available actions."
+        },
+        {
+            "question": "Why are no users displayed?",
+            "answer": "Verify selected user type, institute configuration, and available user records."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User list is not loading.",
+            "solution": "Verify user type selection, institute data, and user service availability."
+        },
+        {
+            "issue": "No users found for selected type.",
+            "solution": "Check whether users exist for the selected user type."
+        },
+        {
+            "issue": "Role information is incorrect.",
+            "solution": "Verify assigned role configuration."
+        },
+        {
+            "issue": "Designation information is incorrect.",
+            "solution": "Verify designation assignment records."
+        },
+        {
+            "issue": "User can access without permission.",
+            "solution": "Review User Role View Permission configuration."
+        }
+    ],
+    "related_actions": [
+        "Search User",
+        "Change User Role",
+        "Assign Designation",
+        "Add New Designation",
+        "User Role Permission Based Access",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

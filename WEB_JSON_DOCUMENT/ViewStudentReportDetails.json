@@ -1,0 +1,170 @@
+{
+  "application": "WEB_APP",
+  "code": "student_report.details.view",
+  "module": "Student Report",
+  "feature": "Student Report Details",
+  "action": "View Student Report Details",
+  "summary": "View the detailed information displayed for each student in the generated Student Report.",
+  "purpose": "Allows authorized users to review comprehensive student information displayed in the generated report for academic and administrative purposes.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to access Student Reports.",
+    "The Student Report must be generated.",
+    "Student records must exist in the system.",
+    "The generated report must contain student data."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Student Report",
+      "description": "Navigate to the Reports section and open the Student Report page."
+    },
+    {
+      "step": 2,
+      "title": "Generate Report",
+      "description": "Apply the required filters and click Generate Report."
+    },
+    {
+      "step": 3,
+      "title": "View Student Records",
+      "description": "Review the generated report displayed in the report table."
+    },
+    {
+      "step": 4,
+      "title": "Review Student Details",
+      "description": "Verify the information displayed for each student in the report."
+    }
+  ],
+  "validation": [
+    "The report must be generated before student details can be viewed.",
+    "Only authorized users can access student details.",
+    "The displayed information should match the selected report filters.",
+    "Only available student records are displayed."
+  ],
+  "warnings": [
+    "Student reports contain confidential student information.",
+    "Access should be limited to authorized users only.",
+    "Displayed information depends on the selected report filters.",
+    "For Inquiry Students, Roll Number and GR Number are not displayed because the students have not yet been officially admitted."
+  ],
+  "notes": [
+    "Each student record displays comprehensive student information.",
+    "The report includes different student categories based on the selected Student Type.",
+    "The displayed information can be sorted, paginated, and exported.",
+    "Inquiry Student records do not display Roll Number and GR Number."
+  ],
+  "faq": [
+    {
+      "question": "What is View Student Report Details?",
+      "answer": "It allows users to view the detailed information displayed for each student in the generated report."
+    },
+    {
+      "question": "Who can view Student Report Details?",
+      "answer": "Users with permission to access Student Reports can view the report details."
+    },
+    {
+      "question": "What information is displayed in the report?",
+      "answer": "The report displays Student Name, Standard (Division), Roll Number, GR Number, Gender, Religion, Student Status, Email Address, Mobile Number, Date of Birth, Aadhaar Number, and Admission Date."
+    },
+    {
+      "question": "Does the report display Student Name?",
+      "answer": "Yes. Student Name is displayed for every student record."
+    },
+    {
+      "question": "Can I view the student's Standard and Division?",
+      "answer": "Yes. Standard and Division information is displayed in the report."
+    },
+    {
+      "question": "Why are Roll Number and GR Number missing for Inquiry Students?",
+      "answer": "Inquiry Students have not yet been officially admitted, so Roll Number and GR Number are not displayed."
+    },
+    {
+      "question": "Can I view the student's contact information?",
+      "answer": "Yes. Mobile Number and Email Address are displayed in the report."
+    },
+    {
+      "question": "Does the report display Admission Date?",
+      "answer": "Yes. Admission Date is displayed for applicable student records."
+    },
+    {
+      "question": "Can I view Aadhaar Number?",
+      "answer": "Yes. Aadhaar Number is included in the Student Report."
+    },
+    {
+      "question": "Can the displayed report details be exported?",
+      "answer": "Yes. The generated report, including all displayed student details, can be exported as a PDF."
+    },
+    {
+      "question": "Can School Master Admin view Student Report Details?",
+      "answer": "Yes. School Master Admin can view Student Report Details."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Student Report Details?",
+      "answer": "Yes. Authorized Admin Staff can view Student Report Details if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view Student Report Details?",
+      "answer": "No. Teachers cannot view Student Report Details."
+    },
+    {
+      "question": "Can Class Teacher view Student Report Details?",
+      "answer": "No. Class Teachers cannot view Student Report Details."
+    },
+    {
+      "question": "Can Student view Student Report Details?",
+      "answer": "No. Students cannot view Student Report Details."
+    },
+    {
+      "question": "Can Parent view Student Report Details?",
+      "answer": "No. Parents cannot view Student Report Details."
+    },
+    {
+      "question": "Can I view Student Name in the Student Report?",
+      "answer": "Yes. Student Name is displayed for every student record."
+    },
+    {
+      "question": "Can I view the student's Standard and Division?",
+      "answer": "Yes. Standard and Division information is displayed in the report."
+    },
+    {
+      "question": "Can I view Roll Number and GR Number for Inquiry Students?",
+      "answer": "No. Inquiry Students do not display Roll Number and GR Number because they have not yet been officially admitted."
+    },
+    {
+      "question": "Can I view the student's contact and admission information?",
+      "answer": "Yes. The report displays available information such as Mobile Number, Email Address, Date of Birth, Aadhaar Number, Student Status, Religion, and Admission Date."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Some student details are missing.",
+      "solution": "Verify that the report was generated successfully and matching student records exist."
+    },
+    {
+      "issue": "Roll Number and GR Number are not displayed.",
+      "solution": "This is expected for Inquiry Students because they have not yet been officially admitted."
+    },
+    {
+      "issue": "Incorrect student information is displayed.",
+      "solution": "Review the selected report filters and generate the report again."
+    },
+    {
+      "issue": "No student records are displayed.",
+      "solution": "Ensure student records exist for the selected filter criteria."
+    },
+    {
+      "issue": "Unable to access student details.",
+      "solution": "Verify that your account has permission to access Student Reports."
+    }
+  ],
+  "related_actions": [
+    "Generate Student Report",
+    "View Student Report",
+    "Filter Student Report",
+    "Reset Student Report Filters",
+    "Sort Student Report",
+    "Export Student Report",
+    "View Student Type Information",
+    "View Inquiry Student Admission Filters"
+  ]
+}

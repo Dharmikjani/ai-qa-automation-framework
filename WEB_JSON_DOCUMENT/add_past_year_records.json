@@ -1,0 +1,136 @@
+{
+    "application": "WEB_APP",
+    "code": "past_year_records.add",
+    "module": "Past Year Records",
+    "feature": "Academic Year Records",
+    "action": "Add Past Year Records",
+    "summary": "Enter and save academic performance data for standard 10, standard 12 Science, and standard 12 General for a past academic year.",
+    "purpose": "Enables administrators and teachers to record student performance data and board percentages for past academic years starting from the establishment year.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The past academic year accordion must be available (based on school establishment year).",
+        "The record for the selected academic year must not have been previously filled or saved (currently empty)."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Academic Year",
+            "description": "Navigate to Past Year Records and expand the target academic year accordion."
+        },
+        {
+            "step": 2,
+            "title": "Enter Performance Data",
+            "description": "For each standard (Standard 10, Standard 12 Science, Standard 12 General), input: Total Number of Students, Students Appeared, Passed Students, Failed Students, School Result Percentage, and Board Result Percentage."
+        },
+        {
+            "step": 3,
+            "title": "Perform System Validation",
+            "description": "Ensure that the sum of passed and failed students equals appeared students, and that total students is greater than or equal to appeared students."
+        },
+        {
+            "step": 4,
+            "title": "Save Records",
+            "description": "Click Save to submit the academic performance data. Once saved, the academic year status changes to read-only."
+        }
+    ],
+    "validation": [
+        "Total Number of Students is required and must be greater than or equal to Students Appeared.",
+        "Students Appeared is required and must equal the sum of Passed Students and Failed Students.",
+        "Passed Students is required and cannot exceed Students Appeared.",
+        "Failed Students is required and cannot exceed Students Appeared.",
+        "School Result Percentage is required and must be calculated as (Passed Students / Students Appeared) * 100.",
+        "Board Result Percentage must be a valid percentage between 0.00% and 100.00%."
+    ],
+    "warnings": [
+        "Once records are saved, the academic year becomes read-only and requires edit permission to modify."
+    ],
+    "notes": [
+        "Available academic years for data entry start from the school's establishment year configured during school registration."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin add past year records?",
+            "answer": "Yes, School master Admin can add past year records."
+        },
+        {
+            "question": "Can Teacher add past year records?",
+            "answer": "Yes, Teacher can add past year records."
+        },
+        {
+            "question": "Can Class Teacher add past year records?",
+            "answer": "Yes, Class Teacher can add past year records."
+        },
+        {
+            "question": "Can Authorized Staff add past year records?",
+            "answer": "Yes, Authorized Staff can add past year records."
+        },
+        {
+            "question": "Can Students add past year records?",
+            "answer": "No, Students cannot add past year records."
+        },
+        {
+            "question": "Can Parents add past year records?",
+            "answer": "No, Parents cannot add past year records."
+        },
+        {
+            "question": "Which standards can I add academic performance records for?",
+            "answer": "You can add records for Standard 10, Standard 12 Science, and Standard 12 General."
+        },
+        {
+            "question": "Where does the list of available academic years start from?",
+            "answer": "The available past years start dynamically from the school's establishment year entered during school registration."
+        },
+        {
+            "question": "What happens after I save the past academic records?",
+            "answer": "The saved academic year becomes read-only, and subsequent updates require clicking the Edit button."
+        },
+        {
+            "question": "Can I add records for multiple academic years simultaneously?",
+            "answer": "No, the system allows entering and saving records for only one academic year at a time."
+        },
+        {
+            "question": "How is the School Result Percentage calculated?",
+            "answer": "It is dynamically calculated as: (Passed Students / Students Appeared) * 100."
+        },
+        {
+            "question": "Can I save performance records if some standards have zero students?",
+            "answer": "Yes, as long as the inputs satisfy the validation rule: Students Appeared = Passed Students + Failed Students."
+        },
+        {
+            "question": "Is Board Result Percentage mandatory when adding records?",
+            "answer": "No, it is optional and should be provided if Board Result information is available for that standard."
+        },
+        {
+            "question": "Can I add Board Rankers before saving the academic performance records?",
+            "answer": "No, you must provide the academic performance records and enable Board Result information before you can add Board Rankers."
+        },
+        {
+            "question": "What happens if the sum of Passed and Failed students does not match the Appeared students?",
+            "answer": "The system will throw a validation error and prevent you from saving the records."
+        },
+        {
+            "question": "Does the system support adding records for Standard 12 Arts or Vocational?",
+            "answer": "No, academic records can only be maintained for Standard 10, Standard 12 Science, and Standard 12 General."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Validation error: 'Total Students must be greater than or equal to Appeared Students'.",
+            "solution": "Check and correct the values entered for Total Number of Students and Students Appeared in Examination."
+        },
+        {
+            "issue": "Save button is disabled or unresponsive.",
+            "solution": "Ensure all required fields for Standard 10, Standard 12 Science, and Standard 12 General are filled out and pass validation."
+        }
+    ],
+    "related_actions": [
+        "View Past Year Records",
+        "Edit Past Year Records",
+        "Add Board Ranker"
+    ]
+}

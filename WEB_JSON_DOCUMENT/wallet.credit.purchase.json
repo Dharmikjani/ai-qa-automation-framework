@@ -1,0 +1,248 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.credit.purchase",
+    "module": "KIPI Wallet",
+    "feature": "Credit Management",
+    "action": "Buy Credits",
+    "summary": "Allows users to purchase KIPI Credits using available credit packages or custom credit amounts.",
+    "purpose": "Provides users the ability to increase their KIPI Credit balance through a secure purchase process.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Credit purchase packages or custom credit option must be available.",
+        "Payment service must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can initiate credit purchase."
+        },
+        {
+            "condition": "User Not Logged In",
+            "result": "Credit purchase access is restricted."
+        }
+    ],
+    "purchase_options": [
+        {
+            "option": "Predefined Credit Packages",
+            "description": "User can select available credit packages."
+        },
+        {
+            "option": "Custom Credit Amount",
+            "description": "User can enter a required credit quantity manually."
+        }
+    ],
+    "required_information": [
+        {
+            "field": "Credit Quantity",
+            "required": true,
+            "description": "Number of credits the user wants to purchase."
+        },
+        {
+            "field": "Credit Package",
+            "required": false,
+            "description": "Predefined credit package selected by the user."
+        }
+    ],
+    "calculation_rules": [
+        {
+            "condition": "Custom Credit Purchase",
+            "process": [
+                "User enters required credit quantity.",
+                "System displays rate per credit.",
+                "System calculates total purchase amount."
+            ]
+        },
+        {
+            "condition": "Package Credit Purchase",
+            "process": [
+                "User selects available credit package.",
+                "System calculates payable amount."
+            ]
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from the Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Credits Section",
+            "description": "User navigates to the Credits section."
+        },
+        {
+            "step": 3,
+            "title": "Click Buy Credits",
+            "description": "User selects the Buy Credits option."
+        },
+        {
+            "step": 4,
+            "title": "Open Purchase Drawer",
+            "description": "System opens the credit purchase drawer."
+        },
+        {
+            "step": 5,
+            "title": "Select Credit Option",
+            "description": "User selects a predefined package or enters custom credits."
+        },
+        {
+            "step": 6,
+            "title": "Calculate Amount",
+            "description": "System calculates credit rate and payable amount."
+        },
+        {
+            "step": 7,
+            "title": "Proceed To Order Details",
+            "description": "User continues to the order details screen."
+        },
+        {
+            "step": 8,
+            "title": "Continue Payment",
+            "description": "User proceeds with payment process."
+        }
+    ],
+    "order_details": [
+        {
+            "field": "Credit Quantity",
+            "description": "Displays selected credit amount."
+        },
+        {
+            "field": "Credit Rate",
+            "description": "Displays price per credit."
+        },
+        {
+            "field": "Base Amount",
+            "description": "Displays purchase amount before tax."
+        },
+        {
+            "field": "GST Amount",
+            "description": "Displays applicable GST amount."
+        },
+        {
+            "field": "Final Payable Amount",
+            "description": "Displays total amount payable."
+        }
+    ],
+    "payment_flow": [
+        {
+            "step": "Continue & Pay",
+            "description": "User proceeds to payment window."
+        },
+        {
+            "step": "Select Payment Method",
+            "description": "User selects preferred payment method."
+        },
+        {
+            "step": "Complete Payment",
+            "description": "Payment is processed."
+        },
+        {
+            "step": "Update Wallet",
+            "description": "After successful payment, credits are added to wallet."
+        }
+    ],
+    "success_flow": [
+        "Credits are added to user's wallet.",
+        "Credit transaction entry is created.",
+        "User is redirected back to Wallet.",
+        "Updated credit balance is displayed."
+    ],
+    "validation": [
+        "User must be logged in.",
+        "Credit quantity must be valid.",
+        "Payment must be completed successfully.",
+        "Credit balance should update only after successful payment.",
+        "Transaction entry should be created after successful purchase."
+    ],
+    "warnings": [
+        "Credits should not be added for failed payments.",
+        "Invalid credit quantity should not proceed.",
+        "Payment failures should not update wallet balance.",
+        "Users cannot purchase credits for another user's wallet."
+    ],
+    "notes": [
+        "Credit purchases increase the user's KIPI Credit balance.",
+        "Users can select predefined packages or custom amounts.",
+        "Payment confirmation is required before credit addition.",
+        "Every successful purchase creates a transaction record.",
+        "Credit purchase history is available in Credit Transaction History."
+    ],
+    "faq": [
+        {
+            "question": "What is Buy Credits?",
+            "answer": "It allows users to purchase additional KIPI Credits for their wallet."
+        },
+        {
+            "question": "Who can buy KIPI Credits?",
+            "answer": "Registered KIPI users can purchase credits for their own wallet."
+        },
+        {
+            "question": "Can a user buy credits without logging in?",
+            "answer": "No, users must be logged in to purchase credits."
+        },
+        {
+            "question": "Can users select custom credit amounts?",
+            "answer": "Yes, users can enter a custom credit quantity if available."
+        },
+        {
+            "question": "How is the purchase amount calculated?",
+            "answer": "The system calculates the amount based on credit quantity, rate, GST, and final payable amount."
+        },
+        {
+            "question": "When are credits added to the wallet?",
+            "answer": "Credits are added after successful payment completion."
+        },
+        {
+            "question": "Is a transaction created after credit purchase?",
+            "answer": "Yes, a credit transaction entry is created after successful purchase."
+        },
+        {
+            "question": "Are credits added after failed payment?",
+            "answer": "No, failed payments do not update the wallet balance."
+        },
+        {
+            "question": "Can users purchase credits for another user?",
+            "answer": "No, credits are added only to the purchasing user's wallet."
+        },
+        {
+            "question": "Why are credits not added after payment?",
+            "answer": "Verify payment status and transaction completion."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Buy Credits option is not available.",
+            "solution": "Verify user login status and Wallet availability."
+        },
+        {
+            "issue": "Payment completed but credits are not added.",
+            "solution": "Verify payment status and credit transaction creation."
+        },
+        {
+            "issue": "Wrong payable amount displayed.",
+            "solution": "Verify credit rate, GST calculation, and selected quantity."
+        },
+        {
+            "issue": "Credit purchase fails.",
+            "solution": "Verify payment service and purchase details."
+        },
+        {
+            "issue": "Duplicate credit transaction created.",
+            "solution": "Verify payment callback and transaction handling."
+        }
+    ],
+    "related_actions": [
+        "View Wallet Dashboard",
+        "View Credit Balance",
+        "View Credit Transaction History",
+        "Complete Credit Payment Process",
+        "Send Credits",
+        "Redeem Credits",
+        "Wallet Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,141 @@
+{
+    "application": "WEB_APP",
+    "code": "greetings.template.create",
+    "module": "Greetings Management",
+    "feature": "Greeting Template Management",
+    "action": "Create Greeting Template",
+    "summary": "Create a new greeting template for a selected category by uploading an image and defining the title and personalized message.",
+    "purpose": "Allows administrators and teachers to prepare greeting templates for occasions like birthdays, anniversaries, festivals, and academic achievements.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage greetings.",
+        "Greeting categories (System ENUM) must be configured in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Greetings Module",
+            "description": "Navigate to the Greetings Management module from the application dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Select Category",
+            "description": "Choose a greeting category from the available system options: Highest Marks, Birthday, Festival, or Anniversary."
+        },
+        {
+            "step": 3,
+            "title": "Enter Template Details",
+            "description": "Input the Greeting Title and Greeting Message. Use dynamic keywords like @studentname or @teachername to personalize the text."
+        },
+        {
+            "step": 4,
+            "title": "Upload Greeting Image",
+            "description": "Upload a greeting image to accompany the template."
+        },
+        {
+            "step": 5,
+            "title": "Save Template",
+            "description": "Click Submit to save the template. Optionally mark it as the default template for the selected category."
+        }
+    ],
+    "validation": [
+        "Greeting Type selection is required.",
+        "Greeting Title is required.",
+        "Greeting Message is required.",
+        "The uploaded image must satisfy the system size and format requirements.",
+        "The user must have permission to create greeting templates."
+    ],
+    "warnings": [
+        "If no greeting template is created and marked as default for a category, no greeting cards will be displayed for that occasion."
+    ],
+    "notes": [
+        "Dynamic keywords @studentname and @teachername are automatically replaced with the actual user name during display.",
+        "Available greeting types are based on a system ENUM."
+    ],
+    "faq": [
+        {
+            "question": "What is Create Greeting Template?",
+            "answer": "It is a feature that allows authorized users to design custom templates for school greetings."
+        },
+        {
+            "question": "Who can create greeting templates?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with the required permissions."
+        },
+        {
+            "question": "Which greeting categories are supported?",
+            "answer": "The system supports Birthday, Anniversary, Festival, and Highest Marks categories."
+        },
+        {
+            "question": "What are dynamic keywords?",
+            "answer": "Keywords like @studentname and @teachername that are dynamically replaced with the recipient's actual name when the greeting card is rendered."
+        },
+        {
+            "question": "Is an image required for greeting templates?",
+            "answer": "Yes, uploading a greeting image is required when creating a template."
+        },
+        {
+            "question": "What happens if I don't add a template for Birthdays?",
+            "answer": "No birthday greeting card will be shown to students or teachers on their birthday."
+        },
+        {
+            "question": "How do I make the new template active?",
+            "answer": "You can save the template and mark it as the Default Template for that category."
+        },
+        {
+            "question": "Can I use multiple dynamic keywords in a single message?",
+            "answer": "Yes, you can include @studentname or @teachername multiple times as needed."
+        },
+        {
+            "question": "Who can see the created template?",
+            "answer": "Only administrators and staff can see it in the Greetings Template List until it is displayed to users as a greeting card."
+        },
+        {
+            "question": "Does creating a template automatically send it?",
+            "answer": "No. Templates are stored and generated automatically by the system when a user logs in on the trigger date or meets the criteria."
+        },
+        {
+            "question": "Can Class Teachers create templates?",
+            "answer": "Yes, if they have the required greetings configuration permissions."
+        },
+        {
+            "question": "What image formats are supported?",
+            "answer": "Standard formats such as PNG, JPEG, and WebP are supported."
+        },
+        {
+            "question": "Can I create multiple templates for the same category?",
+            "answer": "Yes, you can create multiple templates, but only one can be set as the default template at a time."
+        },
+        {
+            "question": "How are highest marks greetings triggered?",
+            "answer": "They are triggered when a student achieves the highest score in an examination."
+        },
+        {
+            "question": "Is there a word limit for greeting messages?",
+            "answer": "Yes, standard text area limits apply (typically up to 500 characters)."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to upload greeting image.",
+            "solution": "Verify that the file format is supported (JPEG/PNG) and the file size does not exceed the system limit."
+        },
+        {
+            "issue": "Dynamic keywords are not working.",
+            "solution": "Ensure you are using the exact keywords: @studentname or @teachername in lowercase."
+        },
+        {
+            "issue": "Save button is greyed out.",
+            "solution": "Ensure all required fields (Greeting Type, Title, Message, and Image) are completed."
+        }
+    ],
+    "related_actions": [
+        "Edit Greeting Template",
+        "Delete Greeting Template",
+        "View Greeting Templates List"
+    ]
+}

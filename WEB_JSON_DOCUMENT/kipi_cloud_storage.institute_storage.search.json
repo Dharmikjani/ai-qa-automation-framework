@@ -1,0 +1,149 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.search",
+    "module": "KIPI Cloud Storage",
+    "feature": "Search Storage",
+    "action": "Search Institute Storage",
+    "summary": "Search folders and files inside School/Institute Storage based on user access permissions.",
+    "purpose": "Allows authorized users to quickly locate required files and folders within accessible Institute Storage areas using search functionality.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to Institute Storage.",
+        "Search functionality must be available for the user.",
+        "The user can search only within accessible storage areas.",
+        "A Teacher can search only assigned institute storage areas.",
+        "Authorized Staff can search only assigned institute storage areas.",
+        "School master Admin can search across institute storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area based on assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Enter Search Keyword",
+            "description": "Enter the required file or folder name in the storage search field."
+        },
+        {
+            "step": 4,
+            "title": "Execute Search",
+            "description": "Start the search operation to find matching files and folders."
+        },
+        {
+            "step": 5,
+            "title": "View Search Results",
+            "description": "The system displays matching files and folders available according to user access."
+        },
+        {
+            "step": 6,
+            "title": "Perform Available Actions",
+            "description": "Perform allowed actions on search results based on assigned permissions."
+        }
+    ],
+    "validation": [
+        "The user must have Institute Storage access.",
+        "Search results must contain only accessible files and folders.",
+        "Restricted storage areas must not appear in search results.",
+        "Search must support available file and folder names.",
+        "Displayed actions must follow user permissions."
+    ],
+    "warnings": [
+        "Search does not provide access to restricted files or folders.",
+        "Users can only find content they are permitted to access.",
+        "Incorrect search keywords may return no results.",
+        "Search visibility depends on assigned storage permissions."
+    ],
+    "notes": [
+        "Search helps users quickly locate files and folders inside Institute Storage.",
+        "Search results are permission-based.",
+        "Institute Storage and Teacher Personal Storage have separate search scopes.",
+        "School Admin can search according to full storage visibility.",
+        "Teachers and Authorized Staff can search only assigned storage areas.",
+        "Available file and folder actions depend on assigned permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Search Institute Storage?",
+            "answer": "It allows users to find files and folders inside accessible School/Institute Storage areas."
+        },
+        {
+            "question": "Who can search Institute Storage?",
+            "answer": "School Admin, Teachers, and Authorized Staff can search according to their storage permissions."
+        },
+        {
+            "question": "Can teachers search all institute files?",
+            "answer": "No. Teachers can search only files and folders from assigned storage areas."
+        },
+        {
+            "question": "Can Authorized Staff search storage?",
+            "answer": "Yes, if they have Institute Storage access permission."
+        },
+        {
+            "question": "Can School Admin search all institute storage?",
+            "answer": "Yes. School Admin can search according to full storage access permissions."
+        },
+        {
+            "question": "Does search show restricted files?",
+            "answer": "No. Search results follow storage permission rules."
+        },
+        {
+            "question": "Can I search inside file content?",
+            "answer": "Search availability depends on system-supported storage search capability."
+        },
+        {
+            "question": "Can I perform actions from search results?",
+            "answer": "Yes. Available actions depend on assigned permissions."
+        },
+        {
+            "question": "Does searching modify files?",
+            "answer": "No. Search only finds files and folders without modifying content."
+        },
+        {
+            "question": "Why can't I find a file?",
+            "answer": "Verify search keyword, storage access, and file visibility permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Search results are empty.",
+            "solution": "Verify the search keyword and confirm that the file or folder exists in accessible storage."
+        },
+        {
+            "issue": "Restricted files appear in search results.",
+            "solution": "Review storage permission configuration."
+        },
+        {
+            "issue": "Search option is not available.",
+            "solution": "Verify KIPI Cloud Storage access and search permission."
+        },
+        {
+            "issue": "Teacher cannot find institute files.",
+            "solution": "Verify that the teacher has access to the required storage area."
+        },
+        {
+            "issue": "Authorized Staff cannot search files.",
+            "solution": "Verify assigned Institute Storage permissions."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "View Storage Dashboard",
+        "Navigate Folder Hierarchy",
+        "Preview Institute Storage File",
+        "Copy Institute Storage File Link",
+        "Move Institute Storage File",
+        "Delete Institute Storage File"
+    ]
+}

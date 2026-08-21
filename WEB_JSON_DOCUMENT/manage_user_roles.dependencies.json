@@ -1,0 +1,300 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.dependencies",
+    "module": "Manage User Roles",
+    "feature": "Module Integration",
+    "action": "Manage User Roles Dependencies",
+    "summary": "Defines external modules and services required for Manage User Roles functionality.",
+    "purpose": "Ensures role assignment, designation management, approval workflow, and access control work correctly with required dependent modules.",
+    "who_can_use": [
+        "Development Team",
+        "QA Team",
+        "Product Team",
+        "System Administrators"
+    ],
+    "pre_conditions": [
+        "Required dependent modules must be configured.",
+        "Integration between modules must be available.",
+        "Required permissions and data mappings must exist."
+    ],
+    "dependency_modules": [
+        {
+            "module": "User Management",
+            "purpose": "Provides user information required for role and designation management.",
+            "dependency_features": [
+                "User profile data",
+                "User Type information",
+                "Institute-wise user records",
+                "User status information"
+            ],
+            "impact_if_unavailable": [
+                "User list cannot be loaded.",
+                "Role and designation assignment cannot be performed."
+            ]
+        },
+        {
+            "module": "Roles & Permissions",
+            "purpose": "Provides role configuration and permission mapping.",
+            "dependency_features": [
+                "Role creation",
+                "Role assignment",
+                "Permission mapping",
+                "Access control"
+            ],
+            "impact_if_unavailable": [
+                "Role update cannot be completed.",
+                "User access permissions cannot be updated."
+            ]
+        },
+        {
+            "module": "Designation Management",
+            "purpose": "Provides designation configuration for user assignment.",
+            "dependency_features": [
+                "Designation creation",
+                "Designation category",
+                "User Type based designation availability"
+            ],
+            "impact_if_unavailable": [
+                "Designation dropdown cannot load.",
+                "Designation assignment cannot be completed."
+            ]
+        },
+        {
+            "module": "Approval Management",
+            "purpose": "Handles approval workflow for role and designation changes.",
+            "dependency_features": [
+                "Approval request creation",
+                "Approval review",
+                "Approval status management"
+            ],
+            "impact_if_unavailable": [
+                "Approval-based updates cannot be processed."
+            ]
+        },
+        {
+            "module": "Permission Management",
+            "purpose": "Controls access to Manage User Roles actions.",
+            "dependency_features": [
+                "Permission validation",
+                "Action-level access control"
+            ],
+            "impact_if_unavailable": [
+                "Unauthorized access risk.",
+                "Restricted actions cannot be validated."
+            ]
+        }
+    ],
+    "integration_flows": [
+        {
+            "flow": "View User Role List",
+            "dependencies": [
+                "User Management",
+                "Roles & Permissions",
+                "Permission Management"
+            ],
+            "process": [
+                "Load users.",
+                "Fetch assigned roles.",
+                "Validate view permission.",
+                "Display user role information."
+            ]
+        },
+        {
+            "flow": "Change User Role",
+            "dependencies": [
+                "User Management",
+                "Roles & Permissions",
+                "Approval Management",
+                "Permission Management"
+            ],
+            "process": [
+                "Select user.",
+                "Validate role update permission.",
+                "Check approval requirement.",
+                "Update role."
+            ]
+        },
+        {
+            "flow": "Assign Designation",
+            "dependencies": [
+                "User Management",
+                "Designation Management",
+                "Approval Management",
+                "Permission Management"
+            ],
+            "process": [
+                "Select user.",
+                "Load available designations.",
+                "Validate designation permission.",
+                "Assign designation."
+            ]
+        },
+        {
+            "flow": "Add New Designation",
+            "dependencies": [
+                "Designation Management",
+                "Permission Management"
+            ],
+            "process": [
+                "Validate add designation permission.",
+                "Create designation.",
+                "Make designation available for assignment."
+            ]
+        }
+    ],
+    "data_dependencies": [
+        {
+            "data": "User Information",
+            "source": "User Management",
+            "required_for": [
+                "User listing",
+                "Role assignment",
+                "Designation assignment"
+            ]
+        },
+        {
+            "data": "Role Information",
+            "source": "Roles & Permissions",
+            "required_for": [
+                "Role selection",
+                "Access updates"
+            ]
+        },
+        {
+            "data": "Designation Information",
+            "source": "Designation Management",
+            "required_for": [
+                "Designation dropdown",
+                "Designation assignment"
+            ]
+        },
+        {
+            "data": "Permission Information",
+            "source": "Permission Management",
+            "required_for": [
+                "Action visibility",
+                "Security validation"
+            ]
+        }
+    ],
+    "dependency_validation": [
+        "User data should load correctly.",
+        "Role configuration should be available.",
+        "Designation records should be synchronized.",
+        "Approval workflow should process requests correctly.",
+        "Permission validation should work properly."
+    ],
+    "failure_handling": [
+        {
+            "dependency_failure": "User Management unavailable",
+            "system_behavior": "Display user loading error."
+        },
+        {
+            "dependency_failure": "Roles & Permissions unavailable",
+            "system_behavior": "Disable role management actions."
+        },
+        {
+            "dependency_failure": "Designation Management unavailable",
+            "system_behavior": "Disable designation actions."
+        },
+        {
+            "dependency_failure": "Approval Management unavailable",
+            "system_behavior": "Prevent approval-based updates."
+        },
+        {
+            "dependency_failure": "Permission Management unavailable",
+            "system_behavior": "Block restricted operations."
+        }
+    ],
+    "validation": [
+        "All dependent modules should be available before performing actions.",
+        "Data synchronization should be maintained between modules.",
+        "Permission validation should happen before every restricted action.",
+        "Approval workflow should work with role/designation updates.",
+        "User data should remain institute-specific."
+    ],
+    "warnings": [
+        "Changes in dependent modules may affect Manage User Roles functionality.",
+        "Role-permission mapping changes may impact user access.",
+        "Designation changes may affect assignment availability.",
+        "Approval workflow changes may affect update processing."
+    ],
+    "notes": [
+        "Manage User Roles depends on multiple system modules.",
+        "User Management provides core user data.",
+        "Roles & Permissions control access levels.",
+        "Designation Management controls responsibility assignment.",
+        "Approval and Permission modules ensure controlled updates."
+    ],
+    "faq": [
+        {
+            "question": "Which modules does Manage User Roles depend on?",
+            "answer": "It depends on User Management, Roles & Permissions, Designation Management, Approval Management, and Permission Management."
+        },
+        {
+            "question": "Why is User Management required?",
+            "answer": "It provides user information needed for role and designation management."
+        },
+        {
+            "question": "Why is Roles & Permissions required?",
+            "answer": "It manages roles and controls user access levels."
+        },
+        {
+            "question": "Why is Designation Management required?",
+            "answer": "It provides available designations for user assignment."
+        },
+        {
+            "question": "Why is Approval Management required?",
+            "answer": "It handles approval-based role and designation updates."
+        },
+        {
+            "question": "Why is Permission Management required?",
+            "answer": "It controls access to module actions."
+        },
+        {
+            "question": "What happens if a dependency module fails?",
+            "answer": "Related functionality is restricted and an appropriate error is displayed."
+        },
+        {
+            "question": "Can role updates work without Roles & Permissions?",
+            "answer": "No, role configuration is required for role updates."
+        },
+        {
+            "question": "Can designation assignment work without Designation Management?",
+            "answer": "No, designation records are required."
+        },
+        {
+            "question": "Can users bypass dependency permissions?",
+            "answer": "No, dependent permission validation blocks unauthorized actions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User list is not loading.",
+            "solution": "Verify User Management service availability."
+        },
+        {
+            "issue": "Roles are not displayed.",
+            "solution": "Verify Roles & Permissions configuration."
+        },
+        {
+            "issue": "Designation dropdown is empty.",
+            "solution": "Verify Designation Management records."
+        },
+        {
+            "issue": "Approval request fails.",
+            "solution": "Verify Approval Management configuration."
+        },
+        {
+            "issue": "Actions are incorrectly visible.",
+            "solution": "Verify Permission Management mapping."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Change User Role",
+        "Assign Designation",
+        "Permission Based Access",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,232 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.view_roles_permissions",
+    "module": "Manage Roles & Permissions",
+    "feature": "Role Management Dashboard",
+    "action": "View Roles & Permissions",
+    "summary": "Displays the Roles & Permissions dashboard where authorized users can view roles and their assigned permissions.",
+    "purpose": "Allows Institute/Super Admin users to manage access control by viewing configured roles, modules, features, and actions.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Role View Permission"
+    ],
+    "available_applications": [
+        "School Application",
+        "Institute Application"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have permission to access Roles & Permissions.",
+        "Role configuration data must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Role View Permission Available",
+            "result": "User can access Roles & Permissions dashboard."
+        },
+        {
+            "condition": "Role View Permission Not Available",
+            "result": "Access to Roles & Permissions module is restricted."
+        }
+    ],
+    "dashboard_structure": {
+        "description": "The dashboard contains role selection and permission configuration sections.",
+        "sections": [
+            {
+                "section": "Role Selection Panel",
+                "purpose": "Displays available roles for selection."
+            },
+            {
+                "section": "Permissions Configuration Panel",
+                "purpose": "Displays assigned permissions for selected role."
+            }
+        ]
+    },
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage Roles & Permissions",
+            "description": "Authorized user opens the Roles & Permissions module."
+        },
+        {
+            "step": 2,
+            "title": "Load Role List",
+            "description": "System loads available roles."
+        },
+        {
+            "step": 3,
+            "title": "Select Role",
+            "description": "User selects a role from the role list."
+        },
+        {
+            "step": 4,
+            "title": "Load Permissions",
+            "description": "System loads permissions assigned to the selected role."
+        },
+        {
+            "step": 5,
+            "title": "Display Permission Details",
+            "description": "System displays modules, features, and allowed actions."
+        }
+    ],
+    "role_list_display": {
+        "description": "Left-side panel displays all available roles.",
+        "display_fields": [
+            {
+                "field": "Role Name",
+                "description": "Displays available role name."
+            }
+        ],
+        "behavior": [
+            "User can select any available role.",
+            "Selected role becomes active.",
+            "Assigned permissions are loaded."
+        ]
+    },
+    "permission_display": {
+        "description": "Displays permissions configured for selected role.",
+        "permission_structure": [
+            {
+                "level": "Module",
+                "description": "Top-level permission grouping."
+            },
+            {
+                "level": "Feature",
+                "description": "Feature available under module."
+            },
+            {
+                "level": "Action",
+                "description": "Allowed operations under feature."
+            }
+        ]
+    },
+    "permission_information": [
+        {
+            "field": "Module Name",
+            "description": "Displays assigned module permissions."
+        },
+        {
+            "field": "Feature Name",
+            "description": "Displays assigned feature permissions."
+        },
+        {
+            "field": "Allowed Actions",
+            "description": "Displays permitted actions."
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Roles Loading",
+            "result": "System displays loading placeholders."
+        },
+        {
+            "condition": "Permissions Loading",
+            "result": "System displays permission loading placeholders."
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Permissions Available",
+            "result": "System displays: No permissions found for this role."
+        }
+    ],
+    "analytics_tracking": {
+        "enabled": true,
+        "tracked_data": [
+            "Module Name",
+            "Screen Name"
+        ]
+    },
+    "validation": [
+        "Only authorized users can access Roles & Permissions.",
+        "Role list should display available roles.",
+        "Selected role permissions should load correctly.",
+        "Permission hierarchy should display correctly.",
+        "Unauthorized users should not view role permissions."
+    ],
+    "warnings": [
+        "Role permissions control user access across the system.",
+        "Unauthorized permission visibility can expose security information.",
+        "Incorrect permission loading may affect access management."
+    ],
+    "notes": [
+        "Roles define user access levels.",
+        "Permissions are organized into Modules, Features, and Actions.",
+        "Selected role permissions are displayed in expandable format.",
+        "This module is available for School and Institute applications.",
+        "Role changes should follow permission-based access control."
+    ],
+    "faq": [
+        {
+            "question": "What is View Roles & Permissions?",
+            "answer": "It displays roles and their assigned permissions in the Roles & Permissions dashboard."
+        },
+        {
+            "question": "Who can view Roles & Permissions?",
+            "answer": "Only authorized Institute/Super Admin users with required permission can access it."
+        },
+        {
+            "question": "What information is displayed for a selected role?",
+            "answer": "Module names, feature names, and allowed actions are displayed."
+        },
+        {
+            "question": "Can users view permissions without access?",
+            "answer": "No, users without required permission cannot access this module."
+        },
+        {
+            "question": "How are permissions organized?",
+            "answer": "Permissions are organized as Module → Feature → Actions."
+        },
+        {
+            "question": "What happens when a role is selected?",
+            "answer": "Assigned permissions for that role are loaded and displayed."
+        },
+        {
+            "question": "What happens if a role has no permissions?",
+            "answer": "The system displays 'No permissions found for this role.'"
+        },
+        {
+            "question": "Does viewing permissions change role access?",
+            "answer": "No, viewing only displays existing configuration."
+        },
+        {
+            "question": "Is analytics tracking available?",
+            "answer": "Yes, Module Name and Screen Name are tracked for analytics."
+        },
+        {
+            "question": "Why are permissions not loading?",
+            "answer": "Verify role configuration, permission availability, and access rights."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Roles list is not displayed.",
+            "solution": "Verify role configuration and user access permission."
+        },
+        {
+            "issue": "Selected role permissions are not loading.",
+            "solution": "Verify permission configuration and service availability."
+        },
+        {
+            "issue": "User cannot access module.",
+            "solution": "Verify Role View Permission."
+        },
+        {
+            "issue": "Permission structure is incorrect.",
+            "solution": "Verify Module, Feature, and Action mapping."
+        },
+        {
+            "issue": "Empty permission message displayed incorrectly.",
+            "solution": "Verify selected role permission records."
+        }
+    ],
+    "related_actions": [
+        "Add New Role",
+        "View Role Permissions",
+        "Edit Role Permissions",
+        "Delete Role",
+        "Reset Default Roles",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,148 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.subject_index_coverage.view",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner Information",
+    "action": "View Subject Index Coverage",
+    "summary": "View subject-wise curriculum coverage based on planned topics and completed topics from the assigned Subject Index.",
+    "purpose": "Allows users to measure how much of the subject curriculum has been covered by comparing completed lecture topics with the complete Subject Index structure.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "A Subject Index must be assigned to the subject.",
+        "Lecture planning data must exist for the selected subject.",
+        "Topic completion data must be available for calculating coverage.",
+        "A Teacher can view Subject Index Coverage only for the standards and subjects assigned to them.",
+        "A Class Teacher can view Subject Index Coverage only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access subject coverage information."
+        },
+        {
+            "step": 2,
+            "title": "Select Subject Details",
+            "description": "Select the required Standard, Division, Subject, and Teacher filters to view subject coverage."
+        },
+        {
+            "step": 3,
+            "title": "Open Subject Index Coverage",
+            "description": "Access the subject coverage information generated from Subject Index and completed topics."
+        },
+        {
+            "step": 4,
+            "title": "Review Planned Topics",
+            "description": "View topics planned according to the assigned Subject Index."
+        },
+        {
+            "step": 5,
+            "title": "Review Completed Topics",
+            "description": "View completed Chapters, Topics, and Sub Topics linked with lectures."
+        },
+        {
+            "step": 6,
+            "title": "Analyze Curriculum Coverage",
+            "description": "Compare completed topics with the Subject Index to understand syllabus coverage progress."
+        }
+    ],
+    "validation": [
+        "The selected subject must have an assigned Subject Index.",
+        "Lecture completion data must be available.",
+        "Completed topics must be linked with lectures.",
+        "The user must have permission to view subject coverage information.",
+        "Coverage data should be calculated from available topic completion records."
+    ],
+    "warnings": [
+        "Subject Index Coverage depends on accurate topic completion updates.",
+        "Incorrect completion data may show inaccurate curriculum coverage.",
+        "Coverage information changes when completed topics are updated.",
+        "Users can only view coverage data according to their assigned permissions."
+    ],
+    "notes": [
+        "Subject Index Coverage helps measure curriculum progress.",
+        "Coverage is calculated using completed topic information linked with lectures.",
+        "Subject Index contains Chapters, Topics, and Sub Topics used for curriculum tracking.",
+        "Teacher Class Out completion flow updates topic completion used in coverage calculation.",
+        "Subject Index Coverage supports Lecture Planner, Logbook, and Student/Parent Syllabus Tracking.",
+        "Completed syllabus visibility depends on accurate topic completion records."
+    ],
+    "faq": [
+        {
+            "question": "What is Subject Index Coverage?",
+            "answer": "Subject Index Coverage shows how much of the subject curriculum has been completed based on the assigned Subject Index."
+        },
+        {
+            "question": "How is Subject Index Coverage calculated?",
+            "answer": "Coverage is calculated by comparing completed Chapters, Topics, and Sub Topics with the complete Subject Index."
+        },
+        {
+            "question": "What data is used for coverage calculation?",
+            "answer": "Topic completion data linked with lectures is used to calculate subject coverage."
+        },
+        {
+            "question": "Why is Subject Index Coverage important?",
+            "answer": "It helps schools and teachers monitor syllabus completion and curriculum progress."
+        },
+        {
+            "question": "Where does Subject Index Coverage get topic data from?",
+            "answer": "Topic data comes from the Subject Index assigned to the lecture or subject."
+        },
+        {
+            "question": "Does updating completed topics change coverage?",
+            "answer": "Yes. Topic completion updates affect Subject Index Coverage."
+        },
+        {
+            "question": "Can Teachers view all subject coverage?",
+            "answer": "No. Teachers can view coverage only for assigned standards and subjects."
+        },
+        {
+            "question": "Does Subject Index Coverage appear for students and parents?",
+            "answer": "Student and Parent Syllabus Tracking uses completed syllabus information generated from lecture completion data."
+        },
+        {
+            "question": "Why is subject coverage not updated?",
+            "answer": "Verify that lecture completion and topic updates have been submitted successfully."
+        },
+        {
+            "question": "Is Subject Index Coverage connected with Logbook?",
+            "answer": "Yes. Lecture completion information is connected with Logbook and supports curriculum tracking."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Subject Index Coverage is not displayed.",
+            "solution": "Verify that the subject has an assigned Subject Index and available lecture completion data."
+        },
+        {
+            "issue": "Coverage percentage is incorrect.",
+            "solution": "Review completed topic records and verify that all lecture updates are saved correctly."
+        },
+        {
+            "issue": "Completed topics are not included in coverage.",
+            "solution": "Verify that topic completion was updated and linked with the correct lecture."
+        },
+        {
+            "issue": "Teacher cannot view subject coverage.",
+            "solution": "Verify that the teacher has access to the assigned standards and subjects."
+        },
+        {
+            "issue": "Access denied while viewing coverage.",
+            "solution": "Verify Lecture Planner permissions for the user."
+        }
+    ],
+    "related_actions": [
+        "View Topic Completion Tracking",
+        "View Full Subject Index",
+        "Update Topic Completion Status",
+        "View Lecture Content",
+        "View Syllabus Tracking",
+        "View Logbook"
+    ]
+}

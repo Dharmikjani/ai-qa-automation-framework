@@ -1,0 +1,74 @@
+{
+    "application": "WEB_APP",
+    "code": "link.fees.account.linking_overview",
+    "module": "Link Fees and Account",
+    "feature": "Bank Account Linking",
+    "action": "Link Fee to Bank Account",
+    "summary": "Associate individual fee categories with specific registered school bank accounts.",
+    "purpose": "Acts as the bridge between fee structures and financial settlement accounts, ensuring collected fees are routed to the correct bank.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "Active fee types must exist.",
+        "Active bank accounts must be registered in the Bank Accounts Module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Fee Type",
+            "description": "Identify the active General or Service fee you wish to map."
+        },
+        {
+            "step": 2,
+            "title": "Select Bank Account",
+            "description": "Choose the appropriate active school bank account to receive these fees."
+        },
+        {
+            "step": 3,
+            "title": "Save Mapping",
+            "description": "Save the configuration to finalize the routing rule."
+        }
+    ],
+    "validation": [
+        "Only active school bank accounts can be selected for linking."
+    ],
+    "warnings": [
+        "Incorrect mapping will result in collected fees being deposited into the wrong bank account."
+    ],
+    "notes": [
+        "This configuration governs how all student fee payments are processed and settled."
+    ],
+    "faq": [
+        {
+            "question": "What is the purpose of Bank Account Linking?",
+            "answer": "It ensures that when a student pays a specific fee, the money is routed to the correct school bank account."
+        },
+        {
+            "question": "Can I link multiple fees to the same bank account?",
+            "answer": "Yes, you can associate several different fee categories with a single settlement account."
+        },
+        {
+            "question": "Why can't I see my bank account in the list?",
+            "answer": "Ensure the bank account is registered and marked as 'Active' in the Bank Accounts Module."
+        },
+        {
+            "question": "Who can configure these mappings?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Is this mapping mandatory?",
+            "answer": "Yes, fees cannot be properly collected electronically without a designated settlement account."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot save the bank account mapping.",
+            "solution": "Ensure all required fields are filled and the selected bank account is active."
+        }
+    ],
+    "related_actions": [
+        "View Available Fee Types"
+    ]
+}

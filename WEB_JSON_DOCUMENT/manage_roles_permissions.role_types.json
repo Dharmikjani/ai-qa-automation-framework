@@ -1,0 +1,252 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.role_types",
+    "module": "Manage Roles & Permissions",
+    "feature": "Role Management",
+    "action": "Role Types (Default Roles & Custom Roles)",
+    "summary": "Defines different types of roles available in the system and their management behavior.",
+    "purpose": "Provides a clear distinction between system-created default roles and administrator-created custom roles.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Role View Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Role configuration must be available.",
+        "User must have required role management permissions."
+    ],
+    "role_types": [
+        {
+            "type": "Default Roles",
+            "description": "System-created roles available automatically in the application.",
+            "created_by": "System",
+            "management_status": {
+                "view": true,
+                "edit": "Restricted based on system configuration",
+                "delete": false,
+                "reset": true
+            },
+            "characteristics": [
+                "Created during system setup.",
+                "Available automatically.",
+                "Contain predefined permission configuration.",
+                "Protected from accidental deletion."
+            ]
+        },
+        {
+            "type": "Custom Roles",
+            "description": "Roles created by administrators according to organization requirements.",
+            "created_by": "Administrator",
+            "management_status": {
+                "view": true,
+                "edit": true,
+                "delete": true,
+                "reset": false
+            },
+            "characteristics": [
+                "Created using Add New Role.",
+                "Can have customized permissions.",
+                "Can be updated based on permissions.",
+                "Can be deleted when no longer required."
+            ]
+        }
+    ],
+    "default_role_management": {
+        "description": "Controls system-provided roles.",
+        "rules": [
+            {
+                "action": "View",
+                "behavior": "Users with access can view default roles."
+            },
+            {
+                "action": "Edit",
+                "behavior": "Editing depends on system protection rules."
+            },
+            {
+                "action": "Delete",
+                "behavior": "Default roles cannot be deleted."
+            },
+            {
+                "action": "Reset",
+                "behavior": "Authorized users can restore default configuration."
+            }
+        ]
+    },
+    "custom_role_management": {
+        "description": "Controls administrator-created roles.",
+        "rules": [
+            {
+                "action": "Create",
+                "behavior": "Authorized users can create custom roles."
+            },
+            {
+                "action": "Edit",
+                "behavior": "Custom role permissions can be modified."
+            },
+            {
+                "action": "Delete",
+                "behavior": "Custom roles can be removed after confirmation."
+            },
+            {
+                "action": "Assign",
+                "behavior": "Custom roles can be assigned according to role management rules."
+            }
+        ]
+    },
+    "role_comparison": [
+        {
+            "parameter": "Creation",
+            "default_role": "Created by system",
+            "custom_role": "Created by administrator"
+        },
+        {
+            "parameter": "Permission Configuration",
+            "default_role": "Predefined permissions",
+            "custom_role": "Customized permissions"
+        },
+        {
+            "parameter": "Edit Access",
+            "default_role": "Restricted",
+            "custom_role": "Allowed with permission"
+        },
+        {
+            "parameter": "Delete Access",
+            "default_role": "Not allowed",
+            "custom_role": "Allowed with permission"
+        },
+        {
+            "parameter": "Reset Support",
+            "default_role": "Supported",
+            "custom_role": "Not applicable"
+        }
+    ],
+    "role_lifecycle": [
+        {
+            "role_type": "Default Role",
+            "flow": [
+                "System creates role.",
+                "Default permissions are assigned.",
+                "Role becomes available.",
+                "Authorized user can reset configuration."
+            ]
+        },
+        {
+            "role_type": "Custom Role",
+            "flow": [
+                "Administrator creates role.",
+                "Permissions are configured.",
+                "Role becomes available.",
+                "Role can be edited or deleted."
+            ]
+        }
+    ],
+    "permission_behavior": [
+        {
+            "role_type": "Default Role",
+            "impact": [
+                "Controls predefined system access.",
+                "Protected from unauthorized changes."
+            ]
+        },
+        {
+            "role_type": "Custom Role",
+            "impact": [
+                "Controls organization-specific access.",
+                "Permissions can be customized."
+            ]
+        }
+    ],
+    "validation": [
+        "Role type should be identified correctly.",
+        "Default roles should remain protected.",
+        "Custom roles should support editing and deletion.",
+        "Role permissions should match role type rules.",
+        "Unauthorized role modification should be blocked."
+    ],
+    "warnings": [
+        "Deleting or modifying protected roles may affect system access.",
+        "Custom role permission changes can affect assigned users.",
+        "Sensitive permissions should be reviewed before assigning."
+    ],
+    "notes": [
+        "Default roles are managed by system rules.",
+        "Custom roles provide flexibility for institute requirements.",
+        "Role type determines available management actions.",
+        "Both role types support permission-based access control.",
+        "Reset functionality is mainly applicable for default roles."
+    ],
+    "faq": [
+        {
+            "question": "What are Default Roles?",
+            "answer": "Default Roles are system-created roles available automatically."
+        },
+        {
+            "question": "What are Custom Roles?",
+            "answer": "Custom Roles are administrator-created roles with customized permissions."
+        },
+        {
+            "question": "Can default roles be deleted?",
+            "answer": "No, default roles are protected and cannot be deleted."
+        },
+        {
+            "question": "Can custom roles be deleted?",
+            "answer": "Yes, authorized users can delete custom roles."
+        },
+        {
+            "question": "Can custom roles be edited?",
+            "answer": "Yes, custom roles can be updated based on permission access."
+        },
+        {
+            "question": "Can default roles be reset?",
+            "answer": "Yes, authorized users can restore default role configuration."
+        },
+        {
+            "question": "Who creates default roles?",
+            "answer": "Default roles are created by the system."
+        },
+        {
+            "question": "Who creates custom roles?",
+            "answer": "Administrators create custom roles."
+        },
+        {
+            "question": "Do role types affect permissions?",
+            "answer": "Yes, role type determines permission management behavior."
+        },
+        {
+            "question": "Why can't I delete a role?",
+            "answer": "The selected role may be a protected default role."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Default role cannot be deleted.",
+            "solution": "Default roles are protected by system rules."
+        },
+        {
+            "issue": "Custom role cannot be edited.",
+            "solution": "Verify Permission Update Permission."
+        },
+        {
+            "issue": "Custom role cannot be deleted.",
+            "solution": "Verify Permission Delete Permission."
+        },
+        {
+            "issue": "Reset option is unavailable.",
+            "solution": "Verify Master Admin Access and role type."
+        },
+        {
+            "issue": "Role permissions are incorrect.",
+            "solution": "Verify role type and permission configuration."
+        }
+    ],
+    "related_actions": [
+        "View Roles & Permissions",
+        "Add New Role",
+        "Edit Role Permissions",
+        "Delete Role",
+        "Reset Default Roles",
+        "Reset Single Role",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

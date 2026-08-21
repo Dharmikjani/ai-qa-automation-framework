@@ -1,0 +1,162 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.move_folder",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "Move Institute Storage Folder",
+    "summary": "Move folders from one location to another within School/Institute Storage based on assigned permissions.",
+    "purpose": "Allows authorized users to reorganize shared institute storage structure by moving folders between accessible storage locations.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have Move Folder permission in Institute Storage.",
+        "Institute Storage access must be granted to the user.",
+        "The selected folder must exist inside an accessible institute storage area.",
+        "The destination folder must be accessible to the user.",
+        "A Teacher can move folders only within assigned institute storage areas.",
+        "Authorized Staff can move folders only within assigned institute storage areas.",
+        "School master Admin can move folders across institute storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area based on assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Select Folder",
+            "description": "Select the institute storage folder that needs to be moved."
+        },
+        {
+            "step": 4,
+            "title": "Choose Move Option",
+            "description": "Select the Move action from available folder actions."
+        },
+        {
+            "step": 5,
+            "title": "Select Destination Folder",
+            "description": "Choose the destination location where the folder should be moved."
+        },
+        {
+            "step": 6,
+            "title": "Review Move Details",
+            "description": "Verify the selected folder and destination location before confirming the move action."
+        },
+        {
+            "step": 7,
+            "title": "Confirm Folder Move",
+            "description": "Confirm the action to move the folder to the selected destination."
+        },
+        {
+            "step": 8,
+            "title": "Verify Updated Location",
+            "description": "Confirm that the folder is available in the new storage location."
+        }
+    ],
+    "validation": [
+        "The user must have Move Folder permission.",
+        "The selected folder must exist.",
+        "The destination folder must be accessible.",
+        "The source and destination locations must be valid.",
+        "The move operation must complete successfully before updating the storage structure.",
+        "Move action must follow institute storage permission rules."
+    ],
+    "warnings": [
+        "Moving a folder also moves all files and sub-folders inside it.",
+        "Users should verify the destination location before moving folders.",
+        "Moving folders does not change ownership or permissions.",
+        "Users cannot move folders outside their assigned storage access.",
+        "Incorrect folder movement may affect shared storage organization."
+    ],
+    "notes": [
+        "Institute Storage folders can be moved within accessible organizational storage areas.",
+        "Folder movement helps maintain proper storage organization.",
+        "Moved folders remain available to users who have access to the destination location.",
+        "Teacher Personal Storage and Institute Storage operate independently.",
+        "Storage permissions continue to apply after moving folders.",
+        "School Admin can manage folder movement according to full storage control permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Move Institute Storage Folder?",
+            "answer": "It allows authorized users to move folders from one location to another within School/Institute Storage."
+        },
+        {
+            "question": "Who can move institute storage folders?",
+            "answer": "School Admin, Teachers, and Authorized Staff can move folders if Move Folder permission is assigned."
+        },
+        {
+            "question": "Can every teacher move institute folders?",
+            "answer": "No. Teachers can move only folders inside assigned institute storage areas."
+        },
+        {
+            "question": "Can Authorized Staff move folders?",
+            "answer": "Yes, if Move Folder permission is granted for the assigned storage area."
+        },
+        {
+            "question": "What happens when a folder is moved?",
+            "answer": "The folder and its contents are moved to the selected destination location."
+        },
+        {
+            "question": "Does moving a folder change permissions?",
+            "answer": "No. Moving changes the location but does not modify ownership or permissions."
+        },
+        {
+            "question": "Can School Admin move any institute folder?",
+            "answer": "Yes. School Admin can move folders according to full storage permissions."
+        },
+        {
+            "question": "Can folders be moved to restricted locations?",
+            "answer": "No. Users can move folders only to accessible destination locations."
+        },
+        {
+            "question": "Can I move folders with files inside them?",
+            "answer": "Yes. Moving a folder also moves its files and sub-folders."
+        },
+        {
+            "question": "Why can't I move an institute folder?",
+            "answer": "Verify Move Folder permission, source access, and destination folder availability."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Move option is not visible.",
+            "solution": "Verify that the user has Move Folder permission in Institute Storage."
+        },
+        {
+            "issue": "Destination folder cannot be selected.",
+            "solution": "Verify that the destination location is accessible."
+        },
+        {
+            "issue": "Folder move operation fails.",
+            "solution": "Verify folder access, destination availability, and permission settings."
+        },
+        {
+            "issue": "Moved folder is not visible.",
+            "solution": "Refresh the storage view and verify the destination folder access."
+        },
+        {
+            "issue": "Teacher cannot move institute folders.",
+            "solution": "Verify that Move Folder permission is assigned for the required storage area."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Create Institute Storage Folder",
+        "Upload Institute Storage File",
+        "Rename Institute Storage Folder",
+        "Delete Institute Storage Folder",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control"
+    ]
+}

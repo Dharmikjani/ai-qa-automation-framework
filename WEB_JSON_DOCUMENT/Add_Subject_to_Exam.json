@@ -1,0 +1,156 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.timetable.add_subject",
+    "module": "Exam Management",
+    "feature": "Exam Timetable",
+    "action": "Add Subject to Exam",
+    "summary": "Add one or more subjects to an existing examination and schedule their examination details.",
+    "purpose": "Allows authorized users to include additional subjects in an existing examination without creating a new exam, ensuring the examination timetable remains complete and up to date.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage the exam timetable.",
+        "The examination must already exist.",
+        "The subject must be available for the selected standard.",
+        "The subject should not already be added to the selected examination.",
+        "The examination must be eligible for modification.",
+        "A Teacher can add subjects to exams only for the standards assigned to them.",
+        "A Class teacher can add subjects to exams only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Timetable",
+            "description": "Navigate to the Exam Management module and open the Exam Timetable screen."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Choose the examination to which a new subject will be added."
+        },
+        {
+            "step": 3,
+            "title": "Click Add Subject",
+            "description": "Click the Add Subject button available on the timetable."
+        },
+        {
+            "step": 4,
+            "title": "Select the Subject",
+            "description": "Choose the subject that needs to be included in the examination."
+        },
+        {
+            "step": 5,
+            "title": "Configure Examination Schedule",
+            "description": "Enter the examination date, start time, end time, and any other required scheduling information."
+        },
+        {
+            "step": 6,
+            "title": "Review Subject Details",
+            "description": "Verify that the selected subject and schedule are correct before saving."
+        },
+        {
+            "step": 7,
+            "title": "Save the Subject",
+            "description": "Click Save or Submit to add the subject to the examination timetable."
+        }
+    ],
+    "validation": [
+        "The examination must exist.",
+        "A subject must be selected before saving.",
+        "The selected subject must belong to the selected standard.",
+        "The same subject should not be added more than once unless permitted by the system.",
+        "Exam date, start time, and end time are mandatory.",
+        "End time must be later than the start time."
+    ],
+    "warnings": [
+        "Avoid adding duplicate subjects to the same examination.",
+        "Ensure the examination schedule does not overlap with existing subjects.",
+        "Incorrect scheduling may affect students and teachers.",
+        "Review the selected subject before saving.",
+        "Changes become immediately available in the examination timetable after saving."
+    ],
+    "notes": [
+        "Subjects can be added at any time while the examination is eligible for modification.",
+        "Each added subject becomes part of the examination timetable.",
+        "Additional timetable changes can be made later if permitted.",
+        "Preparatory leave can be configured separately after adding the subject.",
+        "The added subject will be available for result entry after the examination is completed."
+    ],
+    "faq": [
+        {
+            "question": "What is Add Subject to Exam?",
+            "answer": "It allows users to include a new subject in an existing examination and schedule its examination details."
+        },
+        {
+            "question": "Who can add subjects to an examination?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can add subjects."
+        },
+        {
+            "question": "Can I add multiple subjects to the same examination?",
+            "answer": "Yes. Multiple subjects can be added individually to the same examination."
+        },
+        {
+            "question": "Is selecting a subject mandatory?",
+            "answer": "Yes. A subject must be selected before it can be added to the examination."
+        },
+        {
+            "question": "Can I add the same subject more than once?",
+            "answer": "No. The system generally prevents duplicate subject entries for the same examination."
+        },
+        {
+            "question": "Do I need to schedule the examination while adding the subject?",
+            "answer": "Yes. Examination date and timing information must be provided while adding the subject."
+        },
+        {
+            "question": "Can I edit the subject schedule after adding it?",
+            "answer": "Yes. The examination schedule can be updated later if editing is permitted."
+        },
+        {
+            "question": "Will the newly added subject appear in the Exam Timetable?",
+            "answer": "Yes. Once saved successfully, the subject becomes part of the examination timetable."
+        },
+        {
+            "question": "Can I remove a subject after adding it?",
+            "answer": "Yes. Authorized users can delete the scheduled subject from the timetable if required."
+        },
+        {
+            "question": "What happens after a subject is added?",
+            "answer": "The subject becomes part of the examination schedule and will later be available for examination management and result entry."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to add the subject.",
+            "solution": "Ensure all mandatory fields are completed and the selected subject is valid."
+        },
+        {
+            "issue": "The required subject is not available.",
+            "solution": "Verify that the subject exists and is assigned to the selected standard."
+        },
+        {
+            "issue": "The system reports a duplicate subject.",
+            "solution": "The selected subject has already been added to the examination. Review the existing timetable before adding another subject."
+        },
+        {
+            "issue": "The added subject does not appear in the timetable.",
+            "solution": "Refresh the timetable or reopen the examination to verify that the subject was successfully saved."
+        },
+        {
+            "issue": "The Save button is disabled.",
+            "solution": "Complete all mandatory fields including subject, examination date, start time, and end time before saving."
+        }
+    ],
+    "related_actions": [
+        "View Exam Timetable",
+        "Schedule Subject Exam",
+        "Edit Scheduled Exam",
+        "Delete Scheduled Exam",
+        "Add Standard Preparatory Leave",
+        "Add All Standards Preparatory Leave",
+        "Add Exam Results"
+    ]
+}

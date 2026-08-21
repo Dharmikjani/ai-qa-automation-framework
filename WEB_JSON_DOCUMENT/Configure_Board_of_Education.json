@@ -1,0 +1,159 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.board.configure",
+  "module": "School Profile",
+  "feature": "Board Configuration",
+  "action": "Configure Board of Education",
+  "summary": "Configure the Board of Education for the school during School Profile setup. Once configured, the Board of Education becomes read-only and cannot be changed.",
+  "purpose": "Allows authorized users to define the school's Board of Education, which determines the academic structure and board-specific configuration throughout the application.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to configure the Board of Education.",
+    "The school profile must already exist.",
+    "The Board of Education must not have been configured previously.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Basic Information",
+      "description": "Navigate to the Basic Information section."
+    },
+    {
+      "step": 3,
+      "title": "Select Board of Education",
+      "description": "Choose the appropriate Board of Education from the available options."
+    },
+    {
+      "step": 4,
+      "title": "Review Configuration",
+      "description": "Verify that the selected Board of Education is correct before saving."
+    },
+    {
+      "step": 5,
+      "title": "Save Configuration",
+      "description": "Click Save or Submit to configure the Board of Education."
+    }
+  ],
+  "validation": [
+    "The user must have permission to configure the Board of Education.",
+    "A Board of Education must be selected before saving.",
+    "The Board of Education can be configured only once.",
+    "After configuration, the Board of Education becomes read-only."
+  ],
+  "warnings": [
+    "The Board of Education cannot be changed after it is configured.",
+    "Verify the selected Board carefully before saving.",
+    "Changing the academic board later is not supported.",
+    "The selected Board of Education affects the school's academic configuration."
+  ],
+  "notes": [
+    "The Board of Education is configured during School Profile setup.",
+    "Once configured, the Board of Education becomes read-only.",
+    "The selected Board determines the school's academic structure.",
+    "Only authorized users can configure the Board of Education.",
+    "The configured Board is displayed in the School Profile."
+  ],
+  "faq": [
+    {
+      "question": "What is Configure Board of Education?",
+      "answer": "It allows authorized users to define the Board of Education for the school."
+    },
+    {
+      "question": "Who can configure the Board of Education?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can configure the Board of Education."
+    },
+    {
+      "question": "Is selecting a Board of Education mandatory?",
+      "answer": "Yes. A Board of Education must be selected before saving the School Profile."
+    },
+    {
+      "question": "Can I change the Board of Education later?",
+      "answer": "No. Once configured, the Board of Education becomes read-only."
+    },
+    {
+      "question": "Why does the Board of Education become read-only?",
+      "answer": "The system locks the Board of Education after configuration to maintain a consistent academic structure."
+    },
+    {
+      "question": "What happens after configuring the Board of Education?",
+      "answer": "The selected Board is saved and becomes read-only for future use."
+    },
+    {
+      "question": "Does the Board of Education affect academic configuration?",
+      "answer": "Yes. The selected Board determines the school's academic configuration."
+    },
+    {
+      "question": "Can I configure the Board more than once?",
+      "answer": "No. The Board of Education can only be configured once."
+    },
+    {
+      "question": "Where is the configured Board displayed?",
+      "answer": "The configured Board of Education is displayed in the School Profile."
+    },
+    {
+      "question": "What should I do before saving the Board of Education?",
+      "answer": "Review the selected Board carefully because it cannot be changed later."
+    },
+    {
+      "question": "Can School Master Admin configure the Board of Education?",
+      "answer": "Yes. School Master Admin has permission to configure the Board of Education."
+    },
+    {
+      "question": "Can Authorized Admin Staff configure the Board of Education?",
+      "answer": "Yes. Authorized Admin Staff can configure the Board of Education according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers configure the Board of Education?",
+      "answer": "No. Teachers have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Students configure the Board of Education?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents configure the Board of Education?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "What happens if I select the wrong Board of Education?",
+      "answer": "Review the selection carefully before saving because the configured Board cannot be changed later."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save the Board of Education.",
+      "solution": "Verify that a Board of Education has been selected and that you have the required permissions."
+    },
+    {
+      "issue": "The Board of Education field is read-only.",
+      "solution": "This is expected if the Board of Education has already been configured."
+    },
+    {
+      "issue": "The required Board of Education is not available.",
+      "solution": "Contact the system administrator to verify the available Board configurations."
+    },
+    {
+      "issue": "Access denied while configuring the Board of Education.",
+      "solution": "Verify that your account has permission to manage the School Profile."
+    },
+    {
+      "issue": "The wrong Board of Education was selected.",
+      "solution": "Once saved, the Board of Education cannot be changed. Contact the system administrator if further assistance is required."
+    }
+  ],
+  "related_actions": [
+    "Configure Medium of Instruction",
+    "View Board Configuration Status",
+    "View Basic Information",
+    "Edit Basic Information",
+    "View Academic Information"
+  ]
+}

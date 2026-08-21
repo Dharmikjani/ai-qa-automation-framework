@@ -1,0 +1,94 @@
+{
+    "application": "WEB_APP",
+    "code": "inquiry.details",
+    "module": "Inquiry",
+    "feature": "Inquiry Details",
+    "action": "View Inquiry Details",
+    "summary": "View complete information for a selected student inquiry.",
+    "purpose": "To review the full profile of a prospective student before making edits or enrolling them.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The inquiry must exist in the Inquiry List."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Inquiry",
+            "description": "Choose an inquiry from the Inquiry List."
+        },
+        {
+            "step": 2,
+            "title": "View Information",
+            "description": "Review Student Information, Academic Information, Guardian Information, Address Information, Previous School Information, and Referral Information."
+        },
+        {
+            "step": 3,
+            "title": "Perform Actions",
+            "description": "Depending on permissions, choose to Edit the inquiry details or Import (Enroll) the inquiry as a student."
+        }
+    ],
+    "validation": [
+        "The Import Student option is available only after all required information is completed."
+    ],
+    "warnings": [
+        "Missing required information, such as the student's Email Address, will prevent the Import Student option from being available."
+    ],
+    "notes": [
+        "Users must have the appropriate permissions to edit or import an inquiry."
+    ],
+    "faq": [
+        {
+            "question": "What information is displayed on the Inquiry Details page?",
+            "answer": "It displays Student Information, Academic Information, Guardian Information, Address Information, Previous School Information, and Referral Information."
+        },
+        {
+            "question": "What actions can be taken from the Inquiry Details page?",
+            "answer": "Users with appropriate permissions can edit the inquiry details or import (enroll) the inquiry as a student."
+        },
+        {
+            "question": "Why is the Import Student option not available?",
+            "answer": "The Import Student option is available only after all required information, such as the student's Email Address, has been completed."
+        },
+        {
+            "question": "Who can edit or import an inquiry?",
+            "answer": "Users with the appropriate permissions."
+        },
+        {
+            "question": "I am a Student. Can I view inquiry details?",
+            "answer": "No, Students do not have access to view inquiry details."
+        },
+        {
+            "question": "I am a Parent. Can I view inquiry details?",
+            "answer": "No, Parents do not have access to view inquiry details."
+        },
+        {
+            "question": "I am a Teacher. Can I view inquiry details?",
+            "answer": "No, Teachers do not have access to view inquiry details."
+        },
+        {
+            "question": "I am a Class teacher. Can I view inquiry details?",
+            "answer": "No, Class teachers do not have access to view inquiry details."
+        },
+        {
+            "question": "I am a School master Admin. Can I view inquiry details?",
+            "answer": "Yes, School master Admins have access to view inquiry details."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view inquiry details?",
+            "answer": "Yes, Authorized Admin Staffs have access to view inquiry details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot find the Import Student option.",
+            "solution": "Verify that all required information, including the student's Email Address, has been completed."
+        }
+    ],
+    "related_actions": [
+        "Update Existing Inquiry",
+        "Enroll Inquiry as Student"
+    ]
+}

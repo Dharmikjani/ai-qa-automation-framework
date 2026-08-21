@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_collection.wave_off",
+    "module": "Fees Collection",
+    "feature": "Edit Fees Collection",
+    "action": "Authorize Wave-Off",
+    "summary": "Authorize a wave-off adjustment to reduce a student's outstanding outstanding balance.",
+    "purpose": "Enables administrators to write off outstanding penalties, fines, or other fee balances for eligible students.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have Wave-Off authorization permission.",
+        "The student must have an active outstanding balance greater than zero."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Wave-Off Interface",
+            "description": "Navigate to the student's fee ledger or details page and select the Wave-Off adjustment option."
+        },
+        {
+            "step": 2,
+            "title": "Enter Adjustment Amount",
+            "description": "Input the Adjustment Amount (Wave-Off) that you wish to deduct from the outstanding balance."
+        },
+        {
+            "step": 3,
+            "title": "Confirm Authorization",
+            "description": "Submit the wave-off adjustment. The system reduces the outstanding balance, logs the adjustment date, and records the administrator who performed the action."
+        }
+    ],
+    "validation": [
+        "Adjustment Amount (Wave-Off) is required.",
+        "Adjustment Amount must be greater than zero.",
+        "Adjustment Amount cannot exceed the student's current outstanding balance."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Collection module, verify dependent modules: User Management (Student Profile), Fees Configuration, Offers & Discounts, and Accounting / Ledger Invoices."
+    ],
+    "notes": [
+        "Wave-offs immediately reduce the remaining balance and update the ledger history.",
+        "Financial transactions cannot be edited directly; wave-offs act as adjusting entries to maintain ledger integrity."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin authorize wave-offs?",
+            "answer": "Yes, School master Admin can authorize wave-offs."
+        },
+        {
+            "question": "Can Teacher authorize wave-offs?",
+            "answer": "No, Teacher cannot authorize wave-offs."
+        },
+        {
+            "question": "Can Class Teacher authorize wave-offs?",
+            "answer": "No, Class Teacher cannot authorize wave-offs."
+        },
+        {
+            "question": "Can Authorized Staff authorize wave-offs?",
+            "answer": "Yes, Authorized Staff with Wave-Off permissions can authorize wave-offs."
+        },
+        {
+            "question": "Can Students authorize wave-offs?",
+            "answer": "No, Students cannot authorize wave-offs."
+        },
+        {
+            "question": "Can Parents authorize wave-offs?",
+            "answer": "No, Parents cannot authorize wave-offs."
+        },
+        {
+            "question": "What is a fee wave-off?",
+            "answer": "A wave-off is an adjustment that reduces a student's outstanding balance (e.g. outstanding fines or fees) without requiring a payment transaction."
+        },
+        {
+            "question": "What fields are editable during a wave-off?",
+            "answer": "Only the Adjustment Amount (Wave-Off) field is editable."
+        },
+        {
+            "question": "Can I wave off an amount larger than what the student owes?",
+            "answer": "No, the validation rules enforce that the wave-off amount cannot exceed the student's current outstanding balance."
+        },
+        {
+            "question": "Can I wave off a negative amount?",
+            "answer": "No, the Adjustment Amount must be greater than zero."
+        },
+        {
+            "question": "What information is logged by the system when a wave-off is processed?",
+            "answer": "The system records the adjustment amount, the date of adjustment, and the unique ID of the user who performed the wave-off."
+        },
+        {
+            "question": "Does a wave-off edit the original fee invoice?",
+            "answer": "No, financial transactions are not directly edited. A wave-off creates an adjustment ledger entry that offsets the outstanding balance."
+        },
+        {
+            "question": "Can Parents request a wave-off directly from the portal?",
+            "answer": "Parents can view the adjustments, but they cannot authorize or submit wave-offs themselves."
+        },
+        {
+            "question": "How soon is the student's balance updated after a wave-off?",
+            "answer": "The outstanding balance is recalculated and updated immediately upon successful submission."
+        },
+        {
+            "question": "What changes must be verified in User Management if Fees Collection is modified?",
+            "answer": "Verify Standard, Division, GR Number, Roll Number, and Parent details in the Student Profile."
+        },
+        {
+            "question": "What changes must be verified in Fees Configuration if Fees Collection is modified?",
+            "answer": "Verify Payment Methods, Late Fee calculations, and Deposit Bank Accounts."
+        },
+        {
+            "question": "What changes must be verified in Offers & Discounts if Fees Collection is modified?",
+            "answer": "Verify applied Offers, Discounts, and fee calculations."
+        },
+        {
+            "question": "What changes must be verified in Accounting/Ledger Invoices if Fees Collection is modified?",
+            "answer": "Verify payment entries, ledger updates, and invoice generation."
+        },
+        {
+            "question": "Can a wave-off adjustment be undone?",
+            "answer": "A completed wave-off entry cannot be deleted; to revert it, you would have to record a manual charge or fee adjust entry."
+        },
+        {
+            "question": "Can I apply a wave-off to a student's regular tuition fees?",
+            "answer": "Yes, wave-offs can be applied to any outstanding fee head, including regular tuition fees and manual fines."
+        },
+        {
+            "question": "Does a wave-off trigger a receipt generation?",
+            "answer": "No, wave-offs are adjusting entries, so they generate an adjustment voucher or ledger update rather than a payment receipt."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Adjustment amount exceeds outstanding amount error.",
+            "solution": "Check the student's total outstanding balance. Reduce the adjustment amount so it does not exceed the remaining owed balance."
+        },
+        {
+            "issue": "Adjustment option is locked or greyed out.",
+            "solution": "Ensure you have the required Wave-Off or Admin Staff permissions assigned to your role."
+        }
+    ],
+    "related_actions": [
+        "View Fees Collection List",
+        "Collect Payments",
+        "Record Fine"
+    ]
+}

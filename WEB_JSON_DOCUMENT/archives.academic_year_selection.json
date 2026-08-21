@@ -1,0 +1,229 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.academic_year_selection",
+    "module": "Archives",
+    "feature": "Archive Filters",
+    "action": "Academic Year Selection",
+    "summary": "Allows users to select an academic year to view and manage archived student records.",
+    "purpose": "Controls archive data visibility based on selected academic year during academic transition and student migration processes.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with View Archives Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Archives module.",
+        "Academic year configuration must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "View Archives Permission Available",
+            "result": "User can select academic year and view archive records."
+        },
+        {
+            "condition": "View Archives Permission Not Available",
+            "result": "Academic year archive access is restricted."
+        }
+    ],
+    "academic_year_overview": {
+        "description": "Archives data is managed according to selected academic year.",
+        "purpose": [
+            "Academic year transition",
+            "Student migration",
+            "Student record management"
+        ]
+    },
+    "available_academic_year_options": [
+        {
+            "type": "Current Academic Year",
+            "description": "Displays archive records related to current academic year."
+        },
+        {
+            "type": "Previous Academic Year",
+            "description": "Displays archived records from previous academic sessions."
+        },
+        {
+            "type": "Target Academic Year",
+            "description": "Used during student movement and academic transition."
+        }
+    ],
+    "academic_year_selection_flow": [
+        {
+            "step": 1,
+            "title": "Open Archives Module",
+            "description": "User opens Archives page."
+        },
+        {
+            "step": 2,
+            "title": "Load Academic Years",
+            "description": "System loads available academic year options."
+        },
+        {
+            "step": 3,
+            "title": "Select Academic Year",
+            "description": "User selects required academic year."
+        },
+        {
+            "step": 4,
+            "title": "Apply Selection",
+            "description": "System updates archive data according to selected year."
+        },
+        {
+            "step": 5,
+            "title": "Display Archive Records",
+            "description": "Matching archived student records are displayed."
+        }
+    ],
+    "selection_behavior": [
+        {
+            "condition": "Academic Year Changed",
+            "result": [
+                "Previous archive data is cleared.",
+                "New archive records are loaded.",
+                "Academic structure filters are refreshed."
+            ]
+        },
+        {
+            "condition": "No Academic Year Selected",
+            "result": [
+                "System requests academic year selection.",
+                "Archive records are not loaded."
+            ]
+        }
+    ],
+    "academic_year_dependency": {
+        "description": "Selected academic year controls available archive data.",
+        "dependent_data": [
+            "Board",
+            "Medium",
+            "Standard",
+            "Batch / Division",
+            "Student Archive Records"
+        ]
+    },
+    "integration_with_student_movement": {
+        "description": "Academic year selection determines source and target movement data.",
+        "usage": [
+            "Select source academic year.",
+            "Select target academic year.",
+            "Move archived students."
+        ]
+    },
+    "integration_with_clone_to_next_year": {
+        "description": "Academic year selection is used during cloning and conversion process.",
+        "related_operations": [
+            "Select Target Academic Year",
+            "Clone Data",
+            "Convert Into New Year"
+        ]
+    },
+    "loading_behavior": [
+        {
+            "condition": "Academic Year Loading",
+            "result": [
+                "Display loading indicator.",
+                "Prevent invalid selection."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Academic Year Available",
+            "result": [
+                "Display empty state message.",
+                "Inform user that academic year configuration is unavailable."
+            ]
+        }
+    ],
+    "validation": [
+        "Only configured academic years should be displayed.",
+        "Selected academic year should load correct archive records.",
+        "Academic structure should match selected year.",
+        "Invalid academic year selection should be prevented.",
+        "Institute-wise academic year data should be maintained."
+    ],
+    "warnings": [
+        "Incorrect academic year selection may display wrong archive records.",
+        "Changing academic year can refresh filters and data.",
+        "Student movement should use correct source and target years."
+    ],
+    "notes": [
+        "Academic year is the primary filter for Archives.",
+        "Archive records depend on selected academic year.",
+        "Target academic year is used during migration workflows.",
+        "Academic year selection integrates with Clone To Next Year.",
+        "Academic mapping depends on correct year selection."
+    ],
+    "faq": [
+        {
+            "question": "Why is Academic Year Selection required in Archives?",
+            "answer": "It determines which archived student records are displayed."
+        },
+        {
+            "question": "Which academic years can be selected?",
+            "answer": "Current, previous, and target academic years can be selected based on availability."
+        },
+        {
+            "question": "Can archive records be viewed without selecting an academic year?",
+            "answer": "No, academic year selection is required."
+        },
+        {
+            "question": "Does changing academic year refresh archive records?",
+            "answer": "Yes, records are reloaded according to the selected year."
+        },
+        {
+            "question": "Does academic year affect filters?",
+            "answer": "Yes, board, medium, standard, and batch data depend on the selected year."
+        },
+        {
+            "question": "Is academic year used during student movement?",
+            "answer": "Yes, it defines source and target academic placement."
+        },
+        {
+            "question": "Is academic year used in cloning?",
+            "answer": "Yes, Clone To Next Year uses target academic year selection."
+        },
+        {
+            "question": "Why are no records displayed after selection?",
+            "answer": "Verify archive availability for the selected academic year."
+        },
+        {
+            "question": "Can unauthorized users change academic year?",
+            "answer": "No, access is controlled through permissions."
+        },
+        {
+            "question": "Why is academic year not available?",
+            "answer": "Verify institute academic year configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Academic years are not loading.",
+            "solution": "Verify academic year configuration and service availability."
+        },
+        {
+            "issue": "Wrong archive records are displayed.",
+            "solution": "Verify selected academic year."
+        },
+        {
+            "issue": "Filters are not updated after changing year.",
+            "solution": "Refresh academic structure mapping."
+        },
+        {
+            "issue": "User cannot select academic year.",
+            "solution": "Verify Archives permission access."
+        },
+        {
+            "issue": "Target year is unavailable.",
+            "solution": "Verify academic year setup."
+        }
+    ],
+    "related_actions": [
+        "View Archive Student List",
+        "Archive Filters",
+        "Move Archive Student",
+        "Clone To Next Year Integration",
+        "Archives Change Impact Analysis"
+    ]
+}

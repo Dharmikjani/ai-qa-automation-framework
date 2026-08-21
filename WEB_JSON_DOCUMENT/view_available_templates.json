@@ -1,0 +1,117 @@
+{
+    "application": "WEB_APP",
+    "code": "id.card.view_templates",
+    "module": "ID Card",
+    "feature": "ID Card Design Selection",
+    "action": "View Available Templates",
+    "summary": "View all default ID card design templates provided by the system.",
+    "purpose": "Allows administrators to browse the various ID card designs available before making a selection for the school.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have permissions to manage ID Card settings."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to ID Card Module",
+            "description": "Open the ID Card module from the main menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Design Selection",
+            "description": "Navigate to the section for selecting an ID card design."
+        },
+        {
+            "step": 3,
+            "title": "Browse Templates",
+            "description": "View the list of available default ID card templates provided by the frontend."
+        }
+    ],
+    "validation": [
+        "Templates displayed are predefined by the system."
+    ],
+    "warnings": [
+        "These are standard templates; custom HTML/CSS uploads might not be supported directly here."
+    ],
+    "notes": [
+        "It is recommended to review all templates to find the best fit for your school's branding."
+    ],
+    "faq": [
+        {
+            "question": "What is the 'View Available Templates' feature?",
+            "answer": "It is a screen where you can browse all the predefined ID card designs offered by the system."
+        },
+        {
+            "question": "Can I add my own completely custom template?",
+            "answer": "Generally, the system provides standard templates. Custom templates may require backend or developer support."
+        },
+        {
+            "question": "Who has access to view these templates?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Are there different templates for students and teachers?",
+            "answer": "Yes, some templates are designed specifically for students, while others are for teachers."
+        },
+        {
+            "question": "Do the templates support school logos?",
+            "answer": "Yes, the standard templates are designed to dynamically pull in your school's logo and details."
+        },
+        {
+            "question": "Is there a limit to how many templates I can view?",
+            "answer": "No, you can view all templates provided by the system."
+        },
+        {
+            "question": "Can I preview how a specific student's data will look?",
+            "answer": "Preview functionality usually shows dummy data until a design is actually saved and generated."
+        },
+        {
+            "question": "Do templates include barcode or QR code support?",
+            "answer": "Yes, depending on the specific template you choose, barcodes or QR codes are supported."
+        },
+        {
+            "question": "Are the templates mobile responsive?",
+            "answer": "Templates are optimized for high-quality printing on standard ID card sizes, not necessarily for web viewing."
+        },
+        {
+            "question": "What happens if a new template is added by the developers?",
+            "answer": "It will automatically appear in this list for you to select."
+        },
+        {
+            "question": "I am a Student. Can I view available templates?",
+            "answer": "No, Students do not have access to view available templates."
+        },
+        {
+            "question": "I am a Parent. Can I view available templates?",
+            "answer": "No, Parents do not have access to view available templates."
+        },
+        {
+            "question": "I am a Teacher. Can I view available templates?",
+            "answer": "No, Teachers do not have access to view available templates."
+        },
+        {
+            "question": "I am a Class teacher. Can I view available templates?",
+            "answer": "No, Class teachers do not have access to view available templates."
+        },
+        {
+            "question": "I am a School master Admin. Can I view available templates?",
+            "answer": "Yes, School master Admins have access to view available templates."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view available templates?",
+            "answer": "Yes, Authorized Admin Staffs have access to view available templates."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Templates are not loading.",
+            "solution": "Check your network connection. If the issue persists, contact technical support."
+        }
+    ],
+    "related_actions": [
+        "Select and Save Template"
+    ]
+}

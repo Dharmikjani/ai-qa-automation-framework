@@ -1,0 +1,95 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.view_list",
+    "module": "Bank Account",
+    "feature": "Bank Account Management",
+    "action": "View Bank Account List",
+    "summary": "View all registered bank accounts in a centralized list.",
+    "purpose": "Provides a centralized dashboard for administrators to monitor and manage all school bank accounts.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to view bank accounts.",
+        "Bank accounts must be configured in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Bank Accounts",
+            "description": "Access the Bank Account List Module from the main navigation menu."
+        },
+        {
+            "step": 2,
+            "title": "Review List",
+            "description": "View the centralized list displaying Account Holder Name, Bank Name, Account Number, and Account Type."
+        }
+    ],
+    "validation": [
+        "Only authorized users can access the list.",
+        "The list accurately reflects the current status (active/inactive) and default indicators."
+    ],
+    "warnings": [
+        "Viewing the list does not alter any data."
+    ],
+    "notes": [
+        "The list serves as the starting point for all other management actions like editing, deleting, and setting defaults."
+    ],
+    "faq": [
+        {
+            "question": "What is the Bank Account List?",
+            "answer": "It is a centralized screen displaying all registered bank accounts for the school."
+        },
+        {
+            "question": "Who can view the Bank Account List?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "What details are shown on the list?",
+            "answer": "Account Holder Name, Bank Name, Account Number, and Account Type."
+        },
+        {
+            "question": "Can I see if an account is active from the list?",
+            "answer": "Yes, account statuses are displayed in the centralized list."
+        },
+        {
+            "question": "How do I know which account is the default?",
+            "answer": "The list includes an indicator showing which account is set as the default."
+        },
+        {
+            "question": "Can I initiate an edit from this list?",
+            "answer": "Yes, you can select an account from the list to edit its details."
+        },
+        {
+            "question": "Why is the list empty?",
+            "answer": "No bank accounts have been created yet, or you don't have permission to view them."
+        },
+        {
+            "question": "Can Teachers see the Bank Account List?",
+            "answer": "No, only School master Admin and Authorized Staff have access."
+        },
+        {
+            "question": "Is the list updated in real-time?",
+            "answer": "Yes, any changes made to accounts will immediately reflect in the list."
+        },
+        {
+            "question": "Can I delete an account directly from the list?",
+            "answer": "Yes, deletion can be initiated from the centralized list."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Bank Account module is not visible in the menu.",
+            "solution": "Check if you have the necessary administrative permissions assigned to your role."
+        },
+        {
+            "issue": "A newly added account is not showing.",
+            "solution": "Refresh the page. If it still doesn't appear, confirm the account was saved successfully."
+        }
+    ],
+    "related_actions": [
+        "Create Bank Account",
+        "View Bank Account Details"
+    ]
+}

@@ -1,0 +1,178 @@
+{
+  "application": "WEB_APP",
+  "code": "division.validation_rules.view",
+  "module": "Manage Division",
+  "feature": "Validation Rules",
+  "action": "View Division Validation Rules",
+  "summary": "View the validation rules applied during division creation to ensure accurate and unique division configuration.",
+  "purpose": "Allows authorized users to understand the mandatory validations enforced by the system while creating divisions, ensuring valid division counts, unique division names, and proper Shift and Slot selection.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to create or manage divisions.",
+    "Standards must already exist in the system.",
+    "Active Shift Types must be configured.",
+    "Slots must be configured for the selected Shift Type."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Start Division Creation",
+      "description": "Click Create Division to open the division configuration screen."
+    },
+    {
+      "step": 3,
+      "title": "Enter Required Information",
+      "description": "Select the required Shift Type, Slot, and Division Count for each Standard."
+    },
+    {
+      "step": 4,
+      "title": "Review Validation",
+      "description": "Verify that all mandatory fields satisfy the system validation rules."
+    },
+    {
+      "step": 5,
+      "title": "Submit Configuration",
+      "description": "Submit the division configuration after all validations are successfully satisfied."
+    }
+  ],
+  "validation": [
+    "Shift Type is required.",
+    "Slot is required.",
+    "A valid Division Count must be selected for each Standard.",
+    "The selected Division Count cannot be less than the minimum required value.",
+    "Division names are generated automatically and remain unique within each Standard.",
+    "Duplicate division names cannot be created."
+  ],
+  "warnings": [
+    "Division creation cannot continue until all mandatory validations are satisfied.",
+    "Selecting an invalid Division Count prevents submission.",
+    "Duplicate division names are not permitted.",
+    "Verify all entered information before submitting."
+  ],
+  "notes": [
+    "The system validates all required information before creating divisions.",
+    "Validation ensures data consistency across Standards.",
+    "Automatically generated division names prevent duplication.",
+    "Validation rules help maintain accurate academic configuration."
+  ],
+  "faq": [
+    {
+      "question": "What are Division Validation Rules?",
+      "answer": "They are the mandatory rules the system checks before creating divisions."
+    },
+    {
+      "question": "Is Shift Type mandatory?",
+      "answer": "Yes. Shift Type must be selected before creating divisions."
+    },
+    {
+      "question": "Is Slot mandatory?",
+      "answer": "Yes. A Slot must be selected for the selected Shift Type."
+    },
+    {
+      "question": "Can I submit without selecting a Division Count?",
+      "answer": "No. A valid Division Count must be selected for each Standard."
+    },
+    {
+      "question": "Can Division Count be less than the minimum required value?",
+      "answer": "No. The system prevents selecting a Division Count below the minimum required value."
+    },
+    {
+      "question": "Why are division names generated automatically?",
+      "answer": "The system generates division names automatically to ensure uniqueness within each Standard."
+    },
+
+    {
+      "question": "What happens if validation fails?",
+      "answer": "The division configuration cannot be submitted until all validation requirements are satisfied."
+    },
+    {
+      "question": "Does the system validate every Standard separately?",
+      "answer": "Yes. The selected Division Count is validated for each Standard."
+    },
+    {
+      "question": "Why can't I submit the division configuration?",
+      "answer": "Verify that all mandatory fields are completed and that all validation rules have been satisfied."
+    },
+    {
+      "question": "Can School Master Admin view Division Validation Rules?",
+      "answer": "Yes. School Master Admin can view Division Validation Rules."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Division Validation Rules?",
+      "answer": "Yes. Authorized Admin Staff can view Division Validation Rules if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view Division Validation Rules?",
+      "answer": "No. Teachers cannot view Division Validation Rules."
+    },
+    {
+      "question": "Can Class Teacher view Division Validation Rules?",
+      "answer": "No. Class Teachers cannot view Division Validation Rules."
+    },
+    {
+      "question": "Can Student view Division Validation Rules?",
+      "answer": "No. Students cannot view Division Validation Rules."
+    },
+    {
+      "question": "Can Parent view Division Validation Rules?",
+      "answer": "No. Parents cannot view Division Validation Rules."
+    },
+    {
+      "question": "Can I create a Division without selecting a Shift Type?",
+      "answer": "No. Shift Type is mandatory for creating a Division."
+    },
+    {
+      "question": "Can I create a Division without selecting a Slot?",
+      "answer": "No. A Slot must be selected for the selected Shift Type."
+    },
+    {
+      "question": "Can I submit the Division configuration without selecting a valid Division Count?",
+      "answer": "No. A valid Division Count must be selected for each Standard before submission."
+    },
+    {
+      "question": "Can duplicate Division names be created?",
+      "answer": "No. The system automatically generates unique Division names and does not allow duplicate Division names within the same Standard."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to submit the division configuration.",
+      "solution": "Verify that Shift Type, Slot, and valid Division Counts have been selected."
+    },
+    {
+      "issue": "Division Count validation error.",
+      "solution": "Ensure the selected Division Count is not less than the minimum required value."
+    },
+    {
+      "issue": "Duplicate division name error.",
+      "solution": "The system automatically prevents duplicate division names. Review the configuration and try again."
+    },
+    {
+      "issue": "Shift Type or Slot validation error.",
+      "solution": "Verify that both mandatory fields have been selected."
+    },
+    {
+      "issue": "Validation message is displayed during submission.",
+      "solution": "Review all mandatory fields and correct the highlighted validation errors before submitting."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Shift Management"
+  ]
+}

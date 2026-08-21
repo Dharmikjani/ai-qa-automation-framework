@@ -1,0 +1,125 @@
+{
+  "application": "WEB_APP",
+  "code": "reports.fee_collection.view",
+  "module": "Reports",
+  "feature": "Fee Collection Report",
+  "action": "View Fee Collection Report",
+  "summary": "View all completed fee collection transactions made by students with filtering, sorting, and reporting options.",
+  "purpose": "Allows authorized users to monitor fee collections by viewing completed payment records, applying filters, sorting data, and analyzing fee collection details.",
+  "who_can_use": ["School master Admin", "Authorized Staff", "Fee Collector"],
+  "pre_conditions": [
+    "The user must have permission to view reports.",
+    "Fee collection records must be available in the system.",
+    "The academic year must be active."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Reports Module",
+      "description": "Navigate to the Reports module from the main menu."
+    },
+    {
+      "step": 2,
+      "title": "Open Fee Collection Report",
+      "description": "Select the Fee Collection Report option."
+    },
+    {
+      "step": 3,
+      "title": "Apply Filters",
+      "description": "Optionally select Date Range, Payment Method, Standard, Division, and Fee Name."
+    },
+    {
+      "step": 4,
+      "title": "Generate Report",
+      "description": "Click the Generate Report button to display the filtered fee collection records."
+    },
+    {
+      "step": 5,
+      "title": "Review Fee Collection Details",
+      "description": "View the report containing Student Name, Standard, GR Number, Paid Fee, Paid Date, Invoice Number, Payment Method, and Fee Name."
+    },
+    {
+      "step": 6,
+      "title": "Sort Records",
+      "description": "Sort the report by Student Name, Paid Amount, or Paid Date as required."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access reports.",
+    "Fee collection records must be available.",
+    "The selected date range must be valid.",
+    "Selected filters must contain valid values."
+  ],
+  "warnings": [
+    "The report displays only completed fee transactions.",
+    "Applying incorrect filters may exclude expected records.",
+    "The displayed information reflects the latest available fee collection data."
+  ],
+  "notes": [
+    "Multiple filters can be applied simultaneously.",
+    "Sorting the report does not modify stored fee records.",
+    "The displayed report can be exported as a PDF if the user has export permission."
+  ],
+  "faq": [
+    {
+      "question": "What is the Fee Collection Report?",
+      "answer": "It displays all completed student fee collection transactions."
+    },
+    {
+      "question": "Who can view the Fee Collection Report?",
+      "answer": "School Master Admins, Authorized Staff, and Fee Collectors with the required permissions."
+    },
+    {
+      "question": "Can I filter the report by date?",
+      "answer": "Yes. You can filter records using a selected date range."
+    },
+    {
+      "question": "Can I filter by payment method?",
+      "answer": "Yes. The report supports filtering by payment method."
+    },
+    {
+      "question": "Can I filter by Standard and Division?",
+      "answer": "Yes. Reports can be generated for a selected Standard and Division."
+    },
+    {
+      "question": "Can I filter by Fee Name?",
+      "answer": "Yes. The report supports filtering by Fee Name."
+    },
+    {
+      "question": "Which information is displayed in the report?",
+      "answer": "The report displays Student Name, Standard, GR Number, Paid Fee, Paid Date, Invoice Number, Payment Method, and Fee Name."
+    },
+    {
+      "question": "Can I sort the report?",
+      "answer": "Yes. The report can be sorted by Student Name, Paid Amount, and Paid Date."
+    },
+    {
+      "question": "Can I export the report?",
+      "answer": "Yes. Users with the required permission can export the report as a PDF."
+    },
+    {
+      "question": "Does viewing the report modify fee records?",
+      "answer": "No. Viewing the report is a read-only operation."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No records are displayed.",
+      "solution": "Verify the selected filters and ensure completed fee transactions exist."
+    },
+    {
+      "issue": "Unable to access the report.",
+      "solution": "Confirm that your account has permission to view reports."
+    },
+    {
+      "issue": "Expected records are missing.",
+      "solution": "Review the selected filters and regenerate the report."
+    }
+  ],
+  "related_actions": [
+    "View Pending Till Today Report",
+    "Generate Report",
+    "Reset Report Filters",
+    "Export Report"
+  ]
+}

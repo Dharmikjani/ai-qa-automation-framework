@@ -1,0 +1,163 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.banner.preview.view",
+  "module": "School Profile",
+  "feature": "Banner Preview",
+  "action": "View Banner Preview",
+  "summary": "View the active promotional banners displayed as part of the School Profile.",
+  "purpose": "Allows users to preview the promotional banners configured for the school, helping them view the latest announcements, highlights, and promotional content published by the school.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to view the School Profile.",
+    "The school profile must already exist.",
+    "At least one active banner should be available for display.",
+    "A School master Admin can view the complete Banner Preview.",
+    "An Authorized Admin Staff member can view the Banner Preview according to their assigned permissions.",
+    "Teachers can view the Banner Preview.",
+    "Students can view the Banner Preview.",
+    "Parents can view the Banner Preview."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Banner Preview",
+      "description": "Navigate to the Banner Preview section."
+    },
+    {
+      "step": 3,
+      "title": "View Active Banners",
+      "description": "Browse the active promotional banners displayed for the school."
+    },
+    {
+      "step": 4,
+      "title": "Review Banner Content",
+      "description": "View the information, images, and promotional content displayed within each banner."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view the Banner Preview.",
+    "Only active banners should be displayed.",
+    "Banner information should reflect the latest saved configuration.",
+    "Viewing banners does not modify any school information."
+  ],
+  "warnings": [
+    "Only active promotional banners are displayed.",
+    "Banner Preview is a read-only feature.",
+    "Inactive banners are not visible.",
+    "Viewing banners does not modify banner content."
+  ],
+  "notes": [
+    "Banner Preview displays promotional content configured for the school.",
+    "Only active banners are shown.",
+    "Banner information is updated automatically after configuration changes.",
+    "Users can browse available promotional banners.",
+    "Viewing Banner Preview is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Banner Preview?",
+      "answer": "Banner Preview displays the school's active promotional banners."
+    },
+    {
+      "question": "Who can view Banner Preview?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Banner Preview."
+    },
+    {
+      "question": "What does Banner Preview display?",
+      "answer": "It displays the school's active promotional banners along with their content."
+    },
+    {
+      "question": "Can I view all active banners?",
+      "answer": "Yes. All active banners configured for the school are displayed."
+    },
+    {
+      "question": "Are inactive banners displayed?",
+      "answer": "No. Only active promotional banners are displayed."
+    },
+    {
+      "question": "Can I interact with Banner Preview?",
+      "answer": "Banner Preview is intended for viewing promotional content."
+    },
+    {
+      "question": "Does Banner Preview update automatically?",
+      "answer": "Yes. It reflects the latest active banner configuration."
+    },
+    {
+      "question": "Can I edit banners from this screen?",
+      "answer": "No. Banner Preview is a read-only feature."
+    },
+    {
+      "question": "Why are no banners displayed?",
+      "answer": "No active promotional banners may have been configured."
+    },
+    {
+      "question": "Does viewing Banner Preview change any data?",
+      "answer": "No. Viewing Banner Preview does not modify any information."
+    },
+    {
+      "question": "Can School Master Admin view Banner Preview?",
+      "answer": "Yes. School Master Admin can view all active banners."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Banner Preview?",
+      "answer": "Yes. Authorized Admin Staff can view Banner Preview according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Banner Preview?",
+      "answer": "Yes. Teachers have view access to Banner Preview."
+    },
+    {
+      "question": "Can Students view Banner Preview?",
+      "answer": "Yes. Students have view-only access to Banner Preview."
+    },
+    {
+      "question": "Can Parents view Banner Preview?",
+      "answer": "Yes. Parents have view-only access to Banner Preview."
+    },
+    {
+      "question": "Where are promotional banners shown?",
+      "answer": "Promotional banners are displayed in the Banner Preview section of the School Profile."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Banner Preview is not displayed.",
+      "solution": "Verify that you have permission to access the School Profile."
+    },
+    {
+      "issue": "No banners are visible.",
+      "solution": "Ensure that at least one active promotional banner has been configured."
+    },
+    {
+      "issue": "Displayed banners are outdated.",
+      "solution": "Refresh the page to load the latest active banner information."
+    },
+    {
+      "issue": "Unable to access Banner Preview.",
+      "solution": "Contact the School Master Admin to verify your access permissions."
+    },
+    {
+      "issue": "Expected banner is missing.",
+      "solution": "Verify that the banner is active and available for display."
+    }
+  ],
+  "related_actions": [
+    "View Promotional Content",
+    "View Active Banners",
+    "View School Profile",
+    "View Basic Information",
+    "View Photo Gallery"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+    "application": "WEB_APP",
+    "code": "cheque_collection.view",
+    "module": "Cheque Collection",
+    "feature": "Cheque Management",
+    "action": "View Cheque Collection List",
+    "summary": "View all fee payments made via Cheque, search transactions, and monitor clearance statuses.",
+    "purpose": "Enables administrators and staff to track, search, and manage cheque and PDC collections from one central list.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Cheque Collection module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Cheque Collection List",
+            "description": "Navigate to the Cheque Collection screen from the finance management menu."
+        },
+        {
+            "step": 2,
+            "title": "Search or Browse Records",
+            "description": "Use the search bar to find specific cheques. Observe the listed records detailing: Student Name, GR Number, Standard, Cheque Number, Bank Name, Paid Amount, Status, and Date."
+        }
+    ],
+    "validation": [],
+    "warnings": [
+        "Once a cheque's status is toggled to Bounce, the instrument is marked as invalid and cannot be re-deposited to the bank."
+    ],
+    "notes": [
+        "The Cheque Collection list is automatically populated whenever a transaction is saved with the payment type Cheque or PDC Cheque in the Fee Collection module.",
+        "Available cheque statuses are: Deposit to bank (Pending), Clear (Completed), and Bounce (Unpaid)."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin view the Cheque Collection List?",
+            "answer": "Yes, School master Admin can view the Cheque Collection List."
+        },
+        {
+            "question": "Can Teacher view the Cheque Collection List?",
+            "answer": "No, Teacher cannot view the Cheque Collection List."
+        },
+        {
+            "question": "Can Class Teacher view the Cheque Collection List?",
+            "answer": "No, Class Teacher cannot view the Cheque Collection List."
+        },
+        {
+            "question": "Can Authorized Staff view the Cheque Collection List?",
+            "answer": "Yes, Authorized Staff with viewing permissions can view the Cheque Collection List."
+        },
+        {
+            "question": "Can Students view the Cheque Collection List?",
+            "answer": "No, Students cannot view the Cheque Collection List."
+        },
+        {
+            "question": "Can Parents view the Cheque Collection List?",
+            "answer": "No, Parents cannot view the Cheque Collection List."
+        },
+        {
+            "question": "How are records added to the Cheque Collection list?",
+            "answer": "Records are automatically populated from the Fee Collection module whenever the selected payment type is Cheque or PDC Cheque."
+        },
+        {
+            "question": "What details are displayed for each cheque on this list?",
+            "answer": "The list displays: Student Name, GR Number, Standard, Cheque Number, Bank Name, Paid Amount, Status, and Date."
+        },
+        {
+            "question": "What are the three possible statuses for a cheque record?",
+            "answer": "The statuses are: Deposit to bank (deposited but not cleared), Clear (credited to school account), and Bounce (returned unpaid by bank)."
+        },
+        {
+            "question": "Can a bounced cheque be re-deposited to the bank?",
+            "answer": "No, if a cheque is bounced, it cannot be re-deposited to the bank in the system."
+        },
+        {
+            "question": "Can I search for a cheque by Cheque Number?",
+            "answer": "Yes, the search function allows you to search and find cheques quickly by student name, standard, or cheque details."
+        },
+        {
+            "question": "How does clearing a cheque affect the student's outstanding fees?",
+            "answer": "Once marked as Clear, the payment status changes to Completed, and the student's outstanding balance is reduced."
+        },
+        {
+            "question": "Does this list include online or cash transactions?",
+            "answer": "No, this list is strictly designated for Cheque and PDC Cheque payments."
+        },
+        {
+            "question": "What happens if a parent pays by Cash after their cheque bounces?",
+            "answer": "The administrator must go to Fee Collection, record the Cash payment, and the bounced cheque status remains as Bounced for audit history."
+        },
+        {
+            "question": "Are skeleton loaders used while this list is loading?",
+            "answer": "Yes, placeholder skeletons display during data retrieval of the cheque list."
+        },
+        {
+            "question": "What is the meaning of the status 'Deposit to bank'?",
+            "answer": "It means the cheque has been registered in the system and deposited to the bank, but is pending clearing."
+        },
+        {
+            "question": "Does a bounced cheque reduce the student's remaining fees?",
+            "answer": "No, if a cheque bounces, the student's remaining amount remains due and unpaid."
+        },
+        {
+            "question": "Can I delete a cheque record from this list?",
+            "answer": "No, cheque records cannot be deleted directly; they must be resolved by marking them as Clear or Bounce."
+        },
+        {
+            "question": "Is the bank name listed on this screen?",
+            "answer": "Yes, the Bank Name entered during fee collection is displayed under the Bank Name column for each cheque."
+        },
+        {
+            "question": "How do I filter cheques by status?",
+            "answer": "You can filter the list to view all pending (Deposit to bank), cleared (Clear), or bounced (Bounce) cheques."
+        },
+        {
+            "question": "Will changes in this module impact the Fees Collection module?",
+            "answer": "Yes, marking a cheque as cleared or bounced directly impacts the student's remaining balance in the Fees Collection ledger."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "A newly collected cheque payment is not showing in the list.",
+            "solution": "Ensure that the payment was saved successfully in the Fee Collection module and that the payment type selected was Cheque."
+        },
+        {
+            "issue": "The list page fails to retrieve records.",
+            "solution": "Check your internet connection and ensure your user account has administrative finance permissions."
+        }
+    ],
+    "related_actions": [
+        "Mark Cheque as Cleared",
+        "Mark Cheque as Bounced"
+    ]
+}

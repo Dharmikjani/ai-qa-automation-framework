@@ -1,0 +1,150 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.preview_file",
+    "module": "KIPI Cloud Storage",
+    "feature": "File Management",
+    "action": "Preview Institute Storage File",
+    "summary": "Preview files stored inside School/Institute Storage based on user access and file preview permissions.",
+    "purpose": "Allows authorized users to open and preview supported files stored in Institute Storage without downloading the file.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have View File permission in Institute Storage.",
+        "The selected file must exist inside an accessible institute storage area.",
+        "The uploaded file type must support preview functionality.",
+        "Institute Storage access must be granted to the user.",
+        "A Teacher can preview files only from assigned institute storage areas.",
+        "Authorized Staff can preview files only from assigned institute storage areas.",
+        "School master Admin can preview files across institute storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area according to assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Select File",
+            "description": "Select the file that needs to be previewed."
+        },
+        {
+            "step": 4,
+            "title": "Choose Preview Option",
+            "description": "Select the Preview action from available file actions."
+        },
+        {
+            "step": 5,
+            "title": "Load File Preview",
+            "description": "The system loads the file preview based on supported file format."
+        },
+        {
+            "step": 6,
+            "title": "View File Content",
+            "description": "View the file content without downloading the file."
+        }
+    ],
+    "validation": [
+        "The user must have file viewing permission.",
+        "The selected file must exist.",
+        "The file must belong to an accessible institute storage area.",
+        "The file format must support preview.",
+        "Preview access must follow storage permission rules."
+    ],
+    "warnings": [
+        "Users can preview only files they have permission to access.",
+        "Unsupported file formats may not provide preview functionality.",
+        "Previewing a file does not provide edit or delete access.",
+        "Restricted files cannot be previewed without required permissions."
+    ],
+    "notes": [
+        "File preview allows users to view supported files directly inside KIPI Cloud Storage.",
+        "Supported previews depend on uploaded file type.",
+        "Preview permission is controlled through storage access rights.",
+        "Preview action does not modify file content.",
+        "Institute Storage and Teacher Personal Storage have separate access rules.",
+        "Users can perform additional file actions only according to assigned permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Preview Institute Storage File?",
+            "answer": "It allows users to view supported files stored in Institute Storage without downloading them."
+        },
+        {
+            "question": "Who can preview institute storage files?",
+            "answer": "School Admin, Teachers, and Authorized Staff can preview files if View File permission is assigned."
+        },
+        {
+            "question": "Can teachers preview all institute files?",
+            "answer": "No. Teachers can preview only files inside assigned institute storage areas."
+        },
+        {
+            "question": "Can Authorized Staff preview files?",
+            "answer": "Yes, if they have access to the storage area and file viewing permission."
+        },
+        {
+            "question": "Does preview allow editing files?",
+            "answer": "No. Preview only allows viewing file content."
+        },
+        {
+            "question": "Which files can be previewed?",
+            "answer": "Files that support preview functionality can be viewed directly in the system."
+        },
+        {
+            "question": "Can School Admin preview all institute files?",
+            "answer": "Yes, according to full storage control permissions."
+        },
+        {
+            "question": "Does preview download the file?",
+            "answer": "No. Preview allows viewing without downloading."
+        },
+        {
+            "question": "Why can't I preview a file?",
+            "answer": "Verify file access permission and whether the file format supports preview."
+        },
+        {
+            "question": "Does preview change file permissions?",
+            "answer": "No. Preview only displays file content and does not modify permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Preview option is not visible.",
+            "solution": "Verify that the user has View File permission for Institute Storage."
+        },
+        {
+            "issue": "File preview is not loading.",
+            "solution": "Verify file availability and supported preview format."
+        },
+        {
+            "issue": "User cannot preview institute file.",
+            "solution": "Verify storage access and file viewing permissions."
+        },
+        {
+            "issue": "Preview shows unsupported format error.",
+            "solution": "Download or use a supported file format for preview."
+        },
+        {
+            "issue": "Wrong file preview is displayed.",
+            "solution": "Refresh the storage view and verify the selected file."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Upload Institute Storage File",
+        "Copy File Link",
+        "Move Institute Storage File",
+        "Delete Institute Storage File",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control"
+    ]
+}

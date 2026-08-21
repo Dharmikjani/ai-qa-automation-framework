@@ -1,0 +1,126 @@
+{
+    "application": "WEB_APP",
+    "code": "board_ranker.delete",
+    "module": "Past Year Records",
+    "feature": "Board Rankers",
+    "action": "Delete Board Ranker",
+    "summary": "Delete a Board Ranker from the list of rankers for a specific academic year and standard.",
+    "purpose": "Enables administrators and staff to remove board ranker entries that are no longer needed or were added in error.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The board ranker record to be deleted must exist.",
+        "The corresponding academic year accordion must be in Edit Mode."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Ranker to Delete",
+            "description": "Locate the Board Ranker list under the standard and find the target student."
+        },
+        {
+            "step": 2,
+            "title": "Click Delete",
+            "description": "Click the Delete/Remove button next to the student's name."
+        },
+        {
+            "step": 3,
+            "title": "Confirm Deletion",
+            "description": "Confirm the deletion action when prompted by the system confirmation dialog."
+        }
+    ],
+    "validation": [
+        "User must confirm the deletion dialog before the record is removed."
+    ],
+    "warnings": [
+        "Deleting a Board Ranker is permanent and cannot be undone. The student's photograph and record will be deleted from the system."
+    ],
+    "notes": [
+        "This action only deletes the specific board ranker entry and does not affect the standard's performance records."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin delete Board Rankers?",
+            "answer": "Yes, School master Admin can delete Board Rankers."
+        },
+        {
+            "question": "Can Teacher delete Board Rankers?",
+            "answer": "Yes, Teacher can delete Board Rankers."
+        },
+        {
+            "question": "Can Class Teacher delete Board Rankers?",
+            "answer": "Yes, Class Teacher can delete Board Rankers."
+        },
+        {
+            "question": "Can Authorized Staff delete Board Rankers?",
+            "answer": "Yes, Authorized Staff can delete Board Rankers."
+        },
+        {
+            "question": "Can Students delete Board Rankers?",
+            "answer": "No, Students cannot delete Board Rankers."
+        },
+        {
+            "question": "Can Parents delete Board Rankers?",
+            "answer": "No, Parents cannot delete Board Rankers."
+        },
+        {
+            "question": "How do I remove a Board Ranker from the list?",
+            "answer": "Unlock the academic year by clicking Edit, find the board ranker under the standard, click the Delete icon, and confirm the pop-up."
+        },
+        {
+            "question": "Is deleting a Board Ranker permanent?",
+            "answer": "Yes, this action permanently deletes the ranker's details and photograph from the system."
+        },
+        {
+            "question": "Does deleting a board ranker affect the overall board result percentage?",
+            "answer": "No, it only removes the individual student's ranker entry, leaving the overall statistics unaffected."
+        },
+        {
+            "question": "Can I recover a deleted Board Ranker?",
+            "answer": "No, once deleted, you will have to manually add the Board Ranker again if needed."
+        },
+        {
+            "question": "Can I delete multiple Board Rankers at the same time?",
+            "answer": "Yes, you can mark multiple Board Rankers for deletion and commit the removal by saving the academic year accordion."
+        },
+        {
+            "question": "What happens to the student's photo file in cloud storage after deleting the ranker?",
+            "answer": "The student's photograph file is permanently deleted from the storage server to free up space."
+        },
+        {
+            "question": "Is there a confirmation dialogue before deletion?",
+            "answer": "Yes, the system prompts with a confirmation dialog box to prevent accidental deletions."
+        },
+        {
+            "question": "Can I delete a Board Ranker if the academic year accordion is in read-only status?",
+            "answer": "No, you must click the Edit button to unlock the accordion before the Delete button becomes available."
+        },
+        {
+            "question": "What if I accidentally delete a Board Ranker but have not saved the academic year yet?",
+            "answer": "You can click the Cancel button on the academic year accordion to discard all changes and restore the deleted board ranker."
+        },
+        {
+            "question": "Are system notifications sent to the student when their board ranker entry is deleted?",
+            "answer": "No, this is an administrative tool, and no notifications are sent to students or parents upon record deletion."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete icon is missing or cannot be clicked.",
+            "solution": "Ensure that the academic year accordion is in Edit Mode; otherwise, the delete button is hidden."
+        },
+        {
+            "issue": "Unable to complete deletion after clicking delete.",
+            "solution": "Verify that your internet connection is stable and that you have confirmed the action on the system confirmation dialog."
+        }
+    ],
+    "related_actions": [
+        "Add Board Ranker",
+        "Edit Board Ranker",
+        "Edit Past Year Records"
+    ]
+}

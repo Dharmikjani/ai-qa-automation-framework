@@ -1,0 +1,161 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.medium.configure",
+  "module": "School Profile",
+  "feature": "Board Configuration",
+  "action": "Configure Medium of Instruction",
+  "summary": "Configure the Medium of Instruction for the school during School Profile setup. Once configured, the Medium of Instruction becomes read-only and cannot be modified.",
+  "purpose": "Allows authorized users to define the school's Medium of Instruction, which is used together with the configured Board of Education to determine the academic structure available for the school.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to configure the Medium of Instruction.",
+    "The school profile must already exist.",
+    "The Board of Education must be configured or selected during the configuration process.",
+    "The Medium of Instruction must not have been configured previously.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Basic Information",
+      "description": "Navigate to the Basic Information section."
+    },
+    {
+      "step": 3,
+      "title": "Select Medium of Instruction",
+      "description": "Choose the appropriate Medium of Instruction from the available options."
+    },
+    {
+      "step": 4,
+      "title": "Review Configuration",
+      "description": "Verify that the selected Medium of Instruction is correct before saving."
+    },
+    {
+      "step": 5,
+      "title": "Save Configuration",
+      "description": "Click Save or Submit to configure the Medium of Instruction."
+    }
+  ],
+  "validation": [
+    "The user must have permission to configure the Medium of Instruction.",
+    "A Medium of Instruction must be selected before saving.",
+    "The selected Medium of Instruction must be valid for the configured Board of Education.",
+    "The Medium of Instruction can be configured only once.",
+    "After configuration, the Medium of Instruction becomes read-only."
+  ],
+  "warnings": [
+    "The Medium of Instruction cannot be changed after it has been configured.",
+    "Verify the selected Medium carefully before saving.",
+    "Changing the Medium of Instruction later is not supported.",
+    "The selected Medium of Instruction affects the school's academic configuration."
+  ],
+  "notes": [
+    "The Medium of Instruction is configured during School Profile setup.",
+    "Once configured, the Medium of Instruction becomes read-only.",
+    "The configured Medium is used together with the Board of Education to determine the academic structure.",
+    "Only authorized users can configure the Medium of Instruction.",
+    "The configured Medium is displayed throughout the School Profile and Academic Information."
+  ],
+  "faq": [
+    {
+      "question": "What is Configure Medium of Instruction?",
+      "answer": "It allows authorized users to define the Medium of Instruction for the school."
+    },
+    {
+      "question": "Who can configure the Medium of Instruction?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can configure the Medium of Instruction."
+    },
+    {
+      "question": "Is selecting a Medium of Instruction mandatory?",
+      "answer": "Yes. A Medium of Instruction must be selected before saving the configuration."
+    },
+    {
+      "question": "Can I change the Medium of Instruction later?",
+      "answer": "No. Once configured, the Medium of Instruction becomes read-only."
+    },
+    {
+      "question": "Why does the Medium of Instruction become read-only?",
+      "answer": "The system locks the Medium of Instruction after configuration to maintain a consistent academic structure."
+    },
+    {
+      "question": "What happens after configuring the Medium of Instruction?",
+      "answer": "The selected Medium is saved and becomes read-only for future use."
+    },
+    {
+      "question": "Does the Medium of Instruction affect academic configuration?",
+      "answer": "Yes. It is used together with the configured Board of Education to determine the available academic structure."
+    },
+    {
+      "question": "Can I configure the Medium of Instruction more than once?",
+      "answer": "No. The Medium of Instruction can only be configured once."
+    },
+    {
+      "question": "Where is the configured Medium displayed?",
+      "answer": "The configured Medium of Instruction is displayed in the School Profile and Academic Information."
+    },
+    {
+      "question": "What should I do before saving the Medium of Instruction?",
+      "answer": "Review the selected Medium carefully because it cannot be changed after configuration."
+    },
+    {
+      "question": "Can School Master Admin configure the Medium of Instruction?",
+      "answer": "Yes. School Master Admin has permission to configure the Medium of Instruction."
+    },
+    {
+      "question": "Can Authorized Admin Staff configure the Medium of Instruction?",
+      "answer": "Yes. Authorized Admin Staff can configure the Medium of Instruction according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers configure the Medium of Instruction?",
+      "answer": "No. Teachers have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Students configure the Medium of Instruction?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents configure the Medium of Instruction?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "What happens if I configure the wrong Medium of Instruction?",
+      "answer": "Review the selected Medium carefully before saving because it cannot be modified after configuration."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save the Medium of Instruction.",
+      "solution": "Verify that a Medium of Instruction has been selected and that you have the required permissions."
+    },
+    {
+      "issue": "The Medium of Instruction field is read-only.",
+      "solution": "This is expected if the Medium of Instruction has already been configured."
+    },
+    {
+      "issue": "The required Medium of Instruction is not available.",
+      "solution": "Verify that it is configured as an active option for the selected Board of Education."
+    },
+    {
+      "issue": "Access denied while configuring the Medium of Instruction.",
+      "solution": "Verify that your account has permission to manage the School Profile."
+    },
+    {
+      "issue": "The wrong Medium of Instruction was selected.",
+      "solution": "Once saved, the Medium of Instruction cannot be changed. Contact the system administrator if further assistance is required."
+    }
+  ],
+  "related_actions": [
+    "Configure Board of Education",
+    "View Board Configuration Status",
+    "View Basic Information",
+    "Edit Basic Information",
+    "View Academic Information"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.admit_card.download",
+    "module": "Exam Management",
+    "feature": "Download Admit Card",
+    "action": "Download Admit Card",
+    "summary": "Generate and download admit cards for all students of a selected Standard and Division for a bulk examination.",
+    "purpose": "Allows authorized users to download examination admit cards in bulk for students belonging to a selected Standard and Division, ensuring students receive their examination details before the examination begins.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to download admit cards.",
+        "The bulk examination must already exist.",
+        "The selected Standard must be associated with the examination.",
+        "The selected Division must contain enrolled students.",
+        "Student admission and examination data must be available.",
+        "A Teacher can download admit cards only for the standards assigned to them.",
+        "A Class Teacher can download admit cards only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Bulk Exam Management",
+            "description": "Navigate to the Exam Management module and open the Bulk Exam Management screen."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Locate the required bulk examination from the list."
+        },
+        {
+            "step": 3,
+            "title": "Click Download Admit Card",
+            "description": "Click the Download Admit Card button available for the selected examination."
+        },
+        {
+            "step": 4,
+            "title": "Select Standard",
+            "description": "Choose the Standard for which admit cards need to be generated."
+        },
+        {
+            "step": 5,
+            "title": "Select Division",
+            "description": "Choose the Division associated with the selected Standard."
+        },
+        {
+            "step": 6,
+            "title": "Review the Selection",
+            "description": "Verify the selected Standard and Division before downloading."
+        },
+        {
+            "step": 7,
+            "title": "Generate Admit Cards",
+            "description": "Click the Download button to generate admit cards for all students in the selected Standard and Division."
+        },
+        {
+            "step": 8,
+            "title": "Download Completed",
+            "description": "The system generates and downloads the admit cards for the selected students."
+        }
+    ],
+    "validation": [
+        "The examination must exist.",
+        "A Standard must be selected.",
+        "A Division must be selected.",
+        "The selected Standard and Division must contain eligible students.",
+        "Only authorized users can download admit cards.",
+        "The examination should be available for admit card generation."
+    ],
+    "warnings": [
+        "Verify the selected Standard and Division before downloading.",
+        "Ensure student information is accurate before generating admit cards.",
+        "Downloading admit cards does not modify examination data.",
+        "Students without required examination information may not appear in the generated admit cards.",
+        "Regenerate admit cards if examination details are updated after download."
+    ],
+    "notes": [
+        "Admit cards are generated for all students in the selected Standard and Division.",
+        "The downloaded admit cards include examination-related information configured by the institution.",
+        "Users can generate admit cards multiple times if required.",
+        "Updated examination details require a fresh admit card download.",
+        "Only authorized users can access this functionality."
+    ],
+    "faq": [
+        {
+            "question": "What is Download Admit Card?",
+            "answer": "It allows users to generate and download admit cards for students participating in a selected examination."
+        },
+        {
+            "question": "Who can download admit cards?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can download admit cards."
+        },
+        {
+            "question": "Can I download admit cards for all students at once?",
+            "answer": "Yes. Admit cards are generated for all students belonging to the selected Standard and Division."
+        },
+        {
+            "question": "Is selecting a Standard mandatory?",
+            "answer": "Yes. A Standard must be selected before admit cards can be generated."
+        },
+        {
+            "question": "Is selecting a Division mandatory?",
+            "answer": "Yes. A Division must be selected before downloading admit cards."
+        },
+        {
+            "question": "Can I download admit cards multiple times?",
+            "answer": "Yes. Admit cards can be generated and downloaded whenever required."
+        },
+        {
+            "question": "What information is included in the admit card?",
+            "answer": "The admit card contains the student's examination details as configured by the institution."
+        },
+        {
+            "question": "What should I do if examination details change after downloading admit cards?",
+            "answer": "Generate and download the admit cards again so that students receive the updated information."
+        },
+        {
+            "question": "Can I download admit cards if no students are assigned to the selected Division?",
+            "answer": "No. Admit cards can only be generated when eligible students are available."
+        },
+        {
+            "question": "Does downloading admit cards affect examination data?",
+            "answer": "No. Downloading admit cards is a read-only operation and does not modify examination records."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Download Admit Card button is not visible.",
+            "solution": "Verify that you have permission to download admit cards and that the examination supports admit card generation."
+        },
+        {
+            "issue": "No students are included in the generated admit cards.",
+            "solution": "Ensure students are assigned to the selected Standard and Division and are eligible for the examination."
+        },
+        {
+            "issue": "Unable to generate admit cards.",
+            "solution": "Verify that the Standard and Division are selected correctly and that all required examination data is available."
+        },
+        {
+            "issue": "Downloaded admit cards contain incorrect information.",
+            "solution": "Update the examination or student information and generate the admit cards again."
+        },
+        {
+            "issue": "Access denied while downloading admit cards.",
+            "solution": "Confirm that your account has permission to generate and download admit cards."
+        }
+    ],
+    "related_actions": [
+        "View Bulk Exam",
+        "Edit Bulk Exam",
+        "View Exam Timetable",
+        "Schedule Subject Exam",
+        "Announce Result",
+        "Generate Final Exam Marksheet"
+    ]
+}

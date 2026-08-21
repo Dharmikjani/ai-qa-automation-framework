@@ -1,0 +1,210 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.category.grouping",
+    "module": "Designation",
+    "feature": "Designation List",
+    "action": "Designation Category Grouping",
+    "summary": "Group designations based on designation categories under each user type.",
+    "purpose": "Allows users to view designations in an organized structure by separating them into relevant staff and user categories.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "User must have View Designations permission.",
+        "Designation data must be available for the selected school/institute."
+    ],
+    "permission_required": {
+        "permission": "View Designations",
+        "description": "Allows users to view designation category groups."
+    },
+    "available_categories": [
+        {
+            "category": "Teaching Staff",
+            "description": "Contains designations related to teaching staff."
+        },
+        {
+            "category": "Non-Teaching Staff",
+            "description": "Contains designations related to non-teaching staff."
+        },
+        {
+            "category": "Management Staff",
+            "description": "Contains designations related to management roles."
+        },
+        {
+            "category": "Student Category",
+            "description": "Contains designations related to student categories."
+        },
+        {
+            "category": "Parents Category",
+            "description": "Contains designations related to parent categories."
+        }
+    ],
+    "grouping_structure": [
+        {
+            "level": "User Type",
+            "description": "Primary grouping based on designation user type."
+        },
+        {
+            "level": "Designation Category",
+            "description": "Secondary grouping under each user type."
+        },
+        {
+            "level": "Designation Name",
+            "description": "Displays designations available under the selected category."
+        }
+    ],
+    "grouping_rules": [
+        {
+            "rule": "Category Mapping",
+            "description": "Each designation is displayed under its assigned designation category."
+        },
+        {
+            "rule": "User Type Dependency",
+            "description": "Categories are displayed according to the selected user type."
+        },
+        {
+            "rule": "Institute Data Isolation",
+            "description": "Only designation categories belonging to the selected school/institute are displayed."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "Navigate to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Validate View Permission",
+            "description": "System checks View Designations permission."
+        },
+        {
+            "step": 3,
+            "title": "Load Designation Data",
+            "description": "System retrieves designation records."
+        },
+        {
+            "step": 4,
+            "title": "Group By User Type",
+            "description": "System displays designations according to user type."
+        },
+        {
+            "step": 5,
+            "title": "Group By Designation Category",
+            "description": "System organizes designations under related categories."
+        },
+        {
+            "step": 6,
+            "title": "View Designation Names",
+            "description": "User can view designation names inside selected categories."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "User Type",
+            "description": "Displays the parent grouping for designations."
+        },
+        {
+            "field": "Designation Category",
+            "description": "Displays category grouping under user type."
+        },
+        {
+            "field": "Designation Name",
+            "description": "Displays available designation names."
+        }
+    ],
+    "validation": [
+        "Only users with View Designations permission can view category grouping.",
+        "Teaching Staff designations should appear under Teaching Staff category.",
+        "Non-Teaching Staff designations should appear under Non-Teaching Staff category.",
+        "Management Staff designations should appear under Management Staff category.",
+        "Student and Parents categories should display correctly.",
+        "Designations should not appear under incorrect categories."
+    ],
+    "warnings": [
+        "Users without View Designations permission cannot access designation categories.",
+        "Incorrect category mapping may display designations in the wrong section.",
+        "Changing designation category during edit may move the designation."
+    ],
+    "notes": [
+        "Category grouping helps organize designations based on staff/user classification.",
+        "Each designation belongs to a configured category.",
+        "Category grouping works together with User Type grouping.",
+        "Custom designations follow their assigned category.",
+        "Master designations follow system category configuration."
+    ],
+    "faq": [
+        {
+            "question": "What is Designation Category Grouping?",
+            "answer": "It organizes designations based on their assigned designation categories."
+        },
+        {
+            "question": "Who can view designation category grouping?",
+            "answer": "Users with View Designations permission can view category grouping."
+        },
+        {
+            "question": "Can a user view category grouping without View Designations permission?",
+            "answer": "No, users without View Designations permission cannot access designation categories."
+        },
+        {
+            "question": "Which designation categories are available?",
+            "answer": "Teaching Staff, Non-Teaching Staff, Management Staff, Student Category, and Parents Category are available."
+        },
+        {
+            "question": "Can a designation belong to multiple categories?",
+            "answer": "No, a designation is displayed according to its configured category."
+        },
+        {
+            "question": "Does changing designation category affect grouping?",
+            "answer": "Yes, updated category information changes the designation grouping."
+        },
+        {
+            "question": "Are master designations included in category grouping?",
+            "answer": "Yes, master designations appear according to their system category configuration."
+        },
+        {
+            "question": "Can users manually move designations between categories?",
+            "answer": "Users can change categories only through Edit Designation permission."
+        },
+        {
+            "question": "Why is a designation displayed under the wrong category?",
+            "answer": "Verify designation category configuration."
+        },
+        {
+            "question": "Is category grouping separate for each institute?",
+            "answer": "Yes, institute-wise designation data is maintained separately."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Category groups are not visible.",
+            "solution": "Verify View Designations permission and designation data availability."
+        },
+        {
+            "issue": "Designation appears under wrong category.",
+            "solution": "Verify designation category mapping."
+        },
+        {
+            "issue": "Category has no designations.",
+            "solution": "Verify designation records assigned to that category."
+        },
+        {
+            "issue": "Wrong institute category data displayed.",
+            "solution": "Verify institute-wise designation filtering."
+        },
+        {
+            "issue": "User can view categories without permission.",
+            "solution": "Review role-based permission configuration."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Designation User Type Grouping",
+        "Add Designation",
+        "Edit Designation",
+        "View Institute-wise Designation Data",
+        "Designation Change Impact Analysis"
+    ]
+}

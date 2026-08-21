@@ -1,0 +1,99 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.dependencies",
+    "module": "Bank Account",
+    "feature": "Bank Account Rules & Dependencies",
+    "action": "View Bank Account Dependencies and Impact",
+    "summary": "Information regarding the dependencies of the Bank Account Module and how changes impact other systems.",
+    "purpose": "To understand the relationship between Bank Accounts, Fees Configuration, and the Link Account Module.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User needs an overview of system architecture regarding financial modules."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Fees Configuration Module Dependency",
+            "description": "Fees Configuration uses bank account information to configure fee collection and set payment destinations."
+        },
+        {
+            "step": 2,
+            "title": "Link Account Module Dependency",
+            "description": "Link Account Module uses linked and verified bank account information for settlement and payout processing."
+        },
+        {
+            "step": 3,
+            "title": "Fees Collection Process",
+            "description": "The system uses verified bank accounts to process and deposit collected student fees."
+        }
+    ],
+    "validation": [
+        "Only active and verified bank accounts are passed to dependent modules.",
+        "Inactive accounts will not show in the Link Account Module."
+    ],
+    "warnings": [
+        "Deleting or incorrectly editing an active bank account can break fee collections and settlement processing."
+    ],
+    "notes": [
+        "The default account is automatically prioritized in the Link Account Module."
+    ],
+    "faq": [
+        {
+            "question": "What modules depend on the Bank Account list?",
+            "answer": "Fees Configuration Module and Link Account Module."
+        },
+        {
+            "question": "How does Fees Configuration use bank accounts?",
+            "answer": "It uses them to configure fee collection and determine payment destinations."
+        },
+        {
+            "question": "What does the Link Account Module do with bank accounts?",
+            "answer": "It processes settlements and payouts using the verified bank accounts."
+        },
+        {
+            "question": "Why doesn't my bank account appear in Link Account Module?",
+            "answer": "It may be inactive. Inactive bank accounts do not show there."
+        },
+        {
+            "question": "What happens during Fees Collection?",
+            "answer": "Verified bank accounts are used to deposit and process the collected student fees."
+        },
+        {
+            "question": "Can I unlink a bank account from a fee configuration?",
+            "answer": "Yes, by configuring a new destination in the Fees Configuration Module."
+        },
+        {
+            "question": "Does deleting a bank account affect fees?",
+            "answer": "Yes, if it is actively used, deleting it may disrupt ongoing fee collections."
+        },
+        {
+            "question": "Who can manage these dependencies?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "What is the role of the default account in dependencies?",
+            "answer": "The selected default account is automatically used in the Link Account Module for fee type mapping."
+        },
+        {
+            "question": "Are unverified accounts used?",
+            "answer": "No, only verified bank accounts are used to process settlements."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Settlements are failing.",
+            "solution": "Verify that the mapped bank account in the Link Account Module is active and the details are correct."
+        },
+        {
+            "issue": "Cannot map fees to an account.",
+            "solution": "Ensure the bank account is registered and active in the Bank Account Module."
+        }
+    ],
+    "related_actions": [
+        "Set Default Bank Account",
+        "View Bank Account List"
+    ]
+}

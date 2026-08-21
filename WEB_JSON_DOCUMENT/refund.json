@@ -1,0 +1,97 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.refund.manage",
+    "module": "Refund",
+    "feature": "Manage Refund",
+    "action": "Manage Refund Requests",
+    "summary": "Manage and approve refund requests raised for classroom collection payments.",
+    "purpose": "To allow authorized users to review pending refund requests and approve them by marking the payment as refunded.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff",
+        "Teacher",
+        "Class teacher"
+    ],
+    "pre_conditions": [
+        "A refund request must be initiated from the Classroom Collection module for it to appear in this list."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "View Refund List",
+            "description": "Navigate to the Refund module to view all refund requests received from the Classroom Collection module."
+        },
+        {
+            "step": 2,
+            "title": "Review Refund Request",
+            "description": "Review the details such as Student Name, Roll Number, and Event Name."
+        },
+        {
+            "step": 3,
+            "title": "Accept Refund",
+            "description": "Click the Accept button for a Pending refund request to process it."
+        },
+        {
+            "step": 4,
+            "title": "Verify Status Update",
+            "description": "Ensure the status changes to Refunded. The action button will be replaced with a Refunded status indicator."
+        }
+    ],
+    "validation": [
+        "Only pending refund requests can be accepted.",
+        "Once a refund is accepted, the status changes to Refunded and it cannot be accepted again."
+    ],
+    "warnings": [],
+    "notes": [
+        "Refund requests originate from the Classroom Collection module.",
+        "The system automatically records the details of the user who processed the refund and the refund date/time.",
+        "Refund details remain available for audit and tracking purposes.",
+        "Supports pagination for large numbers of refund requests."
+    ],
+    "faq": [
+        {
+            "question": "What is the Refund module used for?",
+            "answer": "It is used to manage and approve refund requests raised for classroom collection payments."
+        },
+        {
+            "question": "Where do the refund requests come from?",
+            "answer": "Refund requests originate from the Classroom Collection module."
+        },
+        {
+            "question": "How do I approve a refund?",
+            "answer": "Review the pending request in the Refund List and click the Accept button."
+        },
+        {
+            "question": "What information is recorded when I accept a refund?",
+            "answer": "The system records the refund processing date, time, and the user who processed the refund."
+        },
+        {
+            "question": "I am a Student. Can I manage refunds?",
+            "answer": "No, Students do not have access to manage refunds."
+        },
+        {
+            "question": "I am a Parent. Can I manage refunds?",
+            "answer": "No, Parents do not have access to manage refunds."
+        },
+        {
+            "question": "I am a Teacher. Can I manage refunds?",
+            "answer": "Yes, Teachers have access to manage refunds."
+        },
+        {
+            "question": "I am a Class teacher. Can I manage refunds?",
+            "answer": "Yes, Class teachers have access to manage refunds."
+        },
+        {
+            "question": "I am a School master Admin. Can I manage refunds?",
+            "answer": "Yes, School master Admins have access to manage refunds."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I manage refunds?",
+            "answer": "Yes, Authorized Admin Staffs have access to manage refunds."
+        }
+    ],
+    "troubleshooting": [],
+    "related_actions": [
+        "Classroom Collection"
+    ]
+}

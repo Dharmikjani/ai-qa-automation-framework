@@ -1,0 +1,123 @@
+{
+    "application": "WEB_APP",
+    "code": "rules.create",
+    "module": "Rules & Regulations",
+    "feature": "Rule Management",
+    "action": "Create New Rule",
+    "summary": "Create a new school policy, rule, or guideline by entering a title and description.",
+    "purpose": "Enables administrators to establish and publish new guidelines across the school community.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have rule management creation permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Creation Form",
+            "description": "Navigate to the Rules & Regulations screen and click the 'Create Rule' button."
+        },
+        {
+            "step": 2,
+            "title": "Enter Rule details",
+            "description": "Fill in the required fields: Rule Title and Description."
+        },
+        {
+            "step": 3,
+            "title": "Submit Rule",
+            "description": "Click the Submit button. The rule is created successfully and made available to all portal users."
+        }
+    ],
+    "validation": [
+        "Rule Title is required.",
+        "Description is required."
+    ],
+    "warnings": [
+        "Ensure the rules align with school board policies before publishing, as they are immediately visible to all students and parents."
+    ],
+    "notes": [
+        "After successful submission, the page redirects back to the rules list where the new rule is listed."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin create rules?",
+            "answer": "Yes, School master Admin can create rules."
+        },
+        {
+            "question": "Can Teacher create rules?",
+            "answer": "No, Teacher cannot create rules."
+        },
+        {
+            "question": "Can Class Teacher create rules?",
+            "answer": "No, Class Teacher cannot create rules."
+        },
+        {
+            "question": "Can Authorized Staff create rules?",
+            "answer": "Yes, Authorized Staff with correct permissions can create rules."
+        },
+        {
+            "question": "Can Students create rules?",
+            "answer": "No, Students cannot create rules."
+        },
+        {
+            "question": "Can Parents create rules?",
+            "answer": "No, Parents cannot create rules."
+        },
+        {
+            "question": "What fields are required to create a rule?",
+            "answer": "You must fill in the Rule Title and Description fields."
+        },
+        {
+            "question": "Who is notified when a new rule is created?",
+            "answer": "No direct system notification is triggered, but the rule is immediately made available for viewing under the Rules & Regulations module for all users."
+        },
+        {
+            "question": "Is there a character limit for the Rule Title?",
+            "answer": "Yes, standard inputs usually limit titles to 100 characters to keep list layouts clean."
+        },
+        {
+            "question": "Can I draft a rule and publish it later?",
+            "answer": "Currently, rules are published immediately upon successful submission."
+        },
+        {
+            "question": "Can I insert formatting or links inside the description?",
+            "answer": "Yes, the description text box supports basic text inputs and multi-line descriptions."
+        },
+        {
+            "question": "What happens if I click cancel while creating a rule?",
+            "answer": "The drawer/form closes immediately, discarding any unsaved text inputs."
+        },
+        {
+            "question": "Are duplicate titles allowed?",
+            "answer": "While the system may allow it, it is recommended to use unique titles to avoid confusion."
+        },
+        {
+            "question": "Can I assign a rule to specific classes or standards only?",
+            "answer": "No, rules created in this module are published globally and apply to the entire school."
+        },
+        {
+            "question": "Is there a limit to how many rules I can create?",
+            "answer": "No, there is no restriction on the number of rules that can be added to the system."
+        },
+        {
+            "question": "Can I edit the rule after creating it?",
+            "answer": "Yes, authorized users can click the Edit button next to any rule on the list to modify its details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Submit button is greyed out.",
+            "solution": "Ensure that both Rule Title and Description fields are filled out completely."
+        },
+        {
+            "issue": "Rule does not show on the list after submission.",
+            "solution": "Refresh your browser. If it still doesn't appear, check if your user account has active creation permissions."
+        }
+    ],
+    "related_actions": [
+        "View all rules",
+        "Edit Rule"
+    ]
+}

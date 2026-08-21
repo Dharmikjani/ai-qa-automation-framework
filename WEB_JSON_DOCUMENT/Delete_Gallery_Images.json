@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.gallery.images.delete",
+  "module": "School Profile",
+  "feature": "Photo Gallery",
+  "action": "Delete Gallery Images",
+  "summary": "Delete previously uploaded images from the School Photo Gallery.",
+  "purpose": "Allows authorized users to remove unwanted, outdated, or incorrect images from the School Photo Gallery to keep the gallery relevant and up to date.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff", "Teacher"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to manage the Photo Gallery.",
+    "The school profile must already exist.",
+    "At least one gallery image must be available.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions.",
+    "A Teacher can delete gallery images according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Photo Gallery",
+      "description": "Navigate to the Photo Gallery section."
+    },
+    {
+      "step": 3,
+      "title": "Select Image",
+      "description": "Locate and select the gallery image that needs to be removed."
+    },
+    {
+      "step": 4,
+      "title": "Click Delete",
+      "description": "Click the Delete option for the selected image."
+    },
+    {
+      "step": 5,
+      "title": "Confirm Deletion",
+      "description": "Confirm the deletion when prompted by the system."
+    },
+    {
+      "step": 6,
+      "title": "Image Removed",
+      "description": "The selected gallery image is permanently removed from the Photo Gallery."
+    }
+  ],
+  "validation": [
+    "The user must have permission to delete gallery images.",
+    "The selected image must exist in the Photo Gallery.",
+    "A confirmation must be provided before deletion.",
+    "The deleted image should no longer appear in the Photo Gallery."
+  ],
+  "warnings": [
+    "Deleting a gallery image permanently removes it from the Photo Gallery.",
+    "The deleted image cannot be restored through the application.",
+    "Verify that the correct image is selected before confirming deletion.",
+    "Deleting an image may affect albums that contain the selected image."
+  ],
+  "notes": [
+    "Only authorized users can delete gallery images.",
+    "Deleting an image updates the Photo Gallery immediately.",
+    "Images removed from the gallery are no longer visible to users.",
+    "Deleting an image does not affect other gallery images or albums.",
+    "Gallery management helps maintain accurate and relevant school photographs."
+  ],
+  "faq": [
+    {
+      "question": "What is Delete Gallery Images?",
+      "answer": "It allows authorized users to permanently remove uploaded images from the School Photo Gallery."
+    },
+    {
+      "question": "Who can delete gallery images?",
+      "answer": "School Master Admins, Authorized Admin Staff, and Teachers with the required permissions can delete gallery images."
+    },
+    {
+      "question": "Can I delete multiple images?",
+      "answer": "Delete images individually using the available Delete option."
+    },
+    {
+      "question": "Is confirmation required before deleting an image?",
+      "answer": "Yes. The system asks for confirmation before permanently deleting the selected image."
+    },
+    {
+      "question": "Can a deleted image be restored?",
+      "answer": "No. Deleted gallery images cannot be restored through the application."
+    },
+    {
+      "question": "Will deleting an image remove it from the Photo Gallery?",
+      "answer": "Yes. The deleted image is removed from the Photo Gallery immediately."
+    },
+    {
+      "question": "Does deleting an image affect other gallery images?",
+      "answer": "No. Only the selected image is removed."
+    },
+    {
+      "question": "Can I delete images from a photo album?",
+      "answer": "Yes. Authorized users can delete images that are available in the Photo Gallery."
+    },
+    {
+      "question": "Why can't I delete a gallery image?",
+      "answer": "Verify that you have the required permissions and that the selected image exists."
+    },
+    {
+      "question": "What happens after deleting an image?",
+      "answer": "The selected image is permanently removed from the School Photo Gallery."
+    },
+    {
+      "question": "Can School Master Admin delete gallery images?",
+      "answer": "Yes. School Master Admin has full permission to delete gallery images."
+    },
+    {
+      "question": "Can Authorized Admin Staff delete gallery images?",
+      "answer": "Yes. Authorized Admin Staff can delete gallery images according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers delete gallery images?",
+      "answer": "Yes. Teachers can delete gallery images according to their assigned permissions."
+    },
+    {
+      "question": "Can Students delete gallery images?",
+      "answer": "No. Students have view-only access to the School Photo Gallery."
+    },
+    {
+      "question": "Can Parents delete gallery images?",
+      "answer": "No. Parents have view-only access to the School Photo Gallery."
+    },
+    {
+      "question": "Does deleting a gallery image affect the School Profile?",
+      "answer": "Only the selected gallery image is removed. Other School Profile information remains unchanged."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to delete the gallery image.",
+      "solution": "Verify that the selected image exists and that you have permission to delete gallery images."
+    },
+    {
+      "issue": "Delete option is not visible.",
+      "solution": "Ensure that your account has permission to manage the Photo Gallery."
+    },
+    {
+      "issue": "Deleted image is still visible.",
+      "solution": "Refresh the Photo Gallery to load the latest gallery information."
+    },
+    {
+      "issue": "Access denied while deleting an image.",
+      "solution": "Contact the School Master Admin to verify your gallery management permissions."
+    },
+    {
+      "issue": "Wrong image was deleted.",
+      "solution": "Deleted images cannot be restored through the application. Verify the selected image carefully before confirming deletion."
+    }
+  ],
+  "related_actions": [
+    "Upload Gallery Images",
+    "Create Photo Album",
+    "View Photo Gallery",
+    "Manage Album Content",
+    "View School Profile"
+  ]
+}

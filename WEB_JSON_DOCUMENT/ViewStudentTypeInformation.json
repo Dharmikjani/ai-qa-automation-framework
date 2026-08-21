@@ -1,0 +1,173 @@
+{
+  "application": "WEB_APP",
+  "code": "student_report.student_type_information.view",
+  "module": "Student Report",
+  "feature": "Student Type Information",
+  "action": "View Student Type Information",
+  "summary": "View the supported Student Types available in the Student Report and understand how report filters change based on the selected Student Type.",
+  "purpose": "Allows users to understand the available Student Types and the corresponding report behavior, ensuring the correct report is generated for different categories of students.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to access Student Reports.",
+    "The Student Report module must be available.",
+    "The Student Type options must be configured in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Student Report",
+      "description": "Navigate to the Reports section and open the Student Report page."
+    },
+    {
+      "step": 2,
+      "title": "Locate Student Type",
+      "description": "Find the Student Type filter available on the report page."
+    },
+    {
+      "step": 3,
+      "title": "Select a Student Type",
+      "description": "Choose one of the available Student Types."
+    },
+    {
+      "step": 4,
+      "title": "Review Available Filters",
+      "description": "Observe the report filters displayed for the selected Student Type."
+    },
+    {
+      "step": 5,
+      "title": "Understand Student Type Behavior",
+      "description": "Verify the additional Admission Start Date and Admission End Date filters when Inquiry Students are selected."
+    }
+  ],
+  "validation": [
+    "Only supported Student Types are available for selection.",
+    "Inquiry Students display Admission Start Date and Admission End Date filters.",
+    "Other Student Types do not display Admission Date filters.",
+    "The selected Student Type determines the available report filters."
+  ],
+  "warnings": [
+    "Selecting the incorrect Student Type may display inappropriate report filters.",
+    "Admission Date filters are applicable only to Inquiry Students.",
+    "Verify the selected Student Type before generating the report."
+  ],
+  "notes": [
+    "The Student Report supports multiple Student Types.",
+    "Changing the Student Type automatically updates the available report filters.",
+    "Inquiry Students provide additional Admission Date filtering.",
+    "Student Type selection affects the generated report results."
+  ],
+  "faq": [
+    {
+      "question": "What Student Types are available in Student Report?",
+      "answer": "The Student Report supports Onboarded Students, Imported Students, New Admission Students, Inquiry Students, RTE Students, and Archived Students."
+    },
+    {
+      "question": "Why do I need to select a Student Type?",
+      "answer": "The selected Student Type determines which student records are included in the generated report."
+    },
+    {
+      "question": "What happens when I select Inquiry Students?",
+      "answer": "Admission Start Date and Admission End Date filters become available for filtering inquiry records."
+    },
+    {
+      "question": "What are Onboarded Students?",
+      "answer": "Onboarded Students are one of the supported Student Types available for report generation."
+    },
+    {
+      "question": "What are Imported Students?",
+      "answer": "Imported Students are students whose records were imported into the system and can be selected for reporting."
+    },
+    {
+      "question": "What are New Admission Students?",
+      "answer": "New Admission Students represent recently admitted students available for report generation."
+    },
+    {
+      "question": "What are RTE Students?",
+      "answer": "RTE Students are one of the supported Student Types available in the Student Report."
+    },
+    {
+      "question": "What are Archived Students?",
+      "answer": "Archived Students are student records that have been archived and can be reported separately."
+    },
+    {
+      "question": "Can I select multiple Student Types at the same time?",
+      "answer": "The report is generated based on the selected Student Type according to the system configuration."
+    },
+    {
+      "question": "Why are Admission Date filters hidden?",
+      "answer": "Admission Start Date and Admission End Date filters are displayed only when Inquiry Students are selected."
+    },
+    {
+      "question": "Can School Master Admin view Student Type Information?",
+      "answer": "Yes. School Master Admin can view Student Type Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Student Type Information?",
+      "answer": "Yes. Authorized Admin Staff can view Student Type Information if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view Student Type Information?",
+      "answer": "No. Teachers cannot view Student Type Information."
+    },
+    {
+      "question": "Can Class Teacher view Student Type Information?",
+      "answer": "No. Class Teachers cannot view Student Type Information."
+    },
+    {
+      "question": "Can Student view Student Type Information?",
+      "answer": "No. Students cannot view Student Type Information."
+    },
+    {
+      "question": "Can Parent view Student Type Information?",
+      "answer": "No. Parents cannot view Student Type Information."
+    },
+    {
+      "question": "Can I view all available Student Types?",
+      "answer": "Yes. The Student Report supports Onboarded Students, Imported Students, New Admission Students, Inquiry Students, RTE Students, and Archived Students."
+    },
+    {
+      "question": "Can I view Admission Date filters for every Student Type?",
+      "answer": "No. Admission Start Date and Admission End Date filters are available only for Inquiry Students."
+    },
+    {
+      "question": "Can I select Inquiry Students to view additional filters?",
+      "answer": "Yes. Selecting Inquiry Students displays the Admission Start Date and Admission End Date filters."
+    },
+    {
+      "question": "Can I generate reports for different Student Types?",
+      "answer": "Yes. Reports can be generated for the supported Student Types based on the selected Student Type."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Student Type options are not displayed.",
+      "solution": "Verify that your account has permission to access Student Reports."
+    },
+    {
+      "issue": "Admission Date filters are not visible.",
+      "solution": "Select Inquiry Students as the Student Type."
+    },
+    {
+      "issue": "Incorrect report filters are displayed.",
+      "solution": "Verify the selected Student Type and select it again if necessary."
+    },
+    {
+      "issue": "Unable to change the Student Type.",
+      "solution": "Refresh the Student Report page and verify your access permissions."
+    },
+    {
+      "issue": "Unable to access Student Type information.",
+      "solution": "Ensure your account has permission to access the Student Report module."
+    }
+  ],
+  "related_actions": [
+    "Generate Student Report",
+    "View Student Report",
+    "Filter Student Report",
+    "Reset Student Report Filters",
+    "Sort Student Report",
+    "Export Student Report",
+    "View Inquiry Student Admission Filters",
+    "View Student Report Details"
+  ]
+}

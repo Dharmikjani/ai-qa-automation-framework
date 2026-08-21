@@ -1,0 +1,127 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.edit",
+    "module": "Classroom",
+    "feature": "Floor & Classroom Modification",
+    "action": "Edit Floor & Classrooms",
+    "summary": "Edit existing floors and classroom details by modifying names, capacity, status, or deleting classrooms.",
+    "purpose": "Allows administrators to maintain accurate classroom details, adjust capacities, toggle availability, and add/remove rooms dynamically.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit classrooms.",
+        "Floors and classrooms must already exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Floor Accordion",
+            "description": "Locate the floor to be updated in the Floor & Classroom List accordion."
+        },
+        {
+            "step": 2,
+            "title": "Click Edit Icon",
+            "description": "Click the Edit icon in the floor accordion header to open the edit screen."
+        },
+        {
+            "step": 3,
+            "title": "Update Floor Name",
+            "description": "Modify the floor name field if required."
+        },
+        {
+            "step": 4,
+            "title": "Add or Edit Classrooms",
+            "description": "Add new classrooms to the floor, or modify room number, name, capacity, room type, or active/inactive status toggle for existing rooms."
+        },
+        {
+            "step": 5,
+            "title": "Delete Classrooms if Required",
+            "description": "Click the delete button next to a classroom to remove it. (Saved rooms invoke delete API, unsaved rooms are removed from form)."
+        },
+        {
+            "step": 6,
+            "title": "Save Changes",
+            "description": "Click the Save or Update button to persist the changes."
+        }
+    ],
+    "validation": [
+        "Floor name is required.",
+        "Room Number is required.",
+        "Student Capacity must be a positive integer.",
+        "Only active room types are valid for selection.",
+        "Deleted classrooms must not have active dependencies if prevented by backend policies."
+    ],
+    "warnings": [
+        "Deactivating a classroom makes it unavailable for future timetables and seating arrangements.",
+        "Deleting a saved classroom immediately invokes the backend delete API and is permanent."
+    ],
+    "notes": [
+        "Unsaved classrooms are removed only from the current form layout.",
+        "Status toggle can be used to activate/deactivate classrooms."
+    ],
+    "faq": [
+        {
+            "question": "How do I access edit mode for floors?",
+            "answer": "Click the Edit icon available in the accordion header of the target floor."
+        },
+        {
+            "question": "Can I add a new classroom to a floor here?",
+            "answer": "Yes, click 'Add Classroom' on the floor edit screen to add a classroom to that floor."
+        },
+        {
+            "question": "What classroom properties can I edit?",
+            "answer": "Room Number, Room Name, Student Capacity, Room Type, and Status."
+        },
+        {
+            "question": "What is the difference between active and inactive classrooms?",
+            "answer": "Inactive classrooms are unavailable for future timetables and exam allocations until reactivated."
+        },
+        {
+            "question": "How do I delete a classroom?",
+            "answer": "Click the delete button next to the classroom. Saved classrooms trigger a backend API delete immediately."
+        },
+        {
+            "question": "Who can edit classrooms?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Can I update the floor name?",
+            "answer": "Yes, floor names can be edited on the floor edit screen."
+        },
+        {
+            "question": "Can I edit room types of existing classrooms?",
+            "answer": "Yes, you can modify Room Types using active values from Type Management."
+        },
+        {
+            "question": "Are unsaved classroom deletions permanent?",
+            "answer": "No, unsaved classrooms are only removed from the form layout. Changes are discarded if you exit without saving."
+        },
+        {
+            "question": "Will deactivating a classroom affect today's lectures?",
+            "answer": "It affects future lectures. See Change Impact Analysis for details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit icon is missing from accordion header.",
+            "solution": "Verify that you have permission to edit classrooms, or check if the module is in view-only mode."
+        },
+        {
+            "issue": "Cannot deactivate classroom.",
+            "solution": "Ensure that the status toggle is clicked correctly and that no unsaved changes are blocking status updates."
+        },
+        {
+            "issue": "Deleted classroom still visible.",
+            "solution": "Refresh the screen to ensure the backend delete API request completed successfully."
+        }
+    ],
+    "related_actions": [
+        "View Floor & Classroom List",
+        "Delete Floor",
+        "Bulk Create Floors & Classrooms"
+    ]
+}

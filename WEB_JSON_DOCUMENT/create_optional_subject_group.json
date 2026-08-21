@@ -1,0 +1,135 @@
+{
+    "application": "WEB_APP",
+    "code": "subject.group.create",
+    "module": "Manage Subject Groups",
+    "feature": "Subject Group Management",
+    "action": "Create Optional Subject Group",
+    "summary": "Create a new subject group to bundle optional subjects and define selection rules for students.",
+    "purpose": "Allows schools to organize electives (e.g., 'Science Group') and restrict how many subjects a student must pick from that group.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "Ungrouped primary subjects must be available in the selected Standard."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Initiate Creation",
+            "description": "Click the option to create a new Subject Group under a specific Standard."
+        },
+        {
+            "step": 2,
+            "title": "Enter Group Name",
+            "description": "Provide a unique name like 'Language Group' or 'Commerce Electives'."
+        },
+        {
+            "step": 3,
+            "title": "Select Subjects",
+            "description": "Choose multiple subjects from the dropdown list of available ungrouped subjects."
+        },
+        {
+            "step": 4,
+            "title": "Set Selection Rule",
+            "description": "Specify the 'Maximum Selectable Subjects' (e.g., Select 2 out of 5)."
+        },
+        {
+            "step": 5,
+            "title": "Save",
+            "description": "Save the new subject group."
+        }
+    ],
+    "validation": [
+        "Each subject can belong to only one subject group within a Standard.",
+        "Maximum selectable subjects cannot exceed the total number of subjects in the group."
+    ],
+    "warnings": [
+        "Ensure the selection rule accurately reflects the academic policy, as it enforces student choices."
+    ],
+    "notes": [
+        "Once grouped, these subjects are no longer available in the ungrouped Primary Subjects list."
+    ],
+    "faq": [
+        {
+            "question": "What is 'Maximum Selectable Subjects'?",
+            "answer": "It is the exact number of subjects a student is required to pick from this group."
+        },
+        {
+            "question": "Can I add a subject that is already in another group?",
+            "answer": "No, a subject can belong to only one group per Standard."
+        },
+        {
+            "question": "Who can create these groups?",
+            "answer": "School master Admin, Authorized Staff, Teachers, and Class Teachers."
+        },
+        {
+            "question": "Do I have to create groups?",
+            "answer": "No, groups are only needed for optional/elective subjects where students have a choice."
+        },
+        {
+            "question": "Can I name the group anything I want?",
+            "answer": "Yes, but the name should be unique and descriptive (e.g., 'Science Electives')."
+        },
+        {
+            "question": "What if I enter a maximum selection higher than the total subjects?",
+            "answer": "The system validation will block you from saving until it is corrected."
+        },
+        {
+            "question": "Can I create an empty group?",
+            "answer": "No, you must assign at least one subject to the group."
+        },
+        {
+            "question": "Does creating a group affect student portals immediately?",
+            "answer": "It affects the Assign Subject module first, which then dictates student options."
+        },
+        {
+            "question": "Should I put mandatory core subjects into a group?",
+            "answer": "No, groups are designed specifically for optional/elective subjects."
+        },
+        {
+            "question": "Can two groups have the exact same name?",
+            "answer": "No, group names must be unique within a given standard."
+        },
+        {
+            "question": "I am a Student. Can I create optional subject group?",
+            "answer": "No, Students do not have access to create optional subject group."
+        },
+        {
+            "question": "I am a Parent. Can I create optional subject group?",
+            "answer": "No, Parents do not have access to create optional subject group."
+        },
+        {
+            "question": "I am a Teacher. Can I create optional subject group?",
+            "answer": "Yes, Teachers have access to create optional subject group."
+        },
+        {
+            "question": "I am a Class teacher. Can I create optional subject group?",
+            "answer": "Yes, Class teachers have access to create optional subject group."
+        },
+        {
+            "question": "I am a School master Admin. Can I create optional subject group?",
+            "answer": "Yes, School master Admins have access to create optional subject group."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I create optional subject group?",
+            "answer": "Yes, Authorized Admin Staffs have access to create optional subject group."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Dropdown to select subjects is empty.",
+            "solution": "All primary subjects may already be grouped, or none are assigned to this standard."
+        },
+        {
+            "issue": "Cannot save the group.",
+            "solution": "Ensure you provided a unique name and the maximum selectable number is valid."
+        }
+    ],
+    "related_actions": [
+        "Edit Optional Subject Group",
+        "View Ungrouped Primary Subjects"
+    ]
+}

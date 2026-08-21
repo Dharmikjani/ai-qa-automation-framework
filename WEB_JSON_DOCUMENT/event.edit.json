@@ -1,0 +1,122 @@
+{
+    "application": "WEB_APP",
+    "code": "event.edit",
+    "module": "Event",
+    "feature": "Event Management",
+    "action": "Edit Event",
+    "summary": "Modify the details of an existing school event.",
+    "purpose": "Allows authorized school staff to update event schedules, names, or timing details when event requirements change.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage school events.",
+        "The event to be edited must already exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Event Module",
+            "description": "Navigate to the Event module or calendar screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Event",
+            "description": "Find the event you want to edit from the list of scheduled events."
+        },
+        {
+            "step": 3,
+            "title": "Click Edit",
+            "description": "Click the Edit button or icon next to the selected event details."
+        },
+        {
+            "step": 4,
+            "title": "Modify Details",
+            "description": "Update the Event Name, Start Date, Start Time, or End Time as required."
+        },
+        {
+            "step": 5,
+            "title": "Save Changes",
+            "description": "Click the Save or Update button to commit the modifications."
+        }
+    ],
+    "validation": [
+        "Event must exist in the system.",
+        "Event Name is required.",
+        "Start Date is required.",
+        "Start Time and End Time are required.",
+        "End Time must be greater than Start Time."
+    ],
+    "warnings": [
+        "Updating an event immediately changes its timing and details across all user calendars.",
+        "Verify new timings carefully to avoid overlap with other academic schedules."
+    ],
+    "notes": [
+        "Any modifications will update calendars for all associated school users.",
+        "Verify changes in the Planner, Custom Calendar, and Upcoming Schedules."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Event?",
+            "answer": "It is a feature that allows authorized users to modify details of an existing event."
+        },
+        {
+            "question": "Who can edit school events?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with edit permissions."
+        },
+        {
+            "question": "Can I edit the date of an event?",
+            "answer": "Yes, you can modify the Start Date and the Start/End Times."
+        },
+        {
+            "question": "Are edits reflected immediately for all users?",
+            "answer": "Yes, once updated, the new event details appear on calendars for students, parents, teachers, and staff."
+        },
+        {
+            "question": "Can I edit an event multiple times?",
+            "answer": "Yes, you can edit event details whenever schedule modifications are necessary."
+        },
+        {
+            "question": "What happens if I enter an incorrect time range?",
+            "answer": "The system will return a validation error prompting you to correct the start and end times."
+        },
+        {
+            "question": "Does editing an event notify users?",
+            "answer": "Depending on system settings, updates may trigger notifications to notify users of schedule changes."
+        },
+        {
+            "question": "Can I rename the event?",
+            "answer": "Yes, the Event Name field can be modified in edit mode."
+        },
+        {
+            "question": "Why is the Edit button missing?",
+            "answer": "Ensure your user account has correct permissions to edit events in the Event module."
+        },
+        {
+            "question": "Can I cancel my edits?",
+            "answer": "Yes, you can cancel or close the edit window without saving to discard modifications."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save modified event details.",
+            "solution": "Verify that all required fields are filled out and that the times are logically valid."
+        },
+        {
+            "issue": "Updated event timing is not visible to students.",
+            "solution": "Refresh the application or calendar view to synchronize database updates."
+        },
+        {
+            "issue": "Changes conflict with other scheduled events.",
+            "solution": "Review the Custom Calendar to find an open date/time slot before saving."
+        }
+    ],
+    "related_actions": [
+        "Create Event",
+        "Delete Event",
+        "View Event"
+    ]
+}

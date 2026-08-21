@@ -1,0 +1,174 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.list.view",
+    "module": "Designation",
+    "feature": "Designation Management",
+    "action": "View Designation List",
+    "summary": "Display all available designations grouped by user type and designation category.",
+    "purpose": "Allows authorized users to view designation information for the selected school/institute.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User must have access to the Designation module.",
+        "Selected school/institute must have designation data.",
+        "User must have View Designations permission."
+    ],
+    "permission_required": {
+        "permission": "View Designations",
+        "description": "Allows users to access and view the designation list."
+    },
+    "designation_structure": {
+        "group_by": [
+            "User Type",
+            "Designation Category",
+            "Designation Names"
+        ]
+    },
+    "available_user_types": [
+        "Teacher",
+        "Student",
+        "School Admin",
+        "Parents"
+    ],
+    "available_categories": [
+        "Teaching Staff",
+        "Non-Teaching Staff",
+        "Management Staff",
+        "Student Category",
+        "Parents Category"
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "Navigate to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Validate Permission",
+            "description": "System checks View Designations permission."
+        },
+        {
+            "step": 3,
+            "title": "Load Designation Data",
+            "description": "System loads available designations for the selected school/institute."
+        },
+        {
+            "step": 4,
+            "title": "Display Designation List",
+            "description": "System displays designations grouped by user type and category."
+        },
+        {
+            "step": 5,
+            "title": "Expand or Collapse Section",
+            "description": "User can expand or collapse groups to view designation details."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "User Type",
+            "description": "Displays the user category associated with the designation."
+        },
+        {
+            "field": "Designation Category",
+            "description": "Displays the category under which the designation belongs."
+        },
+        {
+            "field": "Designation Name",
+            "description": "Displays available designation names."
+        }
+    ],
+    "validation": [
+        "Only users with View Designations permission can access the list.",
+        "Designation data should load for the selected school/institute.",
+        "Designations should be grouped correctly by user type.",
+        "Designations should be grouped correctly by designation category.",
+        "Master and custom designations should display correctly."
+    ],
+    "warnings": [
+        "Users without View Designations permission cannot access the Designation List.",
+        "Designation data should remain separated by school/institute.",
+        "Incorrect grouping may affect designation management."
+    ],
+    "notes": [
+        "Designation List displays all available designations.",
+        "Designations are organized by User Type and Designation Category.",
+        "Users can expand or collapse sections to view details.",
+        "Only authorized users can access designation information.",
+        "Institute-wise designation data should remain isolated."
+    ],
+    "faq": [
+        {
+            "question": "What is View Designation List?",
+            "answer": "It displays all available designations grouped by user type and designation category."
+        },
+        {
+            "question": "Who can view the Designation List?",
+            "answer": "Users with View Designations permission can access the designation list."
+        },
+        {
+            "question": "Can a user view designations without View Designations permission?",
+            "answer": "No, users without View Designations permission cannot access the Designation List."
+        },
+        {
+            "question": "Which user types are available in Designation List?",
+            "answer": "Teacher, Student, School Admin, and Parents user types are available."
+        },
+        {
+            "question": "How are designations organized?",
+            "answer": "Designations are grouped by User Type, Designation Category, and Designation Names."
+        },
+        {
+            "question": "Can users expand or collapse designation sections?",
+            "answer": "Yes, users can expand or collapse sections to view designation details."
+        },
+        {
+            "question": "Is designation data separated by school/institute?",
+            "answer": "Yes, designation data is managed based on the selected school/institute."
+        },
+        {
+            "question": "Can users edit designations from the list?",
+            "answer": "Editing requires Update Designations permission."
+        },
+        {
+            "question": "Can users delete designations from the list?",
+            "answer": "Deleting requires Delete Designations permission."
+        },
+        {
+            "question": "Why can't I access the Designation List?",
+            "answer": "Verify View Designations permission and module access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Designation List is not visible.",
+            "solution": "Verify View Designations permission."
+        },
+        {
+            "issue": "Designation data is missing.",
+            "solution": "Verify selected school/institute designation records."
+        },
+        {
+            "issue": "Wrong user type grouping is displayed.",
+            "solution": "Verify designation user type configuration."
+        },
+        {
+            "issue": "Wrong category grouping is displayed.",
+            "solution": "Verify designation category configuration."
+        },
+        {
+            "issue": "User can access without permission.",
+            "solution": "Review role-based permission settings."
+        }
+    ],
+    "related_actions": [
+        "Expand / Collapse Designation Group",
+        "Add Designation",
+        "Edit Designation",
+        "Delete Designation",
+        "View Master Designations",
+        "Designation Permission Based Access"
+    ]
+}

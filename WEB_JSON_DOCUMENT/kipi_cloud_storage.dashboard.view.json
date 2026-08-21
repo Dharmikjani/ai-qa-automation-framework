@@ -1,0 +1,152 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.dashboard.view",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Dashboard",
+    "action": "View Storage Dashboard",
+    "summary": "View the KIPI Cloud Storage dashboard displaying available folders, files, storage information, and available actions based on user access.",
+    "purpose": "Allows users to access the storage overview where they can view accessible folders and files, navigate storage, search content, and perform permitted storage actions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must access KIPI Cloud Storage from the available dashboard navigation entry point.",
+        "The user account must be active.",
+        "Storage access must be available according to the user's role and permissions.",
+        "The system must identify the user's storage access type.",
+        "Teacher can view Teacher Personal Storage and assigned Institute Storage areas according to permissions.",
+        "Authorized Staff can view only assigned Institute Storage areas.",
+        "School master Admin can view storage areas according to full storage access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation or profile menu."
+        },
+        {
+            "step": 2,
+            "title": "Verify User Access",
+            "description": "The system checks the user's role and storage permissions."
+        },
+        {
+            "step": 3,
+            "title": "Load Storage Dashboard",
+            "description": "The system displays the storage dashboard based on available access."
+        },
+        {
+            "step": 4,
+            "title": "View Storage Content",
+            "description": "View accessible folders and files displayed in the dashboard."
+        },
+        {
+            "step": 5,
+            "title": "View Storage Information",
+            "description": "View file and folder details such as name, type, size, and available actions."
+        },
+        {
+            "step": 6,
+            "title": "Perform Available Actions",
+            "description": "Perform actions such as search, open folders, upload, create, rename, move, or delete based on assigned permissions."
+        }
+    ],
+    "validation": [
+        "The user must have KIPI Cloud Storage access permission.",
+        "Displayed storage content must follow role-based permissions.",
+        "Restricted folders and files must not be visible.",
+        "Available actions must match assigned permissions.",
+        "Storage dashboard must load successfully."
+    ],
+    "warnings": [
+        "Users can only view storage content they have permission to access.",
+        "Teacher Personal Storage and Institute Storage are separate systems.",
+        "Available actions depend on assigned storage permissions.",
+        "Unauthorized users cannot access restricted folders or files."
+    ],
+    "notes": [
+        "Storage Dashboard is the main entry point for managing KIPI Cloud Storage.",
+        "The dashboard displays folders and files according to user access.",
+        "Users can switch between Grid View and List View.",
+        "Users can search folders and files from the dashboard.",
+        "Users can navigate folder hierarchy using breadcrumbs.",
+        "The dashboard displays file/folder name, type, file size, and available actions.",
+        "Storage access is controlled through role-based permissions.",
+        "Teacher Personal Storage and School/Institute Storage operate independently."
+    ],
+    "faq": [
+        {
+            "question": "What is Storage Dashboard?",
+            "answer": "Storage Dashboard is the main screen where users can view and manage accessible storage content."
+        },
+        {
+            "question": "Who can access the Storage Dashboard?",
+            "answer": "School Admin, Teachers, and Authorized Staff can access it based on assigned permissions."
+        },
+        {
+            "question": "What information is displayed on the Storage Dashboard?",
+            "answer": "It displays folders, files, file name, type, size, and available actions."
+        },
+        {
+            "question": "Can all users see the same storage content?",
+            "answer": "No. Storage content is displayed according to user roles and permissions."
+        },
+        {
+            "question": "Can teachers view Institute Storage from the dashboard?",
+            "answer": "Yes, if Institute Storage access permission is granted."
+        },
+        {
+            "question": "Can teachers view other teachers' personal storage?",
+            "answer": "No. Teacher Personal Storage is isolated and private."
+        },
+        {
+            "question": "Can School Admin view all storage areas?",
+            "answer": "Yes, according to full storage access permissions."
+        },
+        {
+            "question": "Can users perform actions from the dashboard?",
+            "answer": "Yes. Available actions depend on assigned storage permissions."
+        },
+        {
+            "question": "Can users change view mode in Storage Dashboard?",
+            "answer": "Yes. Users can switch between Grid View and List View."
+        },
+        {
+            "question": "Why can't I access Storage Dashboard?",
+            "answer": "Verify that KIPI Cloud Storage access permission is assigned to your account."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Storage Dashboard is not opening.",
+            "solution": "Verify KIPI Cloud Storage access permission and account status."
+        },
+        {
+            "issue": "Folders or files are not visible.",
+            "solution": "Verify storage permissions and assigned access areas."
+        },
+        {
+            "issue": "Incorrect storage content is displayed.",
+            "solution": "Review role-based storage permission configuration."
+        },
+        {
+            "issue": "Storage actions are unavailable.",
+            "solution": "Verify assigned permissions for required actions."
+        },
+        {
+            "issue": "Dashboard loading issue occurs.",
+            "solution": "Refresh the page and verify storage service availability."
+        }
+    ],
+    "related_actions": [
+        "Search Storage",
+        "View Storage Grid View",
+        "View Storage List View",
+        "Navigate Folder Hierarchy",
+        "View Teacher Personal Storage",
+        "View Institute Storage",
+        "View Storage Permissions"
+    ]
+}

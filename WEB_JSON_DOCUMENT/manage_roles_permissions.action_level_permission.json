@@ -1,0 +1,247 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_roles_permissions.action_level_permission",
+    "module": "Manage Roles & Permissions",
+    "feature": "Permission Configuration",
+    "action": "Action Level Permission",
+    "summary": "Manages and displays permissions assigned at the action level under selected features for a role.",
+    "purpose": "Allows administrators to control specific operations that a role can perform within application features.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "Super Admin Users",
+        "Users with Permission View Access",
+        "Users with Permission Update Access"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have required permission access.",
+        "Role must be selected.",
+        "Module and feature permissions must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Permission View Access Available",
+            "result": "User can view action-level permissions."
+        },
+        {
+            "condition": "Permission Update Access Available",
+            "result": "User can modify action-level permissions."
+        },
+        {
+            "condition": "Required Permission Not Available",
+            "result": "Action permission management is restricted."
+        }
+    ],
+    "action_permission_structure": {
+        "description": "Action level permission defines the operations allowed inside a feature.",
+        "hierarchy": [
+            "Module",
+            "Feature",
+            "Action"
+        ],
+        "format": "Module → Feature → Actions"
+    },
+    "action_level_definition": {
+        "description": "An action represents a specific operation a user can perform.",
+        "examples": [
+            "View",
+            "Add",
+            "Edit",
+            "Delete",
+            "Approve",
+            "Export"
+        ]
+    },
+    "action_permission_flow": [
+        {
+            "step": 1,
+            "title": "Select Role",
+            "description": "User selects required role from Role Selection Panel."
+        },
+        {
+            "step": 2,
+            "title": "Expand Module",
+            "description": "User expands selected module permission."
+        },
+        {
+            "step": 3,
+            "title": "Expand Feature",
+            "description": "User opens feature permission section."
+        },
+        {
+            "step": 4,
+            "title": "Load Actions",
+            "description": "System displays available actions under the feature."
+        },
+        {
+            "step": 5,
+            "title": "View Action Permissions",
+            "description": "User reviews allowed actions for selected role."
+        }
+    ],
+    "action_display": {
+        "fields": [
+            {
+                "field": "Action Name",
+                "description": "Displays available operation name."
+            },
+            {
+                "field": "Assigned Status",
+                "description": "Displays whether action permission is assigned."
+            }
+        ]
+    },
+    "action_assignment_rules": [
+        {
+            "condition": "Action Assigned",
+            "result": "Role can perform the selected operation."
+        },
+        {
+            "condition": "Action Not Assigned",
+            "result": "Role cannot perform the selected operation."
+        }
+    ],
+    "supported_actions": [
+        "View",
+        "Add",
+        "Edit",
+        "Delete"
+    ],
+    "permission_dependency": {
+        "depends_on": [
+            "Module Level Permission",
+            "Feature Level Permission"
+        ],
+        "description": "Action permission requires parent module and feature access."
+    },
+    "examples": [
+        {
+            "module": "Student Management",
+            "feature": "Manage Student",
+            "actions": [
+                {
+                    "action": "View",
+                    "purpose": "Allows viewing student information."
+                },
+                {
+                    "action": "Add",
+                    "purpose": "Allows creating student records."
+                },
+                {
+                    "action": "Edit",
+                    "purpose": "Allows updating student records."
+                },
+                {
+                    "action": "Delete",
+                    "purpose": "Allows removing student records."
+                }
+            ]
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Actions Loading",
+            "result": [
+                "Display loading placeholders.",
+                "Prevent incorrect action display."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Actions Available",
+            "result": "No actions found under selected feature."
+        }
+    ],
+    "validation": [
+        "Only authorized users can view action permissions.",
+        "Actions should load according to selected feature.",
+        "Only valid actions should be displayed.",
+        "Action permissions should match role configuration.",
+        "Action access should depend on module and feature permissions."
+    ],
+    "warnings": [
+        "Granting sensitive actions can provide high-level access.",
+        "Incorrect action assignment may create security risks.",
+        "Delete and approval permissions should be assigned carefully.",
+        "Action changes can immediately affect user capabilities."
+    ],
+    "notes": [
+        "Actions are the lowest level of permission hierarchy.",
+        "Actions define what operations users can perform.",
+        "Action permissions work with module and feature permissions.",
+        "Only authorized users should modify action permissions.",
+        "Role access is determined by assigned actions."
+    ],
+    "faq": [
+        {
+            "question": "What is Action Level Permission?",
+            "answer": "It controls specific operations a role can perform within a feature."
+        },
+        {
+            "question": "Where does Action Permission exist?",
+            "answer": "Action permissions exist under Feature Level Permission."
+        },
+        {
+            "question": "What is the permission hierarchy?",
+            "answer": "The hierarchy is Module → Feature → Actions."
+        },
+        {
+            "question": "Who can view action permissions?",
+            "answer": "Users with Permission View Access can view action permissions."
+        },
+        {
+            "question": "Who can update action permissions?",
+            "answer": "Users with Permission Update Access can modify action permissions."
+        },
+        {
+            "question": "Can a role perform actions without action permission?",
+            "answer": "No, action permission is required for specific operations."
+        },
+        {
+            "question": "What happens when Delete permission is removed?",
+            "answer": "The role cannot delete records for that feature."
+        },
+        {
+            "question": "Can action permissions affect users immediately?",
+            "answer": "Yes, updated action permissions can change user capabilities."
+        },
+        {
+            "question": "Why is an action not visible?",
+            "answer": "Verify feature permission and action configuration."
+        },
+        {
+            "question": "Does viewing actions modify permissions?",
+            "answer": "No, viewing only displays existing configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Actions are not displayed.",
+            "solution": "Verify selected feature and action configuration."
+        },
+        {
+            "issue": "Incorrect actions are displayed.",
+            "solution": "Verify feature-action permission mapping."
+        },
+        {
+            "issue": "User cannot perform allowed action.",
+            "solution": "Verify role assignment and action permission."
+        },
+        {
+            "issue": "Action permission update failed.",
+            "solution": "Verify Permission Update Access."
+        },
+        {
+            "issue": "Unauthorized user can modify actions.",
+            "solution": "Review permission validation."
+        }
+    ],
+    "related_actions": [
+        "View Role Permissions",
+        "Module Level Permission",
+        "Feature Level Permission",
+        "Edit Role Permissions",
+        "Manage Roles & Permissions Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,164 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.online.edit",
+    "module": "Exam Management",
+    "feature": "Online Exam",
+    "action": "Edit Online Exam",
+    "summary": "Modify the details of an existing online examination before the scheduled examination start time.",
+    "purpose": "Allows authorized users to update examination details, MCQ configuration, answer sheet, batches, classrooms, schedule, and marking settings before the examination becomes active.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit online examinations.",
+        "The online examination must already exist.",
+        "The scheduled examination start time must not have been reached.",
+        "The required Exam Types, classrooms, batches, and subjects must exist.",
+        "The examination must be eligible for editing according to the application rules.",
+        "A Teacher can edit online examinations only for the standards assigned to them.",
+        "A Class Teacher can edit online examinations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Management",
+            "description": "Navigate to the Academic section and open the Exam Management module."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Online Examination",
+            "description": "Find the online examination that needs to be updated."
+        },
+        {
+            "step": 3,
+            "title": "Click Edit",
+            "description": "Click the Edit icon corresponding to the selected online examination."
+        },
+        {
+            "step": 4,
+            "title": "Update Examination Details",
+            "description": "Modify the subject, exam title, exam type, examination date, batches, classroom, start time, end time, total marks, passing marks, or other examination details."
+        },
+        {
+            "step": 5,
+            "title": "Update MCQ Configuration",
+            "description": "Modify the number of questions, options per question, answer selection type, marks per question, negative marking, or other MCQ settings if required."
+        },
+        {
+            "step": 6,
+            "title": "Update Answer Sheet",
+            "description": "Review and update the correct answers for any modified questions."
+        },
+        {
+            "step": 7,
+            "title": "Review the Changes",
+            "description": "Verify all updated examination details and answer keys before saving."
+        },
+        {
+            "step": 8,
+            "title": "Save Changes",
+            "description": "Click Update or Save to apply the modifications to the online examination."
+        }
+    ],
+    "validation": [
+        "The online examination must exist.",
+        "The examination must not have started.",
+        "Subject selection is mandatory.",
+        "Exam Title is required.",
+        "Exam Type must be selected.",
+        "Passing Marks cannot exceed Total Marks.",
+        "At least one Batch must be selected.",
+        "A Classroom must be selected.",
+        "Every question must have at least one correct answer.",
+        "Start Time must be earlier than End Time.",
+        "Only authorized users can edit online examinations."
+    ],
+    "warnings": [
+        "Editing is not allowed after the scheduled examination start time.",
+        "Changes to the Answer Sheet affect automatic result evaluation.",
+        "Changing the question configuration may require updating the Answer Sheet.",
+        "Verify the examination schedule before saving.",
+        "Review all answer keys carefully before updating."
+    ],
+    "notes": [
+        "Online examinations can only be edited before the examination starts.",
+        "The Answer Sheet should be updated whenever question settings are modified.",
+        "Updated examination settings are applied immediately after saving.",
+        "Automatic evaluation uses the latest saved Answer Sheet.",
+        "Students can access the updated examination only after the scheduled start time."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Online Exam?",
+            "answer": "It allows authorized users to modify an online examination before the scheduled examination start time."
+        },
+        {
+            "question": "Who can edit an online examination?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can edit online examinations."
+        },
+        {
+            "question": "Can I edit an online examination after it starts?",
+            "answer": "No. Editing is not allowed once the scheduled examination start time is reached."
+        },
+        {
+            "question": "Can I modify the Answer Sheet while editing?",
+            "answer": "Yes. The Answer Sheet can be updated before the examination starts."
+        },
+        {
+            "question": "Can I change the number of questions?",
+            "answer": "Yes. The question count can be modified before the examination becomes active."
+        },
+        {
+            "question": "Can I change negative marking?",
+            "answer": "Yes. Negative marking settings can be updated before the examination starts."
+        },
+        {
+            "question": "Do I need to update the Answer Sheet after changing questions?",
+            "answer": "Yes. Every modified question should have a valid correct answer before saving."
+        },
+        {
+            "question": "Can I change the examination schedule?",
+            "answer": "Yes. The examination date and time can be updated before the examination starts."
+        },
+        {
+            "question": "What happens after saving the updated examination?",
+            "answer": "The updated examination configuration becomes available for eligible students when the examination starts."
+        },
+        {
+            "question": "Why can't I edit the online examination?",
+            "answer": "Editing is disabled after the scheduled examination start time or if you do not have the required permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Edit button is not visible.",
+            "solution": "Verify that your account has permission to edit online examinations."
+        },
+        {
+            "issue": "Unable to save the updated examination.",
+            "solution": "Ensure all mandatory fields and the Answer Sheet are completed correctly."
+        },
+        {
+            "issue": "The Answer Sheet validation fails.",
+            "solution": "Verify that every question has at least one correct answer selected."
+        },
+        {
+            "issue": "Editing is disabled.",
+            "solution": "Check whether the scheduled examination start time has already been reached."
+        },
+        {
+            "issue": "The Save button remains disabled.",
+            "solution": "Complete all required examination details, MCQ configuration, and Answer Sheet before saving."
+        }
+    ],
+    "related_actions": [
+        "Create Online Exam",
+        "Configure Answer Sheet",
+        "Delete Online Exam",
+        "Start Online Exam",
+        "View Online Exam Result"
+    ]
+}

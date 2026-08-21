@@ -1,0 +1,191 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.permission.access",
+    "module": "Designation",
+    "feature": "Permission Management",
+    "action": "Designation Permission Based Access",
+    "summary": "Control designation management actions based on assigned user permissions.",
+    "purpose": "Ensures users can view, create, update, and delete designations according to their assigned role permissions.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "User roles and permissions must be configured.",
+        "Designation module must be enabled.",
+        "Permission settings must be assigned to users or roles."
+    ],
+    "permission_types": [
+        {
+            "permission": "View Designations",
+            "description": "Allows users to view the designation list and designation details."
+        },
+        {
+            "permission": "Add Designations",
+            "description": "Allows users to create custom designations."
+        },
+        {
+            "permission": "Update Designations",
+            "description": "Allows users to edit existing custom designations."
+        },
+        {
+            "permission": "Delete Designations",
+            "description": "Allows users to delete custom designations."
+        }
+    ],
+    "access_rules": [
+        {
+            "permission": "View Designations",
+            "allowed_action": "View designation list, user type grouping, category grouping, and designation details."
+        },
+        {
+            "permission": "Add Designations",
+            "allowed_action": "Create new custom designations."
+        },
+        {
+            "permission": "Update Designations",
+            "allowed_action": "Modify existing custom designations."
+        },
+        {
+            "permission": "Delete Designations",
+            "allowed_action": "Remove custom designations after confirmation."
+        }
+    ],
+    "role_behavior": [
+        {
+            "condition": "Permission Enabled",
+            "result": "Related designation action is available."
+        },
+        {
+            "condition": "Permission Disabled",
+            "result": "Related designation action is restricted."
+        }
+    ],
+    "master_designation_rule": {
+        "description": "Master designations cannot be edited or deleted even if users have Update or Delete Designations permissions.",
+        "protected_actions": [
+            "Edit Master Designation",
+            "Delete Master Designation"
+        ]
+    },
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Permission Management",
+            "description": "Navigate to user role permission settings."
+        },
+        {
+            "step": 2,
+            "title": "Select User Role",
+            "description": "Choose the user role for designation access configuration."
+        },
+        {
+            "step": 3,
+            "title": "Configure Designation Permissions",
+            "description": "Enable or disable View, Add, Update, and Delete Designations permissions."
+        },
+        {
+            "step": 4,
+            "title": "Save Permission Settings",
+            "description": "Apply updated permission configuration."
+        },
+        {
+            "step": 5,
+            "title": "Verify Designation Actions",
+            "description": "Login with assigned user role and verify available actions."
+        }
+    ],
+    "validation": [
+        "Users should access only permitted designation actions.",
+        "View Designations permission should control designation visibility.",
+        "Add Designations permission should control creation access.",
+        "Update Designations permission should control editing access.",
+        "Delete Designations permission should control deletion access.",
+        "Master designation protection should remain active."
+    ],
+    "warnings": [
+        "Incorrect permissions may allow unauthorized designation changes.",
+        "Master designations remain protected regardless of permissions.",
+        "Permission changes may affect user access immediately.",
+        "Only authorized administrators should modify permissions."
+    ],
+    "notes": [
+        "Designation module follows role-based permission management.",
+        "Each action has a separate permission control.",
+        "Users without required permissions cannot perform restricted actions.",
+        "Custom designations follow permission rules.",
+        "Master designations follow system protection rules."
+    ],
+    "faq": [
+        {
+            "question": "What is Designation Permission Based Access?",
+            "answer": "It controls designation actions based on assigned user permissions."
+        },
+        {
+            "question": "Which permissions are available for Designation module?",
+            "answer": "View Designations, Add Designations, Update Designations, and Delete Designations permissions are available."
+        },
+        {
+            "question": "Can a user view designations without View Designations permission?",
+            "answer": "No, users without View Designations permission cannot access the designation list."
+        },
+        {
+            "question": "Can a user add designations without Add Designations permission?",
+            "answer": "No, users without Add Designations permission cannot create new designations."
+        },
+        {
+            "question": "Can a user edit designations without Update Designations permission?",
+            "answer": "No, users without Update Designations permission cannot modify custom designations."
+        },
+        {
+            "question": "Can a user delete designations without Delete Designations permission?",
+            "answer": "No, users without Delete Designations permission cannot delete custom designations."
+        },
+        {
+            "question": "Can permissions allow editing master designations?",
+            "answer": "No, master designations cannot be edited even with Update Designations permission."
+        },
+        {
+            "question": "Can permissions allow deleting master designations?",
+            "answer": "No, master designations cannot be deleted even with Delete Designations permission."
+        },
+        {
+            "question": "Why can't I perform a designation action?",
+            "answer": "Verify that the required designation permission is assigned."
+        },
+        {
+            "question": "Who manages designation permissions?",
+            "answer": "Authorized administrators manage role-based designation permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot view designations.",
+            "solution": "Verify View Designations permission."
+        },
+        {
+            "issue": "Add Designation option is missing.",
+            "solution": "Verify Add Designations permission."
+        },
+        {
+            "issue": "Edit option is unavailable.",
+            "solution": "Verify Update Designations permission."
+        },
+        {
+            "issue": "Delete option is unavailable.",
+            "solution": "Verify Delete Designations permission."
+        },
+        {
+            "issue": "User can edit or delete master designation.",
+            "solution": "Verify master designation protection rules."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Add Designation",
+        "Edit Designation",
+        "Delete Designation",
+        "Protect Master Designation",
+        "Designation Change Impact Analysis"
+    ]
+}

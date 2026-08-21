@@ -1,0 +1,179 @@
+{
+  "application": "WEB_APP",
+  "code": "division.delete",
+  "module": "Manage Division",
+  "feature": "Manage Division",
+  "action": "Delete Division",
+  "summary": "Delete an existing division from the institute after confirming the deletion.",
+  "purpose": "Allows authorized administrators to permanently remove an existing division that is no longer required from the institute.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to delete divisions.",
+    "The division must already exist.",
+    "The division must be available in the Manage Division Dashboard.",
+    "The user must have access to the selected division."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Locate the Division",
+      "description": "Browse or search for the division that needs to be deleted."
+    },
+    {
+      "step": 3,
+      "title": "Click Delete",
+      "description": "Select the Delete action for the chosen division."
+    },
+    {
+      "step": 4,
+      "title": "Confirm Deletion",
+      "description": "Review the confirmation dialog and confirm that you want to permanently remove the division."
+    },
+    {
+      "step": 5,
+      "title": "Delete Division",
+      "description": "The system permanently removes the selected division from the institute."
+    }
+  ],
+  "validation": [
+    "The division must exist.",
+    "Only authorized users can delete divisions.",
+    "User confirmation is required before deletion.",
+    "The selected division must be available for deletion."
+  ],
+  "warnings": [
+    "Deleting a division permanently removes it from the institute.",
+    "A confirmation dialog is displayed before deletion.",
+    "Verify that the correct division has been selected before confirming.",
+    "This action cannot be undone once the division is deleted."
+  ],
+  "notes": [
+    "Deletion requires user confirmation.",
+    "The division is permanently removed after confirmation.",
+    "Deleted divisions are no longer displayed in the Manage Division Dashboard.",
+    "Only users with the required permissions can perform this action."
+  ],
+  "faq": [
+    {
+      "question": "What is Delete Division?",
+      "answer": "It allows authorized users to permanently remove an existing division from the institute."
+    },
+    {
+      "question": "Who can delete a division?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can delete divisions."
+    },
+    {
+      "question": "Do I need to confirm the deletion?",
+      "answer": "Yes. The system displays a confirmation dialog before deleting the division."
+    },
+    {
+      "question": "Is the division deleted immediately?",
+      "answer": "Yes. After confirmation, the division is permanently removed."
+    },
+    {
+      "question": "Can I cancel the deletion?",
+      "answer": "Yes. Close or cancel the confirmation dialog if you do not want to delete the division."
+    },
+    {
+      "question": "Can I recover a deleted division?",
+      "answer": "No. Once confirmed, the division is permanently removed."
+    },
+    {
+      "question": "Will the deleted division appear on the dashboard?",
+      "answer": "No. Deleted divisions are removed from the Manage Division Dashboard."
+    },
+    {
+      "question": "Why is the Delete option not available?",
+      "answer": "Verify that your account has permission to delete divisions."
+    },
+    {
+      "question": "Does the system ask for confirmation before deletion?",
+      "answer": "Yes. A confirmation dialog is displayed before the division is permanently removed."
+    },
+    {
+      "question": "What happens after deleting a division?",
+      "answer": "The selected division is permanently removed from the institute."
+    },
+    {
+      "question": "Can School Master Admin delete a Division?",
+      "answer": "Yes. School Master Admin can delete a Division."
+    },
+    {
+      "question": "Can Authorized Admin Staff delete a Division?",
+      "answer": "Yes. Authorized Admin Staff can delete a Division if they have the required permission."
+    },
+    {
+      "question": "Can Teacher delete a Division?",
+      "answer": "No. Teachers cannot delete a Division."
+    },
+    {
+      "question": "Can Class Teacher delete a Division?",
+      "answer": "No. Class Teachers cannot delete a Division."
+    },
+    {
+      "question": "Can Student delete a Division?",
+      "answer": "No. Students cannot delete a Division."
+    },
+    {
+      "question": "Can Parent delete a Division?",
+      "answer": "No. Parents cannot delete a Division."
+    },
+    {
+      "question": "Can I delete an existing Division?",
+      "answer": "Yes. Authorized users can delete an existing Division after confirming the deletion."
+    },
+    {
+      "question": "Can I cancel the Division deletion?",
+      "answer": "Yes. You can cancel the deletion by closing or cancelling the confirmation dialog before confirming."
+    },
+    {
+      "question": "Can I recover a deleted Division?",
+      "answer": "No. Once a Division is deleted, it is permanently removed and cannot be recovered."
+    },
+    {
+      "question": "Can I delete a Division without confirmation?",
+      "answer": "No. The system requires confirmation before permanently deleting a Division."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to delete the division.",
+      "solution": "Verify that the division exists and that your account has permission to delete divisions."
+    },
+    {
+      "issue": "Delete option is not visible.",
+      "solution": "Ensure you have the required permissions to manage divisions."
+    },
+    {
+      "issue": "Confirmation dialog does not appear.",
+      "solution": "Refresh the Manage Division page and try deleting the division again."
+    },
+    {
+      "issue": "The division still appears after deletion.",
+      "solution": "Refresh the dashboard to verify that the deletion has been completed."
+    },
+    {
+      "issue": "Access denied while deleting the division.",
+      "solution": "Contact the system administrator to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

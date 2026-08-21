@@ -1,0 +1,173 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.report_type_information.view",
+  "module": "Generate Reports",
+  "feature": "Report Types",
+  "action": "View Report Type Information",
+  "summary": "View the available Report Types supported by the Generate Reports module and understand their purpose.",
+  "purpose": "Allows authorized users to understand the available Report Types and select the appropriate report category before configuring and generating a report.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to access the Generate Reports module.",
+    "The Generate Reports dashboard must be available.",
+    "Report Types must be configured in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Locate Report Type",
+      "description": "Find the Report Type selection option on the report configuration screen."
+    },
+    {
+      "step": 3,
+      "title": "View Available Report Types",
+      "description": "Review the available Report Types displayed by the system."
+    },
+    {
+      "step": 4,
+      "title": "Select Report Type",
+      "description": "Choose the required Report Type before configuring report filters and other parameters."
+    }
+  ],
+  "validation": [
+    "Only supported Report Types are displayed.",
+    "A Report Type must be selected before generating a report.",
+    "The selected Report Type determines the available report configuration options."
+  ],
+  "warnings": [
+    "Different Report Types display different report configuration options.",
+    "Selecting a different Report Type refreshes the available report parameters.",
+    "Verify the selected Report Type before configuring the report."
+  ],
+  "notes": [
+    "The Generate Reports module supports Student Reports, Teacher Reports, and School Reports.",
+    "Each Report Type provides report options specific to that category.",
+    "The selected Report Type determines the available filters, report fields, and configuration options.",
+    "Users must select a Report Type before generating a report."
+  ],
+  "faq": [
+    {
+      "question": "What is Report Type Information?",
+      "answer": "It provides information about the available report categories supported by the Generate Reports module."
+    },
+    {
+      "question": "Which Report Types are available?",
+      "answer": "The system supports Student Reports, Teacher Reports, and School Reports."
+    },
+    {
+      "question": "What is Student Report?",
+      "answer": "Student Reports generate reports containing student information."
+    },
+    {
+      "question": "What is Teacher Report?",
+      "answer": "Teacher Reports generate reports containing teacher information."
+    },
+    {
+      "question": "What is School Report?",
+      "answer": "School Reports generate institute-related reports such as Daily Book, Fee History, School Fee Collection, and User Leave History."
+    },
+    {
+      "question": "Is selecting a Report Type mandatory?",
+      "answer": "Yes. A Report Type must be selected before generating a report."
+    },
+    {
+      "question": "Can I change the Report Type?",
+      "answer": "Yes. Users can change the Report Type before generating the report."
+    },
+    {
+      "question": "Does changing the Report Type affect the available filters?",
+      "answer": "Yes. The available filters and configuration options depend on the selected Report Type."
+    },
+    {
+      "question": "Can I generate multiple Report Types at the same time?",
+      "answer": "No. One Report Type is selected for each report generation."
+    },
+    {
+      "question": "Why are different options displayed after selecting another Report Type?",
+      "answer": "The system updates the report configuration screen based on the selected Report Type."
+    },
+    {
+      "question": "Can School Master Admin view Report Type Information?",
+      "answer": "Yes. School Master Admin can view all available Report Types and configure reports."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Report Type Information?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can view available Report Types."
+    },
+    {
+      "question": "Can Teacher view Report Type Information?",
+      "answer": "No. Teachers cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Class Teacher view Report Type Information?",
+      "answer": "No. Class Teachers cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Student view Report Type Information?",
+      "answer": "No. Students cannot access the Generate Reports module."
+    },
+    {
+      "question": "Can Parent view Report Type Information?",
+      "answer": "No. Parents cannot access the Generate Reports module."
+    },
+    {
+      "question": "Which Report Types are available?",
+      "answer": "The Generate Reports module supports Student Reports, Teacher Reports, and School Reports."
+    },
+    {
+      "question": "Is selecting a Report Type mandatory?",
+      "answer": "Yes. A Report Type must be selected before a report can be generated."
+    },
+    {
+      "question": "Can I change the selected Report Type before generating the report?",
+      "answer": "Yes. You can change the Report Type at any time before generating the report."
+    },
+    {
+      "question": "Does changing the Report Type affect the available report configuration options?",
+      "answer": "Yes. The selected Report Type determines the available filters, report fields, and configuration options displayed by the system."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Report Type is not displayed.",
+      "solution": "Verify that your account has permission to access the Generate Reports module."
+    },
+    {
+      "issue": "Unable to select a Report Type.",
+      "solution": "Refresh the Generate Reports page and try again."
+    },
+    {
+      "issue": "Report configuration options are missing.",
+      "solution": "Verify that the appropriate Report Type has been selected."
+    },
+    {
+      "issue": "Generate Report button remains disabled.",
+      "solution": "Ensure a valid Report Type has been selected along with all other required fields."
+    },
+    {
+      "issue": "Unable to view Report Type information.",
+      "solution": "Contact the system administrator to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

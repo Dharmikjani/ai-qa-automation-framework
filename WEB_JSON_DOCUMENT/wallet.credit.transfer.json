@@ -1,0 +1,231 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.credit.transfer",
+    "module": "KIPI Wallet",
+    "feature": "Credit Management",
+    "action": "Send Credits",
+    "summary": "Allows users to transfer KIPI Credits to another registered KIPI user using a secure verification process.",
+    "purpose": "Provides a secure method for users to share credits with other registered users through redeem code generation.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have sufficient credit balance.",
+        "Receiver must be a registered KIPI user.",
+        "Registered email must be available for OTP verification."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can initiate credit transfer."
+        },
+        {
+            "condition": "Insufficient Credits",
+            "result": "Credit transfer cannot be processed."
+        }
+    ],
+    "transfer_requirements": [
+        {
+            "field": "Receiver Email",
+            "required": true,
+            "description": "Email address of the registered KIPI user receiving credits."
+        },
+        {
+            "field": "Credit Quantity",
+            "required": true,
+            "description": "Number of credits to transfer."
+        },
+        {
+            "field": "OTP Verification",
+            "required": true,
+            "description": "OTP verification is required before generating redeem code."
+        }
+    ],
+    "receiver_validation": [
+        {
+            "condition": "Registered KIPI User",
+            "result": "Receiver is displayed for selection."
+        },
+        {
+            "condition": "Invalid Email",
+            "result": "Receiver cannot be selected."
+        },
+        {
+            "condition": "Non Registered User",
+            "result": "Transfer cannot proceed."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Open Credits Section",
+            "description": "User navigates to Credit actions."
+        },
+        {
+            "step": 3,
+            "title": "Click Send Credits",
+            "description": "User opens the Send Credits drawer."
+        },
+        {
+            "step": 4,
+            "title": "Enter Receiver Email",
+            "description": "User enters the receiver's registered email address."
+        },
+        {
+            "step": 5,
+            "title": "Search Receiver",
+            "description": "System searches registered KIPI users."
+        },
+        {
+            "step": 6,
+            "title": "Select Receiver",
+            "description": "User selects the required receiver."
+        },
+        {
+            "step": 7,
+            "title": "Enter Credit Amount",
+            "description": "User enters the number of credits to send."
+        },
+        {
+            "step": 8,
+            "title": "Submit Transfer Request",
+            "description": "User submits the credit transfer request."
+        },
+        {
+            "step": 9,
+            "title": "Verify OTP",
+            "description": "User enters OTP received on registered email."
+        },
+        {
+            "step": 10,
+            "title": "Generate Redeem Code",
+            "description": "System generates a unique redeem code after successful OTP verification."
+        }
+    ],
+    "otp_verification": {
+        "required": true,
+        "process": [
+            "OTP is sent to registered email.",
+            "User enters received OTP.",
+            "System validates OTP.",
+            "Successful verification allows redeem code generation."
+        ]
+    },
+    "redeem_code_generation": {
+        "description": "A unique redeem code is generated after successful OTP verification.",
+        "example": "3CD4-C712-8E8F-00F9",
+        "user_actions": [
+            "Copy redeem code",
+            "Share redeem code with receiver"
+        ]
+    },
+    "credit_balance_rules": [
+        {
+            "condition": "Sufficient Balance",
+            "result": "Transfer request can proceed."
+        },
+        {
+            "condition": "Insufficient Balance",
+            "result": "Transfer is blocked."
+        }
+    ],
+    "validation": [
+        "Receiver must be a registered KIPI user.",
+        "Credit amount must be valid.",
+        "Sender must have sufficient credits.",
+        "OTP verification must be successful.",
+        "Redeem code should be generated only after verification.",
+        "Transaction should be recorded after successful transfer."
+    ],
+    "warnings": [
+        "Credits are not transferred directly until receiver redeems the code.",
+        "Invalid receiver emails cannot receive credits.",
+        "Insufficient credits prevent transfer.",
+        "OTP verification is mandatory for security.",
+        "Redeem codes should not be shared with unauthorized users."
+    ],
+    "notes": [
+        "Send Credits generates a redeem code for the receiver.",
+        "Receiver must redeem the code to receive credits.",
+        "Only registered KIPI users can receive credits.",
+        "OTP verification protects credit transfers.",
+        "Transfer activity is recorded in transaction history."
+    ],
+    "faq": [
+        {
+            "question": "What is Send Credits?",
+            "answer": "It allows users to transfer KIPI Credits to another registered KIPI user."
+        },
+        {
+            "question": "Who can send credits?",
+            "answer": "Registered KIPI users with available credit balance can send credits."
+        },
+        {
+            "question": "Can a user send credits without sufficient balance?",
+            "answer": "No, users cannot transfer credits if they do not have enough credits."
+        },
+        {
+            "question": "Can users send credits to unregistered users?",
+            "answer": "No, only registered KIPI users can receive credits."
+        },
+        {
+            "question": "Is OTP verification required for sending credits?",
+            "answer": "Yes, OTP verification is required before redeem code generation."
+        },
+        {
+            "question": "Are credits directly added to receiver wallet after sending?",
+            "answer": "No, the receiver must redeem the generated code to receive credits."
+        },
+        {
+            "question": "What is generated after successful OTP verification?",
+            "answer": "A unique redeem code is generated."
+        },
+        {
+            "question": "Can a redeem code be shared with the receiver?",
+            "answer": "Yes, the sender can copy and share the redeem code."
+        },
+        {
+            "question": "Why can't I send credits?",
+            "answer": "Verify receiver registration, credit balance, and OTP verification."
+        },
+        {
+            "question": "Where can users view sent credit records?",
+            "answer": "Credit transfer records are available in Credit Transaction History."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Receiver is not found.",
+            "solution": "Verify receiver email and ensure the user is registered with KIPI."
+        },
+        {
+            "issue": "Transfer cannot proceed due to low balance.",
+            "solution": "Purchase or redeem credits before sending."
+        },
+        {
+            "issue": "OTP verification failed.",
+            "solution": "Verify OTP and retry verification."
+        },
+        {
+            "issue": "Redeem code is not generated.",
+            "solution": "Verify successful OTP verification."
+        },
+        {
+            "issue": "Credit transfer record is missing.",
+            "solution": "Verify transaction creation after successful transfer."
+        }
+    ],
+    "related_actions": [
+        "View Credit Balance",
+        "View Credit Transaction History",
+        "Generate Credit Redeem Code",
+        "Redeem Credits",
+        "Wallet Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,253 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.view_archive_student_list",
+    "module": "Archives",
+    "feature": "Archive Records",
+    "action": "View Archive Student List",
+    "summary": "Displays archived student records based on selected institute, academic year, and academic structure filters.",
+    "purpose": "Allows authorized users to view and manage inactive or pending student records during academic year transition and migration processes.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with View Archives Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have View Archives Permission.",
+        "Selected institute must be available.",
+        "Archive student records must exist."
+    ],
+    "access_rules": [
+        {
+            "condition": "View Archives Permission Available",
+            "result": "User can access archive student list."
+        },
+        {
+            "condition": "View Archives Permission Not Available",
+            "result": "Archive records access is restricted."
+        }
+    ],
+    "archive_list_overview": {
+        "description": "Displays archived student records available for selected academic year.",
+        "primary_usage": [
+            "Academic year transition",
+            "Student data migration",
+            "Student record management",
+            "Additional student processing"
+        ]
+    },
+    "archive_data_source": {
+        "description": "Archive records are generated from pending or inactive student academic data.",
+        "sources": [
+            "Student cloning process",
+            "Academic year migration",
+            "Additional student import"
+        ]
+    },
+    "archive_list_filters": [
+        {
+            "filter": "Academic Year",
+            "description": "Determines which archive records are displayed.",
+            "options": [
+                "Current Academic Year",
+                "Previous Academic Year",
+                "Target Academic Year"
+            ]
+        },
+        {
+            "filter": "User Type",
+            "description": "Filters archive records by user category.",
+            "available_values": [
+                "Student",
+                "Teacher"
+            ],
+            "default_usage": "Student"
+        },
+        {
+            "filter": "Board",
+            "description": "Filters students based on selected board."
+        },
+        {
+            "filter": "Medium",
+            "description": "Filters students based on selected medium."
+        },
+        {
+            "filter": "Standard",
+            "description": "Filters students based on selected standard."
+        },
+        {
+            "filter": "Batch / Division",
+            "description": "Filters students based on batch or division."
+        }
+    ],
+    "view_archive_flow": [
+        {
+            "step": 1,
+            "title": "Open Archives Module",
+            "description": "Authorized user opens Archives."
+        },
+        {
+            "step": 2,
+            "title": "Select Academic Year",
+            "description": "User selects required academic year."
+        },
+        {
+            "step": 3,
+            "title": "Apply Academic Filters",
+            "description": "User selects board, medium, standard, and batch if required."
+        },
+        {
+            "step": 4,
+            "title": "Load Archive Students",
+            "description": "System retrieves matching archived student records."
+        },
+        {
+            "step": 5,
+            "title": "Display Student List",
+            "description": "System displays available archive student records."
+        }
+    ],
+    "student_record_display": {
+        "description": "Displays archived student information for management.",
+        "display_fields": [
+            {
+                "field": "Student Information",
+                "description": "Displays archived student details."
+            },
+            {
+                "field": "Academic Mapping",
+                "description": "Displays current academic placement information."
+            },
+            {
+                "field": "Archive Status",
+                "description": "Displays archive/draft status."
+            },
+            {
+                "field": "Action",
+                "description": "Displays available archive actions."
+            }
+        ]
+    },
+    "archive_record_status": {
+        "status_identifier": "Draft Status",
+        "description": "Archive students are identified using draft status until moved to active academic structure."
+    },
+    "available_actions": [
+        {
+            "action": "View Archive Student",
+            "description": "Allows viewing archived student information."
+        },
+        {
+            "action": "Move Student",
+            "description": "Allows moving archived students to required academic structure."
+        }
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Archive Student Loading",
+            "result": [
+                "Display loading placeholders.",
+                "Prevent incomplete data display."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Archive Students Found",
+            "result": [
+                "Display empty state message.",
+                "Inform user that no archived records are available."
+            ]
+        }
+    ],
+    "validation": [
+        "Only authorized users can view archives.",
+        "Archive list should load according to selected academic year.",
+        "Filters should return correct records.",
+        "Only archive records should be displayed.",
+        "Institute-wise data isolation should be maintained."
+    ],
+    "warnings": [
+        "Archive records should not be treated as active student records.",
+        "Incorrect academic year selection may show unexpected records.",
+        "Moving archive students can affect academic mapping."
+    ],
+    "notes": [
+        "Archives mainly manages student records.",
+        "Archive listing depends on academic year selection.",
+        "Student records remain archived until moved to required academic structure.",
+        "Archive records support academic transition workflows.",
+        "Permissions control archive visibility."
+    ],
+    "faq": [
+        {
+            "question": "What is View Archive Student List?",
+            "answer": "It displays archived student records available for the selected academic year."
+        },
+        {
+            "question": "Who can view archive students?",
+            "answer": "Users with View Archives Permission can access archive records."
+        },
+        {
+            "question": "Why are students available in Archives?",
+            "answer": "Students appear in Archives when academic mapping is pending or records are maintained as draft data."
+        },
+        {
+            "question": "Which filters are available?",
+            "answer": "Academic Year, Board, Medium, Standard, Batch/Division, and User Type filters are available."
+        },
+        {
+            "question": "Which user type is mainly managed in Archives?",
+            "answer": "Student records are mainly managed through Archives."
+        },
+        {
+            "question": "Can archived students be moved?",
+            "answer": "Yes, authorized users can move archived students to required academic structure."
+        },
+        {
+            "question": "Does viewing archives activate students?",
+            "answer": "No, viewing only displays archive records."
+        },
+        {
+            "question": "Why are no students displayed?",
+            "answer": "Verify academic year selection, filters, and archive availability."
+        },
+        {
+            "question": "Are archive records institute-specific?",
+            "answer": "Yes, archive data is managed based on selected institute."
+        },
+        {
+            "question": "Can unauthorized users view archive data?",
+            "answer": "No, permission-based access restricts archive visibility."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Archive student list is empty.",
+            "solution": "Verify academic year, filters, and archive record availability."
+        },
+        {
+            "issue": "Incorrect students are displayed.",
+            "solution": "Verify selected institute and academic structure filters."
+        },
+        {
+            "issue": "User cannot access Archives.",
+            "solution": "Verify View Archives Permission."
+        },
+        {
+            "issue": "Archive records are not loading.",
+            "solution": "Verify archive service and data availability."
+        },
+        {
+            "issue": "Wrong academic records displayed.",
+            "solution": "Verify academic year selection."
+        }
+    ],
+    "related_actions": [
+        "Academic Year Selection",
+        "Archive Filters",
+        "View Archive Student Details",
+        "Move Archive Student",
+        "Archives Change Impact Analysis"
+    ]
+}

@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.generated.open",
+  "module": "Certificate Management",
+  "feature": "View Certificate",
+  "action": "Open Generated Certificate",
+  "summary": "Open a previously generated certificate from Certificate History. The system regenerates the certificate using the stored information and displays it as a PDF in a new browser window.",
+  "purpose": "Allows authorized users to view, verify, download, or print previously generated certificates without generating a new certificate. The certificate is recreated using the stored data to ensure consistency with the original generated certificate.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view generated certificates.",
+    "The Certificate Management module must be accessible.",
+    "The certificate must already exist in Certificate History.",
+    "The certificate generation record must be available.",
+    "A School master Admin can open generated certificates across the school.",
+    "An Authorized Admin Staff member can open generated certificates according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate Management",
+      "description": "Navigate to the Certificate Management module."
+    },
+    {
+      "step": 2,
+      "title": "Open Certificate History",
+      "description": "Select the Certificate History option."
+    },
+    {
+      "step": 3,
+      "title": "Locate the Certificate",
+      "description": "Search or filter the required certificate if necessary."
+    },
+    {
+      "step": 4,
+      "title": "Open Certificate",
+      "description": "Click the View or Open icon corresponding to the selected certificate."
+    },
+    {
+      "step": 5,
+      "title": "Certificate Regenerated",
+      "description": "The system regenerates the certificate using the stored information."
+    },
+    {
+      "step": 6,
+      "title": "View PDF",
+      "description": "The regenerated certificate opens as a PDF in a new browser window for viewing, downloading, or printing."
+    }
+  ],
+  "validation": [
+    "The certificate must exist in Certificate History.",
+    "The user must have permission to open generated certificates.",
+    "The stored certificate data must be available.",
+    "The regenerated PDF should match the stored certificate information."
+  ],
+  "warnings": [
+    "Only previously generated certificates can be opened.",
+    "Opening a certificate does not generate a new certificate record.",
+    "The certificate is regenerated using the stored certificate information.",
+    "Browser pop-up blocking may prevent the PDF from opening."
+  ],
+  "notes": [
+    "Opening a certificate does not modify the certificate record.",
+    "The generated PDF is recreated from the stored certificate information.",
+    "Previously generated certificates remain available in Certificate History.",
+    "Users can download or print the PDF after opening it.",
+    "Certificate History serves as the permanent reference for generated certificates."
+  ],
+  "faq": [
+    {
+      "question": "What is Open Generated Certificate?",
+      "answer": "It allows users to open a previously generated certificate directly from Certificate History."
+    },
+    {
+      "question": "Who can open generated certificates?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can open generated certificates."
+    },
+    {
+      "question": "Where can I open a generated certificate?",
+      "answer": "Generated certificates can be opened from the Certificate History page."
+    },
+    {
+      "question": "What happens when I open a certificate?",
+      "answer": "The system regenerates the certificate using the stored information and opens it as a PDF in a new browser window."
+    },
+    {
+      "question": "Is a new certificate generated when I open it?",
+      "answer": "No. The existing certificate is regenerated from stored information without creating a new certificate record."
+    },
+    {
+      "question": "Can I download the opened certificate?",
+      "answer": "Yes. Once the PDF opens, it can be downloaded or printed using the browser's PDF options."
+    },
+    {
+      "question": "Can I open the same certificate multiple times?",
+      "answer": "Yes. Previously generated certificates can be opened whenever required."
+    },
+    {
+      "question": "Can I search for a certificate before opening it?",
+      "answer": "Yes. Search and filter options are available in Certificate History."
+    },
+    {
+      "question": "Will opening the certificate change its information?",
+      "answer": "No. Opening a certificate is a read-only operation."
+    },
+    {
+      "question": "Why isn't the PDF opening?",
+      "answer": "Your browser may be blocking pop-ups or PDF windows."
+    },
+    {
+      "question": "Can School Master Admin open all generated certificates?",
+      "answer": "Yes. School Master Admin can open generated certificates across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff open generated certificates?",
+      "answer": "Yes. Authorized Admin Staff can open generated certificates according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers open generated certificates?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Does opening a certificate add another entry to Certificate History?",
+      "answer": "No. Opening a certificate only retrieves the existing certificate from Certificate History."
+    },
+    {
+      "question": "Can I print the opened certificate?",
+      "answer": "Yes. Once the PDF opens, it can be printed using the browser's print functionality."
+    },
+    {
+      "question": "Can I open certificates generated a long time ago?",
+      "answer": "Yes. As long as the certificate exists in Certificate History, it can be opened."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "The certificate does not open.",
+      "solution": "Verify that the certificate exists in Certificate History and that your browser allows pop-ups."
+    },
+    {
+      "issue": "PDF window is blocked.",
+      "solution": "Enable pop-ups for the application and try opening the certificate again."
+    },
+    {
+      "issue": "Certificate is missing from Certificate History.",
+      "solution": "Verify that the certificate was generated successfully and use Search or Filter options."
+    },
+    {
+      "issue": "Access denied while opening the certificate.",
+      "solution": "Verify that your account has permission to access generated certificates."
+    },
+    {
+      "issue": "Certificate information appears incorrect.",
+      "solution": "Verify the stored certificate record and regenerate the certificate again if necessary."
+    }
+  ],
+  "related_actions": [
+    "View Certificate History",
+    "Search Certificate History",
+    "Filter Certificate History",
+    "View Certificate Details",
+    "Generate Individual Certificate",
+    "Generate Bulk Certificates"
+  ]
+}

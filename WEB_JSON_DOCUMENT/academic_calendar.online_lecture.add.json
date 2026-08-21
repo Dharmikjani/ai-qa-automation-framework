@@ -1,0 +1,119 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.online_lecture.add",
+    "module": "Academic Calendar",
+    "feature": "Online Lecture Management",
+    "action": "Add Online Lecture",
+    "summary": "Schedule a new online lecture through the Academic Calendar.",
+    "purpose": "Allows administrators or teachers to configure online classes with details like title, times, teacher, subject, and division.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage online lectures.",
+        "Teachers and Subjects must be active in the system.",
+        "A Teacher can add online lectures only for the standards assigned to them.",
+        "A Class Teacher can add online lectures only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Calendar Screen",
+            "description": "Navigate to the Academic Calendar screen."
+        },
+        {
+            "step": 2,
+            "title": "Open Add Online Lecture Form",
+            "description": "Click the Add Online Lecture button to open the configuration dialog."
+        },
+        {
+            "step": 3,
+            "title": "Configure Lecture Details",
+            "description": "Enter Lecture Title, Date, Start Time, and End Time. Select the Teacher, Subject, and Division/Batch."
+        },
+        {
+            "step": 4,
+            "title": "Save Lecture",
+            "description": "Click Save to schedule the online lecture."
+        }
+    ],
+    "validation": [
+        "Lecture Title is required.",
+        "Date is required.",
+        "Start Time and End Time are required.",
+        "Teacher and Subject selections are mandatory.",
+        "Division / Batch selection is required.",
+        "End Time must be later than Start Time."
+    ],
+    "warnings": [
+        "Ensure the assigned teacher is available during the scheduled timeslot to prevent conflicts."
+    ],
+    "notes": [
+        "Once saved, the lecture is visible on the dashboards of the assigned teacher and students."
+    ],
+    "faq": [
+        {
+            "question": "Where can I schedule online lectures?",
+            "answer": "You can add online lectures directly through the Academic Calendar screen."
+        },
+        {
+            "question": "What parameters define an online lecture?",
+            "answer": "Lecture Title, Date, Start Time, End Time, Teacher, Subject, and Division / Batch."
+        },
+        {
+            "question": "Who can create online lectures?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Do students see the lecture immediately after saving?",
+            "answer": "Yes, scheduled lectures are published on the dashboard of the assigned student batch."
+        },
+        {
+            "question": "Can I assign any subject to a lecture?",
+            "answer": "Only subjects active and mapped to the selected division can be assigned."
+        },
+        {
+            "question": "Can I schedule recurring lectures?",
+            "answer": "Standard setup is per-session, but recurrent rules might be supported in main schedulers."
+        },
+        {
+            "question": "Is End Time required?",
+            "answer": "Yes, start and end timings are mandatory for calendar blocks."
+        },
+        {
+            "question": "Does scheduling check teacher availability?",
+            "answer": "The system validates against existing lecture schedules to avoid double-booking."
+        },
+        {
+            "question": "Can I assign multiple teachers to one lecture?",
+            "answer": "No, a single primary teacher is assigned per online lecture slot."
+        },
+        {
+            "question": "What platform is used for online lectures?",
+            "answer": "It integrates with the school's configured video conferencing system."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Online Lecture button is disabled.",
+            "solution": "Verify that your account has the correct permissions to schedule lectures."
+        },
+        {
+            "issue": "Teacher dropdown is empty.",
+            "solution": "Ensure active teachers are registered and assigned to the selected standard/subject."
+        },
+        {
+            "issue": "Time overlap validation error.",
+            "solution": "Select a different timeslot or verify the availability of the teacher/classroom."
+        }
+    ],
+    "related_actions": [
+        "Edit Online Lecture",
+        "Delete Online Lecture",
+        "Start Online Lecture",
+        "Join Online Lecture"
+    ]
+}

@@ -1,0 +1,133 @@
+{
+  "application": "WEB_APP",
+  "code": "staff_report.staff_status_information.view",
+  "module": "Staff Report",
+  "feature": "Staff Status Information",
+  "action": "View Staff Status Information",
+  "summary": "View the available Staff Status options used in the Staff Report and understand how they can be used to generate reports for different categories of staff.",
+  "purpose": "Allows users to understand the supported Staff Status values and generate reports based on the selected employment status of staff members.",
+  "who_can_use": ["School master Admin", "Authorized Staff"],
+  "pre_conditions": [
+    "The user must have permission to access Staff Reports.",
+    "The Staff Report module must be available.",
+    "Staff Status options must be configured in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Staff Report",
+      "description": "Navigate to the Reports section and open the Staff Report page."
+    },
+    {
+      "step": 2,
+      "title": "Locate Staff Status Filter",
+      "description": "Find the Staff Status filter available on the report page."
+    },
+    {
+      "step": 3,
+      "title": "View Available Statuses",
+      "description": "Review the available Staff Status options displayed in the filter."
+    },
+    {
+      "step": 4,
+      "title": "Select Staff Status",
+      "description": "Choose the required Staff Status such as Accepted, Pending, Left, or Archive."
+    },
+    {
+      "step": 5,
+      "title": "Generate Report",
+      "description": "Click Generate Report to display staff records matching the selected Staff Status."
+    }
+  ],
+  "validation": [
+    "Only supported Staff Status values are available for selection.",
+    "The selected Staff Status filters the generated report accordingly.",
+    "Only matching staff records are displayed in the report.",
+    "The user must have permission to access Staff Reports."
+  ],
+  "warnings": [
+    "Selecting an incorrect Staff Status may return unexpected report results.",
+    "Only staff records matching the selected status are displayed.",
+    "Verify the selected Staff Status before generating the report."
+  ],
+  "notes": [
+    "The Staff Report supports four Staff Status values.",
+    "Available Staff Status values are Accepted, Pending, Left, and Archive.",
+    "Staff Status filtering helps users generate reports for specific groups of employees.",
+    "Staff Status filtering can be combined with other report filters."
+  ],
+  "faq": [
+    {
+      "question": "What is Staff Status Information?",
+      "answer": "It provides information about the available Staff Status values used while generating Staff Reports."
+    },
+    {
+      "question": "Which Staff Status values are available?",
+      "answer": "Accepted, Pending, Left, and Archive."
+    },
+    {
+      "question": "Can I generate a report for Accepted staff only?",
+      "answer": "Yes. Select Accepted in the Staff Status filter before generating the report."
+    },
+    {
+      "question": "Can I generate a report for Pending staff?",
+      "answer": "Yes. Select Pending in the Staff Status filter."
+    },
+    {
+      "question": "Can I generate a report for staff who have left the organization?",
+      "answer": "Yes. Select Left in the Staff Status filter."
+    },
+    {
+      "question": "What does Archive status represent?",
+      "answer": "Archive allows users to generate reports for archived staff records."
+    },
+    {
+      "question": "Can Staff Status be combined with other filters?",
+      "answer": "Yes. Staff Status can be used together with other report filters."
+    },
+    {
+      "question": "Will only matching staff records be displayed?",
+      "answer": "Yes. The report displays only records matching the selected Staff Status."
+    },
+    {
+      "question": "Can I change the Staff Status after generating the report?",
+      "answer": "Yes. Select another Staff Status and generate the report again."
+    },
+    {
+      "question": "Why is my report empty after selecting a Staff Status?",
+      "answer": "There may be no staff records available for the selected status."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Staff Status filter is not available.",
+      "solution": "Verify that your account has permission to access Staff Reports."
+    },
+    {
+      "issue": "No staff records are displayed for the selected status.",
+      "solution": "Verify that staff records exist for the selected Staff Status."
+    },
+    {
+      "issue": "Incorrect staff records are displayed.",
+      "solution": "Review the selected Staff Status and regenerate the report."
+    },
+    {
+      "issue": "Unable to generate the report using Staff Status.",
+      "solution": "Refresh the Staff Report page and try again."
+    },
+    {
+      "issue": "Staff Status filter is not working correctly.",
+      "solution": "Verify that the selected Staff Status is valid and regenerate the report."
+    }
+  ],
+  "related_actions": [
+    "Generate Staff Report",
+    "View Staff Report",
+    "Filter Staff Report",
+    "Reset Staff Report Filters",
+    "Sort Staff Report",
+    "Export Staff Report",
+    "View User Type Information",
+    "View Staff Report Details"
+  ]
+}

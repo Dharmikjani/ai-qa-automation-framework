@@ -1,0 +1,116 @@
+{
+    "application": "WEB_APP",
+    "code": "event.create",
+    "module": "Event",
+    "feature": "Event Management",
+    "action": "Create Event",
+    "summary": "Create a new school event by filling in details such as name, start date, start time, and end time.",
+    "purpose": "Allows authorized school personnel to schedule events that are available and visible within the school.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage school events.",
+        "The event details including name, start date, start time, and end time must be available."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Event Module",
+            "description": "Navigate to the Event module from the school management system."
+        },
+        {
+            "step": 2,
+            "title": "Click Create Event",
+            "description": "Click on the Create Event button to open the event creation form."
+        },
+        {
+            "step": 3,
+            "title": "Enter Event Information",
+            "description": "Fill in the required information including Event Name, Start Date, Start Time, and End Time."
+        },
+        {
+            "step": 4,
+            "title": "Submit Event",
+            "description": "Click the Save or Submit button to create the event."
+        }
+    ],
+    "validation": [
+        "Event Name is required.",
+        "Start Date is required.",
+        "Start Time and End Time are required.",
+        "End Time must be greater than Start Time on the same day, or valid across date boundaries."
+    ],
+    "warnings": [
+        "Once submitted, the event becomes active and visible within the school.",
+        "Ensure dates and times do not conflict with other critical school events."
+    ],
+    "notes": [
+        "Created events are available within the school to all associated users.",
+        "Any changes made to events should be verified in the Planner, Custom Calendar, and Upcoming Schedules."
+    ],
+    "faq": [
+        {
+            "question": "What is Create Event?",
+            "answer": "It is a feature that allows authorized users to schedule and create new events for the school."
+        },
+        {
+            "question": "Who can create events?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with the required permissions."
+        },
+        {
+            "question": "What details are required to create an event?",
+            "answer": "You need to provide the Event Name, Start Date, Start Time, and End Time."
+        },
+        {
+            "question": "Are created events visible to students and parents?",
+            "answer": "Yes, created events are available and visible to school users including students, parents, teachers, and staff."
+        },
+        {
+            "question": "Can I edit an event after creating it?",
+            "answer": "Yes, you can modify any details of the created event using the Edit Event action."
+        },
+        {
+            "question": "Can I delete a created event?",
+            "answer": "Yes, you can remove events from the system using the Delete Event action."
+        },
+        {
+            "question": "Does creating an event update the planner?",
+            "answer": "Yes, newly created events are automatically reflected on the Planner, Custom Calendar, and Upcoming Schedules."
+        },
+        {
+            "question": "Why can't I save my event?",
+            "answer": "Ensure all required fields are filled out and that the start date, start time, and end time are valid."
+        },
+        {
+            "question": "Is timezone configuration automatic?",
+            "answer": "Yes, the system schedules the event according to the school's default timezone."
+        },
+        {
+            "question": "Can I schedule multi-day events?",
+            "answer": "Yes, by configuring the appropriate start date and end date ranges."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Save button is disabled.",
+            "solution": "Fill in all mandatory fields: Event Name, Start Date, Start Time, and End Time."
+        },
+        {
+            "issue": "Invalid time range error.",
+            "solution": "Ensure that the End Time is scheduled after the Start Time."
+        },
+        {
+            "issue": "Access denied while creating event.",
+            "solution": "Verify that your user role has permission to create and manage events."
+        }
+    ],
+    "related_actions": [
+        "Edit Event",
+        "Delete Event",
+        "View Event"
+    ]
+}

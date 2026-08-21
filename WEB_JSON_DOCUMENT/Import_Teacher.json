@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.teacher.import",
+  "module": "Complete School Information",
+  "feature": "Teacher Information",
+  "action": "Import Teacher",
+  "summary": "Import multiple teacher records into the school using a supported import file.",
+  "purpose": "Allows authorized users to upload teacher information in bulk through an import file, reducing manual data entry and ensuring faster onboarding of teacher records.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to import Teacher Information.",
+    "The school profile must already exist.",
+    "A valid teacher import template or file must be available.",
+    "A School master Admin can import teacher records.",
+    "An Authorized Admin Staff member can import teacher records according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Teacher Information",
+      "description": "Navigate to the Teacher Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Import Teacher",
+      "description": "Select the Import Teacher option."
+    },
+    {
+      "step": 4,
+      "title": "Upload Import File",
+      "description": "Choose the completed teacher import file from your device."
+    },
+    {
+      "step": 5,
+      "title": "Validate Import Data",
+      "description": "Review the validation results and resolve any reported errors if necessary."
+    },
+    {
+      "step": 6,
+      "title": "Import Teachers",
+      "description": "Click Import or Submit to create the teacher records."
+    }
+  ],
+  "validation": [
+    "The user must have permission to import Teacher Information.",
+    "A valid import file must be selected.",
+    "The uploaded file must follow the supported import format.",
+    "Mandatory teacher fields must contain valid values.",
+    "Teacher records should be imported successfully."
+  ],
+  "warnings": [
+    "Import only files prepared using the supported template.",
+    "Incorrect data may cause some records to fail validation.",
+    "Duplicate teacher records may be rejected based on system rules.",
+    "Verify the imported data before confirming the import."
+  ],
+  "notes": [
+    "Teacher information can be imported in bulk.",
+    "Only valid records are imported successfully.",
+    "Invalid records should be corrected and imported again.",
+    "Imported teachers become available throughout the application.",
+    "Only authorized users can perform teacher imports."
+  ],
+  "faq": [
+    {
+      "question": "What is Import Teacher?",
+      "answer": "It allows authorized users to import multiple teacher records using a supported import file."
+    },
+    {
+      "question": "Who can import teachers?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can import teachers."
+    },
+    {
+      "question": "Can I import multiple teachers at once?",
+      "answer": "Yes. Multiple teacher records can be imported in a single operation."
+    },
+    {
+      "question": "Do I need to use the import template?",
+      "answer": "Yes. The import file should follow the supported template or format."
+    },
+    {
+      "question": "What happens if the file contains errors?",
+      "answer": "The system validates the uploaded file and reports validation errors before completing the import."
+    },
+    {
+      "question": "Can I correct errors and import again?",
+      "answer": "Yes. Correct the file and upload it again."
+    },
+    {
+      "question": "Are duplicate teacher records allowed?",
+      "answer": "Duplicate records may be rejected according to the system's validation rules."
+    },
+    {
+      "question": "When are imported teachers available?",
+      "answer": "Successfully imported teachers become available immediately after the import is completed."
+    },
+    {
+      "question": "Does importing teachers affect existing records?",
+      "answer": "Only the records included in the import process are processed according to system rules."
+    },
+    {
+      "question": "Can I cancel the import before submission?",
+      "answer": "Yes. Users can cancel the import before confirming it."
+    },
+    {
+      "question": "Can School Master Admin import teachers?",
+      "answer": "Yes. School Master Admin has full permission to import teacher records."
+    },
+    {
+      "question": "Can Authorized Admin Staff import teachers?",
+      "answer": "Yes. Authorized Admin Staff can import teacher records according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers import teacher records?",
+      "answer": "No. Teachers do not have permission to import teacher records."
+    },
+    {
+      "question": "Can Students import teacher records?",
+      "answer": "No. Students have view-only access to school information."
+    },
+    {
+      "question": "Can Parents import teacher records?",
+      "answer": "No. Parents have view-only access to school information."
+    },
+    {
+      "question": "What happens after the import is completed?",
+      "answer": "Successfully validated teacher records are added to the school's teacher information."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to import teachers.",
+      "solution": "Verify that the uploaded file follows the supported import format and contains valid data."
+    },
+    {
+      "issue": "Import option is not available.",
+      "solution": "Verify that your account has permission to import teacher records."
+    },
+    {
+      "issue": "Some teacher records failed to import.",
+      "solution": "Review the validation errors, correct the invalid records, and import the file again."
+    },
+    {
+      "issue": "Uploaded file is rejected.",
+      "solution": "Ensure that the file is in the supported format and matches the required template."
+    },
+    {
+      "issue": "Imported teachers are not displayed.",
+      "solution": "Refresh the page after the import process completes successfully."
+    }
+  ],
+  "related_actions": [
+    "View Teacher Information",
+    "Add Teacher",
+    "Edit Teacher",
+    "Delete Teacher",
+    "Export Teacher Information",
+    "View Complete School Information"
+  ]
+}

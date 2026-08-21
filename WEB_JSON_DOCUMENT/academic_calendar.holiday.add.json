@@ -1,0 +1,116 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.holiday.add",
+    "module": "Academic Calendar",
+    "feature": "Holiday Management",
+    "action": "Add Holiday",
+    "summary": "Create and schedule a new school holiday via the Academic Calendar.",
+    "purpose": "Allows administrators to schedule holidays within the academic year, ensuring they are visible to applicable school users.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage holidays.",
+        "A Teacher can add holidays only for the standards assigned to them.",
+        "A Class Teacher can add holidays only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Calendar Screen",
+            "description": "Open the calendar from either Sidebar → Academic Calendar or Academics → Academic Calendar."
+        },
+        {
+            "step": 2,
+            "title": "Open Add Holiday Form",
+            "description": "Click the Add Holiday button to open the holiday creation dialog."
+        },
+        {
+            "step": 3,
+            "title": "Configure Holiday Details",
+            "description": "Enter the Holiday Title, Holiday Type, Start Date, and End Date. Optionally select Applicable Divisions."
+        },
+        {
+            "step": 4,
+            "title": "Save Holiday",
+            "description": "Click Save to publish the holiday on the calendar."
+        }
+    ],
+    "validation": [
+        "Holiday Title is required.",
+        "Holiday Type is required.",
+        "Start Date and End Date are required.",
+        "End Date must be greater than or equal to Start Date."
+    ],
+    "warnings": [
+        "The creation source (Sidebar vs Academics module) determines where this holiday can be edited or deleted later."
+    ],
+    "notes": [
+        "Holidays are displayed on the Academic Calendar and are visible to all applicable users.",
+        "Selecting no divisions maps the holiday to the entire school by default."
+    ],
+    "faq": [
+        {
+            "question": "Where can I add holidays?",
+            "answer": "You can add holidays from Sidebar → Academic Calendar or Academics → Academic Calendar."
+        },
+        {
+            "question": "What details are needed to configure a holiday?",
+            "answer": "Holiday Title, Holiday Type, Start Date, End Date, and Applicable Divisions (Optional)."
+        },
+        {
+            "question": "Can holidays be assigned to specific divisions?",
+            "answer": "Yes, selecting Applicable Divisions limits the holiday to those divisions only."
+        },
+        {
+            "question": "Who can see holidays after creation?",
+            "answer": "All applicable students, parents, teachers, and staff can see them on their calendars."
+        },
+        {
+            "question": "Who can add holidays?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Does scheduling a holiday cancel lectures?",
+            "answer": "Yes, scheduling a holiday flags the date range as off, which helps avoid scheduling lectures on those dates."
+        },
+        {
+            "question": "Is the Holiday Type dropdown loaded from elsewhere?",
+            "answer": "Yes, Holiday Types are configured in the Type Management module."
+        },
+        {
+            "question": "What happens if End Date is before Start Date?",
+            "answer": "The system will show a validation error and block the save action."
+        },
+        {
+            "question": "Is the creation source rule applicable to holidays?",
+            "answer": "Yes. Holidays created from Sidebar can only be edited/deleted from Sidebar. Holidays created from Academics can only be edited/deleted from Academics."
+        },
+        {
+            "question": "Can I add a half-day holiday?",
+            "answer": "Holidays are scheduled as full days by default, but you can configure details in the description or title."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Add Holiday button is disabled.",
+            "solution": "Verify that your account has the correct permissions to manage holidays in the system."
+        },
+        {
+            "issue": "Validation error on holiday dates.",
+            "solution": "Ensure that the End Date is not earlier than the Start Date."
+        },
+        {
+            "issue": "Holiday is not appearing for students.",
+            "solution": "Verify that the correct Applicable Divisions were selected, or clear filters to view all holidays."
+        }
+    ],
+    "related_actions": [
+        "Edit Holiday",
+        "Delete Holiday",
+        "View Academic Calendar"
+    ]
+}

@@ -1,0 +1,143 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.online.auto_submit",
+    "module": "Exam Management",
+    "feature": "Online Exam",
+    "action": "Auto Submit Online Exam",
+    "summary": "Automatically submit an online examination when the scheduled examination end time is reached.",
+    "purpose": "Ensures that every active online examination is submitted automatically at the scheduled end time if the student has not submitted it manually. The system then evaluates the submitted responses and generates the examination result.",
+    "who_can_use": [
+        "System",
+        "Student"
+    ],
+    "pre_conditions": [
+        "The student must have started the online examination.",
+        "The examination must be active.",
+        "The scheduled examination end time must be reached.",
+        "The examination must not have been submitted manually.",
+        "The student's responses must be available for evaluation."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Monitor Examination Time",
+            "description": "The system continuously monitors the scheduled examination end time."
+        },
+        {
+            "step": 2,
+            "title": "Detect Examination Expiry",
+            "description": "When the scheduled examination end time is reached, the system verifies whether the examination has already been submitted."
+        },
+        {
+            "step": 3,
+            "title": "Automatically Submit Examination",
+            "description": "If the examination has not been submitted manually, the system automatically submits the student's latest saved responses."
+        },
+        {
+            "step": 4,
+            "title": "Lock Student Responses",
+            "description": "The submitted answers become read-only and can no longer be modified."
+        },
+        {
+            "step": 5,
+            "title": "Evaluate Responses",
+            "description": "The system compares the submitted responses with the configured answer key and applies negative marking if enabled."
+        },
+        {
+            "step": 6,
+            "title": "Generate Result",
+            "description": "The system calculates the obtained marks, total marks, result status, and examination performance."
+        }
+    ],
+    "validation": [
+        "Automatic submission occurs only if the examination has not already been submitted.",
+        "Only the student's latest saved responses are submitted.",
+        "Answer modification is not allowed after automatic submission.",
+        "Automatic evaluation uses the configured answer key.",
+        "Negative marking is applied if configured."
+    ],
+    "warnings": [
+        "Unsaved responses may not be included in the automatically submitted examination.",
+        "Students cannot modify answers after automatic submission.",
+        "The examination is submitted immediately when the scheduled end time is reached.",
+        "Students should save their answers regularly during the examination.",
+        "Automatic submission cannot be cancelled or reversed."
+    ],
+    "notes": [
+        "Auto submission is triggered entirely by the system.",
+        "Students do not need to perform any action when automatic submission occurs.",
+        "Only the latest saved responses are evaluated.",
+        "The result is generated automatically after evaluation.",
+        "Result visibility depends on the institution's publication settings."
+    ],
+    "faq": [
+        {
+            "question": "What is Auto Submit Online Exam?",
+            "answer": "It is a system process that automatically submits an online examination when the scheduled examination end time is reached."
+        },
+        {
+            "question": "Who performs the automatic submission?",
+            "answer": "The system automatically submits the examination if the student has not already submitted it."
+        },
+        {
+            "question": "When does automatic submission occur?",
+            "answer": "Automatic submission occurs immediately when the scheduled examination end time is reached."
+        },
+        {
+            "question": "What responses are submitted?",
+            "answer": "The system submits the student's latest saved responses."
+        },
+        {
+            "question": "What happens to unsaved answers?",
+            "answer": "Unsaved responses may not be included in the submitted examination."
+        },
+        {
+            "question": "Can I continue answering questions after automatic submission?",
+            "answer": "No. Once the examination is automatically submitted, all answers become read-only."
+        },
+        {
+            "question": "Will my examination still be evaluated?",
+            "answer": "Yes. The system automatically evaluates the submitted responses using the configured answer key."
+        },
+        {
+            "question": "Does automatic submission affect my marks?",
+            "answer": "No. Marks are calculated from the responses that were saved and submitted."
+        },
+        {
+            "question": "Can I cancel automatic submission?",
+            "answer": "No. Automatic submission cannot be cancelled once it has been triggered."
+        },
+        {
+            "question": "What happens after automatic submission?",
+            "answer": "The system evaluates the examination, calculates the score, and generates the examination result."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Some answers are missing after automatic submission.",
+            "solution": "Only the latest saved responses are included. Save your answers regularly during the examination."
+        },
+        {
+            "issue": "Unable to continue the examination after time expires.",
+            "solution": "The examination is automatically submitted when the scheduled end time is reached."
+        },
+        {
+            "issue": "The result is not visible after automatic submission.",
+            "solution": "Wait until the institution publishes the examination results or verify the configured result visibility settings."
+        },
+        {
+            "issue": "Answers cannot be modified after the examination ended.",
+            "solution": "Answer editing is disabled after automatic submission."
+        },
+        {
+            "issue": "The examination closed unexpectedly.",
+            "solution": "Verify whether the scheduled examination end time was reached, which triggers automatic submission."
+        }
+    ],
+    "related_actions": [
+        "Start Online Exam",
+        "Submit Online Exam",
+        "View Online Exam Result",
+        "Configure Answer Sheet"
+    ]
+}

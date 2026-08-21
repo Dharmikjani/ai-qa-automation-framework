@@ -1,0 +1,107 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.list.view",
+    "module": "Classroom",
+    "feature": "Floor & Classroom View",
+    "action": "View Floor & Classroom List",
+    "summary": "Display all configured floors and classrooms of the selected school in an accordion layout.",
+    "purpose": "Provides administrators and teachers with a complete overview of the school's classroom infrastructure, floor organization, capacities, and availability.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "Users must have permission to view the classroom management module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Classroom Management",
+            "description": "Navigate to the Classroom module from the application dashboard."
+        },
+        {
+            "step": 2,
+            "title": "View Accordion List",
+            "description": "The system displays all configured floors in an accordion layout."
+        },
+        {
+            "step": 3,
+            "title": "Expand Floors",
+            "description": "Click on any floor accordion header to expand and display the classrooms assigned to that floor."
+        }
+    ],
+    "validation": [
+        "The user must have permission to view the classroom management module."
+    ],
+    "warnings": [
+        "Viewing the list is a read-only action. Any modifications must be done via the edit options.",
+        "Verify that filters show the correct school database."
+    ],
+    "notes": [
+        "Information Displayed: Floor Name, Room Number, Room Name, Room Type, Student Capacity, and Status.",
+        "If a room name has not been specified, the system displays Room [Room Number] automatically."
+    ],
+    "faq": [
+        {
+            "question": "What is the Floor & Classroom List?",
+            "answer": "It is a read-only list showing the floor-wise layout of all classrooms in the school."
+        },
+        {
+            "question": "Who can view the Floor & Classroom List?",
+            "answer": "Authorized school administrators, teachers, and staff with view permissions."
+        },
+        {
+            "question": "How is the list organized?",
+            "answer": "It is grouped by floors in an accordion layout that can be expanded to reveal classroom details."
+        },
+        {
+            "question": "What details are shown for each classroom?",
+            "answer": "Floor Name, Room Number, Room Name, Room Type, Student Capacity, and Status (Active/Inactive)."
+        },
+        {
+            "question": "Can I edit room details directly from this list?",
+            "answer": "No, you must click the Edit icon on the floor accordion header to enter edit mode."
+        },
+        {
+            "question": "What if a classroom name is missing in the list?",
+            "answer": "The system displays 'Room [Room Number]' by default if no custom name was entered."
+        },
+        {
+            "question": "Can I search for a specific room?",
+            "answer": "Yes, standard search or filter features may be available on this screen depending on application setup."
+        },
+        {
+            "question": "Does this list display inactive classrooms?",
+            "answer": "Yes, both active and inactive classrooms are listed with their respective status indicators."
+        },
+        {
+            "question": "Why can't I see any floors or rooms?",
+            "answer": "Verify that floors and rooms have been created for the selected school and that your user permissions are correct."
+        },
+        {
+            "question": "How do I collapse an expanded floor?",
+            "answer": "Click the accordion header of the expanded floor to collapse the classroom details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "No floors appear in the list.",
+            "solution": "Verify that initial floor and classroom setup has been completed, or check if the database connection is active."
+        },
+        {
+            "issue": "Access denied error is displayed.",
+            "solution": "Ensure your user account has permission to view the classroom management module."
+        },
+        {
+            "issue": "Room details appear incorrect.",
+            "solution": "Click the edit button to correct any classroom configuration errors."
+        }
+    ],
+    "related_actions": [
+        "Bulk Create Floors & Classrooms",
+        "Edit Floor & Classrooms",
+        "Delete Floor"
+    ]
+}

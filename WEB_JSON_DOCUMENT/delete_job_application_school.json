@@ -1,0 +1,118 @@
+{
+    "application": "WEB_APP",
+    "code": "job_application.school.delete",
+    "module": "Job Applications",
+    "feature": "School Job Application Management",
+    "action": "Delete Application (School)",
+    "summary": "Delete a teacher's application from the school's Job Applications list.",
+    "purpose": "Enables the school to clean up or reject applications from their list without affecting the teacher's profile or history.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must be logged in as School master Admin or authorized staff with deletion permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Target Application",
+            "description": "Open the Job Applications list and find the application record you want to delete."
+        },
+        {
+            "step": 2,
+            "title": "Click Delete Button",
+            "description": "Click the delete/trash icon next to the applicant's record."
+        },
+        {
+            "step": 3,
+            "title": "Confirm Deletion",
+            "description": "Confirm the action in the prompt. The application is removed from the school list."
+        }
+    ],
+    "validation": [
+        "The application is immediately removed from the school's view."
+    ],
+    "warnings": [
+        "This action is permanent for the school and cannot be undone from the school dashboard."
+    ],
+    "notes": [
+        "Deleting an application from the school side does not remove it from the teacher side, and no notification is sent to the teacher."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin delete applications?",
+            "answer": "Yes, School master Admin can delete applications."
+        },
+        {
+            "question": "Can Teacher delete applications from the school list?",
+            "answer": "No, Teacher cannot delete applications from the school list."
+        },
+        {
+            "question": "Can Class Teacher delete applications from the school list?",
+            "answer": "No, Class Teacher cannot delete applications from the school list."
+        },
+        {
+            "question": "Can Authorized Staff delete applications?",
+            "answer": "Yes, Authorized Staff with appropriate recruitment/delete permissions can delete applications."
+        },
+        {
+            "question": "Can Students delete applications?",
+            "answer": "No, Students cannot delete applications."
+        },
+        {
+            "question": "Can Parents delete applications?",
+            "answer": "No, Parents cannot delete applications."
+        },
+        {
+            "question": "Does deleting a job application notify the teacher?",
+            "answer": "No, deleting an application from the school side does not send any notification to the teacher."
+        },
+        {
+            "question": "Is the application deleted from the teacher's profile as well?",
+            "answer": "No, deleting an application from the school side does not remove it from the teacher's profile or application records."
+        },
+        {
+            "question": "Can a deleted school application be restored?",
+            "answer": "No, the deletion is permanent for the school list. The teacher would need to update or resubmit their application for it to reappear."
+        },
+        {
+            "question": "Why would a school delete an application?",
+            "answer": "To clean up the dashboard, filter out unqualified candidates, or manage closed hiring cycles."
+        },
+        {
+            "question": "Where is the delete option located?",
+            "answer": "It is located in the action column of each job application row in the Job Applications list."
+        },
+        {
+            "question": "Are there any confirmation dialogs before deleting?",
+            "answer": "Yes, the system displays a confirmation pop-up to prevent accidental deletions."
+        },
+        {
+            "question": "Does deleting an application impact other schools' dashboards?",
+            "answer": "No, it only affects the current school's job applications panel."
+        },
+        {
+            "question": "Does the deletion affect the teacher's overall KIPI profile?",
+            "answer": "No, it does not affect the teacher's profile or active applications to other schools."
+        },
+        {
+            "question": "What happens if status updates were introduced and we delete the application?",
+            "answer": "Since it does not delete from the teacher's end, the teacher will still see their submission history, but the status won't be updated by the school anymore."
+        },
+        {
+            "question": "Who keeps logs of deleted applications?",
+            "answer": "The system records the deletion details in the admin audit trail."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is not visible.",
+            "solution": "Verify that your account has delete permissions for the Job Applications module."
+        }
+    ],
+    "related_actions": [
+        "View and Filter Job Applications",
+        "Delete Application (Teacher)"
+    ]
+}

@@ -1,0 +1,165 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.marksheet.configuration.create",
+    "module": "Exam Management",
+    "feature": "Marksheet Configuration",
+    "action": "Create Marksheet Configuration",
+    "summary": "Create a marksheet configuration for a standard by selecting the applicable exams, configuring exam weightage, and defining the marksheet arrangement.",
+    "purpose": "Allows authorized users to create a reusable marksheet configuration that determines how the final examination marksheet is calculated and displayed for a selected standard.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage marksheet configurations.",
+        "The required standard must already exist.",
+        "The examinations to be included in the marksheet must already be created.",
+        "Assessment types should be available.",
+        "The academic year must be active.",
+        "A Teacher can create marksheet configurations only for the standards assigned to them.",
+        "A Class Teacher can create marksheet configurations only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Marksheet Configuration",
+            "description": "Navigate to the Exam Management module and open the Marksheet Configuration screen."
+        },
+        {
+            "step": 2,
+            "title": "Click Create",
+            "description": "Click the Create button to add a new marksheet configuration."
+        },
+        {
+            "step": 3,
+            "title": "Select Standard",
+            "description": "Choose the standard for which the marksheet configuration will be created."
+        },
+        {
+            "step": 4,
+            "title": "Enter Configuration Title",
+            "description": "Provide a unique and meaningful title for the marksheet configuration."
+        },
+        {
+            "step": 5,
+            "title": "Select Marks Calculated From",
+            "description": "Choose the assessment types such as Practical, Internal Marks, Main Exam, or Mark will not be counted in Final Exam."
+        },
+        {
+            "step": 6,
+            "title": "Configure Exam Weightage",
+            "description": "Enter the percentage contribution for each selected examination that will be used in the final marks calculation."
+        },
+        {
+            "step": 7,
+            "title": "Configure Marksheet Arrangement",
+            "description": "Review each subject, define the marksheet total, passing marks, applicable exam type, and remove subjects if required."
+        },
+        {
+            "step": 8,
+            "title": "Review Configuration",
+            "description": "Verify all configuration details before saving."
+        },
+        {
+            "step": 9,
+            "title": "Save Configuration",
+            "description": "Click Save or Submit to create the marksheet configuration."
+        }
+    ],
+    "validation": [
+        "A standard must be selected.",
+        "Configuration title is mandatory.",
+        "At least one assessment type must be selected.",
+        "At least one examination must be included.",
+        "Exam weightage values must be valid percentages.",
+        "Subject passing marks cannot exceed total marks.",
+        "Only authorized users can create marksheet configurations."
+    ],
+    "warnings": [
+        "Incorrect weightage percentages may affect final result calculations.",
+        "Verify the selected examinations before saving the configuration.",
+        "Review subject passing marks carefully.",
+        "Changes to the configuration may affect future marksheet generation.",
+        "Ensure the configuration follows the school's examination policy."
+    ],
+    "notes": [
+        "Each configuration is created for a specific standard.",
+        "Multiple examinations can contribute to the final marks.",
+        "Subjects can be arranged according to the school's marksheet requirements.",
+        "Unused subjects can be removed from the marksheet arrangement.",
+        "The saved configuration is used while generating final examination marksheets."
+    ],
+    "faq": [
+        {
+            "question": "What is Marksheet Configuration?",
+            "answer": "It defines how the final examination marksheet is calculated and displayed for a selected standard."
+        },
+        {
+            "question": "Who can create a marksheet configuration?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can create marksheet configurations."
+        },
+        {
+            "question": "Is selecting a standard mandatory?",
+            "answer": "Yes. Every marksheet configuration is created for a specific standard."
+        },
+        {
+            "question": "Why do I need to enter a configuration title?",
+            "answer": "The title uniquely identifies the marksheet configuration for future use."
+        },
+        {
+            "question": "What is 'Marks Calculated From'?",
+            "answer": "It specifies which assessment types contribute to the student's final examination marks."
+        },
+        {
+            "question": "Can I include multiple examinations in one configuration?",
+            "answer": "Yes. Multiple examinations can be included by assigning appropriate weightage percentages."
+        },
+        {
+            "question": "What is Exam Weightage?",
+            "answer": "Exam Weightage defines the percentage contribution of each examination towards the final result."
+        },
+        {
+            "question": "Can I remove subjects from the marksheet arrangement?",
+            "answer": "Yes. Subjects can be removed if they should not appear in the final marksheet."
+        },
+        {
+            "question": "Can I edit the marksheet configuration later?",
+            "answer": "Yes. Authorized users can modify the configuration if required."
+        },
+        {
+            "question": "What happens after the configuration is saved?",
+            "answer": "The configuration becomes available for generating final examination marksheets."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save the marksheet configuration.",
+            "solution": "Verify that all mandatory fields have been completed and all validation rules are satisfied."
+        },
+        {
+            "issue": "The required examination is not displayed.",
+            "solution": "Ensure the examination has already been created and is active."
+        },
+        {
+            "issue": "Exam weightage validation fails.",
+            "solution": "Verify that the entered percentage values are valid according to the configured rules."
+        },
+        {
+            "issue": "Subjects are not available in the arrangement section.",
+            "solution": "Confirm that subjects are assigned to the selected standard."
+        },
+        {
+            "issue": "The Save button is disabled.",
+            "solution": "Complete all mandatory fields including Standard, Configuration Title, assessment type selection, and examination weightage."
+        }
+    ],
+    "related_actions": [
+        "Configure Exam Weightage",
+        "Configure Marksheet Arrangement",
+        "Generate Final Exam Marksheet",
+        "Edit Marksheet Configuration",
+        "Delete Marksheet Configuration"
+    ]
+}

@@ -1,0 +1,123 @@
+{
+    "application": "WEB_APP",
+    "code": "saturday_status.calendar.display",
+    "module": "Saturday Status",
+    "feature": "Upcoming Schedules Calendar",
+    "action": "View Saturday Status Calendar Display",
+    "summary": "Highlight configured Saturday week-offs in Red on user calendars and upcoming schedules.",
+    "purpose": "Provides visual cues to students, teachers, and parents regarding non-working Saturdays, aligned with their assigned shift, slot, standard, and user type.",
+    "who_can_use": [
+        "Teacher",
+        "Student",
+        "Parent"
+    ],
+    "pre_conditions": [
+        "The Saturday Status configuration must be active.",
+        "The logged-in user must be assigned to the matching Shift, Shift Slot, Standard, and User Type."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Log in to Portal",
+            "description": "Log in as a Student, Parent, Teacher, or Staff member."
+        },
+        {
+            "step": 2,
+            "title": "Open Calendar or Upcoming Schedules",
+            "description": "Navigate to the Calendar or Upcoming Schedule section on the dashboard."
+        },
+        {
+            "step": 3,
+            "title": "Observe Highlighted Saturdays",
+            "description": "Review Saturday dates. Saturdays configured as Week Off are highlighted in Red."
+        }
+    ],
+    "validation": [
+        "Saturdays configured as Week Off must be displayed in Red.",
+        "Saturdays that are not configured as Week Off must appear as normal working days.",
+        "Only Saturday Week Offs applicable to the logged-in user's assigned parameters (Shift, Slot, Standard, User Type) are highlighted.",
+        "Change Impact Analysis Validation: Shift + Slot + User Type + Standard Combination duplicate checks must be enforced.",
+        "Change Impact Analysis Validation: Edit configurations must allow updating the Week Off Pattern only."
+    ],
+    "warnings": [
+        "Ensure user profile details (Shift, Slot, Standard) are updated correctly to ensure the correct Saturdays are highlighted.",
+        "Mismatches in profile configuration will display incorrect working days."
+    ],
+    "notes": [
+        "Example: If the 1st Saturday is configured as Week Off for Standard 12 - Teacher, then every 1st Saturday of the month is highlighted in Red in the Upcoming Schedule for teachers assigned to Standard 12.",
+        "Prevents duplicate configurations by restricting edits to the Week Off pattern only."
+    ],
+    "faq": [
+        {
+            "question": "Why are some Saturdays highlighted in Red?",
+            "answer": "Saturdays highlighted in Red are configured as Week Offs for your specific shift, slot, standard, and user type."
+        },
+        {
+            "question": "Who can see highlighted Saturdays?",
+            "answer": "All school users (students, parents, teachers, and staff) assigned to the corresponding shift/slot/standard."
+        },
+        {
+            "question": "What if a Saturday is not highlighted?",
+            "answer": "It means it is a normal working day for your assigned standard and user type."
+        },
+        {
+            "question": "Does this view display other school holidays?",
+            "answer": "Yes, but general holidays are managed under the Holiday/Calendar modules, while Saturday week-offs are managed separately under this module."
+        },
+        {
+            "question": "How does the system determine my Saturday schedule?",
+            "answer": "The system matches your logged-in profile (User Type, Standard, Shift, Slot) against configured Saturday Status records."
+        },
+        {
+            "question": "Can Parents view their child's Saturday status?",
+            "answer": "Yes. Parents see Saturday week-offs highlighted in Red in the child's Upcoming Schedule calendar."
+        },
+        {
+            "question": "Why is a working Saturday not appearing normal?",
+            "answer": "Check if a general holiday is scheduled on that date, which would also mark it off."
+        },
+        {
+            "question": "How are changes to Saturday Status reflected in the calendar?",
+            "answer": "Any updates to the Week Off Pattern (edited or deleted) are reflected in the Upcoming Schedule immediately."
+        },
+        {
+            "question": "Can I request changes to highlighted Saturdays?",
+            "answer": "Only administrators and authorized staff can edit the Saturday Status configuration rules."
+        },
+        {
+            "question": "Is the 5th Saturday off if I select 4th Week?",
+            "answer": "No. The 5th Saturday is only a week-off if the '5th Week' option is explicitly selected in the configuration."
+        },
+        {
+            "question": "Are teachers and students in the same standard always off together?",
+            "answer": "Not necessarily. Week-offs are configured by User Type, so a Saturday could be off for students but a working day for teachers."
+        },
+        {
+            "question": "Where is the Upcoming Schedule calendar located?",
+            "answer": "It is accessible directly from the student/teacher's school dashboard."
+        },
+        {
+            "question": "What happens if a user is assigned to multiple standards?",
+            "answer": "The system resolves and displays all week-offs applicable to the user's primary assigned schedules."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "A Saturday configured as week-off is not highlighted in Red.",
+            "solution": "Verify that your profile is assigned to the correct standard, shift, and slot. Refresh the calendar view."
+        },
+        {
+            "issue": "Saturdays are showing off for all standards instead of one.",
+            "solution": "Verify that the Saturday Status configuration was set up for specific standards rather than a global setup."
+        },
+        {
+            "issue": "Profile shift slot mismatch.",
+            "solution": "Contact your administrator to verify that your account's shift and slot assignments match the school schedule."
+        }
+    ],
+    "related_actions": [
+        "View Saturday Status",
+        "Create Saturday Status",
+        "Edit Saturday Status"
+    ]
+}

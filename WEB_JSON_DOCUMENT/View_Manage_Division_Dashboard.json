@@ -1,0 +1,179 @@
+{
+  "application": "WEB_APP",
+  "code": "division.dashboard.view",
+  "module": "Manage Division",
+  "feature": "Manage Division",
+  "action": "View Manage Division Dashboard",
+  "summary": "View the centralized dashboard that displays all configured divisions and provides quick access to division management actions.",
+  "purpose": "Allows authorized users to view all divisions configured for the institute, review key division information, switch between Shift Types, and access division management actions from a single dashboard.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to access the Manage Division module.",
+    "The Manage Division Dashboard must be available.",
+    "Division records should exist to display division information.",
+    "Shift Types should be configured in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "View Dashboard",
+      "description": "Review the list of configured divisions displayed on the dashboard."
+    },
+    {
+      "step": 3,
+      "title": "Review Division Information",
+      "description": "View Division Name, Standard, Shift Type, Slot, Assigned Subjects, Class Teacher, and available actions."
+    },
+    {
+      "step": 4,
+      "title": "Switch Shift Type",
+      "description": "Select a Shift Type such as Morning or Noon to display divisions belonging to that shift."
+    },
+    {
+      "step": 5,
+      "title": "Perform Required Action",
+      "description": "Use the available actions to create, edit, view, delete, or search divisions."
+    }
+  ],
+  "validation": [
+    "Only authorized users can access the Manage Division Dashboard.",
+    "Only divisions belonging to the selected Shift Type are displayed.",
+    "Division information should display the latest saved configuration.",
+    "Available actions should be displayed for each division."
+  ],
+  "warnings": [
+    "The displayed divisions depend on the selected Shift Type.",
+    "Only users with the required permissions can perform division management actions.",
+    "Dashboard information is read-only until an action is selected.",
+    "Verify the selected Shift Type before reviewing division information."
+  ],
+  "notes": [
+    "The dashboard provides a centralized view of all configured divisions.",
+    "Each division displays Division Name, Standard, Shift Type, Slot, Assigned Subjects, Class Teacher, and available actions.",
+    "Users can switch between available Shift Types such as Morning and Noon.",
+    "The dashboard provides quick access to Create, Edit, View, Delete, and Search actions."
+  ],
+  "faq": [
+    {
+      "question": "What is the Manage Division Dashboard?",
+      "answer": "It is a centralized page that displays all configured divisions and provides access to division management actions."
+    },
+    {
+      "question": "Who can access the Manage Division Dashboard?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can access the dashboard."
+    },
+    {
+      "question": "What information is displayed for each division?",
+      "answer": "Division Name, Standard, Shift Type, Slot, Assigned Subjects, Class Teacher, and available actions."
+    },
+    {
+      "question": "Can I create a division from the dashboard?",
+      "answer": "Yes. The dashboard provides access to the Create Division action."
+    },
+    {
+      "question": "Can I edit or delete a division from the dashboard?",
+      "answer": "Yes. Edit and Delete actions are available for each division based on user permissions."
+    },
+    {
+      "question": "Can I switch between Shift Types?",
+      "answer": "Yes. Users can switch between available Shift Types such as Morning and Noon."
+    },
+    {
+      "question": "Why are only some divisions displayed?",
+      "answer": "Only divisions belonging to the selected Shift Type are displayed."
+    },
+    {
+      "question": "Can I search for a division from the dashboard?",
+      "answer": "Yes. The dashboard includes a search option for locating divisions."
+    },
+    {
+      "question": "Does the dashboard display assigned subjects and class teachers?",
+      "answer": "Yes. Assigned Subjects and Class Teacher are displayed for each division."
+    },
+    {
+      "question": "Does viewing the dashboard modify any data?",
+      "answer": "No. The dashboard only displays division information until a management action is performed."
+    },
+    {
+      "question": "Can School Master Admin view the Manage Division Dashboard?",
+      "answer": "Yes. School Master Admin can view the Manage Division Dashboard."
+    },
+    {
+      "question": "Can Authorized Admin Staff view the Manage Division Dashboard?",
+      "answer": "Yes. Authorized Admin Staff can view the Manage Division Dashboard if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view the Manage Division Dashboard?",
+      "answer": "No. Teachers cannot view the Manage Division Dashboard."
+    },
+    {
+      "question": "Can Class Teacher view the Manage Division Dashboard?",
+      "answer": "No. Class Teachers cannot view the Manage Division Dashboard."
+    },
+    {
+      "question": "Can Student view the Manage Division Dashboard?",
+      "answer": "No. Students cannot view the Manage Division Dashboard."
+    },
+    {
+      "question": "Can Parent view the Manage Division Dashboard?",
+      "answer": "No. Parents cannot view the Manage Division Dashboard."
+    },
+    {
+      "question": "Can I view all configured Divisions on the Manage Division Dashboard?",
+      "answer": "Yes. The Manage Division Dashboard displays all configured Divisions for the selected Shift Type."
+    },
+    {
+      "question": "Can I switch between Shift Types on the Manage Division Dashboard?",
+      "answer": "Yes. You can switch between available Shift Types such as Morning and Noon."
+    },
+    {
+      "question": "Can I perform Division management actions from the Manage Division Dashboard?",
+      "answer": "Yes. You can access Create, Edit, View, Delete, and Search Division actions from the dashboard, subject to your permissions."
+    },
+    {
+      "question": "Can I view Assigned Subjects and Class Teacher information on the Manage Division Dashboard?",
+      "answer": "Yes. The dashboard displays the Assigned Subjects and Class Teacher for each Division."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No divisions are displayed.",
+      "solution": "Verify that divisions exist and that the appropriate Shift Type is selected."
+    },
+    {
+      "issue": "Dashboard information appears incorrect.",
+      "solution": "Refresh the dashboard to display the latest division configuration."
+    },
+    {
+      "issue": "Required actions are not available.",
+      "solution": "Verify that your account has the required permissions."
+    },
+    {
+      "issue": "Unable to switch Shift Types.",
+      "solution": "Ensure active Shift Types are configured in School Working Days & Time."
+    },
+    {
+      "issue": "Unable to access the dashboard.",
+      "solution": "Contact the system administrator to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

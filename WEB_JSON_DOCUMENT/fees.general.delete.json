@@ -1,0 +1,130 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.general.delete",
+    "module": "General Fees",
+    "feature": "Fee Structure Management",
+    "action": "Delete Fee Structure",
+    "summary": "Delete an existing general fee structure from the system.",
+    "purpose": "Allows administrators to remove fee structures that were created in error or are no longer applicable to the academic year, clearing optional links from Assign Service Fees.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage fees.",
+        "The fee structure to be deleted must exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Fee Structure",
+            "description": "Find the fee structure you want to delete from the General Fees list."
+        },
+        {
+            "step": 2,
+            "title": "Click Delete",
+            "description": "Click the Delete icon or button next to the selected fee structure details."
+        },
+        {
+            "step": 3,
+            "title": "Confirm Deletion",
+            "description": "Confirm the prompt to permanently delete the fee structure from the system."
+        }
+    ],
+    "validation": [
+        "The fee structure must exist.",
+        "The fee structure should not have active collections. Fees with recorded collections are restricted from deletion.",
+        "The user must have delete permissions."
+    ],
+    "warnings": [
+        "Deleting a fee structure is a permanent action.",
+        "Ensure no transactions are mapped to this fee structure before deleting to avoid data corruption.",
+        "Deleting a Non-Required fee structure will automatically remove it from the Assign Service Fees module."
+    ],
+    "notes": [
+        "If collection has started, you must first void transactions or de-link students before deleting the structure."
+    ],
+    "faq": [
+        {
+            "question": "Can I delete a fee structure?",
+            "answer": "Yes, but only if there are no active fee collections or transactions recorded under it."
+        },
+        {
+            "question": "Who can delete fee structures?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with delete permissions."
+        },
+        {
+            "question": "Can Students or Parents delete fee structures?",
+            "answer": "No. Students and Parents do not have administrative access."
+        },
+        {
+            "question": "What happens if I try to delete a fee structure with active collections?",
+            "answer": "The system will return a validation error and block the deletion to prevent ledger errors."
+        },
+        {
+            "question": "Is deletion permanent?",
+            "answer": "Yes. Once confirmed, the fee structure is permanently removed from the database."
+        },
+        {
+            "question": "What happens to mapped student balances when a fee is deleted?",
+            "answer": "If empty of collections and deleted, all outstanding balances for that fee are removed from student accounts."
+        },
+        {
+            "question": "Does deleting a fee notify parents?",
+            "answer": "No, but the bill disappears from their pending fees dashboard view."
+        },
+        {
+            "question": "Why is the delete button disabled?",
+            "answer": "Verify that your account has delete permission, and ensure no collections exist on this fee."
+        },
+        {
+            "question": "Can I restore a deleted fee structure?",
+            "answer": "No, deleted structures cannot be restored. They must be recreated."
+        },
+        {
+            "question": "How do I clear collections to delete a fee?",
+            "answer": "You must void or revert all recorded student payments associated with this fee structure first."
+        },
+        {
+            "question": "Is confirmation required before deletion?",
+            "answer": "Yes, the system prompts with a warning confirmation dialog."
+        },
+        {
+            "question": "Does this action delete the Fee Type itself?",
+            "answer": "No. It only deletes the structure for the standard. The Fee Type remains available in the Link Account Module."
+        },
+        {
+            "question": "Are class teachers allowed to delete fees?",
+            "answer": "Yes, if they have the correct permissions for the assigned standards."
+        },
+        {
+            "question": "What happens if I delete a fee structure during an active term?",
+            "answer": "If there are no collections, it is removed; otherwise, the system blocks the action."
+        },
+        {
+            "question": "What happens to optional service fees when deleted?",
+            "answer": "Deleting a Non-Required service fee removes it from the display list in the Assign Service Fees module immediately."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is greyed out.",
+            "solution": "Check if payments have already been collected for this fee. If so, revert collections before deleting."
+        },
+        {
+            "issue": "Access denied while deleting.",
+            "solution": "Contact the system administrator to verify your account's fee delete privileges."
+        },
+        {
+            "issue": "Fee still visible in Assign Service Fees after deletion.",
+            "solution": "Refresh the page or clear browser caches to sync the service fee allocation records."
+        }
+    ],
+    "related_actions": [
+        "Create Fee Structure",
+        "Edit Fee Structure",
+        "View Fee Structure"
+    ]
+}

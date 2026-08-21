@@ -1,0 +1,173 @@
+{
+    "application": "WEB_APP",
+    "code": "canteen_menu.menu.multi_date_assignment",
+    "module": "Canteen Menu",
+    "feature": "Menu Management",
+    "action": "Multi-Date Menu Assignment",
+    "summary": "Assign the same canteen menu to multiple working dates in a single action.",
+    "purpose": "Allows authorized school users to efficiently apply a common menu across multiple working days.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage canteen menus.",
+        "The user must have access to the Canteen Menu module.",
+        "Selected dates must be working days.",
+        "Menu items must be available before assignment."
+    ],
+    "assignment_rules": [
+        {
+            "condition": "Multiple Working Dates Selected",
+            "result": "Same menu is assigned to all selected dates."
+        },
+        {
+            "condition": "Single Working Date Selected",
+            "result": "Menu is assigned only to the selected date."
+        },
+        {
+            "condition": "Non-Working Date Selected",
+            "result": "Date cannot be included in menu assignment."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Canteen Menu Module",
+            "description": "Navigate to the Canteen Menu management section."
+        },
+        {
+            "step": 2,
+            "title": "Select Multiple Dates",
+            "description": "Choose multiple working dates from the calendar."
+        },
+        {
+            "step": 3,
+            "title": "Enter Common Menu",
+            "description": "Add menu items that will apply to all selected dates."
+        },
+        {
+            "step": 4,
+            "title": "Review Date Selection",
+            "description": "Verify all selected dates are valid working days."
+        },
+        {
+            "step": 5,
+            "title": "Save Multi-Date Menu",
+            "description": "Save the menu assignment for selected dates."
+        },
+        {
+            "step": 6,
+            "title": "Verify Calendar Update",
+            "description": "Confirm the same menu appears on all selected dates."
+        }
+    ],
+    "display_information": [
+        {
+            "field": "Selected Dates",
+            "description": "Displays all dates where the menu is assigned."
+        },
+        {
+            "field": "Menu Items",
+            "description": "Displays the common menu assigned to selected dates."
+        },
+        {
+            "field": "Calendar View",
+            "description": "Shows assigned menus on each selected working day."
+        }
+    ],
+    "validation": [
+        "At least one working date must be selected.",
+        "Multiple dates should support common menu assignment.",
+        "Non-working dates should not be selectable.",
+        "Menu should save successfully for all selected dates.",
+        "Assigned menus should display correctly on calendar."
+    ],
+    "warnings": [
+        "Applying a menu to multiple dates affects all selected dates.",
+        "Incorrect date selection may update unwanted working days.",
+        "Non-working days cannot receive menu assignments.",
+        "Students and parents cannot perform multi-date assignment."
+    ],
+    "notes": [
+        "Multi-Date Menu Assignment reduces manual menu creation effort.",
+        "The same menu can be assigned to multiple working days.",
+        "Authorized school users can manage multi-date assignments.",
+        "Updated menus are reflected on the monthly calendar.",
+        "Students and parents only view assigned menus."
+    ],
+    "faq": [
+        {
+            "question": "What is Multi-Date Menu Assignment?",
+            "answer": "It allows assigning one menu to multiple working dates at once."
+        },
+        {
+            "question": "Who can use multi-date assignment?",
+            "answer": "Authorized school users with menu management permission."
+        },
+        {
+            "question": "Can multiple dates be selected?",
+            "answer": "Yes. Multiple working dates can be selected."
+        },
+        {
+            "question": "Can holidays be selected?",
+            "answer": "No. Only working days support menu assignment."
+        },
+        {
+            "question": "Will the same menu appear on all selected dates?",
+            "answer": "Yes. The common menu is applied to all selected dates."
+        },
+        {
+            "question": "Can students assign menus?",
+            "answer": "No. Students have view-only access."
+        },
+        {
+            "question": "Can parents assign menus?",
+            "answer": "No. Parents have view-only access."
+        },
+        {
+            "question": "Can assigned dates be changed later?",
+            "answer": "Yes. Authorized users can edit menu dates."
+        },
+        {
+            "question": "Why can't I select a date?",
+            "answer": "Verify that the date is a working day."
+        },
+        {
+            "question": "Does multi-date assignment create separate menus?",
+            "answer": "The system assigns the same menu across selected dates."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Multiple dates cannot be selected.",
+            "solution": "Verify menu management permission and calendar availability."
+        },
+        {
+            "issue": "Menu is not applied to all selected dates.",
+            "solution": "Verify save completion and selected dates."
+        },
+        {
+            "issue": "Non-working dates are selectable.",
+            "solution": "Verify working day validation rules."
+        },
+        {
+            "issue": "Wrong dates received the menu.",
+            "solution": "Review selected dates before saving."
+        },
+        {
+            "issue": "Users cannot assign multi-date menus.",
+            "solution": "Verify user permissions."
+        }
+    ],
+    "related_actions": [
+        "Add Canteen Menu",
+        "Edit Canteen Menu",
+        "Update Multi-Date Menu",
+        "View Canteen Menu Calendar",
+        "View Working Day Menu",
+        "Student View Canteen Menu"
+    ]
+}

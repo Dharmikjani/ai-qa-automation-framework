@@ -1,0 +1,160 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.history.search",
+  "module": "Certificate Management",
+  "feature": "Certificate History",
+  "action": "Search Certificate History",
+  "summary": "Search previously generated certificates using keywords to quickly locate certificate records.",
+  "purpose": "Allows authorized users to efficiently locate generated certificate records without manually browsing the complete certificate history.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view Certificate History.",
+    "The Certificate Management module must be accessible.",
+    "Previously generated certificate records must exist.",
+    "The Certificate History page must be opened.",
+    "A School master Admin can search certificate history across the school.",
+    "An Authorized Admin Staff member can search certificate history according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate History",
+      "description": "Navigate to Certificate Management and open the Certificate History page."
+    },
+    {
+      "step": 2,
+      "title": "Locate Search Box",
+      "description": "Find the search field available above the certificate history list."
+    },
+    {
+      "step": 3,
+      "title": "Enter Search Keyword",
+      "description": "Enter the required keyword such as student information or certificate details."
+    },
+    {
+      "step": 4,
+      "title": "Review Search Results",
+      "description": "The system automatically displays matching certificate records."
+    },
+    {
+      "step": 5,
+      "title": "Open Required Certificate",
+      "description": "Select the required certificate record to view additional details or regenerate the certificate."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access Certificate History.",
+    "Search is performed only on available certificate history records.",
+    "Displayed search results should match the entered keyword.",
+    "Search results should display the latest certificate records."
+  ],
+  "warnings": [
+    "Search results depend on the entered keyword.",
+    "Certificates that do not match the search keyword will not appear.",
+    "Searching certificate history does not modify any certificate records.",
+    "Verify certificate details before opening or downloading certificates."
+  ],
+  "notes": [
+    "Search helps locate certificates quickly without browsing the complete history.",
+    "Only generated certificates stored in Certificate History are searchable.",
+    "Search results update automatically based on the entered keyword.",
+    "Search can be combined with available filters for more accurate results.",
+    "Searching certificate history is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Search Certificate History?",
+      "answer": "It allows users to quickly locate previously generated certificates using a search keyword."
+    },
+    {
+      "question": "Who can search Certificate History?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can search Certificate History."
+    },
+    {
+      "question": "Where is the search option available?",
+      "answer": "The search option is available on the Certificate History page."
+    },
+    {
+      "question": "Can I search previously generated certificates?",
+      "answer": "Yes. All generated certificates stored in Certificate History can be searched."
+    },
+    {
+      "question": "Does searching modify certificate records?",
+      "answer": "No. Searching is a read-only operation."
+    },
+    {
+      "question": "Can search be used together with filters?",
+      "answer": "Yes. Search and filters can be used together to narrow the results."
+    },
+    {
+      "question": "What happens after entering a search keyword?",
+      "answer": "The system automatically displays matching certificate records."
+    },
+    {
+      "question": "Why can't I find a certificate?",
+      "answer": "Verify the entered keyword and ensure that the certificate has been generated."
+    },
+    {
+      "question": "Can I open a certificate directly from the search results?",
+      "answer": "Yes. Matching certificates can be opened directly from the search results."
+    },
+    {
+      "question": "Can I regenerate a certificate after searching?",
+      "answer": "Yes. Generated certificates can be regenerated from Certificate History."
+    },
+    {
+      "question": "Can School Master Admin search all certificate records?",
+      "answer": "Yes. School Master Admin can search certificate records across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff search Certificate History?",
+      "answer": "Yes. Authorized Admin Staff can search certificate records according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers search Certificate History?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Does searching affect certificate generation?",
+      "answer": "No. Searching only helps locate previously generated certificates."
+    },
+    {
+      "question": "Can I search immediately after generating a certificate?",
+      "answer": "Yes. Newly generated certificates become searchable once they are saved in Certificate History."
+    },
+    {
+      "question": "What information can I search?",
+      "answer": "You can search available certificate records using the provided search functionality."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Search returns no results.",
+      "solution": "Verify the entered keyword and ensure matching certificate records exist."
+    },
+    {
+      "issue": "Unable to access Certificate History search.",
+      "solution": "Verify that your account has permission to access Certificate History."
+    },
+    {
+      "issue": "Recently generated certificate is not searchable.",
+      "solution": "Refresh Certificate History and verify that the certificate was generated successfully."
+    },
+    {
+      "issue": "Search results appear incorrect.",
+      "solution": "Clear the search keyword and perform the search again."
+    },
+    {
+      "issue": "Unable to open a certificate from search results.",
+      "solution": "Verify that the selected certificate record exists and refresh the page."
+    }
+  ],
+  "related_actions": [
+    "View Certificate History",
+    "Filter Certificate History",
+    "View Certificate Details",
+    "Open Generated Certificate",
+    "Generate Individual Certificate",
+    "Generate Bulk Certificates"
+  ]
+}

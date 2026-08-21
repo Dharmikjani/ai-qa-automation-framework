@@ -1,0 +1,134 @@
+{
+  "application": "WEB_APP",
+  "code": "staff_report.filter.reset",
+  "module": "Staff Report",
+  "feature": "Staff Report",
+  "action": "Reset Staff Report Filters",
+  "summary": "Clear all applied report filters and restore the default filter selections for generating a new staff report.",
+  "purpose": "Allows authorized users to quickly remove all selected report filters and return the Staff Report page to its default state, making it easier to generate a new report using different criteria.",
+  "who_can_use": ["School master Admin", "Authorized Staff"],
+  "pre_conditions": [
+    "The user must have permission to access Staff Reports.",
+    "The Staff Report page must be open.",
+    "One or more report filters should be applied before performing the reset operation."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Staff Report",
+      "description": "Navigate to the Reports section and open the Staff Report page."
+    },
+    {
+      "step": 2,
+      "title": "Review Applied Filters",
+      "description": "Verify the currently selected report filters."
+    },
+    {
+      "step": 3,
+      "title": "Click Reset",
+      "description": "Click the Reset button available on the Staff Report page."
+    },
+    {
+      "step": 4,
+      "title": "Restore Default Filters",
+      "description": "The system clears all selected filters and restores the default filter values."
+    },
+    {
+      "step": 5,
+      "title": "Generate New Report",
+      "description": "Apply new filters if required and click Generate Report to display updated staff records."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access Staff Reports.",
+    "The Reset option is available only on the Staff Report page.",
+    "All selected filters are cleared after clicking Reset.",
+    "Default filter values are restored successfully."
+  ],
+  "warnings": [
+    "Reset removes all currently selected report filters.",
+    "Any unsaved filter selections will be lost after resetting.",
+    "The report should be generated again after applying new filters.",
+    "Verify your new filter selections before generating another report."
+  ],
+  "notes": [
+    "Reset does not modify any staff records.",
+    "Only the filter selections are cleared.",
+    "The report returns to its default filtering state.",
+    "Users can immediately apply new filters after resetting."
+  ],
+  "faq": [
+    {
+      "question": "What is Reset Staff Report Filters?",
+      "answer": "It clears all selected report filters and restores the default filter values."
+    },
+    {
+      "question": "Who can reset report filters?",
+      "answer": "Users with permission to access Staff Reports can reset the report filters."
+    },
+    {
+      "question": "Will Reset delete any staff records?",
+      "answer": "No. Reset only clears the selected report filters."
+    },
+    {
+      "question": "What happens after clicking Reset?",
+      "answer": "All selected filters are cleared and the default filter values are restored."
+    },
+    {
+      "question": "Can I apply new filters after resetting?",
+      "answer": "Yes. You can immediately select new filters and generate another report."
+    },
+    {
+      "question": "Does Reset automatically regenerate the report?",
+      "answer": "No. You must click Generate Report after selecting new filters."
+    },
+    {
+      "question": "Will User Type also be reset?",
+      "answer": "Yes. All applied filters are restored to their default values."
+    },
+    {
+      "question": "Can I undo the Reset action?",
+      "answer": "No. After resetting, you must manually reselect the required filters."
+    },
+    {
+      "question": "Why should I use Reset?",
+      "answer": "Reset helps users quickly clear previous filter selections before generating another report."
+    },
+    {
+      "question": "Does Reset affect exported reports?",
+      "answer": "No. It only affects the current filter selections on the Staff Report page."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Filters are not cleared after clicking Reset.",
+      "solution": "Refresh the Staff Report page and try the Reset action again."
+    },
+    {
+      "issue": "Reset button is not visible.",
+      "solution": "Verify that you have permission to access the Staff Report module."
+    },
+    {
+      "issue": "Previous report is still displayed.",
+      "solution": "Apply new filters and click Generate Report to refresh the displayed data."
+    },
+    {
+      "issue": "Default filter values are not restored.",
+      "solution": "Reload the Staff Report page and perform the Reset operation again."
+    },
+    {
+      "issue": "Unable to reset report filters.",
+      "solution": "Verify that the Staff Report page is loaded correctly and that your account has the required permissions."
+    }
+  ],
+  "related_actions": [
+    "Generate Staff Report",
+    "View Staff Report",
+    "Filter Staff Report",
+    "Sort Staff Report",
+    "Export Staff Report",
+    "View User Type Information",
+    "View Staff Status Information",
+    "View Staff Report Details"
+  ]
+}

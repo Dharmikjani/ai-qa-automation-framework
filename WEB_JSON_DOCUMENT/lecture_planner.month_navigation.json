@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.month_navigation",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner",
+    "action": "Navigate Lecture Planner Month",
+    "summary": "Navigate between months in the Lecture Planner to view lecture planning data for different periods within the academic year.",
+    "purpose": "Allows users to move between previous and next months while reviewing lecture schedules, planned topics, completed topics, and curriculum progress over time.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The academic year must be configured and active.",
+        "The Lecture Planner data must be available for navigation.",
+        "Available months must fall within the Academic Year date range.",
+        "A Teacher can navigate lecture planner months only for the standards and subjects assigned to them.",
+        "A Class Teacher can navigate lecture planner months only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to view lecture planning information."
+        },
+        {
+            "step": 2,
+            "title": "Open Monthly View",
+            "description": "Switch to the monthly view where lecture planning data is displayed month-wise."
+        },
+        {
+            "step": 3,
+            "title": "Navigate Previous Month",
+            "description": "Click the Previous Month option to view lecture planner data for the earlier month."
+        },
+        {
+            "step": 4,
+            "title": "Navigate Next Month",
+            "description": "Click the Next Month option to view lecture planner data for the upcoming month."
+        },
+        {
+            "step": 5,
+            "title": "Review Monthly Lecture Data",
+            "description": "Review planned lectures, completed topics, and lecture progress for the selected month."
+        }
+    ],
+    "validation": [
+        "The selected month must be within the Academic Year date range.",
+        "Previous Month navigation should not display months before the academic year start date.",
+        "Next Month navigation should not display months after the academic year end date.",
+        "The user must have permission to access lecture planner data.",
+        "Displayed monthly data must match the selected month."
+    ],
+    "warnings": [
+        "Months outside the academic year range are not available for navigation.",
+        "Changing months only changes the displayed data and does not modify lecture records.",
+        "Available data depends on selected Standard, Division, Subject, and Teacher filters.",
+        "Users can only view month-wise data according to their assigned permissions."
+    ],
+    "notes": [
+        "The Lecture Planner supports month-wise lecture planning view.",
+        "Users can navigate using Previous Month and Next Month options.",
+        "Monthly navigation helps teachers and school staff monitor lecture progress.",
+        "Lecture planning data remains connected with topic completion and curriculum coverage tracking.",
+        "Teacher Logbook and Lecture Planner data can be used together to review daily teaching progress."
+    ],
+    "faq": [
+        {
+            "question": "What is Navigate Lecture Planner Month?",
+            "answer": "It allows users to move between months in the Lecture Planner to review lecture planning information."
+        },
+        {
+            "question": "How can I change the month in Lecture Planner?",
+            "answer": "Use the Previous Month and Next Month options available in the monthly view."
+        },
+        {
+            "question": "Can I view any month in the Lecture Planner?",
+            "answer": "No. Only months within the Academic Year date range are available."
+        },
+        {
+            "question": "Why can't I move to the previous month?",
+            "answer": "The selected month may already be the first month of the academic year."
+        },
+        {
+            "question": "Why can't I move to the next month?",
+            "answer": "The selected month may already be the last month of the academic year."
+        },
+        {
+            "question": "Does changing the month update lecture data?",
+            "answer": "No. Month navigation only changes the displayed lecture planning information."
+        },
+        {
+            "question": "What information can I see after changing the month?",
+            "answer": "Users can view lectures, planned topics, completed topics, and lecture progress for the selected month."
+        },
+        {
+            "question": "Can Teachers navigate all months?",
+            "answer": "Teachers can navigate months only for the lecture planning data they are authorized to access."
+        },
+        {
+            "question": "Can Class Teachers view monthly lecture planning?",
+            "answer": "Yes. Class Teachers can view monthly lecture planning according to their assigned divisions or batches."
+        },
+        {
+            "question": "Is monthly navigation connected with syllabus tracking?",
+            "answer": "Yes. Lecture planning progress and topic completion information contribute to syllabus and curriculum tracking."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Previous Month button is not working.",
+            "solution": "Verify that the current month is not the first month of the Academic Year."
+        },
+        {
+            "issue": "Next Month button is not working.",
+            "solution": "Verify that the current month is not beyond the Academic Year end date."
+        },
+        {
+            "issue": "No lecture data appears after changing the month.",
+            "solution": "Verify that lecture planning exists for the selected month and applied filters."
+        },
+        {
+            "issue": "Incorrect monthly data is displayed.",
+            "solution": "Review selected Standard, Division, Subject, and Teacher filters."
+        },
+        {
+            "issue": "Unable to access monthly navigation.",
+            "solution": "Verify that the user has permission to access the Lecture Planner module."
+        }
+    ],
+    "related_actions": [
+        "View Lecture Planner",
+        "Filter Lecture Planner",
+        "View Monthly Lecture Planner",
+        "View Lecture Schedule",
+        "View Lecture Content",
+        "View Topic Completion Tracking",
+        "View Syllabus Tracking",
+        "View Logbook"
+    ]
+}

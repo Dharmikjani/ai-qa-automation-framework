@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_collection.generate",
+    "module": "Fees Collection",
+    "feature": "Fees Collection List",
+    "action": "Generate Fee Collection",
+    "summary": "Generate fee collection records for students after cloning fee structures to the next academic year.",
+    "purpose": "Enables administrators to batch-initialize fee invoices and structures for the new academic year.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the required generation permission.",
+        "Student fee structures must have been successfully cloned to the target academic year."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Fees Collection List",
+            "description": "Navigate to the Fees Collection screen."
+        },
+        {
+            "step": 2,
+            "title": "Trigger Generation",
+            "description": "Click the 'Generate Fee Collection' button at the top header of the screen."
+        },
+        {
+            "step": 3,
+            "title": "Confirm and Execute",
+            "description": "Confirm the batch generation process. The system initializes fee collection records and outstanding invoices for all eligible cloned students."
+        }
+    ],
+    "validation": [
+        "Student fee structures must exist in the target academic year before collection records can be generated."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Collection module, verify dependent modules: User Management (Student Profile), Fees Configuration, Offers & Discounts, and Accounting / Ledger Invoices."
+    ],
+    "notes": [
+        "This action is typically performed once at the beginning of each new academic term or year.",
+        "The generation runs in the background and updates the student listing with active remaining balances once completed."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin generate fee collection?",
+            "answer": "Yes, School master Admin can generate fee collection."
+        },
+        {
+            "question": "Can Teacher generate fee collection?",
+            "answer": "No, Teacher cannot generate fee collection."
+        },
+        {
+            "question": "Can Class Teacher generate fee collection?",
+            "answer": "No, Class Teacher cannot generate fee collection."
+        },
+        {
+            "question": "Can Authorized Staff generate fee collection?",
+            "answer": "Yes, Authorized Staff with required permissions can generate fee collection."
+        },
+        {
+            "question": "Can Students generate fee collection?",
+            "answer": "No, Students cannot generate fee collection."
+        },
+        {
+            "question": "Can Parents generate fee collection?",
+            "answer": "No, Parents cannot generate fee collection."
+        },
+        {
+            "question": "What is the purpose of the 'Generate Fee Collection' option?",
+            "answer": "It is used to initialize fee collection records and outstanding invoices for students after their fee structures are cloned to the next academic year."
+        },
+        {
+            "question": "When should 'Generate Fee Collection' be triggered?",
+            "answer": "It should be triggered after cloning student fee structures to the next academic year to finalize billing setup."
+        },
+        {
+            "question": "What happens to student outstanding balances after generation?",
+            "answer": "Their total fees, remaining amounts, and installments are populated in the Fees Collection list."
+        },
+        {
+            "question": "Is this action done for each student individually?",
+            "answer": "No, the 'Generate Fee Collection' option initiates batch generation for all eligible students in the active academic year."
+        },
+        {
+            "question": "What happens if a student's fee structure was not cloned?",
+            "answer": "The system will skip that student. You must clone their structure first before collection records can be generated for them."
+        },
+        {
+            "question": "Can I revert the fee collection generation once triggered?",
+            "answer": "Reverting requires database adjustment or clearing transactions. Ensure the cloned structures are correct before generating."
+        },
+        {
+            "question": "Does generating fee collection notify parents immediately?",
+            "answer": "Depending on configuration, notifications or emails about new term fees might be sent out automatically upon record generation."
+        },
+        {
+            "question": "What changes must be verified in User Management if Fees Collection is modified?",
+            "answer": "Verify Standard, Division, GR Number, Roll Number, and Parent details in the Student Profile."
+        },
+        {
+            "question": "What changes must be verified in Fees Configuration if Fees Collection is modified?",
+            "answer": "Verify Payment Methods, Late Fee calculations, and Deposit Bank Accounts."
+        },
+        {
+            "question": "What changes must be verified in Offers & Discounts if Fees Collection is modified?",
+            "answer": "Verify applied Offers, Discounts, and fee calculations."
+        },
+        {
+            "question": "What changes must be verified in Accounting/Ledger Invoices if Fees Collection is modified?",
+            "answer": "Verify payment entries, ledger updates, and invoice generation."
+        },
+        {
+            "question": "Where is the 'Generate Fee Collection' button located?",
+            "answer": "It is located as an action button on the top-right header of the Fees Collection List screen."
+        },
+        {
+            "question": "Does generating fee collection apply discounts automatically?",
+            "answer": "Any active discounts or offers configured for automatic application to specific standards or fee types will be processed during generation."
+        },
+        {
+            "question": "How long does batch generation take?",
+            "answer": "It depends on the number of students; a progress indicator or refresh message will appear when processing is completed."
+        },
+        {
+            "question": "What should I do if the generation fails?",
+            "answer": "Verify that the target academic year is set up correctly and that all fee configurations have linked deposit bank accounts."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Generate Fee Collection option is not visible.",
+            "solution": "Ensure that your administrative role has the required batch generation permissions enabled."
+        },
+        {
+            "issue": "Generation completed but student remaining balances show zero.",
+            "solution": "Verify that the fee structures were correctly cloned and contain non-zero fee heads for the target academic year."
+        }
+    ],
+    "related_actions": [
+        "View Fees Collection List",
+        "Collect Payments"
+    ]
+}

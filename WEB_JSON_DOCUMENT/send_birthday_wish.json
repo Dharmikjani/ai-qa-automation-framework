@@ -1,0 +1,125 @@
+{
+    "application": "WEB_APP",
+    "code": "birthday_list.send_wish",
+    "module": "Birthday List",
+    "feature": "Birthday Wishes",
+    "action": "Send Birthday Wish",
+    "summary": "Send a predefined birthday wish to a user whose birthday is today, update the status, and record the sent time.",
+    "purpose": "Allows administrators and staff to send birthday wishes directly from the portal, triggering notifications on the recipient's profile.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The target user's birthday must match the current date.",
+        "The wish must not have been already sent to this user today."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate Today's Birthdays",
+            "description": "Browse the Birthday List to find users whose birthday is today. Look for the active 'Send Wish' button."
+        },
+        {
+            "step": 2,
+            "title": "Click Send Wish",
+            "description": "Click the 'Send Wish' button to prepare the predefined message: 'Wishing you a very Happy Birthday!'."
+        },
+        {
+            "step": 3,
+            "title": "Confirm and Dispatch",
+            "description": "Submit the request. The system sends the wish, updates the status to 'Sent', and records the sent timestamp."
+        }
+    ],
+    "validation": [
+        "The 'Send Wish' action is only allowed if the user's birthday is the current date.",
+        "The system must prevent sending a duplicate wish to the same user on the same day."
+    ],
+    "warnings": [
+        "Once a birthday wish is sent, the action cannot be undone or resent."
+    ],
+    "notes": [
+        "The sent date and time are displayed on the screen after the wish is successfully sent."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin send birthday wishes?",
+            "answer": "Yes, School master Admin can send birthday wishes."
+        },
+        {
+            "question": "Can Teacher send birthday wishes?",
+            "answer": "Yes, Teacher can send birthday wishes."
+        },
+        {
+            "question": "Can Class Teacher send birthday wishes?",
+            "answer": "Yes, Class Teacher can send birthday wishes."
+        },
+        {
+            "question": "Can Authorized Staff send birthday wishes?",
+            "answer": "Yes, Authorized Staff can send birthday wishes."
+        },
+        {
+            "question": "Can Students send birthday wishes?",
+            "answer": "No, Students cannot send birthday wishes."
+        },
+        {
+            "question": "Can Parents send birthday wishes?",
+            "answer": "No, Parents cannot send birthday wishes."
+        },
+        {
+            "question": "What is the content of the predefined birthday message?",
+            "answer": "The predefined message is: 'Wishing you a very Happy Birthday!'."
+        },
+        {
+            "question": "Can I edit the birthday message before sending it?",
+            "answer": "No, the birthday wish uses a predefined system template and cannot be customized on the screen."
+        },
+        {
+            "question": "Can I send a birthday wish to a user whose birthday is tomorrow?",
+            "answer": "No, the option to send birthday wishes is only enabled if the user's birthday matches the current date."
+        },
+        {
+            "question": "Can the same birthday wish be sent multiple times?",
+            "answer": "No, the same wish cannot be sent again. Once sent, the button is disabled and replaced by the sent date and time."
+        },
+        {
+            "question": "How will the student know they received a birthday wish?",
+            "answer": "A notification is instantly sent to the Student Profile / App once the wish is dispatched."
+        },
+        {
+            "question": "Does a teacher receive a notification if wished?",
+            "answer": "Yes, a notification is sent to the Teacher Profile / App when they receive a wish."
+        },
+        {
+            "question": "What happens on the screen after I send a wish?",
+            "answer": "The 'Send Wish' button is disabled, the status updates, and the sent date and time are displayed."
+        },
+        {
+            "question": "If a wish has not been sent, what will the user see?",
+            "answer": "The user will see the active option/button to send the birthday wish next to the recipient's details."
+        },
+        {
+            "question": "Is it possible to automate sending these birthday wishes?",
+            "answer": "Currently, wishes must be sent manually by clicking the button on the Birthday List screen."
+        },
+        {
+            "question": "Where does the notification appear for the recipient?",
+            "answer": "The notification appears in their respective profile portal page or mobile app notification feed."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "'Send Wish' button is disabled on today's birthday.",
+            "solution": "Check the sent status; if a wish was already sent by another administrator earlier today, the button will be disabled."
+        },
+        {
+            "issue": "Recipient reports they did not receive the notification.",
+            "solution": "Ensure they are logged into their correct profile (Student or Teacher) and that their device notification settings are enabled."
+        }
+    ],
+    "related_actions": [
+        "View Birthday List"
+    ]
+}

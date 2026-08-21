@@ -1,0 +1,131 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.pdc.manage",
+    "module": "PDC Cheque",
+    "feature": "Manage PDC",
+    "action": "Manage Post Dated Cheques",
+    "summary": "Record, track, and manage post-dated cheques received from students or parents.",
+    "purpose": "To accurately track post-dated cheques until they are deposited and cleared, ensuring smooth fee collection.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "PDC Configuration must be set up with defined installments.",
+        "The student must have pending fees linked to the PDC installments."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Receive PDC",
+            "description": "Collect the post-dated cheque from the parent or student."
+        },
+        {
+            "step": 2,
+            "title": "Enter Cheque Details",
+            "description": "Enter the Cheque Number, Bank Name, Amount, and the Cheque Date into the system."
+        },
+        {
+            "step": 3,
+            "title": "Link to Installment",
+            "description": "Assign the cheque to the corresponding fee installment based on the PDC Configuration."
+        },
+        {
+            "step": 4,
+            "title": "Track Status",
+            "description": "Update the status of the cheque over time (e.g., Pending, Deposited, Cleared, or Bounced)."
+        },
+        {
+            "step": 5,
+            "title": "Process Payment",
+            "description": "Once cleared, the system will update the student's fee ledger and generate a receipt."
+        }
+    ],
+    "validation": [
+        "The cheque date must not be a past date when initially recording a PDC.",
+        "Cheque number and bank details are mandatory."
+    ],
+    "warnings": [
+        "Ensure the cheque amount matches the installment amount.",
+        "If a cheque bounces, the fee remains unpaid and penalties may apply."
+    ],
+    "notes": [
+        "You can view all upcoming and pending cheques in the PDC dashboard to know which ones need to be deposited."
+    ],
+    "faq": [
+        {
+            "question": "What is the PDC Cheque module for?",
+            "answer": "It is used to record and track post-dated cheques given by parents for future fee installments."
+        },
+        {
+            "question": "Do I need to configure anything first?",
+            "answer": "Yes, you should set up the installment structures in the PDC Configuration module first."
+        },
+        {
+            "question": "What details do I need to record a PDC?",
+            "answer": "You need the cheque number, bank name, amount, date on the cheque, and the installment it covers."
+        },
+        {
+            "question": "Can I track whether a cheque has cleared?",
+            "answer": "Yes, you can update the cheque status to Pending, Deposited, Cleared, or Bounced."
+        },
+        {
+            "question": "What happens when a cheque is marked as cleared?",
+            "answer": "The fee is officially marked as paid and a receipt is generated for the student."
+        },
+        {
+            "question": "What happens if a cheque bounces?",
+            "answer": "You mark it as Bounced, the fee remains unpaid, and you may need to collect a penalty or new payment."
+        },
+        {
+            "question": "Can I see a list of cheques that need to be deposited this week?",
+            "answer": "Yes, the system provides a dashboard to filter and view upcoming PDCs by their cheque date."
+        },
+        {
+            "question": "Can a parent submit multiple cheques at once?",
+            "answer": "Yes, you can record multiple cheques and assign each one to its respective future installment."
+        },
+        {
+            "question": "Is the student's ledger updated immediately when I enter the PDC?",
+            "answer": "No, it is only marked as paid when the cheque status is updated to Cleared."
+        },
+        {
+            "question": "Can I delete a PDC entry if I made a mistake?",
+            "answer": "Yes, as long as it has not been marked as Cleared or deposited, you can usually edit or delete the entry."
+        },
+        {
+            "question": "I am a Student. Can I manage post dated cheques?",
+            "answer": "No, Students do not have access to manage post dated cheques."
+        },
+        {
+            "question": "I am a Parent. Can I manage post dated cheques?",
+            "answer": "No, Parents do not have access to manage post dated cheques."
+        },
+        {
+            "question": "I am a Teacher. Can I manage post dated cheques?",
+            "answer": "No, Teachers do not have access to manage post dated cheques."
+        },
+        {
+            "question": "I am a Class teacher. Can I manage post dated cheques?",
+            "answer": "No, Class teachers do not have access to manage post dated cheques."
+        },
+        {
+            "question": "I am a School master Admin. Can I manage post dated cheques?",
+            "answer": "Yes, School master Admins have access to manage post dated cheques."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I manage post dated cheques?",
+            "answer": "Yes, Authorized Admin Staffs have access to manage post dated cheques."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I cannot enter a past date for a new PDC.",
+            "solution": "Post-dated cheques must have a future date. If the date is today or past, process it as a regular cheque payment instead of a PDC."
+        }
+    ],
+    "related_actions": [
+        "PDC Configuration",
+        "Fee Collection"
+    ]
+}

@@ -1,0 +1,112 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.adjustment.manage",
+    "module": "Fees Adjustment",
+    "feature": "Manage Fees Adjustment",
+    "action": "Manage Credit and Remaining Amount",
+    "summary": "Manage Credit Amount and Remaining Amount for enrolled students.",
+    "purpose": "To accurately track advance payments, fee balances, or outstanding dues, which are reflected during fee collection.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "The student must be enrolled."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Search/Filter Students",
+            "description": "Locate students by searching by Student Name or filtering by Standard or Division (Batch)."
+        },
+        {
+            "step": 2,
+            "title": "Select Student",
+            "description": "Select the student from the enrolled students list."
+        },
+        {
+            "step": 3,
+            "title": "Add Credit Amount",
+            "description": "Enter the amount available in the student's account to be adjusted against future fee payments."
+        },
+        {
+            "step": 4,
+            "title": "Add Remaining Amount",
+            "description": "Enter the outstanding fee balance that remains to be collected from the student."
+        },
+        {
+            "step": 5,
+            "title": "Save Changes",
+            "description": "Save the changes to apply to the student's fee adjustment records."
+        }
+    ],
+    "validation": [
+        "Only enrolled students are displayed in the Fees Adjustment list."
+    ],
+    "warnings": [
+        "Changes impact the Fees Collection module."
+    ],
+    "notes": [
+        "Credit Amount and Remaining Amount are maintained separately for each student.",
+        "All saved adjustments are linked to the student's fee records.",
+        "Any additions made in this module are immediately available in the Fees Collection module."
+    ],
+    "faq": [
+        {
+            "question": "What is the Fees Adjustment module for?",
+            "answer": "It allows the School to manage Credit Amount and Remaining Amount for enrolled students."
+        },
+        {
+            "question": "What is the Credit Amount?",
+            "answer": "It represents the amount available in the student's account that can be adjusted against future fee payments."
+        },
+        {
+            "question": "What is the Remaining Amount?",
+            "answer": "It represents the outstanding fee balance that remains to be collected from the student."
+        },
+        {
+            "question": "How do I add remaining amount?",
+            "answer": "Simply enter the amount the student still needs to pay for their fees."
+        },
+        {
+            "question": "How do I add credit amount?",
+            "answer": "Simply enter the amount available to be adjusted against future fee payments."
+        },
+        {
+            "question": "Can I search for a specific student?",
+            "answer": "Yes, you can search students by Name or filter by Standard and Division (Batch)."
+        },
+        {
+            "question": "Are additions reflected immediately?",
+            "answer": "Yes, any additions made in this module are immediately available in the Fees Collection module."
+        },
+        {
+            "question": "I am a Student. Can I manage fees adjustment?",
+            "answer": "No, Students do not have access to manage fees adjustment."
+        },
+        {
+            "question": "I am a Parent. Can I manage fees adjustment?",
+            "answer": "No, Parents do not have access to manage fees adjustment."
+        },
+        {
+            "question": "I am a Teacher. Can I manage fees adjustment?",
+            "answer": "No, Teachers do not have access to manage fees adjustment."
+        },
+        {
+            "question": "I am a Class teacher. Can I manage fees adjustment?",
+            "answer": "No, Class teachers do not have access to manage fees adjustment."
+        },
+        {
+            "question": "I am a School master Admin. Can I manage fees adjustment?",
+            "answer": "Yes, School master Admins have access to manage fees adjustment."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I manage fees adjustment?",
+            "answer": "Yes, Authorized Admin Staffs have access to manage fees adjustment."
+        }
+    ],
+    "troubleshooting": [],
+    "related_actions": [
+        "Fees Collection"
+    ]
+}

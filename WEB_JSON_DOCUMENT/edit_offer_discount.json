@@ -1,0 +1,146 @@
+{
+    "application": "WEB_APP",
+    "code": "offer_discount.edit",
+    "module": "Offer & Discount Management",
+    "feature": "Edit Offer & Discount",
+    "action": "Edit Offer / Discount",
+    "summary": "Edit and modify the configuration rules, eligibility, category, values, and assigners of an existing offer or discount.",
+    "purpose": "Enables administrators and authorized staff to update active campaigns and modify constraints based on school requirements.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the UPDATE_OFFER permission.",
+        "The target offer or discount configuration must already exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Offer to Edit",
+            "description": "Locate the target offer from the listing page and click the Edit button."
+        },
+        {
+            "step": 2,
+            "title": "Modify Fields",
+            "description": "Update configurable fields including Offer Category, Title, Description, Discount Value, limits, dates, and assigner roles."
+        },
+        {
+            "step": 3,
+            "title": "Save Changes",
+            "description": "Click Save. The updated rules are saved and immediately reflected in the system."
+        }
+    ],
+    "validation": [
+        "Title is required.",
+        "Discount Value must be a positive number.",
+        "End Date must be greater than or equal to Start Date.",
+        "Applicability rules must contain at least one Standard or Fee Type."
+    ],
+    "warnings": [
+        "Modifying values (such as discount percentages) will immediately affect student fee collections that have not been finalized."
+    ],
+    "notes": [
+        "Updating applicability rules will dynamically adjust who qualifies for the discount on subsequent invoices."
+    ],
+    "change_impact_analysis": {
+        "fees_collection": "If changes are made to the Offers & Discount module, verify the Fees Collection module on the school side to ensure the correct offers and discounts are processed during student fee payment."
+    },
+    "faq": [
+        {
+            "question": "Can School master Admin edit existing offers?",
+            "answer": "Yes, School master Admin can edit existing offers."
+        },
+        {
+            "question": "Can Teacher edit existing offers?",
+            "answer": "No, Teacher cannot edit existing offers."
+        },
+        {
+            "question": "Can Class Teacher edit existing offers?",
+            "answer": "No, Class Teacher cannot edit existing offers."
+        },
+        {
+            "question": "Can Authorized Staff edit existing offers?",
+            "answer": "Yes, Authorized Staff with the UPDATE_OFFER permission can edit existing offers."
+        },
+        {
+            "question": "Can Students edit existing offers?",
+            "answer": "No, Students cannot edit existing offers."
+        },
+        {
+            "question": "Can Parents edit existing offers?",
+            "answer": "No, Parents cannot edit existing offers."
+        },
+        {
+            "question": "Which fields can be edited in an offer?",
+            "answer": "You can edit the Offer Category, Title, Description, Discount Value, Maximum Discount Limit, Minimum Fee Requirement, Start & End Dates, Need Approval checkbox, Applicability Rules, User Claim Limit, and Assigner Roles."
+        },
+        {
+            "question": "What happens if I change the discount value of an active offer?",
+            "answer": "The updated value will be applied to all new and pending fee collections. Finalized/paid invoices will not be affected."
+        },
+        {
+            "question": "Can I edit an offer that has expired?",
+            "answer": "Yes, you can edit an expired offer, for instance, by extending its End Date to make it active again."
+        },
+        {
+            "question": "Can I change the category of an offer during edit?",
+            "answer": "Yes, the Offer Category dropdown is editable, allowing you to move it between Schemes, Exemptions, and Concessions."
+        },
+        {
+            "question": "What happens to students who already claimed the offer if I edit its rules?",
+            "answer": "Students who have already completed their payments with the discount are unaffected, but those with pending invoices may see their discount updated according to the new rules."
+        },
+        {
+            "question": "Can I change the applicability rules to standard-wise?",
+            "answer": "Yes, you can select or modify the standards listed under the Standard Wise multi-select dropdown."
+        },
+        {
+            "question": "Can I edit the 'Who can Assign' field?",
+            "answer": "Yes, you can add or remove administrative roles authorized to manually assign the offer."
+        },
+        {
+            "question": "Is it possible to edit the maximum discount limit?",
+            "answer": "Yes, you can adjust the Maximum Discount Limit field to cap the discount at a different value."
+        },
+        {
+            "question": "Can I update the 'Need Approval' flag after the offer is active?",
+            "answer": "Yes, checking or unchecking the Need Approval checkbox will alter the approval workflow for subsequent claims."
+        },
+        {
+            "question": "How do I save the edited offer?",
+            "answer": "Click the Save or Update button at the bottom of the form to commit your changes."
+        },
+        {
+            "question": "Will editing an offer automatically change its active/inactive status?",
+            "answer": "No, editing parameters does not toggle the status. The status toggle switch must be clicked separately."
+        },
+        {
+            "question": "What happens if I change the Start Date to a future date?",
+            "answer": "The offer will be temporarily hidden from the active listing until that future start date is reached."
+        },
+        {
+            "question": "Can I edit the offer type from Percentage to a fixed amount?",
+            "answer": "Currently, the Offer Type is pre-selected as Percentage, so edits are restricted to modifying the percentage value itself."
+        },
+        {
+            "question": "What should be checked in Fees Collection after editing an offer?",
+            "answer": "Check that the new rules and discount values are properly calculated on the student checkout and billing pages."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save changes, receiving a validation error on dates.",
+            "solution": "Check that the End Date is not set earlier than the Start Date."
+        },
+        {
+            "issue": "Changes are not reflecting in Fees Collection.",
+            "solution": "Verify that the modified offer is toggled to Active, and that its date range is currently valid."
+        }
+    ],
+    "related_actions": [
+        "View Offer & Discount List",
+        "Create New Offer / Discount",
+        "Toggle Offer Status"
+    ]
+}

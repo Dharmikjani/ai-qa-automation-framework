@@ -1,0 +1,156 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.rename_folder",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "Rename Institute Storage Folder",
+    "summary": "Update the name of an existing folder inside School/Institute Storage.",
+    "purpose": "Allows authorized users to rename institute storage folders to maintain better organization and manage shared files efficiently according to assigned permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have Rename Folder permission in Institute Storage.",
+        "The selected folder must exist inside an accessible institute storage area.",
+        "Institute Storage access must be granted to the user.",
+        "The new folder name must be provided.",
+        "A Teacher can rename folders only inside assigned institute storage areas.",
+        "Authorized Staff can rename folders only inside assigned institute storage areas.",
+        "School master Admin can rename folders across institute storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area based on assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Select Folder",
+            "description": "Select the institute storage folder that needs to be renamed."
+        },
+        {
+            "step": 4,
+            "title": "Choose Rename Option",
+            "description": "Select the Rename action from available folder actions."
+        },
+        {
+            "step": 5,
+            "title": "Enter New Folder Name",
+            "description": "Provide the updated name for the selected folder."
+        },
+        {
+            "step": 6,
+            "title": "Submit Rename Request",
+            "description": "Save the changes to update the folder name."
+        },
+        {
+            "step": 7,
+            "title": "Verify Updated Folder Name",
+            "description": "The updated folder name is reflected in the institute storage structure."
+        }
+    ],
+    "validation": [
+        "The user must have Rename Folder permission.",
+        "The selected folder must exist.",
+        "The folder must belong to an accessible institute storage area.",
+        "The new folder name is required.",
+        "The updated folder name must follow system naming rules.",
+        "Rename action must follow storage permission rules."
+    ],
+    "warnings": [
+        "Renaming a folder changes only the folder name and does not modify its contents.",
+        "Updated folder names are visible to users who have access to that storage area.",
+        "Users should verify the selected folder before renaming.",
+        "Renaming a folder does not provide additional access permissions."
+    ],
+    "notes": [
+        "Institute Storage folders are shared organizational folders managed through permissions.",
+        "Folder contents remain unchanged after renaming.",
+        "Teachers and Authorized Staff can rename only permitted institute storage folders.",
+        "School Admin can rename folders according to full storage control permissions.",
+        "Folder rename action does not affect file ownership.",
+        "Teacher Personal Storage and Institute Storage operate independently."
+    ],
+    "faq": [
+        {
+            "question": "What is Rename Institute Storage Folder?",
+            "answer": "It allows authorized users to update the name of an existing folder inside School/Institute Storage."
+        },
+        {
+            "question": "Who can rename institute storage folders?",
+            "answer": "School Admin, Teachers, and Authorized Staff can rename folders if required permissions are assigned."
+        },
+        {
+            "question": "Can every teacher rename institute folders?",
+            "answer": "No. Teachers can rename only folders inside assigned institute storage areas."
+        },
+        {
+            "question": "Can Authorized Staff rename folders?",
+            "answer": "Yes, if Rename Folder permission is granted for that storage area."
+        },
+        {
+            "question": "Does renaming a folder delete files?",
+            "answer": "No. Renaming only updates the folder name and keeps all contents unchanged."
+        },
+        {
+            "question": "Who can see the updated folder name?",
+            "answer": "Users who have access to that institute storage area can see the updated folder name."
+        },
+        {
+            "question": "Can School Admin rename any institute folder?",
+            "answer": "Yes. School Admin can rename folders according to full storage permissions."
+        },
+        {
+            "question": "Does rename change folder permissions?",
+            "answer": "No. Rename changes only the folder name and does not modify access permissions."
+        },
+        {
+            "question": "Can users rename folders without permission?",
+            "answer": "No. Rename action is available only for users with required permissions."
+        },
+        {
+            "question": "Why can't I rename an institute folder?",
+            "answer": "Verify storage access, folder permission, and selected folder availability."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Rename option is not visible.",
+            "solution": "Verify that the user has Rename Folder permission in Institute Storage."
+        },
+        {
+            "issue": "Folder name cannot be updated.",
+            "solution": "Verify that the new folder name follows system naming rules."
+        },
+        {
+            "issue": "Updated folder name is not displayed.",
+            "solution": "Refresh the storage view and verify rename completion."
+        },
+        {
+            "issue": "Teacher cannot rename institute folder.",
+            "solution": "Verify that Rename Folder permission is assigned for the storage area."
+        },
+        {
+            "issue": "Authorized Staff cannot rename folder.",
+            "solution": "Verify assigned institute storage permissions."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Create Institute Storage Folder",
+        "Upload Institute Storage File",
+        "Move Folder",
+        "Delete Folder",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control"
+    ]
+}

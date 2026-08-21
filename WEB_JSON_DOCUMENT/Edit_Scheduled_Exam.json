@@ -1,0 +1,155 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.timetable.edit_subject_schedule",
+    "module": "Exam Management",
+    "feature": "Exam Timetable",
+    "action": "Edit Scheduled Exam",
+    "summary": "Modify the schedule of an existing subject examination by updating its exam date, time, or other timetable details.",
+    "purpose": "Allows authorized users to update scheduled examination details when timetable changes are required due to academic planning, administrative decisions, or unforeseen circumstances.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit the exam timetable.",
+        "The examination must already exist.",
+        "The subject must already be scheduled in the timetable.",
+        "The examination should be eligible for modification according to the system rules.",
+        "A Teacher can edit scheduled exams only for the standards assigned to them.",
+        "A Class teacher can edit scheduled exams only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Timetable",
+            "description": "Navigate to the Exam Management module and open the Exam Timetable screen."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Choose the examination that contains the scheduled subject you want to modify."
+        },
+        {
+            "step": 3,
+            "title": "Locate the Scheduled Subject",
+            "description": "Find the subject in the timetable whose schedule needs to be updated."
+        },
+        {
+            "step": 4,
+            "title": "Click Edit",
+            "description": "Click the Edit icon available for the selected scheduled subject."
+        },
+        {
+            "step": 5,
+            "title": "Update Schedule Details",
+            "description": "Modify the required details such as examination date, start time, end time, or other editable information."
+        },
+        {
+            "step": 6,
+            "title": "Review the Changes",
+            "description": "Verify that the updated schedule is accurate and does not conflict with other examinations."
+        },
+        {
+            "step": 7,
+            "title": "Save Changes",
+            "description": "Click Update or Save to apply the modified examination schedule."
+        }
+    ],
+    "validation": [
+        "The scheduled subject must exist before it can be edited.",
+        "Exam date is required.",
+        "Start time and end time are mandatory.",
+        "End time must be later than the start time.",
+        "Updated timings should not violate timetable validation rules.",
+        "The user must have permission to edit the examination timetable."
+    ],
+    "warnings": [
+        "Updating the examination schedule may affect students, teachers, classrooms, and invigilators.",
+        "Verify that the updated schedule does not overlap with other examinations.",
+        "Changing examination dates after publishing the timetable should be communicated to all affected users.",
+        "Incorrect schedule changes may impact result processing and examination planning.",
+        "Review all timetable changes carefully before saving."
+    ],
+    "notes": [
+        "Only editable schedule details can be modified.",
+        "Changes become effective immediately after saving.",
+        "Preparatory leave may need to be updated if examination dates change.",
+        "The updated schedule is reflected in the Exam Timetable.",
+        "User permissions determine whether editing is allowed."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Scheduled Exam?",
+            "answer": "It allows authorized users to modify the schedule of an existing subject examination."
+        },
+        {
+            "question": "Who can edit a scheduled examination?",
+            "answer": "Users with Exam Timetable management permissions can edit scheduled examinations."
+        },
+        {
+            "question": "What details can be updated?",
+            "answer": "Users can update examination date, start time, end time, and other editable timetable information."
+        },
+        {
+            "question": "Can I change the examination date?",
+            "answer": "Yes. The examination date can be modified if editing is permitted by the system."
+        },
+        {
+            "question": "Can I change the examination time?",
+            "answer": "Yes. Start time and end time can be updated while editing the schedule."
+        },
+        {
+            "question": "Will the updated timetable be visible immediately?",
+            "answer": "Yes. Once the changes are saved successfully, the updated timetable is displayed."
+        },
+        {
+            "question": "Can I edit multiple scheduled subjects?",
+            "answer": "Yes. Each scheduled subject can be edited individually, provided it is eligible for modification."
+        },
+        {
+            "question": "Will editing affect preparatory leave?",
+            "answer": "If examination dates change, preparatory leave may need to be reviewed or updated separately."
+        },
+        {
+            "question": "Can I edit a timetable without permission?",
+            "answer": "No. Only users with the required permissions can modify examination schedules."
+        },
+        {
+            "question": "What should I verify before saving the updated timetable?",
+            "answer": "Ensure the examination date, timings, and schedule do not conflict with other examinations and that all updated information is correct."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Edit button is not available.",
+            "solution": "Verify that you have permission to edit the timetable and that the examination is eligible for modification."
+        },
+        {
+            "issue": "Unable to save the updated schedule.",
+            "solution": "Ensure all mandatory fields are completed and the updated timings satisfy the validation rules."
+        },
+        {
+            "issue": "The updated schedule is not visible.",
+            "solution": "Refresh the timetable or reopen the examination to verify the saved changes."
+        },
+        {
+            "issue": "The selected subject cannot be edited.",
+            "solution": "Some schedules may become read-only depending on the examination status or system configuration."
+        },
+        {
+            "issue": "The updated time conflicts with another examination.",
+            "solution": "Select a different examination time that does not overlap with existing scheduled examinations."
+        }
+    ],
+    "related_actions": [
+        "View Exam Timetable",
+        "Schedule Subject Exam",
+        "Delete Scheduled Exam",
+        "Add Subject to Exam",
+        "Add Standard Preparatory Leave",
+        "Add All Standards Preparatory Leave",
+        "Add Exam Results"
+    ]
+}

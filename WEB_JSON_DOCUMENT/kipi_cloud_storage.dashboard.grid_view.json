@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.dashboard.grid_view",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Dashboard",
+    "action": "View Storage Grid View",
+    "summary": "Display folders and files in a grid-based card layout with icons and available details.",
+    "purpose": "Allows users to visually browse available folders and files through a grid view interface according to their storage access and permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to the selected storage area.",
+        "Folders or files must exist within the user's accessible storage.",
+        "Storage content must be available to display in Grid View.",
+        "A Teacher can view Grid View only for their own personal storage unless additional permission is granted.",
+        "Authorized Staff can view Grid View only for assigned institute storage areas.",
+        "School master Admin can view Grid View for accessible teacher and institute storage areas according to permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module."
+        },
+        {
+            "step": 2,
+            "title": "Access Storage Dashboard",
+            "description": "Open the storage dashboard displaying available folders and files."
+        },
+        {
+            "step": 3,
+            "title": "Select Grid View",
+            "description": "Switch the storage display mode to Grid View."
+        },
+        {
+            "step": 4,
+            "title": "View Folder and File Cards",
+            "description": "View folders and files displayed as cards with icons and details."
+        },
+        {
+            "step": 5,
+            "title": "Perform Available Actions",
+            "description": "Perform available actions based on permissions."
+        }
+    ],
+    "validation": [
+        "The user must have storage access permission.",
+        "Grid View option must be available.",
+        "Only authorized folders and files should be displayed.",
+        "Available actions must follow assigned permissions.",
+        "Storage content must belong to the user's accessible area."
+    ],
+    "warnings": [
+        "Grid View does not provide access beyond assigned permissions.",
+        "Private teacher storage remains isolated from other users.",
+        "Displayed folders and files depend on user access rights.",
+        "Available actions may differ based on storage permissions."
+    ],
+    "notes": [
+        "Grid View displays folders and files as cards with icons and details.",
+        "Users can switch between Grid View and List View.",
+        "Grid View is available for both Teacher Personal Storage and School/Institute Storage.",
+        "Storage actions displayed in Grid View are controlled by permissions.",
+        "Folder hierarchy navigation continues through breadcrumbs.",
+        "Grid View only changes the display format and does not modify storage data."
+    ],
+    "faq": [
+        {
+            "question": "What is Storage Grid View?",
+            "answer": "Storage Grid View displays folders and files as cards with icons and details."
+        },
+        {
+            "question": "Who can use Grid View?",
+            "answer": "Any user with KIPI Cloud Storage access can use Grid View according to their permissions."
+        },
+        {
+            "question": "What is displayed in Grid View?",
+            "answer": "Grid View displays folders and files with icons, names, and available details."
+        },
+        {
+            "question": "Can I perform actions from Grid View?",
+            "answer": "Yes. Users can perform available actions according to their storage permissions."
+        },
+        {
+            "question": "Does Grid View change storage permissions?",
+            "answer": "No. Grid View only changes how folders and files are displayed."
+        },
+        {
+            "question": "Can teachers view another teacher's files in Grid View?",
+            "answer": "No. Teacher Personal Storage remains isolated unless explicit access is provided."
+        },
+        {
+            "question": "Can School Admin view Grid View for teacher folders?",
+            "answer": "Yes. School Admin can view teacher folders according to full access permissions."
+        },
+        {
+            "question": "Can Authorized Staff view all folders in Grid View?",
+            "answer": "No. Authorized Staff can view only assigned storage areas."
+        },
+        {
+            "question": "Can I switch from Grid View to another format?",
+            "answer": "Yes. Users can switch between Grid View and List View."
+        },
+        {
+            "question": "Why are some files not visible in Grid View?",
+            "answer": "The files may not be available within your assigned storage permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Grid View option is not visible.",
+            "solution": "Verify that the user has access to KIPI Cloud Storage."
+        },
+        {
+            "issue": "Folders or files are missing in Grid View.",
+            "solution": "Verify storage access permissions and folder availability."
+        },
+        {
+            "issue": "Actions are not available on files or folders.",
+            "solution": "Verify that required permissions are assigned for those actions."
+        },
+        {
+            "issue": "Incorrect folders are displayed.",
+            "solution": "Verify user storage routing and permission configuration."
+        },
+        {
+            "issue": "Unable to switch to Grid View.",
+            "solution": "Refresh the storage dashboard and verify system availability."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "View Storage List View",
+        "Navigate Folder Hierarchy",
+        "Search Storage",
+        "View Storage Permissions",
+        "Create New Folder",
+        "Upload File"
+    ]
+}

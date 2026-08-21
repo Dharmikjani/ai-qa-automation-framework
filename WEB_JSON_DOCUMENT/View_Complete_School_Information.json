@@ -1,0 +1,163 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.complete.view",
+  "module": "Complete School Information",
+  "feature": "Overview",
+  "action": "View Complete School Information",
+  "summary": "View the complete school information, including all configured sections, from a single centralized page.",
+  "purpose": "Allows users to access the complete school information, including School Information, Trust Information, Trustee Information, Building Information, Teacher & Administrative Staff, Principal Information, Co-Infrastructure, and profile completion status from one location.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view Complete School Information.",
+    "The school profile must already exist.",
+    "A School master Admin can view the complete school information.",
+    "An Authorized Admin Staff member can view the complete school information according to their assigned permissions.",
+    "Teachers can view the complete school information.",
+    "Students can view the complete school information.",
+    "Parents can view the complete school information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "View Overview",
+      "description": "The system displays the overview page containing all available school information sections."
+    },
+    {
+      "step": 3,
+      "title": "Browse Information Sections",
+      "description": "Review the available sections such as School Information, Trust Information, Trustee Information, Building Information, Teacher & Administrative Staff, Principal Information, Co-Infrastructure, and Profile Completion."
+    },
+    {
+      "step": 4,
+      "title": "Review Required Information",
+      "description": "Open the required section and review the available school information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view Complete School Information.",
+    "The school profile must exist.",
+    "Only the latest saved information should be displayed.",
+    "Viewing Complete School Information does not allow editing."
+  ],
+  "warnings": [
+    "Complete School Information is displayed in read-only mode.",
+    "Some sections may appear incomplete if information has not yet been configured.",
+    "Users can only view information according to their assigned permissions.",
+    "Viewing this information does not modify any school records."
+  ],
+  "notes": [
+    "Complete School Information provides a centralized view of all school-related information.",
+    "Information is grouped into logical sections for easier navigation.",
+    "Profile completion status helps identify incomplete sections.",
+    "Displayed information reflects the latest saved records.",
+    "Viewing Complete School Information is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is Complete School Information?",
+      "answer": "It is a centralized page that displays all configured information related to the school."
+    },
+    {
+      "question": "Who can view Complete School Information?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view Complete School Information according to their permissions."
+    },
+    {
+      "question": "What information is available?",
+      "answer": "The module displays School Information, Trust Information, Trustee Information, Building Information, Teacher & Administrative Staff, Principal Information, Co-Infrastructure, and Profile Completion."
+    },
+    {
+      "question": "Can I edit information from this page?",
+      "answer": "No. This page is available in read-only mode."
+    },
+    {
+      "question": "Can I view the school's profile completion status?",
+      "answer": "Yes. The overview includes the profile completion status."
+    },
+    {
+      "question": "Can I view Trust Information?",
+      "answer": "Yes. Trust Information is available as one of the sections."
+    },
+    {
+      "question": "Can I view Trustee Information?",
+      "answer": "Yes. Trustee Information is available within the Complete School Information module."
+    },
+    {
+      "question": "Can I view Building Information?",
+      "answer": "Yes. Building Information is displayed if it has been configured."
+    },
+    {
+      "question": "Can I view Principal Information?",
+      "answer": "Yes. Principal Information is available if configured."
+    },
+    {
+      "question": "Why are some sections empty?",
+      "answer": "Some sections may not yet be completed or configured."
+    },
+    {
+      "question": "Can School Master Admin view all school information?",
+      "answer": "Yes. School Master Admin can view the complete school information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Complete School Information?",
+      "answer": "Yes. Authorized Admin Staff can view the information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view Complete School Information?",
+      "answer": "Yes. Teachers have view access to Complete School Information."
+    },
+    {
+      "question": "Can Students view Complete School Information?",
+      "answer": "Yes. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents view Complete School Information?",
+      "answer": "Yes. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "Does viewing Complete School Information update any records?",
+      "answer": "No. Viewing the information is a read-only operation and does not modify any records."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Complete School Information is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to access the module."
+    },
+    {
+      "issue": "Some sections are empty.",
+      "solution": "The corresponding information may not yet have been configured."
+    },
+    {
+      "issue": "Profile completion percentage appears incorrect.",
+      "solution": "Refresh the page to display the latest saved information."
+    },
+    {
+      "issue": "Unable to open a section.",
+      "solution": "Verify that the selected section has been configured and that you have access permissions."
+    },
+    {
+      "issue": "Access denied while viewing Complete School Information.",
+      "solution": "Contact the School Master Admin to verify your access permissions."
+    }
+  ],
+  "related_actions": [
+    "View Profile Completion Progress",
+    "View School Information",
+    "View Trust Information",
+    "View Trustee Information",
+    "View Building Information",
+    "View Principal Details"
+  ]
+}

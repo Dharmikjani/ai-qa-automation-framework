@@ -1,0 +1,160 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.eligible_students.view",
+  "module": "Certificate Management",
+  "feature": "Generate Certificates",
+  "action": "View Eligible Students for Certificate Generation",
+  "summary": "View the list of students who are eligible for certificate generation and prepare them for individual or bulk certificate issuance.",
+  "purpose": "Allows authorized users to identify eligible students, review their information, and select students for certificate generation based on the available certificate types.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate certificates.",
+    "The Certificate Management module must be accessible.",
+    "Eligible student records must exist in the system.",
+    "Certificate templates should be available for certificate generation.",
+    "A School master Admin can view eligible students across the school.",
+    "An Authorized Admin Staff member can view eligible students according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Certificate Management",
+      "description": "Navigate to the Certificate Management module."
+    },
+    {
+      "step": 2,
+      "title": "Open Generate Certificates",
+      "description": "Select the Generate Certificates option."
+    },
+    {
+      "step": 3,
+      "title": "View Eligible Students",
+      "description": "Review the list of students eligible for certificate generation."
+    },
+    {
+      "step": 4,
+      "title": "Search or Filter Students",
+      "description": "Use the available search and filter options to locate specific students."
+    },
+    {
+      "step": 5,
+      "title": "Review Student Information",
+      "description": "Verify that the required students are available for certificate generation."
+    }
+  ],
+  "validation": [
+    "Only eligible students should be displayed.",
+    "The user must have permission to access certificate generation.",
+    "Search and filter options should display matching student records.",
+    "Displayed student information should reflect the latest system data."
+  ],
+  "warnings": [
+    "Only eligible students can be selected for certificate generation.",
+    "Verify student information before generating certificates.",
+    "Students not meeting eligibility requirements may not appear in the list.",
+    "Certificate generation depends on available certificate templates."
+  ],
+  "notes": [
+    "The Generate Certificates page displays only eligible students.",
+    "Users can search students using the available search functionality.",
+    "Users can filter students by Standard and Division.",
+    "Eligible students can be selected for individual or bulk certificate generation.",
+    "Student eligibility is determined by the system."
+  ],
+  "faq": [
+    {
+      "question": "What is the Eligible Students page?",
+      "answer": "It displays students who are eligible for certificate generation."
+    },
+    {
+      "question": "Who can view eligible students?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can view eligible students."
+    },
+    {
+      "question": "Why are only some students displayed?",
+      "answer": "Only students who are eligible for certificate generation are displayed."
+    },
+    {
+      "question": "Can I search for a specific student?",
+      "answer": "Yes. The Generate Certificates page provides a student search facility."
+    },
+    {
+      "question": "Can I filter students?",
+      "answer": "Yes. Students can be filtered by Standard and Division."
+    },
+    {
+      "question": "Can I generate certificates directly from this page?",
+      "answer": "Yes. Eligible students can be selected for certificate generation."
+    },
+    {
+      "question": "Can I generate certificates for multiple students?",
+      "answer": "Yes. Multiple eligible students can be selected for bulk certificate generation."
+    },
+    {
+      "question": "Why can't I find a student?",
+      "answer": "The student may not be eligible for certificate generation or may not match the selected search criteria."
+    },
+    {
+      "question": "Does viewing eligible students generate certificates?",
+      "answer": "No. Viewing the student list does not generate certificates."
+    },
+    {
+      "question": "Can I select multiple students?",
+      "answer": "Yes. Multiple eligible students can be selected simultaneously."
+    },
+    {
+      "question": "Can School Master Admin view all eligible students?",
+      "answer": "Yes. School Master Admin can view eligible students across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff view eligible students?",
+      "answer": "Yes. Authorized Admin Staff can view eligible students according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers access the Eligible Students page?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "What information is available before generating certificates?",
+      "answer": "Users can review eligible students and prepare them for individual or bulk certificate generation."
+    },
+    {
+      "question": "Can I generate different certificate types from this page?",
+      "answer": "Yes. Users can choose the required certificate type before generation."
+    },
+    {
+      "question": "Does the page update automatically after applying filters?",
+      "answer": "Yes. The displayed student list updates according to the selected search and filter criteria."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Eligible students are not displayed.",
+      "solution": "Verify that eligible student records exist and refresh the Generate Certificates page."
+    },
+    {
+      "issue": "Search is not returning any results.",
+      "solution": "Verify the entered search keyword and confirm that matching eligible students exist."
+    },
+    {
+      "issue": "Filters are not displaying expected students.",
+      "solution": "Check the selected Standard and Division filters."
+    },
+    {
+      "issue": "Unable to access the Generate Certificates page.",
+      "solution": "Verify that your account has permission to access Certificate Management."
+    },
+    {
+      "issue": "Student is missing from the eligible list.",
+      "solution": "Verify that the student satisfies the eligibility requirements for certificate generation."
+    }
+  ],
+  "related_actions": [
+    "Generate Certificate",
+    "Generate Bulk Certificates",
+    "Search Eligible Students",
+    "Filter Eligible Students",
+    "View Certificate Dashboard",
+    "View Certificate History"
+  ]
+}

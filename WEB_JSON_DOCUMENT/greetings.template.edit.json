@@ -1,0 +1,135 @@
+{
+    "application": "WEB_APP",
+    "code": "greetings.template.edit",
+    "module": "Greetings Management",
+    "feature": "Greeting Template Management",
+    "action": "Edit Greeting Template",
+    "summary": "Modify details of an existing greeting template, including its image, title, message, and type.",
+    "purpose": "Allows administrators and staff to keep greetings current, fix text errors, update images, or change occasion mappings.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage greetings.",
+        "The greeting template to be edited must already exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Template List",
+            "description": "Navigate to the Greetings Templates List and select the category."
+        },
+        {
+            "step": 2,
+            "title": "Select Template",
+            "description": "Find the template you want to modify and click the Edit button."
+        },
+        {
+            "step": 3,
+            "title": "Modify Information",
+            "description": "Update the Greeting Image, Greeting Title, Greeting Message, or Greeting Type as needed."
+        },
+        {
+            "step": 4,
+            "title": "Save Template Changes",
+            "description": "Click Save to commit modifications. Updates reflect immediately in the template list."
+        }
+    ],
+    "validation": [
+        "Greeting Title is required.",
+        "Greeting Message is required.",
+        "Greeting Type selection is required.",
+        "The user must have permission to edit templates."
+    ],
+    "warnings": [
+        "Updating the template immediately impacts all active and future greeting displays mapped to this template.",
+        "If this is the default template, the revised version will show up on user logins immediately."
+    ],
+    "notes": [
+        "Dynamic keywords @studentname and @teachername remain supported and are replaced upon rendering."
+    ],
+    "faq": [
+        {
+            "question": "Can I edit a greeting template?",
+            "answer": "Yes. Authorized users can edit any saved greeting template details."
+        },
+        {
+            "question": "What parts of a template can I edit?",
+            "answer": "You can edit the Greeting Image, Greeting Title, Greeting Message, and Greeting Type."
+        },
+        {
+            "question": "Who can edit greeting templates?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Are updates reflected in real-time?",
+            "answer": "Yes. Updated information is reflected immediately in the template list and user displays."
+        },
+        {
+            "question": "Can I change the greeting type (e.g. from Anniversary to Birthday)?",
+            "answer": "Yes, you can modify the Greeting Type category mapping during edit."
+        },
+        {
+            "question": "Does editing a template affect active logins today?",
+            "answer": "Yes. If the template is the default, any user logging in after the save will see the updated greeting."
+        },
+        {
+            "question": "Can I edit the image of a template?",
+            "answer": "Yes, you can upload a new greeting image to replace the existing one."
+        },
+        {
+            "question": "How do I ensure dynamic keywords work after editing?",
+            "answer": "Make sure you type @studentname or @teachername exactly as required in the message field."
+        },
+        {
+            "question": "Can I set the template as default while editing?",
+            "answer": "Yes, the edit form provides options to modify the default template status."
+        },
+        {
+            "question": "What happens if I remove a dynamic keyword?",
+            "answer": "The greeting will display as static text without the recipient's name."
+        },
+        {
+            "question": "Can Students edit greetings?",
+            "answer": "No. Students do not have access to the Greetings Management module."
+        },
+        {
+            "question": "Can I edit the template title?",
+            "answer": "Yes, the Greeting Title field can be edited."
+        },
+        {
+            "question": "How long does it take for edits to sync?",
+            "answer": "Modifications are saved immediately and reflect across the application upon save."
+        },
+        {
+            "question": "Can I revert edits?",
+            "answer": "No, you must manually edit the template again to restore previous details."
+        },
+        {
+            "question": "Is it possible to deactivate a template without deleting?",
+            "answer": "You can assign another template as the default template, which will stop this template from displaying."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit button is not showing next to the template.",
+            "solution": "Ensure that your account has the correct greeting management permissions."
+        },
+        {
+            "issue": "Modified image fails to display.",
+            "solution": "Check that the image was successfully saved, and refresh the browser cache."
+        },
+        {
+            "issue": "Validation error on update.",
+            "solution": "Verify that all required fields are filled out and that the image format is valid."
+        }
+    ],
+    "related_actions": [
+        "Create Greeting Template",
+        "Delete Greeting Template",
+        "View Greeting Templates List"
+    ]
+}

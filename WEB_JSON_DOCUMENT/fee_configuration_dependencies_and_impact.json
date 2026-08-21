@@ -1,0 +1,103 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.dependencies_impact",
+    "module": "Fee Configuration",
+    "feature": "Fee Configuration Rules & Dependencies",
+    "action": "Fee Configuration Dependencies and Impact",
+    "summary": "Explains how settings in Fee Configuration impact other modules like Link Fees And Account and Fees Collection.",
+    "purpose": "Helps administrators understand the widespread effect of changing fee configuration settings.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User should have a broad understanding of the Fee Management system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Impact on Link Fees And Account Module",
+            "description": "Only enabled payment methods are available. Disabled ones are hidden. Linked bank configurations are used here for fee-account mapping."
+        },
+        {
+            "step": 2,
+            "title": "Impact on Fees Collection Module (Payment Methods)",
+            "description": "During student fee payment, only configured payment methods are available. Bank account selection follows the configured rules."
+        },
+        {
+            "step": 3,
+            "title": "Impact on Fees Collection Module (Penalties)",
+            "description": "Configured Penalty Amount is automatically applied for overdue fees. Fine Amount is displayed and collected."
+        },
+        {
+            "step": 4,
+            "title": "Impact on Past Year Fees",
+            "description": "Past Year Pending Collection settings dictate exactly how outstanding historical fees are collected."
+        }
+    ],
+    "validation": [
+        "System modules dynamically adapt to the Fee Configuration settings in real-time."
+    ],
+    "warnings": [
+        "Without required permissions, users cannot modify Fee Configuration, ensuring system stability."
+    ],
+    "notes": [
+        "The Fee Configuration module acts as the central brain for fee collection behaviour across the school."
+    ],
+    "faq": [
+        {
+            "question": "What modules depend on Fee Configuration?",
+            "answer": "The Link Fees And Account Module and the Fees Collection Module."
+        },
+        {
+            "question": "How does Fee Configuration affect Link Fees And Account?",
+            "answer": "It determines which payment methods are available and provides the linked bank account data."
+        },
+        {
+            "question": "If I disable UPI in Fee Configuration, what happens?",
+            "answer": "UPI will no longer be an option when collecting student fees in the Fees Collection Module."
+        },
+        {
+            "question": "Where does the penalty calculation come from?",
+            "answer": "It is pulled directly from the Penalty & Fine settings in Fee Configuration."
+        },
+        {
+            "question": "How are Past Year fees affected?",
+            "answer": "The Fees Collection Module uses the specific Past Year Pending Collection settings when dealing with historical dues."
+        },
+        {
+            "question": "Who can modify these central settings?",
+            "answer": "Only users with the required permissions, typically School master Admin."
+        },
+        {
+            "question": "Are changes to Fee Configuration immediate?",
+            "answer": "Yes, changes typically reflect instantly in the dependent modules."
+        },
+        {
+            "question": "Why is a payment method not showing during fee collection?",
+            "answer": "It was likely disabled in the Fee Configuration Module."
+        },
+        {
+            "question": "Can the Fine Amount be bypassed during collection?",
+            "answer": "The configuration determines if it is automatically applied. Waivers depend on Fees Collection permissions."
+        },
+        {
+            "question": "Is Bank Account selection needed during Student Fee Collection?",
+            "answer": "No, the selection is configured centrally here and automatically follows the set rules during collection."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Penalty not showing during fee collection.",
+            "solution": "Verify that the Penalty Amount Per Day is configured in the Fee Configuration Module."
+        },
+        {
+            "issue": "Cannot edit settings.",
+            "solution": "You lack the necessary permissions. Contact your system administrator."
+        }
+    ],
+    "related_actions": [
+        "Enable Payment Method",
+        "Configure Penalty and Fine Amount"
+    ]
+}

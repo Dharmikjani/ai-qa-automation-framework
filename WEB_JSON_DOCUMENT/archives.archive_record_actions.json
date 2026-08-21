@@ -1,0 +1,271 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.archive_record_actions",
+    "module": "Archives",
+    "feature": "Archive Records",
+    "action": "Archive Record Actions",
+    "summary": "Provides available actions for managing archived student records.",
+    "purpose": "Allows authorized users to view archive student information and complete student migration activities.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with Archive Management Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "Archive student records must exist.",
+        "User must have required archive permissions."
+    ],
+    "access_rules": [
+        {
+            "condition": "Archive Permission Available",
+            "result": "User can perform allowed archive actions."
+        },
+        {
+            "condition": "Archive Permission Not Available",
+            "result": "Archive actions are restricted."
+        }
+    ],
+    "overview": {
+        "description": "Archive Record Actions provide operations available on archived student records.",
+        "main_usage": [
+            "Review archived student information.",
+            "Process student migration.",
+            "Complete academic placement."
+        ]
+    },
+    "available_actions": [
+        {
+            "action": "View Archive Student",
+            "permission_required": "View Archives Permission",
+            "description": "Allows users to view complete archived student details."
+        },
+        {
+            "action": "Move Student",
+            "permission_required": "Move Students Permission",
+            "description": "Allows users to move archived students into required academic structure."
+        }
+    ],
+    "view_archive_student_action": {
+        "description": "Displays detailed information of selected archived student.",
+        "flow": [
+            {
+                "step": 1,
+                "title": "Select Archive Student",
+                "description": "User selects a student record from archive list."
+            },
+            {
+                "step": 2,
+                "title": "Click View Action",
+                "description": "User opens student details."
+            },
+            {
+                "step": 3,
+                "title": "Load Student Information",
+                "description": "System retrieves archive student data."
+            },
+            {
+                "step": 4,
+                "title": "Display Details",
+                "description": "System displays student profile and academic information."
+            }
+        ],
+        "display_information": [
+            "Student Profile",
+            "Academic Information",
+            "Archive Status",
+            "Current Academic Mapping"
+        ]
+    },
+    "move_student_action": {
+        "description": "Moves archived students to a new academic structure.",
+        "flow": [
+            {
+                "step": 1,
+                "title": "Select Student Records",
+                "description": "User selects one or multiple archived students."
+            },
+            {
+                "step": 2,
+                "title": "Click Move Student",
+                "description": "Movement process starts."
+            },
+            {
+                "step": 3,
+                "title": "Select Target Structure",
+                "description": "User selects target academic year, board, medium, standard, and batch."
+            },
+            {
+                "step": 4,
+                "title": "Validate Mapping",
+                "description": "System validates target academic information."
+            },
+            {
+                "step": 5,
+                "title": "Complete Movement",
+                "description": "System updates student academic mapping."
+            }
+        ],
+        "updated_information": [
+            "User Institute Meta",
+            "Academic Mapping",
+            "Batch Assignment"
+        ]
+    },
+    "bulk_action_support": {
+        "available": true,
+        "description": "Users can select multiple archived students for movement.",
+        "validation": [
+            "Selected students should belong to same institute.",
+            "Selected records should have valid archive status.",
+            "Target mapping should support selected students."
+        ]
+    },
+    "action_visibility": {
+        "description": "Actions are displayed according to user permissions.",
+        "rules": [
+            {
+                "action": "View Archive Student",
+                "permission": "View Archives Permission",
+                "behavior": "Show action button."
+            },
+            {
+                "action": "Move Student",
+                "permission": "Move Students Permission",
+                "behavior": "Show move option."
+            }
+        ]
+    },
+    "action_validation": [
+        "Only archive records should support archive actions.",
+        "User permission should be checked before action execution.",
+        "Student mapping should be validated before movement.",
+        "Completed movements should update archive status."
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Action Processing",
+            "result": [
+                "Display processing indicator.",
+                "Prevent duplicate requests."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Archive Records",
+            "result": [
+                "Display no archive students message.",
+                "Disable archive actions."
+            ]
+        }
+    ],
+    "error_handling": [
+        {
+            "error": "View Student Details Failed",
+            "behavior": "Display record loading error."
+        },
+        {
+            "error": "Student Movement Failed",
+            "behavior": "Keep student in archive state."
+        },
+        {
+            "error": "Permission Validation Failed",
+            "behavior": "Restrict action execution."
+        },
+        {
+            "error": "Invalid Student Selection",
+            "behavior": "Display selection validation message."
+        }
+    ],
+    "security_rules": [
+        "Archive actions require permission validation.",
+        "Student information should only be accessible to authorized users.",
+        "Movement operations should be audited.",
+        "Unauthorized users should not modify student placement."
+    ],
+    "warnings": [
+        "Moving students changes academic mapping.",
+        "Verify target structure before movement.",
+        "Bulk movement should be reviewed carefully.",
+        "Archive actions should not bypass permission checks."
+    ],
+    "notes": [
+        "Archive Record Actions provide controlled student management.",
+        "View action only displays information.",
+        "Move action updates academic placement.",
+        "Actions depend on assigned permissions.",
+        "Student records remain protected during archive processing."
+    ],
+    "faq": [
+        {
+            "question": "What actions are available in Archive Records?",
+            "answer": "View Archive Student and Move Student actions are available."
+        },
+        {
+            "question": "Who can view archive students?",
+            "answer": "Users with View Archives Permission can view records."
+        },
+        {
+            "question": "Who can move students?",
+            "answer": "Users with Move Students Permission can move students."
+        },
+        {
+            "question": "Can multiple students be moved together?",
+            "answer": "Yes, bulk movement is supported."
+        },
+        {
+            "question": "Does View action modify student data?",
+            "answer": "No, View only displays information."
+        },
+        {
+            "question": "What happens after Move Student?",
+            "answer": "Student academic mapping is updated."
+        },
+        {
+            "question": "Why is Move action unavailable?",
+            "answer": "Verify Move Students Permission."
+        },
+        {
+            "question": "Why are archive actions disabled?",
+            "answer": "Verify archive record availability and permissions."
+        },
+        {
+            "question": "Can unauthorized users access archive actions?",
+            "answer": "No, actions are permission controlled."
+        },
+        {
+            "question": "Why are archive actions important?",
+            "answer": "They help complete student academic migration workflows."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "View button is not visible.",
+            "solution": "Verify View Archives Permission."
+        },
+        {
+            "issue": "Move button is not visible.",
+            "solution": "Verify Move Students Permission."
+        },
+        {
+            "issue": "Movement fails after action.",
+            "solution": "Verify target academic structure and mapping."
+        },
+        {
+            "issue": "Student details cannot load.",
+            "solution": "Verify archive record availability."
+        },
+        {
+            "issue": "Bulk movement fails.",
+            "solution": "Verify selected students and target structure compatibility."
+        }
+    ],
+    "related_actions": [
+        "View Archive Student Details",
+        "Student Movement From Archives",
+        "Move Student To New Academic Structure",
+        "Permission Based Access",
+        "Archives Change Impact Analysis"
+    ]
+}

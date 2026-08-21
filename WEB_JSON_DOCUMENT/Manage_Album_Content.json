@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.gallery.album.content.manage",
+  "module": "School Profile",
+  "feature": "Photo Gallery",
+  "action": "Manage Album Content",
+  "summary": "Manage the images available within a photo album by organizing the album's content.",
+  "purpose": "Allows authorized users to maintain photo albums by managing the images contained within each album, ensuring the School Photo Gallery remains organized and up to date.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff", "Teacher"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to manage the Photo Gallery.",
+    "The school profile must already exist.",
+    "At least one photo album must be available.",
+    "Gallery images should already exist before managing album content.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions.",
+    "A Teacher can manage album content according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Photo Gallery",
+      "description": "Navigate to the Photo Gallery section."
+    },
+    {
+      "step": 3,
+      "title": "Select Photo Album",
+      "description": "Open the photo album whose content needs to be managed."
+    },
+    {
+      "step": 4,
+      "title": "Manage Album Images",
+      "description": "Add, remove, or organize the images available within the selected album."
+    },
+    {
+      "step": 5,
+      "title": "Review Changes",
+      "description": "Verify that the album contains the required images."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Save the updated album content."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage album content.",
+    "The selected photo album must exist.",
+    "Only available gallery images can be managed within an album.",
+    "The updated album content should be saved successfully."
+  ],
+  "warnings": [
+    "Managing album content affects the images displayed within the selected album.",
+    "Removing an image from an album may change the album's appearance.",
+    "Verify the album content before saving.",
+    "Only authorized users can manage album content."
+  ],
+  "notes": [
+    "Album content can be updated after the album has been created.",
+    "Managing album content helps organize gallery images.",
+    "The changes become visible immediately after saving.",
+    "Managing album content does not modify other albums.",
+    "Only authorized users can manage photo album content."
+  ],
+  "faq": [
+    {
+      "question": "What is Manage Album Content?",
+      "answer": "It allows authorized users to organize and maintain the images available within a photo album."
+    },
+    {
+      "question": "Who can manage album content?",
+      "answer": "School Master Admins, Authorized Admin Staff, and Teachers with the required permissions can manage album content."
+    },
+    {
+      "question": "Can I manage an empty album?",
+      "answer": "Yes. Album content can be managed even if the album currently contains no images."
+    },
+    {
+      "question": "Can I add images to an existing album?",
+      "answer": "Yes. Gallery images can be added to an existing album."
+    },
+    {
+      "question": "Can I remove images from an album?",
+      "answer": "Yes. Images can be removed from the selected album."
+    },
+    {
+      "question": "Does removing an image from an album delete the image?",
+      "answer": "No. It only removes the image from the selected album unless the image itself is deleted from the gallery."
+    },
+    {
+      "question": "Can I organize album images?",
+      "answer": "Yes. Authorized users can manage the images contained within the album."
+    },
+    {
+      "question": "When do the changes become visible?",
+      "answer": "The updated album content becomes visible after the changes are saved."
+    },
+    {
+      "question": "Can I manage multiple albums?",
+      "answer": "Yes. Authorized users can manage the content of multiple photo albums."
+    },
+    {
+      "question": "Why can't I manage album content?",
+      "answer": "Verify that you have the required permissions and that the selected album exists."
+    },
+    {
+      "question": "Can School Master Admin manage album content?",
+      "answer": "Yes. School Master Admin has full permission to manage album content."
+    },
+    {
+      "question": "Can Authorized Admin Staff manage album content?",
+      "answer": "Yes. Authorized Admin Staff can manage album content according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers manage album content?",
+      "answer": "Yes. Teachers can manage album content according to their assigned permissions."
+    },
+    {
+      "question": "Can Students manage album content?",
+      "answer": "No. Students have view-only access to the School Photo Gallery."
+    },
+    {
+      "question": "Can Parents manage album content?",
+      "answer": "No. Parents have view-only access to the School Photo Gallery."
+    },
+    {
+      "question": "Does managing album content affect other albums?",
+      "answer": "No. Only the selected album is updated."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to manage album content.",
+      "solution": "Verify that the selected album exists and that you have permission to manage the Photo Gallery."
+    },
+    {
+      "issue": "Album is not displayed.",
+      "solution": "Ensure that at least one photo album has been created."
+    },
+    {
+      "issue": "Gallery images are unavailable.",
+      "solution": "Upload gallery images before managing album content."
+    },
+    {
+      "issue": "Changes are not visible.",
+      "solution": "Refresh the Photo Gallery after saving the album content."
+    },
+    {
+      "issue": "Access denied while managing album content.",
+      "solution": "Contact the School Master Admin to verify your gallery management permissions."
+    }
+  ],
+  "related_actions": [
+    "Upload Gallery Images",
+    "Create Photo Album",
+    "View Photo Gallery",
+    "Delete Gallery Images",
+    "View School Profile"
+  ]
+}

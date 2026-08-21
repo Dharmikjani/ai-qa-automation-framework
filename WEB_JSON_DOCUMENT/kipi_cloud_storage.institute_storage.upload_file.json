@@ -1,0 +1,164 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.upload_file",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "Upload Institute Storage File",
+    "summary": "Upload files into School/Institute Storage for shared organizational file management.",
+    "purpose": "Allows authorized users to upload files into permitted institute storage areas for sharing and managing organizational documents according to assigned permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have upload permission for Institute Storage.",
+        "Institute Storage access must be granted to the user.",
+        "The selected upload folder must be accessible.",
+        "Available storage capacity must be sufficient for uploading files.",
+        "The uploaded file type must be supported by the system.",
+        "A Teacher can upload files only into assigned institute storage areas.",
+        "Authorized Staff can upload files only into assigned institute storage areas.",
+        "School master Admin can upload files across institute storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area based on assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Select Upload Folder",
+            "description": "Choose the folder where the file needs to be uploaded."
+        },
+        {
+            "step": 4,
+            "title": "Click Upload File",
+            "description": "Select the upload option from available storage actions."
+        },
+        {
+            "step": 5,
+            "title": "Select Files",
+            "description": "Choose one or multiple supported files from the device."
+        },
+        {
+            "step": 6,
+            "title": "Validate Storage Availability",
+            "description": "The system checks available storage capacity before uploading files."
+        },
+        {
+            "step": 7,
+            "title": "Upload Files",
+            "description": "Upload selected files into the selected Institute Storage folder."
+        },
+        {
+            "step": 8,
+            "title": "Verify Uploaded Files",
+            "description": "Confirm that uploaded files are available in the institute storage structure."
+        }
+    ],
+    "validation": [
+        "The user must have Upload File permission.",
+        "The selected folder must be accessible.",
+        "Uploaded files must be supported formats.",
+        "Available storage capacity must be sufficient.",
+        "File upload must complete successfully before files become available.",
+        "Upload access must follow institute storage permission rules."
+    ],
+    "warnings": [
+        "Uploaded files become available to users who have access to the selected institute storage area.",
+        "Users should verify the selected folder before uploading files.",
+        "Uploading files consumes available storage capacity.",
+        "Users cannot upload files into restricted storage areas.",
+        "Incorrect uploads may affect shared organizational storage."
+    ],
+    "notes": [
+        "Institute Storage supports shared organizational file management.",
+        "Users can upload images, PDF documents, videos, and other supported file formats.",
+        "Multiple files can be uploaded at the same time.",
+        "Uploaded files are stored inside the selected institute storage folder.",
+        "Access to uploaded files depends on assigned storage permissions.",
+        "Teacher Personal Storage and Institute Storage operate independently.",
+        "Storage usage is calculated according to available storage capacity."
+    ],
+    "faq": [
+        {
+            "question": "What is Upload Institute Storage File?",
+            "answer": "It allows authorized users to upload files into School/Institute Storage for shared organizational access."
+        },
+        {
+            "question": "Who can upload files to Institute Storage?",
+            "answer": "School Admin, Teachers, and Authorized Staff can upload files if upload permission is assigned."
+        },
+        {
+            "question": "Can every teacher upload files to Institute Storage?",
+            "answer": "No. Teachers can upload files only in assigned institute storage areas."
+        },
+        {
+            "question": "Can Authorized Staff upload files?",
+            "answer": "Yes, if upload permission is granted for the assigned storage area."
+        },
+        {
+            "question": "What file types can be uploaded?",
+            "answer": "Supported file types include images, PDF documents, videos, and other supported document formats."
+        },
+        {
+            "question": "Can multiple files be uploaded together?",
+            "answer": "Yes. Users can upload multiple supported files at the same time."
+        },
+        {
+            "question": "Who can access uploaded institute files?",
+            "answer": "Users with permission for that institute storage area can access uploaded files."
+        },
+        {
+            "question": "Does uploading an institute file affect teacher personal storage?",
+            "answer": "No. Institute Storage and Teacher Personal Storage are separate systems."
+        },
+        {
+            "question": "What happens when storage capacity is full?",
+            "answer": "Additional files cannot be uploaded until storage space is available or additional storage is purchased."
+        },
+        {
+            "question": "Why can't I upload a file?",
+            "answer": "Verify upload permission, storage availability, file format support, and selected folder access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Upload option is not visible.",
+            "solution": "Verify that the user has Upload File permission for Institute Storage."
+        },
+        {
+            "issue": "File upload fails.",
+            "solution": "Verify file format, storage capacity, and folder access permission."
+        },
+        {
+            "issue": "Uploaded file is not visible.",
+            "solution": "Refresh the storage folder and verify upload completion."
+        },
+        {
+            "issue": "Teacher cannot upload institute files.",
+            "solution": "Verify that upload permission is assigned by School Admin."
+        },
+        {
+            "issue": "Authorized Staff cannot upload files.",
+            "solution": "Verify assigned institute storage upload permissions."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Create Institute Storage Folder",
+        "Rename Folder",
+        "Move File",
+        "Delete File",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control"
+    ]
+}

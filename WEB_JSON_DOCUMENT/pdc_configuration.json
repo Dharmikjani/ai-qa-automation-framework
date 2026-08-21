@@ -1,0 +1,134 @@
+{
+    "application": "WEB_APP",
+    "code": "fees.pdc.configuration",
+    "module": "PDC Cheque",
+    "feature": "PDC Configuration",
+    "action": "Configure PDC Installments",
+    "summary": "Configure installment plans and assign fee types for post-dated cheque collection.",
+    "purpose": "To create a structured payment schedule allowing parents to pay fees via post-dated cheques in defined installments.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have administrative permissions to configure fees.",
+        "Fee types must be active and fetched from the Link Account module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Payment Term",
+            "description": "Choose a payment term (Monthly, Quarterly, Half Yearly, or Full Payment) to auto-generate the installment structure."
+        },
+        {
+            "step": 2,
+            "title": "Review Installments",
+            "description": "Review the generated installments. You can modify installment names and due dates manually if needed."
+        },
+        {
+            "step": 3,
+            "title": "Assign Fee Types",
+            "description": "Select and assign one or more active fee types to each installment. A fee type can be included in multiple installments."
+        },
+        {
+            "step": 4,
+            "title": "Manual Configuration (Optional)",
+            "description": "If required, add new custom installments or remove unwanted ones to fit a specific custom payment plan."
+        },
+        {
+            "step": 5,
+            "title": "Save Configuration",
+            "description": "Click the Save button to store the PDC configuration. Changes are not applied until saved."
+        }
+    ],
+    "validation": [
+        "A payment term must be selected.",
+        "Every installment must have a valid due date.",
+        "Every installment must contain at least one fee type.",
+        "Duplicate or invalid installment configurations are not allowed."
+    ],
+    "warnings": [
+        "Changing the payment term will automatically regenerate the installment structure and replace previously generated details.",
+        "Only active fee types can be assigned to installments."
+    ],
+    "notes": [
+        "The number of auto-generated installments is determined by the selected payment term.",
+        "Installments are displayed sequentially according to their due dates."
+    ],
+    "faq": [
+        {
+            "question": "What happens if I change the Payment Term?",
+            "answer": "Changing the payment term will regenerate the installment structure and wipe out the previously selected details."
+        },
+        {
+            "question": "Can I assign the same fee type to multiple installments?",
+            "answer": "Yes, you can include the same fee type in different installments if necessary."
+        },
+        {
+            "question": "Are due dates mandatory for each installment?",
+            "answer": "Yes, every installment must have a valid due date."
+        },
+        {
+            "question": "Can I manually add an extra installment?",
+            "answer": "Yes, the module supports manual installment creation for customized payment plans."
+        },
+        {
+            "question": "Where do the fee types come from?",
+            "answer": "Fee Types are fetched directly from the Link Account module."
+        },
+        {
+            "question": "Can I assign an inactive fee type?",
+            "answer": "No, only active fee types are available for selection."
+        },
+        {
+            "question": "Can an installment have zero fee types?",
+            "answer": "No, at least one fee type must be assigned to each installment."
+        },
+        {
+            "question": "Does it auto-save when I make a change?",
+            "answer": "No, changes are saved only after clicking the Save button."
+        },
+        {
+            "question": "What payment terms are available?",
+            "answer": "You can select Monthly, Quarterly, Half Yearly, or Full Payment."
+        },
+        {
+            "question": "How are installments ordered on the screen?",
+            "answer": "They are displayed sequentially according to their due dates."
+        },
+        {
+            "question": "I am a Student. Can I configure pdc installments?",
+            "answer": "No, Students do not have access to configure pdc installments."
+        },
+        {
+            "question": "I am a Parent. Can I configure pdc installments?",
+            "answer": "No, Parents do not have access to configure pdc installments."
+        },
+        {
+            "question": "I am a Teacher. Can I configure pdc installments?",
+            "answer": "No, Teachers do not have access to configure pdc installments."
+        },
+        {
+            "question": "I am a Class teacher. Can I configure pdc installments?",
+            "answer": "No, Class teachers do not have access to configure pdc installments."
+        },
+        {
+            "question": "I am a School master Admin. Can I configure pdc installments?",
+            "answer": "Yes, School master Admins have access to configure pdc installments."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I configure pdc installments?",
+            "answer": "Yes, Authorized Admin Staffs have access to configure pdc installments."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I can't save the configuration.",
+            "solution": "Ensure all installments have a due date and at least one fee type assigned."
+        }
+    ],
+    "related_actions": [
+        "Link Account",
+        "Fee Collection"
+    ]
+}

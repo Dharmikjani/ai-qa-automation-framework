@@ -1,0 +1,130 @@
+{
+    "application": "WEB_APP",
+    "code": "poll.delete",
+    "module": "Poll Management",
+    "feature": "Delete Poll",
+    "action": "Delete Poll",
+    "summary": "Permanently remove an existing poll from the system.",
+    "purpose": "Allows authorized users to cancel or remove redundant polls, cleaning up calendar lists and user dashboards.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the required permission to delete polls.",
+        "The poll must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Locate the Poll",
+            "description": "Find the poll you want to delete from the Poll List."
+        },
+        {
+            "step": 2,
+            "title": "Click Delete",
+            "description": "Click the Delete icon or button next to the selected poll."
+        },
+        {
+            "step": 3,
+            "title": "Confirm Deletion",
+            "description": "Verify details in the confirmation dialog and click Confirm."
+        }
+    ],
+    "validation": [
+        "The poll must exist.",
+        "User confirmation must be received before permanent deletion.",
+        "The user must have permission to delete polls."
+    ],
+    "warnings": [
+        "Deleting a poll is permanent and cannot be undone.",
+        "All associated voting data and results will be lost forever."
+    ],
+    "notes": [
+        "Once deleted, the poll is permanently removed from all user dashboards."
+    ],
+    "faq": [
+        {
+            "question": "Can I recover a deleted poll?",
+            "answer": "No. Once deleted, the poll and all its voting statistics are permanently removed."
+        },
+        {
+            "question": "Who can delete polls?",
+            "answer": "Authorized School Master Admins, Teachers, Class Teachers and Authorized Staff."
+        },
+        {
+            "question": "Can Students or Parents delete polls?",
+            "answer": "No. Students and Parents do not have delete permissions."
+        },
+        {
+            "question": "Is confirmation required before deletion?",
+            "answer": "Yes. The system displays a confirmation dialog before completing the deletion."
+        },
+        {
+            "question": "Does deleting a poll affect current participants?",
+            "answer": "Yes. The poll disappears from their running lists, and they can no longer vote."
+        },
+        {
+            "question": "Why is the delete button missing?",
+            "answer": "Ensure your user role has the delete poll permission assigned."
+        },
+        {
+            "question": "Can I delete an expired poll?",
+            "answer": "Yes. Both running and expired polls can be deleted by authorized users."
+        },
+        {
+            "question": "Does deleting a poll remove results history?",
+            "answer": "Yes. All voting percentages and statistics associated with the poll are removed."
+        },
+        {
+            "question": "Can I delete a poll with existing votes?",
+            "answer": "Yes, but you will lose all the collected votes."
+        },
+        {
+            "question": "What happens if I click cancel in the confirmation dialog?",
+            "answer": "The deletion process is cancelled, and the poll remains active in the system."
+        },
+        {
+            "question": "Are teachers notified when a poll is deleted?",
+            "answer": "No. The poll is simply removed from the dashboard lists without individual notification."
+        },
+        {
+            "question": "Does the deletion call a backend API?",
+            "answer": "Yes. A backend delete API is invoked to clean up records."
+        },
+        {
+            "question": "Can I hide a poll instead of deleting it?",
+            "answer": "You can change its target audience or edit the expiry time to make it expire immediately instead of deleting."
+        },
+        {
+            "question": "How long does it take for a deleted poll to disappear?",
+            "answer": "It is removed immediately upon confirmation."
+        },
+        {
+            "question": "Can I delete bulk polls?",
+            "answer": "Usually, polls must be deleted individually unless a bulk delete option is provided."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Delete button is not responsive.",
+            "solution": "Refresh the page, check your network connection, and try confirming the deletion again."
+        },
+        {
+            "issue": "Deleted poll still appears on student dashboard.",
+            "solution": "Ask the student to refresh their page to clear cached poll data."
+        },
+        {
+            "issue": "Access denied while deleting.",
+            "solution": "Ensure your account has deletion privileges for the Classroom or Poll module."
+        }
+    ],
+    "related_actions": [
+        "Create Poll",
+        "Edit Poll",
+        "View Poll Results",
+        "View Poll List"
+    ]
+}

@@ -1,0 +1,122 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_payment_history.edit",
+    "module": "Fees Payment History",
+    "feature": "Payment History Management",
+    "action": "Edit Payment History",
+    "summary": "Modify transaction details such as payment date, notes, and individual fee category breakdowns for collected payments.",
+    "purpose": "Enables administrators and authorized staff to correct errors made during fee collection, adjusting allocations and dates, while preserving the original payment type and linked bank account.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the EDIT_COLLECTED_FEE permission.",
+        "The transaction record must not be in a DELETED state."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Edit Drawer",
+            "description": "Navigate to the Fees Payment History page and click the 'Edit' (Pencil) icon on the specific transaction row."
+        },
+        {
+            "step": 2,
+            "title": "Modify Payment Details",
+            "description": "In the drawer, modify the Payment Date, individual fee amount allocations (Tuition Fee, Transport Fee, etc.), or Remarks/Notes. (Note: If payment type is Cheque, paid amount details cannot be modified; only the cheque number and bank name can be edited)."
+        },
+        {
+            "step": 3,
+            "title": "Submit Changes",
+            "description": "Click the submit button. The system updates the transaction, dynamically recalculates the student's paid fees and outstanding balances, and updates the invoice breakdown."
+        }
+    ],
+    "validation": [
+        "Payment Type cannot be modified after receipt creation.",
+        "Bank Account details cannot be modified once linked.",
+        "For Cheque payments, individual amounts cannot be modified. Only cheque number and bank name are modifiable."
+    ],
+    "warnings": [
+        "Modifying fee category breakdowns changes individual fee allocations and will instantly recalculate outstanding student balances."
+    ],
+    "notes": [
+        "The total sum of individual category breakdowns must match the total paid amount."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin edit payment history?",
+            "answer": "Yes, School master Admin can edit payment history."
+        },
+        {
+            "question": "Can Teacher edit payment history?",
+            "answer": "No, Teacher cannot edit payment history."
+        },
+        {
+            "question": "Can Class Teacher edit payment history?",
+            "answer": "No, Class Teacher cannot edit payment history."
+        },
+        {
+            "question": "Can Authorized Staff edit payment history?",
+            "answer": "Yes, Authorized Staff with required permissions can edit payment history."
+        },
+        {
+            "question": "Can Students edit payment history?",
+            "answer": "No, Students cannot edit payment history."
+        },
+        {
+            "question": "Can Parents edit payment history?",
+            "answer": "No, Parents cannot edit payment history."
+        },
+        {
+            "question": "Can I change the payment method (e.g., from Cash to Cheque) while editing?",
+            "answer": "No, Payment Type cannot be switched after receipt creation."
+        },
+        {
+            "question": "What details can be edited if the payment type is Cheque?",
+            "answer": "If the payment type is Cheque, you cannot change the amount details. You can only edit the Cheque Number and the Bank Name."
+        },
+        {
+            "question": "Can I modify the linked bank account during edit?",
+            "answer": "No, Bank Account details cannot be changed once they have been linked during receipt creation."
+        },
+        {
+            "question": "What happens to the student outstanding balance after editing payment history?",
+            "answer": "The system dynamically recalculates the student's paid fees and outstanding balances across all fee details."
+        },
+        {
+            "question": "Are parent portals updated immediately after editing a payment?",
+            "answer": "Yes, the updated invoice breakdown and paid/outstanding balances are instantly reflected in the parent portal."
+        },
+        {
+            "question": "Which fields are modifiable for non-cheque payment methods?",
+            "answer": "You can modify the Payment Date, individual category amount allocations (e.g., Tuition Fee, Transport Fee, etc.), and Remarks/Notes."
+        },
+        {
+            "question": "Does modifying the amount allocation change the total paid amount?",
+            "answer": "No, the total paid amount remains fixed; you can only reallocate the breakdowns among different fee categories, and the sum must equal the total paid."
+        },
+        {
+            "question": "What permission is required for authorized staff to edit payment history?",
+            "answer": "They must have the EDIT_COLLECTED_FEE permission assigned to their role."
+        },
+        {
+            "question": "How do I access the edit screen?",
+            "answer": "By clicking the pencil (Edit) icon in the action column of the target transaction row, which opens a side drawer."
+        },
+        {
+            "question": "Can I edit a deleted transaction?",
+            "answer": "No, deleted transactions are archived as DELETED and cannot be edited."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The individual fee allocation inputs are disabled.",
+            "solution": "Verify if the payment type is Cheque. If it is, the system locks the fee amounts by design and only permits editing of the cheque number and bank name."
+        }
+    ],
+    "related_actions": [
+        "View Payment History List",
+        "Mark Pending Payment as Clear",
+        "Delete Payment History"
+    ]
+}

@@ -1,0 +1,153 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.online.answer_sheet.configure",
+    "module": "Exam Management",
+    "feature": "Online Exam",
+    "action": "Configure Answer Sheet",
+    "summary": "Configure the correct answers for every question in an online MCQ examination before publishing the exam.",
+    "purpose": "Allows authorized users to define the correct answer key for each question. The configured answer sheet is used by the system to automatically evaluate student responses and generate examination results.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to configure online examinations.",
+        "An online examination must already exist or be in the process of creation.",
+        "The total number of questions must be configured.",
+        "The number of MCQ options must be defined.",
+        "The answer selection type (Single Answer or Multiple Answer) must be selected.",
+        "A Teacher can configure answer sheets only for the standards assigned to them.",
+        "A Class Teacher can configure answer sheets only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Online Exam",
+            "description": "Navigate to the Exam Management module and open the Online Exam configuration."
+        },
+        {
+            "step": 2,
+            "title": "Open Answer Sheet",
+            "description": "Navigate to the Answer Sheet section of the selected online examination."
+        },
+        {
+            "step": 3,
+            "title": "Review Generated Questions",
+            "description": "The system automatically generates question numbers based on the configured total number of questions."
+        },
+        {
+            "step": 4,
+            "title": "Review Available Options",
+            "description": "Verify the available MCQ options (A, B, C, D, E) for each question."
+        },
+        {
+            "step": 5,
+            "title": "Select Correct Answer",
+            "description": "Choose the correct answer for every question according to the configured answer selection type."
+        },
+        {
+            "step": 6,
+            "title": "Validate Answer Sheet",
+            "description": "Ensure every question has at least one correct answer selected before submission."
+        },
+        {
+            "step": 7,
+            "title": "Save Answer Sheet",
+            "description": "Click Submit or Save to store the configured answer key."
+        }
+    ],
+    "validation": [
+        "Every generated question must have at least one correct answer selected.",
+        "For Single Answer type, only one option can be selected.",
+        "For Multiple Answer type, one or more options can be selected.",
+        "The Answer Sheet cannot be submitted if any question has no selected answer.",
+        "Only authorized users can configure the Answer Sheet."
+    ],
+    "warnings": [
+        "Incorrect answer keys will result in inaccurate automatic evaluation.",
+        "Verify every correct answer before saving the Answer Sheet.",
+        "Changes to the Answer Sheet affect future result calculations.",
+        "Ensure the selected answer matches the intended question.",
+        "The examination should not be published until the Answer Sheet is verified."
+    ],
+    "notes": [
+        "Question numbers are generated automatically from the configured question count.",
+        "The Answer Sheet supports both Single Answer and Multiple Answer questions.",
+        "The configured answer key is used for automatic result evaluation.",
+        "Negative marking, if enabled, is applied during evaluation.",
+        "The Answer Sheet should be completed before the examination becomes available to students."
+    ],
+    "faq": [
+        {
+            "question": "What is Configure Answer Sheet?",
+            "answer": "It is the process of defining the correct answers for every question in an online examination."
+        },
+        {
+            "question": "Who can configure the Answer Sheet?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can configure the Answer Sheet."
+        },
+        {
+            "question": "Why is the Answer Sheet required?",
+            "answer": "The Answer Sheet is used by the system to automatically evaluate student responses and calculate examination results."
+        },
+        {
+            "question": "Can I configure multiple correct answers?",
+            "answer": "Yes. Multiple correct answers are supported when the examination is configured with the Multiple Answer selection type."
+        },
+        {
+            "question": "Can I leave a question unanswered in the Answer Sheet?",
+            "answer": "No. Every question must have at least one correct answer before the Answer Sheet can be submitted."
+        },
+        {
+            "question": "What happens if an incorrect answer key is configured?",
+            "answer": "Automatic result evaluation will produce incorrect results until the answer key is corrected."
+        },
+        {
+            "question": "Can I update the Answer Sheet later?",
+            "answer": "Yes. Authorized users can modify the Answer Sheet while editing is permitted by the application."
+        },
+        {
+            "question": "Does the system generate question numbers automatically?",
+            "answer": "Yes. Question numbers are automatically generated according to the configured total question count."
+        },
+        {
+            "question": "Is the Answer Sheet used for negative marking?",
+            "answer": "Yes. The configured Answer Sheet is used together with the negative marking settings during automatic evaluation."
+        },
+        {
+            "question": "What happens after saving the Answer Sheet?",
+            "answer": "The answer key is stored and becomes available for automatic evaluation of student responses."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to submit the Answer Sheet.",
+            "solution": "Ensure every question has at least one correct answer selected."
+        },
+        {
+            "issue": "A validation error is displayed.",
+            "solution": "Verify that the selected answers match the configured Single Answer or Multiple Answer type."
+        },
+        {
+            "issue": "Some questions are missing.",
+            "solution": "Verify the configured total number of questions in the online examination."
+        },
+        {
+            "issue": "The Save button is disabled.",
+            "solution": "Complete the answer selection for every generated question."
+        },
+        {
+            "issue": "Incorrect results are generated after the examination.",
+            "solution": "Review the configured Answer Sheet and verify that the correct answers were selected before evaluation."
+        }
+    ],
+    "related_actions": [
+        "Create Online Exam",
+        "Edit Online Exam",
+        "Delete Online Exam",
+        "Start Online Exam",
+        "View Online Exam Result"
+    ]
+}

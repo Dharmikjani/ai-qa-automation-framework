@@ -1,0 +1,197 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.storage.redeem_code.generate",
+    "module": "KIPI Wallet",
+    "feature": "Storage Transfer",
+    "action": "Generate Storage Redeem Code",
+    "summary": "Generate a unique redeem code after successful storage transfer verification.",
+    "purpose": "Allows users to securely transfer KIPI Cloud Storage capacity by generating a redeem code that can be shared with the receiver.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must initiate Send Storage flow.",
+        "Receiver must be selected successfully.",
+        "Storage quantity must be entered.",
+        "OTP verification must be completed successfully.",
+        "Sender must have sufficient storage balance."
+    ],
+    "generation_rules": [
+        {
+            "condition": "Successful OTP Verification",
+            "result": "System generates a unique storage redeem code."
+        },
+        {
+            "condition": "Failed OTP Verification",
+            "result": "Storage redeem code is not generated."
+        }
+    ],
+    "redeem_code_information": [
+        {
+            "field": "Redeem Code",
+            "description": "Unique code generated for storage redemption."
+        },
+        {
+            "field": "Code Type",
+            "description": "Storage transfer redeem code."
+        },
+        {
+            "field": "Code Format",
+            "description": "System-generated alphanumeric redeem code."
+        },
+        {
+            "field": "Example",
+            "description": "3CD4-C712-8E8F-00F9"
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Complete Send Storage Details",
+            "description": "User selects receiver and enters storage quantity."
+        },
+        {
+            "step": 2,
+            "title": "Submit Storage Transfer",
+            "description": "User submits the storage transfer request."
+        },
+        {
+            "step": 3,
+            "title": "Verify OTP",
+            "description": "System sends OTP to registered email and user enters OTP."
+        },
+        {
+            "step": 4,
+            "title": "Validate OTP",
+            "description": "System verifies the entered OTP."
+        },
+        {
+            "step": 5,
+            "title": "Generate Storage Redeem Code",
+            "description": "System creates a unique storage redeem code."
+        },
+        {
+            "step": 6,
+            "title": "Display Redeem Code",
+            "description": "Generated storage redeem code is displayed to sender."
+        },
+        {
+            "step": 7,
+            "title": "Share Redeem Code",
+            "description": "Sender copies and shares the code with receiver."
+        }
+    ],
+    "redeem_code_actions": [
+        {
+            "action": "Copy Code",
+            "description": "Allows sender to copy the generated storage redeem code."
+        },
+        {
+            "action": "Share Code",
+            "description": "Allows sender to share the redeem code with receiver."
+        }
+    ],
+    "storage_transfer_rules": [
+        {
+            "condition": "Code Generated",
+            "result": "Receiver can redeem storage using generated code."
+        },
+        {
+            "condition": "Receiver Redeems Code",
+            "result": "Storage capacity is added to receiver wallet."
+        }
+    ],
+    "validation": [
+        "Redeem code should be generated only after successful OTP verification.",
+        "Each storage redeem code should be unique.",
+        "Redeem code should be linked with transferred storage quantity.",
+        "Redeem code should be available for receiver redemption.",
+        "Invalid OTP should not generate a redeem code.",
+        "Storage transfer transaction should be recorded."
+    ],
+    "warnings": [
+        "Redeem code should not be shared with unauthorized users.",
+        "Receiver cannot receive storage until code redemption is completed.",
+        "Invalid or already redeemed codes cannot be used.",
+        "Duplicate storage redeem codes should not be generated."
+    ],
+    "notes": [
+        "Storage redeem code provides a secure storage transfer mechanism.",
+        "Sender shares the generated code with receiver.",
+        "Receiver must redeem the code to receive storage.",
+        "OTP verification protects storage transfer security.",
+        "Storage transfer activity is tracked in wallet transactions."
+    ],
+    "faq": [
+        {
+            "question": "What is Generate Storage Redeem Code?",
+            "answer": "It generates a unique code after OTP verification for transferring storage capacity to another user."
+        },
+        {
+            "question": "When is a storage redeem code generated?",
+            "answer": "A storage redeem code is generated after successful OTP verification."
+        },
+        {
+            "question": "Can a storage redeem code be generated without OTP verification?",
+            "answer": "No, OTP verification is required before generating a storage redeem code."
+        },
+        {
+            "question": "Who receives the storage redeem code?",
+            "answer": "The sender receives the generated code and shares it with the receiver."
+        },
+        {
+            "question": "Does generating a redeem code immediately add storage to receiver?",
+            "answer": "No, the receiver must redeem the code to receive storage."
+        },
+        {
+            "question": "Can the same storage redeem code be generated multiple times?",
+            "answer": "No, each redeem code must be unique."
+        },
+        {
+            "question": "What happens if OTP verification fails?",
+            "answer": "Storage redeem code generation is not completed."
+        },
+        {
+            "question": "Can users share storage redeem codes?",
+            "answer": "Yes, senders can copy and share redeem codes with intended receivers."
+        },
+        {
+            "question": "Why is my storage redeem code not generated?",
+            "answer": "Verify OTP completion, storage balance, and transfer details."
+        },
+        {
+            "question": "Where can users track storage transfer activity?",
+            "answer": "Storage transfer activity is available in Wallet Transaction History."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Storage redeem code is not generated.",
+            "solution": "Verify successful OTP verification and storage transfer details."
+        },
+        {
+            "issue": "OTP verification fails.",
+            "solution": "Enter valid OTP received on registered email."
+        },
+        {
+            "issue": "Storage redeem code cannot be shared.",
+            "solution": "Use Copy option and share manually with receiver."
+        },
+        {
+            "issue": "Receiver cannot redeem storage code.",
+            "solution": "Verify code validity and redemption status."
+        },
+        {
+            "issue": "Duplicate redeem code generated.",
+            "solution": "Verify storage redeem code generation process."
+        }
+    ],
+    "related_actions": [
+        "Send Storage",
+        "Redeem Storage",
+        "View Storage Balance",
+        "View Storage Usage Limit",
+        "View Transaction Details",
+        "Wallet Change Impact Analysis"
+    ]
+}

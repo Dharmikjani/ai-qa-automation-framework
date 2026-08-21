@@ -1,0 +1,104 @@
+{
+    "application": "WEB_APP",
+    "code": "fee.config.link_bank_account",
+    "module": "Fee Configuration",
+    "feature": "Bank Account Linking",
+    "action": "Link Bank Account",
+    "summary": "Associate an active School Bank Account with specific fee collection methods.",
+    "purpose": "Ensures that payments (UPI, Cheque, PDC, Past Year) are deposited into the correct School Bank Account.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "User must have permission to modify Fee Configuration.",
+        "There must be at least one active bank account in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Bank Account Linking",
+            "description": "Navigate to the Bank Account Linking section in Fee Configuration."
+        },
+        {
+            "step": 2,
+            "title": "Select Category",
+            "description": "Identify the payment method (UPI, Cheque, PDC) or collection type (Past Year) to link."
+        },
+        {
+            "step": 3,
+            "title": "Select Bank Account",
+            "description": "Choose from the retrieved list of active School Bank Accounts."
+        },
+        {
+            "step": 4,
+            "title": "Save Link",
+            "description": "Save the configuration to finalize the mapping."
+        }
+    ],
+    "validation": [
+        "Only active School Bank Accounts are retrieved and available for linking."
+    ],
+    "warnings": [
+        "Linking an incorrect bank account will result in failed or misdirected settlements."
+    ],
+    "notes": [
+        "You can link the same bank account to multiple payment methods if desired."
+    ],
+    "faq": [
+        {
+            "question": "What is Bank Account Linking?",
+            "answer": "It is the process of associating payment methods with a specific school bank account for deposits."
+        },
+        {
+            "question": "Which payment methods require a linked bank account?",
+            "answer": "UPI, Cheque, PDC, and Past Year Pending Collections (if non-cash)."
+        },
+        {
+            "question": "Can I link an inactive account?",
+            "answer": "No, the module only retrieves and displays active School Bank Accounts."
+        },
+        {
+            "question": "Who can link bank accounts?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Can I change a linked bank account later?",
+            "answer": "Yes, you can change the linked bank account whenever required."
+        },
+        {
+            "question": "Why do I need to link an account for PDC?",
+            "answer": "Because PDC (Post-Dated Cheque) requires a destination account for when the cheque is processed."
+        },
+        {
+            "question": "Does Cash require linking?",
+            "answer": "No, Cash payments do not require bank account linking."
+        },
+        {
+            "question": "Where does this linking take effect?",
+            "answer": "The linking is utilized during fee mapping and payment settlement processing."
+        },
+        {
+            "question": "How do I unlink an account?",
+            "answer": "You can use the 'Remove Linked Bank Account' or 'Change Linked Bank Account' actions."
+        },
+        {
+            "question": "Why is my new bank account not showing in the list?",
+            "answer": "Ensure that the bank account has been marked as 'Active' in the Bank Account module."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Bank account dropdown is completely empty.",
+            "solution": "Verify that you have active bank accounts configured in the Bank Account Management module."
+        },
+        {
+            "issue": "Payments going to the wrong account.",
+            "solution": "Verify and change the linked bank account for the specific payment method."
+        }
+    ],
+    "related_actions": [
+        "Change Linked Bank Account",
+        "Remove Linked Bank Account"
+    ]
+}

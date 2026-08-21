@@ -1,0 +1,147 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.personal_storage.rename_folder",
+    "module": "KIPI Cloud Storage",
+    "feature": "Teacher Personal Storage",
+    "action": "Rename Personal Folder",
+    "summary": "Update the name of an existing folder inside Teacher Personal Storage.",
+    "purpose": "Allows teachers to rename their personal folders to maintain better organization and manage stored content effectively.",
+    "who_can_use": [
+        "Teacher",
+        "School master Admin"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to Teacher Personal Storage.",
+        "The folder to be renamed must exist.",
+        "The user must have rename permission for the selected folder.",
+        "The new folder name must be provided.",
+        "A Teacher can rename only folders inside their own personal storage.",
+        "A School master Admin can rename folders according to granted storage permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Teacher Personal Storage",
+            "description": "Navigate to the Teacher Personal Storage area."
+        },
+        {
+            "step": 2,
+            "title": "Select Folder",
+            "description": "Select the folder that needs to be renamed."
+        },
+        {
+            "step": 3,
+            "title": "Choose Rename Option",
+            "description": "Select the Rename action from available folder actions."
+        },
+        {
+            "step": 4,
+            "title": "Enter New Folder Name",
+            "description": "Provide the updated name for the selected folder."
+        },
+        {
+            "step": 5,
+            "title": "Submit Rename Request",
+            "description": "Save the changes to update the folder name."
+        },
+        {
+            "step": 6,
+            "title": "Verify Updated Folder Name",
+            "description": "The updated folder name is displayed in the storage structure."
+        }
+    ],
+    "validation": [
+        "The selected folder must exist.",
+        "The user must have rename permission.",
+        "The new folder name is required.",
+        "The folder name must follow system naming rules.",
+        "The user must have access to the folder location."
+    ],
+    "warnings": [
+        "Renaming a folder only changes its name and does not modify its contents.",
+        "Folder name changes are reflected wherever the folder is visible according to permissions.",
+        "Users should verify the folder name before saving changes.",
+        "Renaming does not provide access to restricted folders."
+    ],
+    "notes": [
+        "Teachers can rename folders inside their own personal storage.",
+        "Updated folder names are reflected in the storage structure.",
+        "Folder contents remain unchanged after renaming.",
+        "Teacher Personal Storage remains isolated from other users.",
+        "Folder management actions depend on assigned permissions.",
+        "Renamed folders can continue to be moved, managed, and accessed according to permissions."
+    ],
+    "faq": [
+        {
+            "question": "What is Rename Personal Folder?",
+            "answer": "Rename Personal Folder allows users to update the name of an existing folder inside Teacher Personal Storage."
+        },
+        {
+            "question": "Who can rename personal folders?",
+            "answer": "Teachers with required permissions can rename their own personal folders."
+        },
+        {
+            "question": "Can a teacher rename another teacher's folder?",
+            "answer": "No. Teacher Personal Storage is isolated and teachers cannot manage another teacher's folders."
+        },
+        {
+            "question": "Does renaming a folder delete any files?",
+            "answer": "No. Renaming only updates the folder name and does not affect stored files."
+        },
+        {
+            "question": "Where is the updated folder name visible?",
+            "answer": "The updated folder name is reflected in the storage structure wherever the user has access."
+        },
+        {
+            "question": "Can School Admin rename teacher folders?",
+            "answer": "Yes, if the required storage permission is available."
+        },
+        {
+            "question": "Can I rename a folder without permission?",
+            "answer": "No. Rename action is available only for users with required permissions."
+        },
+        {
+            "question": "What information is required to rename a folder?",
+            "answer": "A valid new folder name is required."
+        },
+        {
+            "question": "Does renaming affect folder sharing?",
+            "answer": "Renaming changes the folder name but does not change assigned permissions."
+        },
+        {
+            "question": "Why can't I rename a folder?",
+            "answer": "Verify folder access, rename permission, and folder availability."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Rename option is not visible.",
+            "solution": "Verify that the user has rename permission for the selected folder."
+        },
+        {
+            "issue": "Folder name cannot be updated.",
+            "solution": "Verify that the new folder name follows system rules."
+        },
+        {
+            "issue": "Updated folder name is not displayed.",
+            "solution": "Refresh the storage view and verify the rename action was completed successfully."
+        },
+        {
+            "issue": "User cannot rename a folder.",
+            "solution": "Verify Teacher Personal Storage access and folder permissions."
+        },
+        {
+            "issue": "Wrong folder was renamed.",
+            "solution": "Verify folder selection before performing rename action."
+        }
+    ],
+    "related_actions": [
+        "View Teacher Personal Storage",
+        "Create Personal Folder",
+        "Upload Personal Storage File",
+        "Move Personal Files/Folders",
+        "Delete Personal Files/Folders",
+        "View Storage Permissions"
+    ]
+}

@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.brochure.upload",
+  "module": "Complete School Information",
+  "feature": "School Brochure",
+  "action": "Upload School Brochure",
+  "summary": "Upload the school's brochure so that it is available for viewing and downloading from the School Information module.",
+  "purpose": "Allows authorized users to upload or replace the school's official brochure containing information about the school, facilities, academics, admissions, and other institutional details.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to upload the School Brochure.",
+    "The school profile must already exist.",
+    "The brochure file must be available for upload.",
+    "A School master Admin can manage the School Brochure.",
+    "An Authorized Admin Staff member can manage the School Brochure according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open School Information",
+      "description": "Navigate to the School Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Upload Brochure",
+      "description": "Select the Upload School Brochure option."
+    },
+    {
+      "step": 4,
+      "title": "Select Brochure File",
+      "description": "Choose the brochure file from your device."
+    },
+    {
+      "step": 5,
+      "title": "Review File",
+      "description": "Verify that the selected brochure file is correct before uploading."
+    },
+    {
+      "step": 6,
+      "title": "Upload Brochure",
+      "description": "Click Save or Upload to upload the School Brochure."
+    }
+  ],
+  "validation": [
+    "The user must have permission to upload the School Brochure.",
+    "A brochure file must be selected before uploading.",
+    "The selected file must be in a supported format.",
+    "The brochure must be uploaded successfully before it becomes available."
+  ],
+  "warnings": [
+    "Uploading a new brochure may replace the existing brochure.",
+    "Verify the selected brochure before uploading.",
+    "Only supported brochure file formats should be uploaded.",
+    "The uploaded brochure becomes available throughout the application after a successful upload."
+  ],
+  "notes": [
+    "The School Brochure provides official information about the school.",
+    "Authorized users can replace the brochure whenever required.",
+    "The latest uploaded brochure is displayed to users.",
+    "Uploading a brochure does not modify other School Information.",
+    "Only authorized users can upload or replace the School Brochure."
+  ],
+  "faq": [
+    {
+      "question": "What is Upload School Brochure?",
+      "answer": "It allows authorized users to upload or replace the school's official brochure."
+    },
+    {
+      "question": "Who can upload the School Brochure?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can upload the School Brochure."
+    },
+    {
+      "question": "Can I replace an existing brochure?",
+      "answer": "Yes. Uploading a new brochure can replace the existing brochure."
+    },
+    {
+      "question": "Is selecting a brochure file mandatory?",
+      "answer": "Yes. A brochure file must be selected before uploading."
+    },
+    {
+      "question": "Can I review the brochure before uploading?",
+      "answer": "Yes. Verify the selected brochure file before uploading."
+    },
+    {
+      "question": "When does the brochure become available?",
+      "answer": "The brochure becomes available after it has been uploaded successfully."
+    },
+    {
+      "question": "Can users download the uploaded brochure?",
+      "answer": "Yes. The uploaded brochure can be viewed or downloaded where the system provides access."
+    },
+    {
+      "question": "Does uploading a brochure affect School Information?",
+      "answer": "No. Uploading a brochure does not modify other School Information."
+    },
+    {
+      "question": "Can I upload multiple brochures?",
+      "answer": "The system maintains the currently uploaded School Brochure. Uploading another brochure may replace the existing one."
+    },
+    {
+      "question": "What happens if no brochure is uploaded?",
+      "answer": "The School Brochure will not be available for viewing or downloading."
+    },
+    {
+      "question": "Can School Master Admin upload the School Brochure?",
+      "answer": "Yes. School Master Admin has full permission to upload the School Brochure."
+    },
+    {
+      "question": "Can Authorized Admin Staff upload the School Brochure?",
+      "answer": "Yes. Authorized Admin Staff can upload the School Brochure according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers upload the School Brochure?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students upload the School Brochure?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents upload the School Brochure?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after uploading the School Brochure?",
+      "answer": "The uploaded brochure becomes the current School Brochure available within the application."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to upload the School Brochure.",
+      "solution": "Verify that a valid brochure file has been selected and that you have permission to upload it."
+    },
+    {
+      "issue": "Upload option is not available.",
+      "solution": "Verify that your account has permission to manage the School Brochure."
+    },
+    {
+      "issue": "Uploaded brochure is not visible.",
+      "solution": "Refresh the page after the brochure has been uploaded successfully."
+    },
+    {
+      "issue": "Access denied while uploading the brochure.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "The selected brochure file cannot be uploaded.",
+      "solution": "Ensure that the selected file is in a supported format and try again."
+    }
+  ],
+  "related_actions": [
+    "View School Information",
+    "Download School Brochure",
+    "Replace School Brochure",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.storage_limit.usage_view",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Limit and Subscription",
+    "action": "View Storage Limit and Usage",
+    "summary": "View available storage capacity, used storage, and remaining storage space based on the active storage plan.",
+    "purpose": "Allows users to monitor their available storage capacity and track storage consumption while managing files and folders inside KIPI Cloud Storage.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user account must have an active storage plan or assigned storage capacity.",
+        "Storage usage data must be available in the system.",
+        "The user must access KIPI Cloud Storage from the available dashboard navigation entry point.",
+        "A Teacher can view storage usage according to their available personal storage plan.",
+        "Authorized Staff can view storage usage according to assigned institute storage access.",
+        "School master Admin can view institute storage usage according to administrative access."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Usage Information",
+            "description": "Access the storage limit and usage information section."
+        },
+        {
+            "step": 3,
+            "title": "View Storage Capacity",
+            "description": "View the total available storage capacity provided through the active storage plan."
+        },
+        {
+            "step": 4,
+            "title": "View Used Storage",
+            "description": "View the amount of storage consumed by uploaded files and folders."
+        },
+        {
+            "step": 5,
+            "title": "View Remaining Storage",
+            "description": "View the remaining available storage capacity for future uploads."
+        },
+        {
+            "step": 6,
+            "title": "Review Storage Availability",
+            "description": "Check whether additional storage is required based on current usage."
+        }
+    ],
+    "validation": [
+        "Storage usage information must be available.",
+        "Displayed storage capacity must match the active storage plan.",
+        "Used storage calculation must include uploaded files.",
+        "Remaining storage should update after file upload or deletion.",
+        "Storage information must follow user access rules."
+    ],
+    "warnings": [
+        "Users cannot upload additional files after reaching the storage limit.",
+        "Uploading large files consumes available storage capacity.",
+        "Deleting files may reduce used storage space.",
+        "Storage usage visibility depends on user access permissions.",
+        "Additional storage purchase may be required when capacity is exhausted."
+    ],
+    "notes": [
+        "KIPI Cloud Storage provides storage capacity based on the active storage plan.",
+        "Example: If a user has 1 GB storage available, files can be uploaded until the 1 GB limit is reached.",
+        "Storage capacity is used for images, PDF documents, videos, and supported files.",
+        "Users can purchase additional storage when required.",
+        "Storage usage is calculated automatically based on uploaded content.",
+        "Teacher Personal Storage and Institute Storage usage are managed separately.",
+        "Storage limit information helps users manage available capacity effectively."
+    ],
+    "faq": [
+        {
+            "question": "What is View Storage Limit and Usage?",
+            "answer": "It allows users to view available storage capacity, used storage, and remaining storage space."
+        },
+        {
+            "question": "Who can view storage usage?",
+            "answer": "Users with KIPI Cloud Storage access can view storage usage according to their assigned access."
+        },
+        {
+            "question": "How is storage usage calculated?",
+            "answer": "Storage usage is calculated based on uploaded files stored in KIPI Cloud Storage."
+        },
+        {
+            "question": "What happens when storage limit is reached?",
+            "answer": "Additional files cannot be uploaded until storage space is available or additional storage is purchased."
+        },
+        {
+            "question": "Can users purchase additional storage?",
+            "answer": "Yes. Users can purchase additional storage when required."
+        },
+        {
+            "question": "Does deleting files free storage space?",
+            "answer": "Yes. Deleted files reduce the used storage capacity."
+        },
+        {
+            "question": "What type of files consume storage?",
+            "answer": "Images, PDF documents, videos, and supported file formats consume storage capacity."
+        },
+        {
+            "question": "Can teachers see institute storage usage?",
+            "answer": "Storage visibility depends on assigned permissions and system configuration."
+        },
+        {
+            "question": "Can School Admin monitor storage usage?",
+            "answer": "Yes. School Admin can view storage information according to administrative access."
+        },
+        {
+            "question": "Why is storage usage incorrect?",
+            "answer": "Refresh storage information or verify that uploaded and deleted files are processed correctly."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Storage usage information is not displayed.",
+            "solution": "Verify that KIPI Cloud Storage is enabled and storage data is available."
+        },
+        {
+            "issue": "Storage limit does not update after upload.",
+            "solution": "Refresh storage information and verify upload completion."
+        },
+        {
+            "issue": "Unable to upload due to storage limit.",
+            "solution": "Delete unnecessary files or purchase additional storage capacity."
+        },
+        {
+            "issue": "Incorrect storage calculation is displayed.",
+            "solution": "Verify storage synchronization and file processing status."
+        },
+        {
+            "issue": "User cannot view storage information.",
+            "solution": "Verify storage access permissions."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "Upload Personal Storage File",
+        "Upload Institute Storage File",
+        "Delete Personal Files/Folders",
+        "Delete Institute Storage File",
+        "Purchase Additional Storage",
+        "View Storage Permissions"
+    ]
+}

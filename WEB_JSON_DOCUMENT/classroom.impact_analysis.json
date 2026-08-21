@@ -1,0 +1,98 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.impact_analysis",
+    "module": "Classroom",
+    "feature": "Classroom Change Impact Analysis",
+    "action": "View Change Impact Analysis",
+    "summary": "View the system modules and workflows impacted when changes are made to the Classroom infrastructure.",
+    "purpose": "Helps administrators understand dependencies on classroom configurations across Master Timetables, Exam Management, and Seating Arrangements.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the classroom management module."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Impact Analysis Documentation",
+            "description": "Navigate to the Classroom setup or help documentation screen to review system dependencies."
+        }
+    ],
+    "validation": [
+        "Changes in classroom availability must sync across all dependent modules immediately."
+    ],
+    "warnings": [
+        "Deactivating or modifying rooms can cause schedule overlaps or seating conflicts in exams and lectures.",
+        "Ensure all schedules are reviewed before making changes to room properties or status."
+    ],
+    "notes": [
+        "Master Timetable Impact: Verify newly added, updated, activated, and deactivated rooms are reflected correctly in lectures.",
+        "Exam Management Impact: Verify room selection displays only active rooms.",
+        "Seating Arrangement Impact: Verify room allocation and seating arrangements use correct active classrooms."
+    ],
+    "faq": [
+        {
+            "question": "What is Classroom Change Impact Analysis?",
+            "answer": "It outlines how edits to floors and rooms affect other modules like Timetables and Exams."
+        },
+        {
+            "question": "Does updating a room number affect existing lectures?",
+            "answer": "Yes, it updates the room label in the Master Timetable and active lecture allocations."
+        },
+        {
+            "question": "What happens in Exam Management if I deactivate a classroom?",
+            "answer": "The deactivated room becomes unavailable for future exam selections and seating arrangements."
+        },
+        {
+            "question": "How does deactivating a classroom impact Seating Arrangements?",
+            "answer": "It prevents the room from being used for student seat allocations until it is reactivated."
+        },
+        {
+            "question": "Why is room selection showing inactive classrooms in exams?",
+            "answer": "This is an error. Inactive rooms should not appear for selection in Exam Management."
+        },
+        {
+            "question": "Does adding a new floor affect seating arrangements?",
+            "answer": "It adds more classroom options for selection once rooms are created and marked active on that floor."
+        },
+        {
+            "question": "How are changes in room capacity validated in Seating Arrangements?",
+            "answer": "The seating arrangement module checks the student capacity property to limit allocated students."
+        },
+        {
+            "question": "Who should review the change impact analysis?",
+            "answer": "System administrators, schedulers, and exam coordinators before making structural changes."
+        },
+        {
+            "question": "Can I edit room numbers during exam periods?",
+            "answer": "It is not recommended as it may conflict with published admit cards or seating plans."
+        },
+        {
+            "question": "Are changes reflected in real-time?",
+            "answer": "Yes, updates in room properties propagate immediately to all dependent modules."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Timetable shows wrong room details.",
+            "solution": "Verify if room properties were modified recently, and refresh the timetable view to sync changes."
+        },
+        {
+            "issue": "Inactive rooms are showing in exam room selection.",
+            "solution": "Check the room status toggle in Classroom module and ensure it is set to Inactive."
+        },
+        {
+            "issue": "Seating arrangement exceeds classroom student capacity.",
+            "solution": "Verify the student capacity configured for the room in Classroom module and adjust seating rules."
+        }
+    ],
+    "related_actions": [
+        "Configure Room Properties",
+        "Edit Floor & Classrooms",
+        "View Floor & Classroom List"
+    ]
+}

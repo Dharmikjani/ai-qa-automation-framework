@@ -1,0 +1,181 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.standards_divisions.select",
+  "module": "Generate Reports",
+  "feature": "Standard & Division Selection",
+  "action": "Select Standards and Divisions",
+  "summary": "Select one or more Standards and Divisions to include in the generated report.",
+  "purpose": "Allows authorized users to choose the required Standards and Divisions for Student or Teacher reports so that the generated report includes data only for the selected academic hierarchy.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "Student Reports or Teacher Reports must be selected as the Report Type.",
+    "The Standards & Divisions filter must be selected.",
+    "Standards and Divisions must exist in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select Report Type",
+      "description": "Choose Student Reports or Teacher Reports."
+    },
+    {
+      "step": 3,
+      "title": "Open Standards & Divisions",
+      "description": "Click the Standards & Divisions filter to open the selection window."
+    },
+    {
+      "step": 4,
+      "title": "Select Standards and Divisions",
+      "description": "Choose one or more Standards and/or individual Divisions as required."
+    },
+    {
+      "step": 5,
+      "title": "Save Selection",
+      "description": "Click Save to apply the selected Standards and Divisions to the report filters."
+    }
+  ],
+  "validation": [
+    "The Standards & Divisions filter must be available.",
+    "Only available Standards and Divisions are displayed.",
+    "Users can select multiple Standards.",
+    "Users can select multiple Divisions across different Standards.",
+    "Selected Standards and Divisions are applied after clicking Save."
+  ],
+  "warnings": [
+    "Only selected Standards and Divisions are included in the generated report.",
+    "Review the selected Standards and Divisions before saving.",
+    "Changing the selection updates the report configuration."
+  ],
+  "notes": [
+    "The Select Standard & Division window displays all available Standards and their Divisions.",
+    "Users can select entire Standards or individual Divisions.",
+    "Multiple Standards and Divisions can be selected in a single operation.",
+    "The selected Standards and Divisions are applied to the report filters after saving."
+  ],
+  "faq": [
+    {
+      "question": "What is Select Standards and Divisions?",
+      "answer": "It allows users to choose the Standards and Divisions to be included in the generated report."
+    },
+    {
+      "question": "When is the Standards & Divisions window available?",
+      "answer": "It is available after selecting the Standards & Divisions filter for Student or Teacher Reports."
+    },
+    {
+      "question": "Can I select multiple Standards?",
+      "answer": "Yes. Multiple Standards can be selected."
+    },
+    {
+      "question": "Can I select multiple Divisions?",
+      "answer": "Yes. Multiple Divisions across different Standards can be selected."
+    },
+    {
+      "question": "Can I select individual Divisions only?",
+      "answer": "Yes. Individual Divisions can be selected without selecting all Standards."
+    },
+    {
+      "question": "Can I select an entire Standard?",
+      "answer": "Yes. Selecting a Standard automatically selects all its Divisions."
+    },
+    {
+      "question": "What happens after clicking Save?",
+      "answer": "The selected Standards and Divisions are applied to the report filters."
+    },
+    {
+      "question": "Can I change my selection later?",
+      "answer": "Yes. The Standards and Divisions can be modified before generating the report."
+    },
+    {
+      "question": "Will only selected Standards appear in the report?",
+      "answer": "Yes. The report is generated using only the selected Standards and Divisions."
+    },
+    {
+      "question": "Can I select Divisions from different Standards?",
+      "answer": "Yes. The system supports selecting multiple Divisions across different Standards."
+    },
+    {
+      "question": "Can School Master Admin select Standards and Divisions?",
+      "answer": "Yes. School Master Admin can select Standards and Divisions while generating reports."
+    },
+    {
+      "question": "Can Authorized Admin Staff select Standards and Divisions?",
+      "answer": "Yes. Authorized Admin Staff with the required permission can select Standards and Divisions."
+    },
+    {
+      "question": "Can Teacher select Standards and Divisions?",
+      "answer": "No. Teachers cannot select Standards and Divisions in the Generate Reports module."
+    },
+    {
+      "question": "Can Class Teacher select Standards and Divisions?",
+      "answer": "No. Class Teachers cannot select Standards and Divisions in the Generate Reports module."
+    },
+    {
+      "question": "Can Student select Standards and Divisions?",
+      "answer": "No. Students cannot select Standards and Divisions in the Generate Reports module."
+    },
+    {
+      "question": "Can Parent select Standards and Divisions?",
+      "answer": "No. Parents cannot select Standards and Divisions in the Generate Reports module."
+    },
+    {
+      "question": "Can I select multiple Standards?",
+      "answer": "Yes. Multiple Standards can be selected."
+    },
+    {
+      "question": "Can I select multiple Divisions from different Standards?",
+      "answer": "Yes. Multiple Divisions across different Standards can be selected."
+    },
+    {
+      "question": "Can I select an entire Standard?",
+      "answer": "Yes. Selecting a Standard automatically selects all Divisions under that Standard."
+    },
+    {
+      "question": "Can I change the selected Standards and Divisions before generating the report?",
+      "answer": "Yes. You can modify the selected Standards and Divisions before generating the report."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Standards are not displayed.",
+      "solution": "Verify that the Standards & Divisions filter has been selected and Standards exist in the system."
+    },
+    {
+      "issue": "Divisions are missing.",
+      "solution": "Ensure Divisions are configured for the selected Standards."
+    },
+    {
+      "issue": "Unable to save the selected Standards and Divisions.",
+      "solution": "Verify that at least one Standard or Division has been selected before saving."
+    },
+    {
+      "issue": "Selected Standards are not applied.",
+      "solution": "Click Save after making the selection to apply the filters."
+    },
+    {
+      "issue": "Generated report does not contain the expected records.",
+      "solution": "Review the selected Standards and Divisions and generate the report again."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "Configure Report Columns",
+    "View Report Validation Rules"
+  ]
+}

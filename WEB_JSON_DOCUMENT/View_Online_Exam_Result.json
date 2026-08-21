@@ -1,0 +1,141 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.online.result.view",
+    "module": "Exam Management",
+    "feature": "Online Exam",
+    "action": "View Online Exam Result",
+    "summary": "View the result of a completed online examination, including obtained marks, total marks, result status, and examination performance.",
+    "purpose": "Allows eligible students and their parents to view the evaluated result of an online examination after it has been submitted and the result has been published by the institution.",
+    "who_can_use": [
+        "Student",
+        "Parents"
+    ],
+    "pre_conditions": [
+        "The student or parent must be logged into the respective portal.",
+        "The online examination must have been submitted manually or automatically.",
+        "The examination must have been evaluated by the system.",
+        "The examination result must be published according to the institution's settings.",
+        "The student must be assigned to the examination.",
+        "The parent must be associated with the student whose result is being viewed."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Module",
+            "description": "Log in to the Student Portal or Parent Portal and navigate to the Online Exam section."
+        },
+        {
+            "step": 2,
+            "title": "Open Completed Exams",
+            "description": "Locate the completed online examination from the available examination list."
+        },
+        {
+            "step": 3,
+            "title": "Click View Result",
+            "description": "Click the View Result option for the selected examination."
+        },
+        {
+            "step": 4,
+            "title": "Review Examination Result",
+            "description": "View the obtained marks, total marks, result status, and examination performance."
+        },
+        {
+            "step": 5,
+            "title": "Review Performance",
+            "description": "Review the displayed examination performance and overall result information."
+        }
+    ],
+    "validation": [
+        "The examination must be submitted.",
+        "The examination must be evaluated.",
+        "The result must be published before it can be viewed.",
+        "Students can view only their own examination results.",
+        "Parents can view only the results of their associated child.",
+        "Only authorized users can access examination results."
+    ],
+    "warnings": [
+        "Results are available only after evaluation and publication.",
+        "Students can view only their own examination results.",
+        "Parents can view only their child's examination results.",
+        "Displayed results are read-only.",
+        "Result visibility depends on the institution's publication settings.",
+        "Marks cannot be modified from the Student or Parent Portal."
+    ],
+    "notes": [
+        "The system evaluates submitted responses automatically.",
+        "Negative marking is reflected if it was configured for the examination.",
+        "The displayed result represents the final evaluated score.",
+        "Students and parents can review the examination performance after result publication.",
+        "Viewing results does not modify any examination records."
+    ],
+    "faq": [
+        {
+            "question": "What is View Online Exam Result?",
+            "answer": "It allows students and parents to view the evaluated result of a completed online examination."
+        },
+        {
+            "question": "Who can view an online examination result?",
+            "answer": "The assigned student and the student's associated parent can view the published examination result."
+        },
+        {
+            "question": "When can I view the examination result?",
+            "answer": "The result becomes available after the examination is evaluated and published by the institution."
+        },
+        {
+            "question": "What information is displayed in the result?",
+            "answer": "The result displays the obtained marks, total marks, result status, and examination performance."
+        },
+        {
+            "question": "Does the result include negative marking?",
+            "answer": "Yes. Negative marking is included if it was configured for the examination."
+        },
+        {
+            "question": "Can students or parents modify the examination result?",
+            "answer": "No. Examination results are read-only."
+        },
+        {
+            "question": "Why can't I see the examination result?",
+            "answer": "The examination may not have been evaluated, the result may not have been published, or you may not have permission to access it."
+        },
+        {
+            "question": "Can parents view every student's result?",
+            "answer": "No. Parents can view only the results of their associated child."
+        },
+        {
+            "question": "Does viewing the result affect examination records?",
+            "answer": "No. Viewing the result does not modify any examination data."
+        },
+        {
+            "question": "What happens after the result is published?",
+            "answer": "Students and parents can access and review the student's final examination performance from their respective portals."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The View Result option is not visible.",
+            "solution": "Verify that the examination has been submitted, evaluated, and the result has been published."
+        },
+        {
+            "issue": "The examination result is not displayed.",
+            "solution": "Wait until the institution publishes the result or contact the school if the publication is delayed."
+        },
+        {
+            "issue": "Obtained marks appear incorrect.",
+            "solution": "Contact the school or examination administrator for result verification."
+        },
+        {
+            "issue": "Unable to access the examination result.",
+            "solution": "Ensure you are logged in with the correct student or parent account associated with the student."
+        },
+        {
+            "issue": "Access denied while viewing the result.",
+            "solution": "Verify that you are authorized to view the student's published examination result."
+        }
+    ],
+    "related_actions": [
+        "Start Online Exam",
+        "Submit Online Exam",
+        "Auto Submit Online Exam",
+        "Create Online Exam"
+    ]
+}

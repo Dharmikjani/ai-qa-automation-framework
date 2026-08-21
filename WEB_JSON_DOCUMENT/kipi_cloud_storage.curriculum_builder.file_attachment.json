@@ -1,0 +1,158 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.curriculum_builder.file_attachment",
+    "module": "KIPI Cloud Storage",
+    "feature": "Curriculum Builder Integration",
+    "action": "Curriculum Builder File Attachment from KIPI Cloud Storage",
+    "summary": "Attach documents from KIPI Cloud Storage while creating or managing Curriculum Builder content.",
+    "purpose": "Allows users to select and attach stored files from KIPI Cloud Storage directly into Curriculum Builder based on active storage plans and permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to Curriculum Builder.",
+        "The Curriculum Builder file attachment feature must be available for the active plan.",
+        "The user must have access to the required KIPI Cloud Storage folder and files.",
+        "The selected file must exist inside accessible storage.",
+        "A Teacher can attach files only from storage areas available to them.",
+        "Authorized Staff can attach files only from assigned storage areas.",
+        "School master Admin can attach files according to available storage permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Curriculum Builder",
+            "description": "Navigate to the Curriculum Builder module where file attachment is required."
+        },
+        {
+            "step": 2,
+            "title": "Select File Attachment Option",
+            "description": "Choose the option to attach a file while creating or editing curriculum content."
+        },
+        {
+            "step": 3,
+            "title": "Choose KIPI Cloud Storage",
+            "description": "Select KIPI Cloud Storage as the source for attaching documents."
+        },
+        {
+            "step": 4,
+            "title": "Browse Storage Files",
+            "description": "Navigate through accessible folders and files available in KIPI Cloud Storage."
+        },
+        {
+            "step": 5,
+            "title": "Select File",
+            "description": "Select the required document from available storage files."
+        },
+        {
+            "step": 6,
+            "title": "Attach File",
+            "description": "Attach the selected file to Curriculum Builder content."
+        },
+        {
+            "step": 7,
+            "title": "Verify Attachment",
+            "description": "Confirm that the selected file is attached successfully in Curriculum Builder."
+        }
+    ],
+    "validation": [
+        "The user must have Curriculum Builder access.",
+        "The user must have KIPI Cloud Storage file access.",
+        "The selected file must exist and be accessible.",
+        "The active plan must support document attachment from KIPI Cloud Storage.",
+        "Only permitted files should be available for selection.",
+        "Attachment must complete successfully before saving curriculum content."
+    ],
+    "warnings": [
+        "Users cannot attach files from storage areas they cannot access.",
+        "File attachment availability depends on the active storage plan.",
+        "Removing storage access may affect previously attached files.",
+        "Attaching a file does not create a duplicate copy in Curriculum Builder.",
+        "Storage permissions continue to control file access."
+    ],
+    "notes": [
+        "KIPI Cloud Storage is integrated with Curriculum Builder for document attachment.",
+        "Users can select stored files instead of uploading the same document again.",
+        "Document attachment is available based on the active plan.",
+        "Attached files remain managed through KIPI Cloud Storage.",
+        "File access continues to follow storage permissions.",
+        "Supported documents depend on KIPI Cloud Storage file support.",
+        "Teacher Personal Storage and Institute Storage access rules remain applicable."
+    ],
+    "faq": [
+        {
+            "question": "What is Curriculum Builder File Attachment from KIPI Cloud Storage?",
+            "answer": "It allows users to attach documents stored in KIPI Cloud Storage directly into Curriculum Builder."
+        },
+        {
+            "question": "Who can attach files from KIPI Cloud Storage?",
+            "answer": "School Admin, Teachers, and Authorized Staff can attach files if they have required permissions."
+        },
+        {
+            "question": "Can users attach files from any storage location?",
+            "answer": "No. Users can select only files from storage areas they have access to."
+        },
+        {
+            "question": "Does attaching a file upload it again?",
+            "answer": "No. The existing file from KIPI Cloud Storage is attached to Curriculum Builder."
+        },
+        {
+            "question": "Is this feature available for all users?",
+            "answer": "Availability depends on user permissions and the active storage plan."
+        },
+        {
+            "question": "Can teachers attach personal storage files?",
+            "answer": "Yes, if they have access to their personal storage and the feature is available."
+        },
+        {
+            "question": "Can Authorized Staff attach institute storage files?",
+            "answer": "Yes, if they have access to the required institute storage area."
+        },
+        {
+            "question": "Can School Admin attach any storage file?",
+            "answer": "School Admin can attach files according to available storage access permissions."
+        },
+        {
+            "question": "What happens if storage access is removed after attachment?",
+            "answer": "File availability may be affected based on storage permission rules."
+        },
+        {
+            "question": "Why can't I attach a KIPI Cloud Storage file?",
+            "answer": "Verify Curriculum Builder access, storage permission, active plan availability, and file access."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "KIPI Cloud Storage option is not visible in Curriculum Builder.",
+            "solution": "Verify that the feature is enabled in the active plan and the user has required permissions."
+        },
+        {
+            "issue": "Required file is not available for selection.",
+            "solution": "Verify storage access permissions and file location."
+        },
+        {
+            "issue": "File attachment fails.",
+            "solution": "Verify file availability, storage access, and Curriculum Builder permissions."
+        },
+        {
+            "issue": "Attached file cannot be accessed later.",
+            "solution": "Verify that storage permissions for the attached file are still active."
+        },
+        {
+            "issue": "Teacher cannot attach storage files.",
+            "solution": "Verify teacher storage access and Curriculum Builder permissions."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "Search Storage",
+        "Preview Institute Storage File",
+        "Copy Institute Storage File Link",
+        "Upload Institute Storage File",
+        "View Storage Permissions",
+        "Curriculum Builder Content Management"
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "application": "WEB_APP",
+    "code": "appointments.view_requests",
+    "module": "Appointments and Appointments Desk",
+    "feature": "Dashboard View",
+    "action": "View Appointment Requests",
+    "summary": "See a list of new meeting requests.",
+    "purpose": "To let you check and manage new meetings that wait for approval.",
+    "who_can_use": [
+        "Teacher",
+        "Class Teacher",
+        "School master Admin",
+        "Authorized Admin Staff"
+    ],
+    "pre_conditions": [
+        "You must have access to the Appointments dashboard."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Dashboard",
+            "description": "Go to the Appointments dashboard."
+        },
+        {
+            "step": 2,
+            "title": "Find Requests",
+            "description": "Look at the 'Appointment Requests' section."
+        },
+        {
+            "step": 3,
+            "title": "Check Details",
+            "description": "See who the meeting is with, the date, and time."
+        }
+    ],
+    "validation": [
+        "Only pending requests are shown here."
+    ],
+    "warnings": [
+        "Requests stay here until they are approved or rejected."
+    ],
+    "notes": [
+        "Each entry shows names and contact info for both people."
+    ],
+    "faq": [
+        {
+            "question": "What is the Appointment Requests section?",
+            "answer": "It shows a list of new meeting requests."
+        },
+        {
+            "question": "What details can I see?",
+            "answer": "You can see names, contact info, date, and time."
+        },
+        {
+            "question": "Can a student use this?",
+            "answer": "No, students do not use this to book meetings."
+        },
+        {
+            "question": "Can a parent use this?",
+            "answer": "Yes, parents can book and manage meetings."
+        },
+        {
+            "question": "Can a teacher use this?",
+            "answer": "Yes, teachers can view and manage their meetings."
+        },
+        {
+            "question": "Can an admin use this?",
+            "answer": "Yes, admins can manage all meetings."
+        },
+        {
+            "question": "How do I accept a request?",
+            "answer": "You can click View, Schedule, or Accept from the dashboard."
+        },
+        {
+            "question": "Can I cancel a request?",
+            "answer": "Yes, you can cancel it if you made it or if you are an admin."
+        },
+        {
+            "question": "Where do confirmed meetings go?",
+            "answer": "They move to the main Appointments section."
+        },
+        {
+            "question": "What is the Appointments Desk?",
+            "answer": "It is a tool for admins to manage all meetings for the school."
+        },
+        {
+            "question": "I am a Student. Can I view appointment requests?",
+            "answer": "No, Students do not have access to view appointment requests."
+        },
+        {
+            "question": "I am a Parent. Can I view appointment requests?",
+            "answer": "No, Parents do not have access to view appointment requests."
+        },
+        {
+            "question": "I am a Teacher. Can I view appointment requests?",
+            "answer": "Yes, Teachers have access to view appointment requests."
+        },
+        {
+            "question": "I am a Class teacher. Can I view appointment requests?",
+            "answer": "Yes, Class teachers have access to view appointment requests."
+        },
+        {
+            "question": "I am a School master Admin. Can I view appointment requests?",
+            "answer": "Yes, School master Admins have access to view appointment requests."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view appointment requests?",
+            "answer": "Yes, Authorized Admin Staffs have access to view appointment requests."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I don't see my meeting request.",
+            "solution": "Check if it was already confirmed or moved to history."
+        }
+    ],
+    "related_actions": [
+        "View Confirmed Appointments",
+        "View Appointments History"
+    ]
+}

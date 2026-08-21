@@ -1,0 +1,189 @@
+{
+  "application": "WEB_APP",
+  "code": "division.edit",
+  "module": "Manage Division / Batch",
+  "feature": "Manage Division / Batch",
+  "action": "Edit Division / Batch",
+  "summary": "Update the configuration of an existing division, including its shift, slot, subjects, class teacher, student capacity, and division type.",
+  "purpose": "Allows authorized administrators to modify division information while maintaining academic consistency. The Division Name remains read-only to preserve student, timetable, and attendance records associated with the division.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to edit divisions.",
+    "The division must already exist.",
+    "Active Shift Types must be configured in School Working Days & Time.",
+    "Slots must exist for the selected Shift Type.",
+    "The selected Class Teacher and Subjects should exist in the system.",
+    "The division must be available for editing."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Locate the Division",
+      "description": "Search or browse the list and select the division that needs to be updated."
+    },
+    {
+      "step": 3,
+      "title": "Click Edit",
+      "description": "Click the Edit action for the selected division."
+    },
+    {
+      "step": 4,
+      "title": "Update Division Information",
+      "description": "Modify editable information such as Division Type, Assigned Subjects, Shift Type, Slot, Maximum Student Capacity, and Class Teacher."
+    },
+    {
+      "step": 5,
+      "title": "Review Changes",
+      "description": "Verify all updated information before saving. The Division Name is displayed as read-only and cannot be modified."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Update or Save to apply the changes to the selected division."
+    }
+  ],
+  "validation": [
+    "The division must exist.",
+    "Shift Type is mandatory.",
+    "Slot is mandatory.",
+    "Only slots belonging to the selected Shift Type can be selected.",
+    "Division Name cannot be modified.",
+    "Maximum Student Capacity should be valid.",
+    "The selected Class Teacher and Assigned Subjects must exist."
+  ],
+  "warnings": [
+    "Division Name cannot be changed after creation.",
+    "Changing the Shift Type automatically refreshes the available Slot list.",
+    "Incorrect changes may affect the division configuration across the institute.",
+    "Review all updates carefully before saving."
+  ],
+  "notes": [
+    "Division Name remains read-only to preserve academic consistency.",
+    "Student, timetable, and attendance records continue to reference the same division.",
+    "Only editable fields can be modified.",
+    "Updated information is reflected throughout the institute after saving."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Division?",
+      "answer": "It allows authorized users to update the configuration of an existing division."
+    },
+    {
+      "question": "Who can edit a division?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can edit divisions."
+    },
+    {
+      "question": "Can I change the Division Name?",
+      "answer": "No. Division Name is read-only after creation to preserve academic consistency."
+    },
+    {
+      "question": "Why is the Division Name disabled?",
+      "answer": "Changing the Division Name could affect student, timetable, and attendance records associated with the division."
+    },
+    {
+      "question": "Can I change the Shift Type?",
+      "answer": "Yes. After selecting a different Shift Type, the Slot list is refreshed automatically."
+    },
+    {
+      "question": "Can I update the Class Teacher?",
+      "answer": "Yes. The assigned Class Teacher can be changed during editing."
+    },
+    {
+      "question": "Can I update the Maximum Student Capacity?",
+      "answer": "Yes. Maximum Student Capacity is an editable field."
+    },
+    {
+      "question": "Can I modify the Assigned Subjects?",
+      "answer": "Yes. Assigned Subjects can be updated if required."
+    },
+    {
+      "question": "What happens after saving the changes?",
+      "answer": "The updated division information is reflected throughout the institute."
+    },
+    {
+      "question": "Will editing affect existing student records?",
+      "answer": "No. Student records remain associated with the same division because the Division Name cannot be changed."
+    },
+    {
+      "question": "Can School Master Admin edit a Division / Batch?",
+      "answer": "Yes. School Master Admin can edit a Division / Batch."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit a Division / Batch?",
+      "answer": "Yes. Authorized Admin Staff can edit a Division / Batch if they have the required permission."
+    },
+    {
+      "question": "Can Teacher edit a Division / Batch?",
+      "answer": "No. Teachers cannot edit a Division / Batch."
+    },
+    {
+      "question": "Can Class Teacher edit a Division / Batch?",
+      "answer": "No. Class Teachers cannot edit a Division / Batch."
+    },
+    {
+      "question": "Can Student edit a Division / Batch?",
+      "answer": "No. Students cannot edit a Division / Batch."
+    },
+    {
+      "question": "Can Parent edit a Division / Batch?",
+      "answer": "No. Parents cannot edit a Division / Batch."
+    },
+    {
+      "question": "Can I change the Division / Batch Name?",
+      "answer": "No. The Division / Batch Name is read-only after creation to preserve academic consistency."
+    },
+    {
+      "question": "Can I change the Shift Type of a Division / Batch?",
+      "answer": "Yes. You can update the Shift Type, and the Slot list is refreshed automatically."
+    },
+    {
+      "question": "Can I update the Class Teacher and Assigned Subjects?",
+      "answer": "Yes. The assigned Class Teacher and Subjects can be updated during editing."
+    },
+    {
+      "question": "Can I update the Maximum Student Capacity of a Division / Batch?",
+      "answer": "Yes. Maximum Student Capacity is an editable field and can be updated."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to edit the division.",
+      "solution": "Verify that the division exists and that your account has permission to edit divisions."
+    },
+    {
+      "issue": "Slot list is empty after changing the Shift Type.",
+      "solution": "Ensure that slots are configured for the selected Shift Type."
+    },
+    {
+      "issue": "Division Name cannot be edited.",
+      "solution": "This is expected behavior because Division Name is permanently read-only after creation."
+    },
+    {
+      "issue": "Unable to save the changes.",
+      "solution": "Verify that all mandatory fields are completed and contain valid values."
+    },
+    {
+      "issue": "Updated information is not displayed.",
+      "solution": "Refresh the Manage Division Dashboard and verify that the update was saved successfully."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

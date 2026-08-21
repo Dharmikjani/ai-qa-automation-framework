@@ -1,0 +1,102 @@
+{
+    "application": "WEB_APP",
+    "code": "type.management.deactivate_subtype",
+    "module": "Type Management",
+    "feature": "Subtype Management",
+    "action": "Deactivate Subtype",
+    "summary": "Deactivate an active subtype to hide it from selection lists in related modules.",
+    "purpose": "To prevent users from selecting a subtype that is no longer applicable, without permanently deleting historical data.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "User must have permission to access Type Management.",
+        "The subtype must currently be active."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Type Management",
+            "description": "Open the Type Management module."
+        },
+        {
+            "step": 2,
+            "title": "Find Active Subtype",
+            "description": "Locate the specific active subtype under its corresponding Type."
+        },
+        {
+            "step": 3,
+            "title": "Deactivate",
+            "description": "Toggle or click to deactivate the subtype."
+        }
+    ],
+    "validation": [
+        "Both default and custom subtypes can be deactivated.",
+        "Once deactivated, the subtype must no longer be available for selection in related modules."
+    ],
+    "warnings": [
+        "Deactivating a heavily used subtype will hide it from future use, but ensure it does not negatively impact ongoing processes."
+    ],
+    "notes": [
+        "Deactivation is the recommended alternative to deletion, as it preserves historical integrity."
+    ],
+    "faq": [
+        {
+            "question": "Can I deactivate a default subtype?",
+            "answer": "Yes, default subtypes can be deactivated."
+        },
+        {
+            "question": "Can I deactivate a custom subtype?",
+            "answer": "Yes, custom subtypes can be deactivated."
+        },
+        {
+            "question": "What happens when I deactivate a subtype?",
+            "answer": "It is hidden from selection dropdowns in related modules."
+        },
+        {
+            "question": "Does deactivating a subtype delete it?",
+            "answer": "No, it remains in Type Management and can be reactivated."
+        },
+        {
+            "question": "Does it affect past records that used this subtype?",
+            "answer": "No, historical records using the subtype remain intact and unchanged."
+        },
+        {
+            "question": "Who can deactivate subtypes?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Why should I deactivate instead of delete?",
+            "answer": "Deactivating prevents errors with historical data and preserves records."
+        },
+        {
+            "question": "If I deactivate a Holiday Type, what happens?",
+            "answer": "Users creating new holidays in Holiday Management will not see that type as an option."
+        },
+        {
+            "question": "How quickly does deactivation take effect?",
+            "answer": "It takes effect immediately."
+        },
+        {
+            "question": "Can I see deactivated subtypes?",
+            "answer": "Yes, they are visible in Type Management with an inactive status."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot deactivate a subtype.",
+            "solution": "Ensure you have the required permissions in Type Management."
+        },
+        {
+            "issue": "Deactivated subtype is still showing up in a form.",
+            "solution": "Refresh the page to clear any cached dropdown lists."
+        }
+    ],
+    "related_actions": [
+        "Activate Subtype",
+        "Delete Custom Subtype"
+    ]
+}

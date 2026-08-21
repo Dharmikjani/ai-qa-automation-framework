@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.principal.assign",
+  "module": "Complete School Information",
+  "feature": "Principal Information",
+  "action": "Assign Principal",
+  "summary": "Assign a teacher or staff member as the school's Principal.",
+  "purpose": "Allows authorized users to designate an eligible teacher or administrative staff member as the school's Principal so that the Principal Information section reflects the current head of the institution.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Principal Information.",
+    "The school profile must already exist.",
+    "At least one eligible teacher or administrative staff member must be available.",
+    "A School master Admin can assign the Principal.",
+    "An Authorized Admin Staff member can assign the Principal according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Principal Information",
+      "description": "Navigate to the Principal Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Assign Principal",
+      "description": "Select the Assign Principal option."
+    },
+    {
+      "step": 4,
+      "title": "Select Candidate",
+      "description": "Choose an eligible teacher or administrative staff member to assign as the Principal."
+    },
+    {
+      "step": 5,
+      "title": "Review Assignment",
+      "description": "Verify the selected candidate before confirming the assignment."
+    },
+    {
+      "step": 6,
+      "title": "Save Assignment",
+      "description": "Click Save or Submit to assign the selected person as the school's Principal."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Principal Information.",
+    "An eligible teacher or administrative staff member must be selected.",
+    "The selected person must exist in the school records.",
+    "The Principal assignment should be saved successfully."
+  ],
+  "warnings": [
+    "Assigning a new Principal may replace the currently assigned Principal.",
+    "Verify the selected candidate before saving.",
+    "Only authorized users can assign the Principal.",
+    "Changes become effective after they are successfully saved."
+  ],
+  "notes": [
+    "Only eligible school personnel can be assigned as the Principal.",
+    "The assigned Principal is displayed in the Principal Information section.",
+    "Only one Principal can be assigned at a time unless the system allows multiple assignments.",
+    "The Principal assignment can be updated later by authorized users.",
+    "The latest saved Principal information is reflected throughout the application."
+  ],
+  "faq": [
+    {
+      "question": "What is Assign Principal?",
+      "answer": "It allows authorized users to assign an eligible teacher or administrative staff member as the school's Principal."
+    },
+    {
+      "question": "Who can assign the Principal?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can assign the Principal."
+    },
+    {
+      "question": "Who can be assigned as the Principal?",
+      "answer": "An eligible teacher or administrative staff member available in the school records can be assigned."
+    },
+    {
+      "question": "Can I change the Principal later?",
+      "answer": "Yes. Authorized users can update the Principal assignment whenever required."
+    },
+    {
+      "question": "Is selecting a person mandatory?",
+      "answer": "Yes. An eligible person must be selected before assigning the Principal."
+    },
+    {
+      "question": "Can I review the assignment before saving?",
+      "answer": "Yes. Users should verify the selected person before saving."
+    },
+    {
+      "question": "When does the Principal assignment become effective?",
+      "answer": "The assignment becomes effective immediately after it is successfully saved."
+    },
+    {
+      "question": "Does assigning a Principal modify the person's profile?",
+      "answer": "No. It only assigns the Principal role."
+    },
+    {
+      "question": "Can the Principal assignment be removed later?",
+      "answer": "Yes. Authorized users can change or replace the assigned Principal."
+    },
+    {
+      "question": "Does assigning the Principal affect Complete School Information?",
+      "answer": "Yes. The Principal Information section displays the latest assigned Principal."
+    },
+    {
+      "question": "Can School Master Admin assign the Principal?",
+      "answer": "Yes. School Master Admin has full permission to assign the Principal."
+    },
+    {
+      "question": "Can Authorized Admin Staff assign the Principal?",
+      "answer": "Yes. Authorized Admin Staff can assign the Principal according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers assign the Principal?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students assign the Principal?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents assign the Principal?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after assigning the Principal?",
+      "answer": "The selected person becomes the school's Principal and the updated information is displayed throughout the application."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to assign the Principal.",
+      "solution": "Verify that an eligible person has been selected and that you have permission to manage Principal Information."
+    },
+    {
+      "issue": "Assign Principal option is not available.",
+      "solution": "Verify that your account has permission to manage Principal Information."
+    },
+    {
+      "issue": "Updated Principal information is not displayed.",
+      "solution": "Refresh the page after successfully saving the assignment."
+    },
+    {
+      "issue": "Access denied while assigning the Principal.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Selected person cannot be assigned as Principal.",
+      "solution": "Ensure that the selected teacher or administrative staff member is eligible for Principal assignment."
+    }
+  ],
+  "related_actions": [
+    "View Principal Information",
+    "Change Principal",
+    "View Teacher List",
+    "View Administrative Staff List",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

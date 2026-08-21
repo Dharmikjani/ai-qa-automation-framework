@@ -1,0 +1,172 @@
+{
+  "application": "WEB_APP",
+  "code": "division.search",
+  "module": "Manage Division / Batch",
+  "feature": "Manage Division",
+  "action": "Search Divisions",
+  "summary": "Search for divisions by Division Name to quickly locate the required division from the Manage Division Dashboard.",
+  "purpose": "Allows authorized users to quickly find specific divisions by entering the Division Name, reducing the time required to locate divisions in the dashboard.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view divisions.",
+    "The Manage Division Dashboard must be accessible.",
+    "At least one division should exist in the system."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Locate the Search Box",
+      "description": "Find the search field available on the Manage Division Dashboard."
+    },
+    {
+      "step": 3,
+      "title": "Enter Division Name",
+      "description": "Type the Division Name or part of the Division Name into the search field."
+    },
+    {
+      "step": 4,
+      "title": "View Search Results",
+      "description": "The division list updates automatically to display matching divisions."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access the Manage Division module.",
+    "Search is performed using Division Name.",
+    "Only matching division records are displayed.",
+    "The search results update automatically based on the entered criteria."
+  ],
+  "warnings": [
+    "If no matching division exists, no records will be displayed.",
+    "Verify the entered Division Name if the required division is not found.",
+    "Search only filters the displayed division list and does not modify any data."
+  ],
+  "notes": [
+    "The search feature helps quickly locate divisions.",
+    "Division search is performed using Division Name.",
+    "The displayed list refreshes automatically as the search criteria changes.",
+    "Searching does not affect the division configuration."
+  ],
+  "faq": [
+    {
+      "question": "What is Search Divisions?",
+      "answer": "It allows users to quickly locate divisions by searching with the Division Name."
+    },
+    {
+      "question": "Who can search divisions?",
+      "answer": "School Master Admins and Authorized Admin Staff with access to the Manage Division module can search divisions."
+    },
+    {
+      "question": "What can I search by?",
+      "answer": "Divisions can be searched using the Division Name."
+    },
+    {
+      "question": "Do I need to click a Search button?",
+      "answer": "No. The division list updates automatically based on the entered search criteria."
+    },
+    {
+      "question": "Can I search using part of the Division Name?",
+      "answer": "Yes. Enter the Division Name or part of the Division Name to locate matching divisions."
+    },
+    {
+      "question": "What happens if no division matches my search?",
+      "answer": "The division list displays no matching records."
+    },
+    {
+      "question": "Does searching modify any division information?",
+      "answer": "No. Searching only filters the displayed division list."
+    },
+    {
+      "question": "Can I search divisions after switching Shift Type?",
+      "answer": "Yes. Search works on the divisions displayed for the currently selected Shift Type."
+    },
+    {
+      "question": "Will clearing the search display all divisions again?",
+      "answer": "Yes. Removing the search criteria restores the complete division list for the selected Shift Type."
+    },
+    {
+      "question": "Why can't I find my division?",
+      "answer": "Verify the Division Name and ensure the division exists under the currently selected Shift Type."
+    },
+    {
+      "question": "Can School Master Admin search Divisions?",
+      "answer": "Yes. School Master Admin can search Divisions."
+    },
+    {
+      "question": "Can Authorized Admin Staff search Divisions?",
+      "answer": "Yes. Authorized Admin Staff can search Divisions if they have the required permission."
+    },
+    {
+      "question": "Can Teacher search Divisions?",
+      "answer": "No. Teachers cannot search Divisions."
+    },
+    {
+      "question": "Can Class Teacher search Divisions?",
+      "answer": "No. Class Teachers cannot search Divisions."
+    },
+    {
+      "question": "Can Student search Divisions?",
+      "answer": "No. Students cannot search Divisions."
+    },
+    {
+      "question": "Can Parent search Divisions?",
+      "answer": "No. Parents cannot search Divisions."
+    },
+    {
+      "question": "Can I search Divisions by Division Name?",
+      "answer": "Yes. Divisions can be searched using the Division Name."
+    },
+    {
+      "question": "Can I search using part of the Division Name?",
+      "answer": "Yes. Enter the Division Name or part of the Division Name to locate matching divisions."
+    },
+    {
+      "question": "Can I search Divisions after changing the Shift Type?",
+      "answer": "Yes. Search works on the divisions displayed for the currently selected Shift Type."
+    },
+    {
+      "question": "Can I clear the search and view all Divisions again?",
+      "answer": "Yes. Clearing the search criteria restores the complete Division list for the selected Shift Type."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No divisions are displayed.",
+      "solution": "Verify that divisions exist and that the entered Division Name is correct."
+    },
+    {
+      "issue": "Unable to find a division.",
+      "solution": "Check the spelling of the Division Name and verify the selected Shift Type."
+    },
+    {
+      "issue": "Search results are incorrect.",
+      "solution": "Clear the search field and enter the Division Name again."
+    },
+    {
+      "issue": "Search field is not available.",
+      "solution": "Verify that your account has permission to access the Manage Division module."
+    },
+    {
+      "issue": "Division list does not refresh.",
+      "solution": "Refresh the Manage Division Dashboard and perform the search again."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "View Slot Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

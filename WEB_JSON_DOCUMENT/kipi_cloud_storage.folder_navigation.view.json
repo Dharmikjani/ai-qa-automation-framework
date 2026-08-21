@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.folder_navigation.view",
+    "module": "KIPI Cloud Storage",
+    "feature": "Storage Dashboard",
+    "action": "Navigate Folder Hierarchy",
+    "summary": "Navigate through folders and sub-folders using folder hierarchy and breadcrumbs within accessible storage areas.",
+    "purpose": "Allows users to move between folder levels, access available files and folders, and manage storage content according to their assigned permissions.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have access to the selected storage area.",
+        "Folders must exist within the user's accessible storage.",
+        "The folder hierarchy must be available for navigation.",
+        "A Teacher can navigate only within their own personal storage unless additional permission is granted.",
+        "Authorized Staff can navigate only within assigned institute storage areas.",
+        "School master Admin can navigate through accessible teacher and institute storage areas according to permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module."
+        },
+        {
+            "step": 2,
+            "title": "Open Storage Area",
+            "description": "Access Teacher Personal Storage or School/Institute Storage according to assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Open Folder",
+            "description": "Click on an available folder to navigate inside the folder structure."
+        },
+        {
+            "step": 4,
+            "title": "Navigate Sub-Folders",
+            "description": "Move through nested folders and access available files and sub-folders."
+        },
+        {
+            "step": 5,
+            "title": "Use Breadcrumb Navigation",
+            "description": "Use breadcrumbs to return to previous folder levels within the hierarchy."
+        }
+    ],
+    "validation": [
+        "The user must have permission to access the selected folder.",
+        "Only accessible folders should be displayed.",
+        "Restricted folders must not be opened.",
+        "Breadcrumb path must represent the correct folder hierarchy.",
+        "Folder navigation must follow storage permission rules."
+    ],
+    "warnings": [
+        "Folder navigation does not provide access beyond assigned permissions.",
+        "Teacher Personal Storage remains isolated from other teachers.",
+        "Users cannot open restricted folders even if the folder name is visible through sharing.",
+        "Available folders depend on storage type and permission settings."
+    ],
+    "notes": [
+        "Users can navigate folder hierarchy using breadcrumbs.",
+        "Folder navigation works in both Teacher Personal Storage and School/Institute Storage.",
+        "Teacher Personal Storage is user-specific and isolated.",
+        "School/Institute Storage access is controlled through permissions.",
+        "Navigation only allows access to permitted storage locations.",
+        "Users can perform folder and file actions after navigating according to their assigned rights."
+    ],
+    "faq": [
+        {
+            "question": "What is Folder Hierarchy Navigation?",
+            "answer": "It allows users to move through folders and sub-folders inside accessible storage areas."
+        },
+        {
+            "question": "How can I open a folder?",
+            "answer": "Click on an available folder from the Storage Dashboard to navigate inside it."
+        },
+        {
+            "question": "What are breadcrumbs in KIPI Cloud Storage?",
+            "answer": "Breadcrumbs show the current folder path and allow users to return to previous folder levels."
+        },
+        {
+            "question": "Can I access any folder in storage?",
+            "answer": "No. Users can access only folders available according to their permissions."
+        },
+        {
+            "question": "Can teachers navigate another teacher's personal folders?",
+            "answer": "No. Teacher Personal Storage is isolated and cannot be accessed without explicit permission."
+        },
+        {
+            "question": "Can School Admin navigate teacher folders?",
+            "answer": "Yes. School Admin can access teacher folders according to full storage permissions."
+        },
+        {
+            "question": "Can Authorized Staff navigate institute folders?",
+            "answer": "Yes. Authorized Staff can navigate only assigned institute storage areas."
+        },
+        {
+            "question": "Does navigation change folder permissions?",
+            "answer": "No. Navigation only allows users to view and access permitted folders."
+        },
+        {
+            "question": "Why can't I open a folder?",
+            "answer": "The folder may not be assigned to you or you may not have the required permission."
+        },
+        {
+            "question": "Does folder navigation work in Grid and List View?",
+            "answer": "Yes. Users can navigate folders in both Grid View and List View."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Folder cannot be opened.",
+            "solution": "Verify that the user has permission to access the folder."
+        },
+        {
+            "issue": "Expected folder is not visible.",
+            "solution": "Verify storage access permissions and folder sharing settings."
+        },
+        {
+            "issue": "Breadcrumb path is incorrect.",
+            "solution": "Refresh the storage view and verify folder hierarchy configuration."
+        },
+        {
+            "issue": "User is unable to navigate sub-folders.",
+            "solution": "Verify that the user has access permission for the selected folder."
+        },
+        {
+            "issue": "Access denied while opening folder.",
+            "solution": "Contact the administrator to verify storage permissions."
+        }
+    ],
+    "related_actions": [
+        "View Storage Dashboard",
+        "View Storage Grid View",
+        "View Storage List View",
+        "Search Storage",
+        "Create New Folder",
+        "Upload File",
+        "View Storage Permissions"
+    ]
+}

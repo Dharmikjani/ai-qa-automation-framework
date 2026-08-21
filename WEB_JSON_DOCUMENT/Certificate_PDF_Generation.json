@@ -1,0 +1,160 @@
+{
+  "application": "WEB_APP",
+  "code": "certificate.pdf_generation.view",
+  "module": "Certificate Management",
+  "feature": "Certificate Generation",
+  "action": "Certificate PDF Generation",
+  "summary": "Understand how the system automatically generates a PDF version of a certificate after successful certificate generation.",
+  "purpose": "Allows authorized users to understand the automatic PDF generation process that occurs after certificate generation, ensuring certificates are immediately available for viewing, downloading, printing, and future reference.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate certificates.",
+    "The Certificate Management module must be accessible.",
+    "An eligible student or students must be selected.",
+    "A valid Certificate Type must be selected.",
+    "All mandatory certificate fields must be completed successfully.",
+    "A School master Admin can generate certificate PDFs across the school.",
+    "An Authorized Admin Staff member can generate certificate PDFs according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Complete Certificate Information",
+      "description": "Select the certificate type and enter all required certificate information."
+    },
+    {
+      "step": 2,
+      "title": "Submit Certificate",
+      "description": "Click the Submit or Generate button to initiate certificate generation."
+    },
+    {
+      "step": 3,
+      "title": "System Generates Certificate",
+      "description": "The system processes the entered information and creates the certificate."
+    },
+    {
+      "step": 4,
+      "title": "PDF Created Automatically",
+      "description": "Immediately after certificate generation, the system automatically creates a PDF version of the certificate."
+    },
+    {
+      "step": 5,
+      "title": "Open Generated PDF",
+      "description": "The generated PDF opens automatically in a new browser window for viewing, downloading, or printing."
+    }
+  ],
+  "validation": [
+    "Certificate generation must complete successfully before a PDF is created.",
+    "All mandatory certificate fields must pass validation.",
+    "The generated PDF should match the stored certificate information.",
+    "Only authorized users can generate certificate PDFs."
+  ],
+  "warnings": [
+    "A PDF is generated only after successful certificate generation.",
+    "Incomplete certificate information prevents PDF generation.",
+    "Browser pop-up settings may prevent the PDF from opening automatically.",
+    "Users should verify certificate information before downloading or printing."
+  ],
+  "notes": [
+    "PDF generation is performed automatically by the system.",
+    "No separate PDF generation step is required from the user.",
+    "Every successfully generated certificate receives its own PDF.",
+    "The PDF opens automatically in a new browser window.",
+    "The generated PDF can be viewed, downloaded, or printed."
+  ],
+  "faq": [
+    {
+      "question": "What is Certificate PDF Generation?",
+      "answer": "It is the automatic process of creating a PDF immediately after a certificate is successfully generated."
+    },
+    {
+      "question": "Who can generate certificate PDFs?",
+      "answer": "School Master Admins and Authorized Admin Staff with the required permissions can generate certificate PDFs."
+    },
+    {
+      "question": "Is PDF generation automatic?",
+      "answer": "Yes. The system automatically creates a PDF after successful certificate generation."
+    },
+    {
+      "question": "Do I need to click a separate PDF button?",
+      "answer": "No. PDF generation happens automatically after certificate generation."
+    },
+    {
+      "question": "When is the PDF created?",
+      "answer": "The PDF is created immediately after the certificate is generated successfully."
+    },
+    {
+      "question": "Where does the generated PDF open?",
+      "answer": "The PDF opens automatically in a new browser window."
+    },
+    {
+      "question": "Can I download the generated PDF?",
+      "answer": "Yes. Once the PDF opens, it can be downloaded using the browser's download option."
+    },
+    {
+      "question": "Can I print the generated PDF?",
+      "answer": "Yes. The PDF can be printed directly from the browser."
+    },
+    {
+      "question": "Will every generated certificate have its own PDF?",
+      "answer": "Yes. Every successfully generated certificate automatically receives its own PDF."
+    },
+    {
+      "question": "Does generating a PDF create another certificate record?",
+      "answer": "No. PDF generation only creates a printable version of the generated certificate."
+    },
+    {
+      "question": "Can School Master Admin generate PDFs for all certificates?",
+      "answer": "Yes. School Master Admin can generate certificate PDFs across the school."
+    },
+    {
+      "question": "Can Authorized Admin Staff generate certificate PDFs?",
+      "answer": "Yes. Authorized Admin Staff can generate certificate PDFs according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers generate certificate PDFs?",
+      "answer": "No. According to the current module documentation, only School Master Admin and Authorized Admin Staff can access this feature."
+    },
+    {
+      "question": "Why didn't the PDF open automatically?",
+      "answer": "Your browser may be blocking pop-ups or PDF windows."
+    },
+    {
+      "question": "Can I regenerate the PDF later?",
+      "answer": "Yes. Previously generated certificates can be reopened from Certificate History as PDFs."
+    },
+    {
+      "question": "Does PDF generation modify the certificate information?",
+      "answer": "No. It simply creates a PDF representation of the stored certificate."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "The PDF is not generated.",
+      "solution": "Verify that certificate generation completed successfully and all mandatory fields were completed."
+    },
+    {
+      "issue": "The PDF window does not open.",
+      "solution": "Allow browser pop-ups and try opening the certificate again."
+    },
+    {
+      "issue": "The PDF contains incorrect information.",
+      "solution": "Verify the entered certificate information before generating the certificate."
+    },
+    {
+      "issue": "Unable to download the generated PDF.",
+      "solution": "Check your browser's download settings and permissions."
+    },
+    {
+      "issue": "The generated PDF is blank.",
+      "solution": "Regenerate the certificate and verify that all required certificate information is available."
+    }
+  ],
+  "related_actions": [
+    "Generate Individual Certificate",
+    "Generate Bulk Certificates",
+    "Open Generated Certificate",
+    "View Certificate History",
+    "Certificate Storage in History"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+    "application": "WEB_APP",
+    "code": "kipi_cloud_storage.institute_storage.create_folder",
+    "module": "KIPI Cloud Storage",
+    "feature": "School / Institute Storage",
+    "action": "Create Institute Storage Folder",
+    "summary": "Create folders inside School/Institute Storage for organizing shared organizational files and documents.",
+    "purpose": "Allows authorized users to create folders within institute storage areas based on assigned permissions for structured file management.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access KIPI Cloud Storage.",
+        "The user must have permission to create folders in Institute Storage.",
+        "Institute Storage access must be granted to the user.",
+        "The selected storage location must be accessible.",
+        "Folder Name must be provided before creation.",
+        "A Teacher can create folders only inside assigned institute storage areas.",
+        "Authorized Staff can create folders only inside assigned institute storage areas.",
+        "School master Admin can create folders across institute storage areas according to full access permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open KIPI Cloud Storage",
+            "description": "Navigate to the KIPI Cloud Storage module from the available dashboard navigation."
+        },
+        {
+            "step": 2,
+            "title": "Open Institute Storage",
+            "description": "Access the School/Institute Storage area based on assigned permissions."
+        },
+        {
+            "step": 3,
+            "title": "Select Folder Location",
+            "description": "Choose the location where the new folder needs to be created."
+        },
+        {
+            "step": 4,
+            "title": "Click Create Folder",
+            "description": "Select the Create Folder option from available storage actions."
+        },
+        {
+            "step": 5,
+            "title": "Enter Folder Name",
+            "description": "Provide the required name for the new institute storage folder."
+        },
+        {
+            "step": 6,
+            "title": "Submit Folder Creation",
+            "description": "Save the folder details to create the folder inside Institute Storage."
+        },
+        {
+            "step": 7,
+            "title": "View Created Folder",
+            "description": "The created folder is displayed in the storage structure according to user access."
+        }
+    ],
+    "validation": [
+        "The user must have Create Folder permission.",
+        "Institute Storage access must be available.",
+        "Folder Name is required.",
+        "The selected folder location must be accessible.",
+        "Created folders must follow storage permission rules."
+    ],
+    "warnings": [
+        "Creating a folder does not provide access to users without permission.",
+        "Folder visibility depends on assigned storage permissions.",
+        "Incorrect folder creation location may affect storage organization.",
+        "Teachers and Authorized Staff cannot create folders outside assigned storage areas."
+    ],
+    "notes": [
+        "Institute Storage folders are shared organizational folders controlled through permissions.",
+        "Folders can be created inside institute storage and existing accessible folders.",
+        "School Admin controls access and permissions for institute storage.",
+        "Created folders can later be renamed, moved, or deleted according to permissions.",
+        "Institute Storage and Teacher Personal Storage operate independently.",
+        "Folder creation availability depends on assigned storage rights."
+    ],
+    "faq": [
+        {
+            "question": "What is Create Institute Storage Folder?",
+            "answer": "It allows authorized users to create folders inside School/Institute Storage for organizing shared files."
+        },
+        {
+            "question": "Who can create Institute Storage folders?",
+            "answer": "School Admin, Teachers, and Authorized Staff can create folders if they have required permissions."
+        },
+        {
+            "question": "Can every teacher create institute folders?",
+            "answer": "No. Teachers can create folders only in institute storage areas assigned to them."
+        },
+        {
+            "question": "Can Authorized Staff create folders?",
+            "answer": "Yes, if Create Folder permission is assigned for the required institute storage area."
+        },
+        {
+            "question": "Where can folders be created?",
+            "answer": "Folders can be created inside accessible Institute Storage locations."
+        },
+        {
+            "question": "Can users create folders in Teacher Personal Storage from this action?",
+            "answer": "No. This action is only for School/Institute Storage."
+        },
+        {
+            "question": "Does creating a folder automatically share it?",
+            "answer": "No. Access depends on assigned storage permissions."
+        },
+        {
+            "question": "Can School Admin create folders anywhere in Institute Storage?",
+            "answer": "Yes. School Admin can create folders according to full storage control permissions."
+        },
+        {
+            "question": "Can folders be created inside existing folders?",
+            "answer": "Yes. Users can create folders inside accessible existing folders."
+        },
+        {
+            "question": "Why can't I create an institute folder?",
+            "answer": "Verify Institute Storage access and Create Folder permission."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Create Folder option is not visible.",
+            "solution": "Verify that the user has Create Folder permission for Institute Storage."
+        },
+        {
+            "issue": "Folder creation fails.",
+            "solution": "Verify folder name, storage access, and permission settings."
+        },
+        {
+            "issue": "Created folder is not visible.",
+            "solution": "Refresh the storage view and verify folder location permissions."
+        },
+        {
+            "issue": "Teacher cannot create institute folders.",
+            "solution": "Verify that the teacher has Create Folder permission in the assigned institute storage area."
+        },
+        {
+            "issue": "Authorized Staff cannot create folders.",
+            "solution": "Verify assigned storage permissions from School Admin."
+        }
+    ],
+    "related_actions": [
+        "View Institute Storage",
+        "Upload Institute Storage File",
+        "Rename Folder",
+        "Move Folder",
+        "Delete Folder",
+        "Manage Institute Storage Permissions",
+        "School Admin Full Storage Control"
+    ]
+}

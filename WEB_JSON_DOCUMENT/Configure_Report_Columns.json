@@ -1,0 +1,185 @@
+{
+  "application": "WEB_APP",
+  "code": "generate_reports.columns.configure",
+  "module": "Generate Reports",
+  "feature": "Column Selection",
+  "action": "Configure Report Columns",
+  "summary": "Select the report columns to include in the generated report.",
+  "purpose": "Allows authorized users to customize the generated report by selecting only the required columns based on the selected Report Type.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to generate reports.",
+    "A Report Type must be selected.",
+    "Report columns must be available for the selected Report Type.",
+    "At least one report column must be selected before generating the report."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Generate Reports",
+      "description": "Navigate to the Reports section and open the Generate Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Select Report Type",
+      "description": "Choose the required Report Type."
+    },
+    {
+      "step": 3,
+      "title": "Open Column Selection",
+      "description": "View the available report columns for the selected Report Type."
+    },
+    {
+      "step": 4,
+      "title": "Select Required Columns",
+      "description": "Select the columns that should appear in the generated report."
+    },
+    {
+      "step": 5,
+      "title": "Remove Unwanted Columns",
+      "description": "Deselect columns that should not be included in the generated report."
+    },
+    {
+      "step": 6,
+      "title": "Review Selected Columns",
+      "description": "Verify the selected columns and their display order before generating the report."
+    }
+  ],
+  "validation": [
+    "At least one report column must be selected.",
+    "Only columns available for the selected Report Type are displayed.",
+    "Only selected columns are included in the generated report.",
+    "Required fields must be completed before the Generate Report button is enabled."
+  ],
+  "warnings": [
+    "Only selected columns are included in the generated report.",
+    "Deselecting a column removes it from the exported report.",
+    "Verify the selected columns before generating the report."
+  ],
+  "notes": [
+    "Available report columns depend on the selected Report Type.",
+    "Users can select required columns and deselect unwanted columns.",
+    "The system displays the order of the selected columns.",
+    "The generated report contains only the selected columns."
+  ],
+  "faq": [
+    {
+      "question": "What is Configure Report Columns?",
+      "answer": "It allows users to choose which columns should appear in the generated report."
+    },
+    {
+      "question": "Can I select only the columns I need?",
+      "answer": "Yes. Users can select only the required report columns."
+    },
+    {
+      "question": "Can I remove unwanted columns?",
+      "answer": "Yes. Unwanted columns can be deselected before generating the report."
+    },
+    {
+      "question": "Do all Report Types have the same columns?",
+      "answer": "No. Available columns depend on the selected Report Type."
+    },
+    {
+      "question": "Can I view the order of selected columns?",
+      "answer": "Yes. The system displays the order of the selected columns."
+    },
+    {
+      "question": "Is selecting at least one column mandatory?",
+      "answer": "Yes. At least one report column must be selected before generating the report."
+    },
+    {
+      "question": "What happens if I deselect a column?",
+      "answer": "That column will not appear in the generated report."
+    },
+    {
+      "question": "Can I change the selected columns later?",
+      "answer": "Yes. Report columns can be modified before generating the report."
+    },
+    {
+      "question": "Will the exported report contain all available columns?",
+      "answer": "No. The exported report contains only the selected columns."
+    },
+    {
+      "question": "Why is a required column missing from my report?",
+      "answer": "Verify that the column was selected before generating the report."
+    },
+    {
+      "question": "Can School Master Admin configure Report Columns?",
+      "answer": "Yes. School Master Admin can configure Report Columns."
+    },
+    {
+      "question": "Can Authorized Admin Staff configure Report Columns?",
+      "answer": "Yes. Authorized Admin Staff can configure Report Columns if they have the required permission."
+    },
+    {
+      "question": "Can Teacher configure Report Columns?",
+      "answer": "No. Teachers cannot configure Report Columns."
+    },
+    {
+      "question": "Can Class Teacher configure Report Columns?",
+      "answer": "No. Class Teachers cannot configure Report Columns."
+    },
+    {
+      "question": "Can Student configure Report Columns?",
+      "answer": "No. Students cannot configure Report Columns."
+    },
+    {
+      "question": "Can Parent configure Report Columns?",
+      "answer": "No. Parents cannot configure Report Columns."
+    },
+    {
+      "question": "Can I select only the required Report Columns?",
+      "answer": "Yes. You can select only the required Report Columns for the generated report."
+    },
+    {
+      "question": "Can I remove unwanted Report Columns?",
+      "answer": "Yes. Unwanted Report Columns can be deselected before generating the report."
+    },
+    {
+      "question": "Can I generate a report without selecting any Report Columns?",
+      "answer": "No. At least one Report Column must be selected before generating the report."
+    },
+    {
+      "question": "Can I change the selected Report Columns before generating the report?",
+      "answer": "Yes. You can modify the selected Report Columns before generating the report."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Report columns are not displayed.",
+      "solution": "Verify that a Report Type has been selected."
+    },
+    {
+      "issue": "Unable to select report columns.",
+      "solution": "Refresh the Generate Reports page and verify your access permissions."
+    },
+    {
+      "issue": "Generate Report button is disabled.",
+      "solution": "Ensure at least one report column has been selected along with all other mandatory fields."
+    },
+    {
+      "issue": "Generated report does not contain the expected columns.",
+      "solution": "Review the selected columns and generate the report again."
+    },
+    {
+      "issue": "Column order is incorrect.",
+      "solution": "Verify the displayed order of the selected columns before generating the report."
+    }
+  ],
+  "related_actions": [
+    "Generate Report",
+    "View Generate Reports Dashboard",
+    "View Report Type Information",
+    "View School Report Type Information",
+    "Configure Student Report Filters",
+    "Configure Teacher Report Filters",
+    "Select Standards and Divisions",
+    "View Standard Selection Behavior",
+    "View Division Selection Behavior",
+    "View Partial Standard Selection",
+    "Configure School Report",
+    "Select Teacher for Report",
+    "Configure Report Date Range",
+    "View Report Validation Rules"
+  ]
+}

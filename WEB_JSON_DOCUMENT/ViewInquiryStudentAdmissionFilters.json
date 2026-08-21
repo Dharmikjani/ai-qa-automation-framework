@@ -1,0 +1,175 @@
+{
+  "application": "WEB_APP",
+  "code": "student_report.inquiry_student_filters.view",
+  "module": "Student Report",
+  "feature": "Inquiry Student Information",
+  "action": "View Inquiry Student Admission Filters",
+  "summary": "View and use the Admission Start Date and Admission End Date filters available for Inquiry Students in the Student Report.",
+  "purpose": "Allows authorized users to filter Inquiry Student records based on their admission date by using the Admission Start Date and Admission End Date filters.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to access Student Reports.",
+    "The Student Report module must be available.",
+    "Inquiry Students must exist in the system.",
+    "Inquiry Students must be selected as the Student Type before Admission Date filters become available."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Student Report",
+      "description": "Navigate to the Reports section and open the Student Report page."
+    },
+    {
+      "step": 2,
+      "title": "Select Inquiry Students",
+      "description": "Choose Inquiry Students from the Student Type filter."
+    },
+    {
+      "step": 3,
+      "title": "View Admission Date Filters",
+      "description": "Verify that Admission Start Date and Admission End Date filters become available."
+    },
+    {
+      "step": 4,
+      "title": "Select Date Range",
+      "description": "Choose the required Admission Start Date and Admission End Date to define the inquiry admission period."
+    },
+    {
+      "step": 5,
+      "title": "Generate Report",
+      "description": "Click Generate Report to display Inquiry Student records matching the selected admission date range."
+    }
+  ],
+  "validation": [
+    "Admission Start Date and Admission End Date filters are available only when Inquiry Students are selected.",
+    "The selected Admission Start Date should not be later than the Admission End Date.",
+    "Only Inquiry Student records matching the selected admission date range are displayed.",
+    "The user must have permission to access Student Reports."
+  ],
+  "warnings": [
+    "Admission Date filters are applicable only to Inquiry Students.",
+    "Selecting an incorrect date range may return no records.",
+    "Verify the selected date range before generating the report.",
+    "Changing the Student Type hides the Admission Date filters."
+  ],
+  "notes": [
+    "Admission Date filters are exclusive to Inquiry Students.",
+    "The date filters help users generate reports for inquiry records created during a specific period.",
+    "These filters are automatically displayed when Inquiry Students are selected.",
+    "The generated report reflects only Inquiry Students matching the selected admission date range."
+  ],
+  "faq": [
+    {
+      "question": "What are Inquiry Student Admission Filters?",
+      "answer": "They are Admission Start Date and Admission End Date filters used to generate reports for Inquiry Students."
+    },
+    {
+      "question": "When are Admission Date filters displayed?",
+      "answer": "They appear only when Inquiry Students are selected as the Student Type."
+    },
+    {
+      "question": "Why can't I see the Admission Date filters?",
+      "answer": "Admission Date filters are available only after selecting Inquiry Students."
+    },
+    {
+      "question": "Can I filter Inquiry Students by admission date?",
+      "answer": "Yes. Select the required Admission Start Date and Admission End Date before generating the report."
+    },
+    {
+      "question": "Can I use Admission Date filters for Onboarded Students?",
+      "answer": "No. Admission Date filters are available only for Inquiry Students."
+    },
+    {
+      "question": "What happens after selecting the admission date range?",
+      "answer": "The generated report displays Inquiry Student records matching the selected date range."
+    },
+    {
+      "question": "Can I change the admission date range after generating the report?",
+      "answer": "Yes. Modify the date range and generate the report again."
+    },
+    {
+      "question": "Are both Start Date and End Date required?",
+      "answer": "Select the required date range according to the report you want to generate."
+    },
+    {
+      "question": "Can Admission Date filters be combined with other filters?",
+      "answer": "Yes. They can be used together with other available Student Report filters."
+    },
+    {
+      "question": "Why is my Inquiry Student report empty?",
+      "answer": "Verify that Inquiry Student records exist for the selected admission date range."
+    },
+    {
+        "question": "Can School Master Admin view Inquiry Student Admission Filters?",
+        "answer": "Yes. School Master Admin can view Inquiry Student Admission Filters."
+    },
+    {
+        "question": "Can Authorized Admin Staff view Inquiry Student Admission Filters?",
+        "answer": "Yes. Authorized Admin Staff can view Inquiry Student Admission Filters if they have the required permission."
+    },
+    {
+        "question": "Can Teacher view Inquiry Student Admission Filters?",
+        "answer": "No. Teachers cannot view Inquiry Student Admission Filters."
+    },
+    {
+        "question": "Can Class Teacher view Inquiry Student Admission Filters?",
+        "answer": "No. Class Teachers cannot view Inquiry Student Admission Filters."
+    },
+    {
+        "question": "Can Student view Inquiry Student Admission Filters?",
+        "answer": "No. Students cannot view Inquiry Student Admission Filters."
+    },
+    {
+        "question": "Can Parent view Inquiry Student Admission Filters?",
+        "answer": "No. Parents cannot view Inquiry Student Admission Filters."
+    },
+    {
+        "question": "Can I view Admission Date filters for Inquiry Students?",
+        "answer": "Yes. Admission Start Date and Admission End Date filters are displayed when Inquiry Students are selected as the Student Type."
+    },
+    {
+        "question": "Can I use Admission Date filters for Onboarded Students?",
+        "answer": "No. Admission Date filters are available only for Inquiry Students."
+    },
+    {
+        "question": "Can I combine Admission Date filters with other Student Report filters?",
+        "answer": "Yes. Admission Date filters can be used together with other available Student Report filters."
+    },
+    {
+        "question": "Can I change the Admission Date range after generating the report?",
+        "answer": "Yes. Modify the Admission Start Date and Admission End Date, then generate the report again."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Admission Date filters are not displayed.",
+      "solution": "Select Inquiry Students as the Student Type."
+    },
+    {
+      "issue": "No Inquiry Student records are displayed.",
+      "solution": "Verify that Inquiry Student records exist within the selected admission date range."
+    },
+    {
+      "issue": "Unable to select the admission date.",
+      "solution": "Refresh the Student Report page and select Inquiry Students again."
+    },
+    {
+      "issue": "Incorrect Inquiry Student records are displayed.",
+      "solution": "Review the selected admission date range and regenerate the report."
+    },
+    {
+      "issue": "Unable to access Inquiry Student filters.",
+      "solution": "Verify that your account has permission to access Student Reports."
+    }
+  ],
+  "related_actions": [
+    "Generate Student Report",
+    "View Student Report",
+    "Filter Student Report",
+    "Reset Student Report Filters",
+    "Sort Student Report",
+    "Export Student Report",
+    "View Student Type Information",
+    "View Student Report Details"
+  ]
+}

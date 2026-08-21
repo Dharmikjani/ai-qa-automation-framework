@@ -1,0 +1,117 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.event.edit",
+    "module": "Academic Calendar",
+    "feature": "Event Management",
+    "action": "Edit Event",
+    "summary": "Modify details of an existing calendar event, subject to permission and creation source rules.",
+    "purpose": "Allows administrators to update event titles, dates, times, and division mappings to keep the school schedule accurate.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit events.",
+        "The event must exist in the system.",
+        "A Teacher can edit events only for the standards assigned to them.",
+        "A Class Teacher can edit events only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Check Creation Source",
+            "description": "Determine if the event was created from Sidebar → Academic Calendar or Academics → Academic Calendar."
+        },
+        {
+            "step": 2,
+            "title": "Navigate to the Correct Interface",
+            "description": "If created from Sidebar, navigate to Sidebar → Academic Calendar. If created from Academics, navigate to Academics → Academic Calendar."
+        },
+        {
+            "step": 3,
+            "title": "Open Edit Dialog",
+            "description": "Locate the event on the calendar, click on it, and click the Edit button."
+        },
+        {
+            "step": 4,
+            "title": "Modify Values and Save",
+            "description": "Update details (Title, Date, Times, Divisions) and save the changes."
+        }
+    ],
+    "validation": [
+        "Edit source validation: The interface used to edit must match the creation source.",
+        "Event Title is required.",
+        "Start Time and End Time are required.",
+        "End Time must be later than Start Time."
+    ],
+    "warnings": [
+        "If you attempt to edit a Sidebar-created event from the Academics module, the system will prevent the action even if you have permission.",
+        "Modifying event times updates schedules for all affected users immediately."
+    ],
+    "notes": [
+        "If the edit button is missing or disabled, verify that you are accessing the event from its correct source location."
+    ],
+    "faq": [
+        {
+            "question": "Why can't I edit an event from Academics → Academic Calendar?",
+            "answer": "If the event was created via Sidebar → Academic Calendar, it can only be edited from the Sidebar. The same restriction applies in reverse."
+        },
+        {
+            "question": "Who can edit academic calendar events?",
+            "answer": "Users with required event management permissions (School Master Admin, Teachers, etc.)."
+        },
+        {
+            "question": "Can I change the applicable divisions during editing?",
+            "answer": "Yes, you can modify or remove division mappings to expand or restrict event scope."
+        },
+        {
+            "question": "What happens if I change the event date?",
+            "answer": "The event is moved to the new date on all calendar displays."
+        },
+        {
+            "question": "Can I edit events created by other users?",
+            "answer": "Yes, if you have admin privileges or permissions for those standards/divisions."
+        },
+        {
+            "question": "Why is the edit form blocked?",
+            "answer": "Verify your access path: ensure you are using the correct creation source location (Sidebar vs Academics)."
+        },
+        {
+            "question": "Can I edit an event while it is in progress?",
+            "answer": "Yes, updates can be saved, but changes should be coordinated with attendees."
+        },
+        {
+            "question": "Does updating an event change the planner?",
+            "answer": "Yes, planner calendars reflect changes in real-time."
+        },
+        {
+            "question": "Can I rename an event?",
+            "answer": "Yes, you can edit the Event Title field."
+        },
+        {
+            "question": "Is timezone validation checked during editing?",
+            "answer": "Yes, time validations are re-checked upon saving."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit button is hidden in Academics → Academic Calendar.",
+            "solution": "The event was likely created from Sidebar → Academic Calendar. Try navigating to Sidebar → Academic Calendar to edit it."
+        },
+        {
+            "issue": "Edit button is hidden in Sidebar → Academic Calendar.",
+            "solution": "The event was likely created from Academics → Academic Calendar. Navigate to Academics → Academic Calendar to edit it."
+        },
+        {
+            "issue": "Unable to save edits.",
+            "solution": "Verify that all modified fields meet validation criteria and that times are correct."
+        }
+    ],
+    "related_actions": [
+        "Add Event",
+        "Delete Event",
+        "View Academic Calendar"
+    ]
+}

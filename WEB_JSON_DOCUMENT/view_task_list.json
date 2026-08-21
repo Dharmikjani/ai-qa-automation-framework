@@ -1,0 +1,124 @@
+{
+    "application": "WEB_APP",
+    "code": "task.list.view",
+    "module": "Task Management",
+    "feature": "Task List",
+    "action": "View Task List",
+    "summary": "View all created tasks and filter them by status or date.",
+    "purpose": "To provide an overview of all tasks and allow easy filtering and tracking.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Admin Staff",
+        "Teacher"
+    ],
+    "pre_conditions": [
+        "You must have tasks assigned to you or have administrative permissions."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Task List",
+            "description": "Navigate to the Task Management module."
+        },
+        {
+            "step": 2,
+            "title": "Review Tasks",
+            "description": "View the list of all tasks. They are grouped by Open, Working, Completed, and Rejected."
+        },
+        {
+            "step": 3,
+            "title": "Filter the List",
+            "description": "Use the filters to narrow down the list by Status, Start Date, or End Date."
+        },
+        {
+            "step": 4,
+            "title": "Search",
+            "description": "Use the search bar and pagination to easily find specific tasks in large lists."
+        }
+    ],
+    "validation": [
+        "Teachers will only see tasks that are assigned to them or where they are collaborators."
+    ],
+    "warnings": [
+        "Be sure to check all status groups so you don't miss any pending tasks."
+    ],
+    "notes": [
+        "Admins can see all tasks created by the school."
+    ],
+    "faq": [
+        {
+            "question": "How are the tasks grouped in the list?",
+            "answer": "Tasks are grouped based on their status: Open, Working, Completed, or Rejected."
+        },
+        {
+            "question": "Can I filter the tasks?",
+            "answer": "Yes, you can filter by Status, Start Date, and End Date."
+        },
+        {
+            "question": "Is there a way to handle a very large list of tasks?",
+            "answer": "Yes, you can use the search feature and pagination to manage large lists."
+        },
+        {
+            "question": "Can a teacher see all tasks in the school?",
+            "answer": "No, teachers generally only see the tasks assigned to them."
+        },
+        {
+            "question": "Who can see all tasks?",
+            "answer": "The School master Admin and Authorized Admin Staff."
+        },
+        {
+            "question": "Can I update a task's status from here?",
+            "answer": "Yes, task status can be updated directly from the task list."
+        },
+        {
+            "question": "Where do I go to see more details about a task?",
+            "answer": "Click on the specific task in the list to open its details."
+        },
+        {
+            "question": "Does the list show the deadlines?",
+            "answer": "Yes, the basic details like deadlines and assignees are visible."
+        },
+        {
+            "question": "What does 'Open' mean?",
+            "answer": "It means the task has been created but no one has started working on it yet."
+        },
+        {
+            "question": "What does 'Working' mean?",
+            "answer": "It means the assigned user has started work on the task."
+        },
+        {
+            "question": "I am a Student. Can I view task list?",
+            "answer": "No, Students do not have access to view task list."
+        },
+        {
+            "question": "I am a Parent. Can I view task list?",
+            "answer": "No, Parents do not have access to view task list."
+        },
+        {
+            "question": "I am a Teacher. Can I view task list?",
+            "answer": "Yes, Teachers have access to view task list."
+        },
+        {
+            "question": "I am a Class teacher. Can I view task list?",
+            "answer": "Yes, Class teachers have access to view task list."
+        },
+        {
+            "question": "I am a School master Admin. Can I view task list?",
+            "answer": "Yes, School master Admins have access to view task list."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view task list?",
+            "answer": "Yes, Authorized Admin Staffs have access to view task list."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I don't see a task I know was assigned to me.",
+            "solution": "Check your filters to make sure you aren't hiding 'Completed' or 'Rejected' tasks."
+        }
+    ],
+    "related_actions": [
+        "Create Task",
+        "View Task Details"
+    ]
+}

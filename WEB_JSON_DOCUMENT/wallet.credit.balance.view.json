@@ -1,0 +1,192 @@
+{
+    "application": "WEB_APP",
+    "code": "wallet.credit.balance.view",
+    "module": "KIPI Wallet",
+    "feature": "Credit Management",
+    "action": "View Credit Balance",
+    "summary": "Display the user's available KIPI Credits balance.",
+    "purpose": "Allows users to view their current credit availability and manage credit-related wallet actions.",
+    "who_can_use": [
+        "Registered KIPI Users"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have access to Wallet.",
+        "Credit wallet information must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "Authenticated User",
+            "result": "User can view their own KIPI Credit balance."
+        },
+        {
+            "condition": "Unauthenticated User",
+            "result": "Credit balance access is restricted."
+        }
+    ],
+    "credit_balance_information": [
+        {
+            "field": "Available Credits",
+            "description": "Displays the total available KIPI Credits in the user's wallet."
+        },
+        {
+            "field": "Credit Actions",
+            "description": "Provides available credit operations."
+        }
+    ],
+    "available_actions": [
+        {
+            "action": "Buy Credits",
+            "description": "Allows users to purchase additional KIPI Credits."
+        },
+        {
+            "action": "Send Credits",
+            "description": "Allows users to transfer credits to another registered KIPI user."
+        },
+        {
+            "action": "Redeem Credits",
+            "description": "Allows users to redeem received credit codes."
+        },
+        {
+            "action": "View Credit Transactions",
+            "description": "Allows users to view credit-related transaction records."
+        }
+    ],
+    "credit_balance_update_rules": [
+        {
+            "transaction": "Successful Credit Purchase",
+            "result": "Purchased credits are added to the wallet balance."
+        },
+        {
+            "transaction": "Successful Credit Redemption",
+            "result": "Redeemed credits are added to the wallet balance."
+        },
+        {
+            "transaction": "Successful Credit Transfer",
+            "result": "Credits are deducted after successful transfer process."
+        },
+        {
+            "transaction": "Storage Purchase",
+            "result": "Required credits are deducted from the wallet."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Wallet Dashboard",
+            "description": "User opens Wallet from the Profile Menu."
+        },
+        {
+            "step": 2,
+            "title": "Navigate to Credits Section",
+            "description": "User views the Credits section."
+        },
+        {
+            "step": 3,
+            "title": "Load Credit Balance",
+            "description": "System retrieves the user's available credit balance."
+        },
+        {
+            "step": 4,
+            "title": "Display Available Credits",
+            "description": "System displays the current KIPI Credits balance."
+        },
+        {
+            "step": 5,
+            "title": "Perform Credit Actions",
+            "description": "User can select available credit operations."
+        }
+    ],
+    "validation": [
+        "User should only view their own credit balance.",
+        "Credit balance should display accurately.",
+        "Balance should update after successful transactions.",
+        "Credit deductions should reflect correctly.",
+        "Credit additions should reflect correctly."
+    ],
+    "warnings": [
+        "Users cannot view another user's credit balance.",
+        "Credit balance should not update for failed transactions.",
+        "Manual balance modification is not allowed.",
+        "Transfer deductions occur after successful verification."
+    ],
+    "notes": [
+        "Credit balance is managed user-wise.",
+        "Credit balance changes automatically after successful wallet operations.",
+        "Users can purchase, send, redeem, and view credit transactions.",
+        "Credit usage for storage purchases is deducted automatically.",
+        "Transaction history provides complete credit activity tracking."
+    ],
+    "faq": [
+        {
+            "question": "What is View Credit Balance?",
+            "answer": "It displays the user's available KIPI Credits in the Wallet."
+        },
+        {
+            "question": "Who can view Credit Balance?",
+            "answer": "Registered KIPI users can view their own credit balance."
+        },
+        {
+            "question": "Can a user view another user's credit balance?",
+            "answer": "No, users can only view their own credit balance."
+        },
+        {
+            "question": "Does credit balance update after purchase?",
+            "answer": "Yes, credits are added after successful payment completion."
+        },
+        {
+            "question": "Does credit balance update after redemption?",
+            "answer": "Yes, redeemed credits are added after successful validation."
+        },
+        {
+            "question": "Are credits deducted for storage purchases?",
+            "answer": "Yes, required credits are deducted after successful storage purchase."
+        },
+        {
+            "question": "Can users manually change credit balance?",
+            "answer": "No, credit balance is managed automatically by the system."
+        },
+        {
+            "question": "Why is my credit balance not updated?",
+            "answer": "Verify transaction status and ensure the transaction was successful."
+        },
+        {
+            "question": "Can users send credits if balance is insufficient?",
+            "answer": "No, credit transfer cannot be completed without sufficient credits."
+        },
+        {
+            "question": "Where can users view credit activity?",
+            "answer": "Credit activity can be viewed from Credit Transaction History."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Incorrect credit balance displayed.",
+            "solution": "Refresh wallet data and verify latest successful transactions."
+        },
+        {
+            "issue": "Credits not added after purchase.",
+            "solution": "Verify payment completion and transaction status."
+        },
+        {
+            "issue": "Credits not added after redemption.",
+            "solution": "Verify redeem code validation status."
+        },
+        {
+            "issue": "Credit deduction not reflected.",
+            "solution": "Verify successful storage purchase or credit transfer transaction."
+        },
+        {
+            "issue": "User can access another user's credits.",
+            "solution": "Review user-wise wallet access restrictions."
+        }
+    ],
+    "related_actions": [
+        "View Wallet Dashboard",
+        "View Credit Transaction History",
+        "Buy Credits",
+        "Send Credits",
+        "Redeem Credits",
+        "Wallet Change Impact Analysis"
+    ]
+}

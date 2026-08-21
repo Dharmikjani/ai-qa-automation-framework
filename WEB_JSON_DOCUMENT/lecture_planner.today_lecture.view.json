@@ -1,0 +1,142 @@
+{
+    "application": "WEB_APP",
+    "code": "lecture_planner.today_lecture.view",
+    "module": "Lecture Planner",
+    "feature": "Lecture Planner Information",
+    "action": "View Today's Lecture",
+    "summary": "View the lectures scheduled for the current date with lecture details and progress information.",
+    "purpose": "Allows teachers and authorized users to quickly identify today's scheduled lectures, review lecture details, and track planned topics and completion progress.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to access the Lecture Planner module.",
+        "The academic year must be active.",
+        "Lecture schedule data must exist for the current date.",
+        "The current date must fall within the Academic Year date range.",
+        "A Teacher can view today's lectures only for the standards and subjects assigned to them.",
+        "A Class Teacher can view today's lectures only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Lecture Planner",
+            "description": "Navigate to the Lecture Planner module to access daily lecture information."
+        },
+        {
+            "step": 2,
+            "title": "Open Current Date View",
+            "description": "Navigate to the current date in the Lecture Planner schedule view."
+        },
+        {
+            "step": 3,
+            "title": "Identify Today's Lecture",
+            "description": "The current date is highlighted as Today to identify scheduled lectures."
+        },
+        {
+            "step": 4,
+            "title": "Review Lecture Details",
+            "description": "View today's lecture details including Subject, Batch, Teacher, Lecture Type, Lecture Time, Planned Topics, and Completed Topics."
+        },
+        {
+            "step": 5,
+            "title": "Track Lecture Progress",
+            "description": "Review planned and completed topic information for today's lectures."
+        }
+    ],
+    "validation": [
+        "The current date must have available lecture schedule data.",
+        "The user must have permission to view lecture information.",
+        "Lecture details must belong to the selected academic structure.",
+        "Only authorized lecture records should be displayed."
+    ],
+    "warnings": [
+        "Today's lecture view depends on the available lecture schedule.",
+        "If no lecture is planned for today, no lecture information will be displayed.",
+        "Users can only view lectures according to their assigned access permissions.",
+        "Incomplete lecture completion data may affect progress tracking."
+    ],
+    "notes": [
+        "The current date is highlighted as Today in the Lecture Planner.",
+        "Today's lecture view helps teachers manage daily teaching activities.",
+        "Lecture details include Subject, Batch, Teacher, Lecture Type, Lecture Time, Planned Topics, and Completed Topics.",
+        "Teachers can complete today's lecture through the Class Out workflow from Upcoming Schedule.",
+        "Completed lecture information is reflected in Lecture Planner, Logbook, and Student/Parent Syllabus Tracking."
+    ],
+    "faq": [
+        {
+            "question": "What is View Today's Lecture?",
+            "answer": "It allows users to view lectures scheduled for the current date in the Lecture Planner."
+        },
+        {
+            "question": "How can I identify today's lectures?",
+            "answer": "The current date is highlighted as Today in the Lecture Planner schedule view."
+        },
+        {
+            "question": "What information is available for today's lecture?",
+            "answer": "Users can view Subject, Batch, Teacher, Lecture Type, Lecture Time, Planned Topics, and Completed Topics."
+        },
+        {
+            "question": "Who can view today's lectures?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with permissions can view today's lectures."
+        },
+        {
+            "question": "Can teachers view all today's lectures?",
+            "answer": "No. Teachers can view only lectures related to their assigned standards and subjects."
+        },
+        {
+            "question": "What happens after completing today's lecture?",
+            "answer": "Teachers can update topics, sub-topics, and teaching aids through the Class Out workflow."
+        },
+        {
+            "question": "Where is completed today's lecture information reflected?",
+            "answer": "Completed lecture information is reflected in Lecture Planner, Logbook, and Student/Parent Syllabus Tracking."
+        },
+        {
+            "question": "Why can't I see today's lecture?",
+            "answer": "Verify that a lecture is scheduled for today and that you have the required permissions."
+        },
+        {
+            "question": "Does today's lecture show completed topics?",
+            "answer": "Yes. The Lecture Planner displays planned and completed topics for scheduled lectures."
+        },
+        {
+            "question": "Is today's lecture connected with Upcoming Schedule?",
+            "answer": "Yes. Teachers manage daily lectures through Upcoming Schedule and complete lecture details through the Class Out workflow."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Today's lecture is not displayed.",
+            "solution": "Verify that a lecture schedule exists for the current date."
+        },
+        {
+            "issue": "Lecture details are missing.",
+            "solution": "Verify that lecture configuration and subject information are completed correctly."
+        },
+        {
+            "issue": "Teacher cannot view today's lecture.",
+            "solution": "Verify teacher assignment and Lecture Planner permissions."
+        },
+        {
+            "issue": "Completed topics are not updated for today's lecture.",
+            "solution": "Complete the Class Out workflow and submit topic completion details."
+        },
+        {
+            "issue": "Access denied while viewing today's lecture.",
+            "solution": "Verify user permissions for the Lecture Planner module."
+        }
+    ],
+    "related_actions": [
+        "View Lecture Planner",
+        "View Lecture Schedule",
+        "View Upcoming Schedule",
+        "Update Topic Completion Status",
+        "Add Teaching Aid Details",
+        "View Logbook",
+        "View Syllabus Tracking"
+    ]
+}

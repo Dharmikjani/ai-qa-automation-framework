@@ -1,0 +1,177 @@
+{
+  "application": "WEB_APP",
+  "code": "student_report.generate",
+  "module": "Student Report",
+  "feature": "Student Report",
+  "action": "Generate Student Report",
+  "summary": "Generate a comprehensive student report using one or more report filters such as Student Type, Academic Hierarchy, Gender, Social Category, Religion, and Admission Date.",
+  "purpose": "Allows authorized users to generate customized student reports for academic and administrative purposes by applying relevant report filters and displaying only the required student records.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view student reports.",
+    "Student records must exist in the system.",
+    "The required report filters must be available.",
+    "If Inquiry Students are selected, Admission Start Date and Admission End Date filters should be available.",
+    "The user must have access to the selected academic hierarchy, if applicable."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Student Report",
+      "description": "Navigate to the Reports section and open the Student Report page."
+    },
+    {
+      "step": 2,
+      "title": "Select Student Type",
+      "description": "Choose the required Student Type such as Onboarded, Imported, New Admission, Inquiry, RTE, or Archived Students."
+    },
+    {
+      "step": 3,
+      "title": "Apply Report Filters",
+      "description": "Select the required filters such as Section, Stream, Standard, Division, Gender, Social Category, Religion, and Admission Date if applicable."
+    },
+    {
+      "step": 4,
+      "title": "Generate Report",
+      "description": "Click the Generate Report button to retrieve student records matching the selected criteria."
+    },
+    {
+      "step": 5,
+      "title": "Review Report",
+      "description": "Review the generated student report displayed in the report table."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access Student Reports.",
+    "Student Type selection is required.",
+    "Admission Start Date and Admission End Date filters are available only for Inquiry Students.",
+    "Only valid report filter values can be selected.",
+    "The generated report displays only records matching the selected filters."
+  ],
+  "warnings": [
+    "Applying multiple filters may reduce the number of displayed records.",
+    "Admission Date filters are available only for Inquiry Students.",
+    "Verify the selected filters before generating the report.",
+    "The generated report displays only student records matching the selected criteria."
+  ],
+  "notes": [
+    "The Student Report supports multiple student categories.",
+    "Reports are generated dynamically based on the selected filters.",
+    "Generated reports support sorting, pagination, and PDF export.",
+    "The displayed report always reflects the currently applied filters."
+  ],
+  "faq": [
+    {
+      "question": "What is Generate Student Report?",
+      "answer": "It allows users to generate a student report using one or more report filters."
+    },
+    {
+      "question": "Who can generate the Student Report?",
+      "answer": "Users with the required permission, such as School Master Admins and Authorized Staff, can generate student reports."
+    },
+    {
+      "question": "Can I generate reports for Inquiry Students?",
+      "answer": "Yes. Select Inquiry Students as the Student Type before generating the report."
+    },
+    {
+      "question": "Can I generate reports for Archived Students?",
+      "answer": "Yes. Select Archived Students as the Student Type."
+    },
+    {
+      "question": "Is selecting Student Type mandatory?",
+      "answer": "Yes. The report is generated based on the selected Student Type."
+    },
+    {
+      "question": "Can I apply multiple filters together?",
+      "answer": "Yes. Multiple filters can be applied simultaneously."
+    },
+    {
+      "question": "Why are Admission Date filters visible?",
+      "answer": "Admission Start Date and Admission End Date filters are displayed only when Inquiry Students are selected."
+    },
+    {
+      "question": "What happens after clicking Generate Report?",
+      "answer": "The system displays all student records matching the selected filters."
+    },
+    {
+      "question": "Can I change the filters after generating the report?",
+      "answer": "Yes. Update the filters and generate the report again."
+    },
+    {
+      "question": "Can I export the generated report?",
+      "answer": "Yes. Users with the required permission can export the generated report as a PDF."
+    },
+    {
+      "question": "Can School Master Admin generate the Student Report?",
+      "answer": "Yes. School Master Admin can generate the Student Report."
+    },
+    {
+      "question": "Can Authorized Admin Staff generate the Student Report?",
+      "answer": "Yes. Authorized Admin Staff can generate the Student Report if they have the required permission."
+    },
+    {
+      "question": "Can Teacher generate the Student Report?",
+      "answer": "No. Teachers cannot generate the Student Report."
+    },
+    {
+      "question": "Can Class Teacher generate the Student Report?",
+      "answer": "No. Class Teachers cannot generate the Student Report."
+    },
+    {
+      "question": "Can Student generate the Student Report?",
+      "answer": "No. Students cannot generate the Student Report."
+    },
+    {
+      "question": "Can Parent generate the Student Report?",
+      "answer": "No. Parents cannot generate the Student Report."
+    },
+    {
+      "question": "Can I generate a Student Report for Inquiry Students?",
+      "answer": "Yes. Select Inquiry Students as the Student Type before generating the report."
+    },
+    {
+      "question": "Can I generate a Student Report for Archived Students?",
+      "answer": "Yes. Select Archived Students as the Student Type before generating the report."
+    },
+    {
+      "question": "Can I apply multiple filters while generating the Student Report?",
+      "answer": "Yes. Multiple report filters can be applied simultaneously."
+    },
+    {
+      "question": "Can I export the generated Student Report?",
+      "answer": "Yes. Users with the required permission can export the generated Student Report in PDF format."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No records are displayed.",
+      "solution": "Verify the selected filters and ensure matching student records exist."
+    },
+    {
+      "issue": "Admission Date filters are not visible.",
+      "solution": "Select Inquiry Students as the Student Type to display Admission Start Date and Admission End Date filters."
+    },
+    {
+      "issue": "Generate Report button does not return data.",
+      "solution": "Verify that student records exist for the selected filter combination."
+    },
+    {
+      "issue": "Access denied while generating the report.",
+      "solution": "Verify that your account has permission to access Student Reports."
+    },
+    {
+      "issue": "Incorrect student records are displayed.",
+      "solution": "Review the applied filters and regenerate the report."
+    }
+  ],
+  "related_actions": [
+    "View Student Report",
+    "Filter Student Report",
+    "Reset Student Report Filters",
+    "Sort Student Report",
+    "Export Student Report",
+    "View Student Type Information",
+    "View Inquiry Student Admission Filters",
+    "View Student Report Details"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "application": "WEB_APP",
+  "code": "approval_request.visibility.view",
+  "module": "Approval Request",
+  "feature": "Approval Request Information",
+  "action": "View Approval Request Visibility",
+  "summary": "View where approved, edited, or declined approval requests are displayed and how changes affect the visibility of Banners, Photo Albums, and Designations across the school application.",
+  "purpose": "Allows users to understand where approved content appears after approval, how the approval status affects visibility, and how declined requests impact the live system, ensuring transparency in content publication and management.",
+  "who_can_use": [
+    "School master Admin",
+    "Institute Admin",
+    "Staff Members",
+    "Teachers",
+    "Authorized Users"
+  ],
+  "pre_conditions": [
+    "The user must have permission to view approval request information.",
+    "At least one approval request should exist in the system.",
+    "The request should have a defined status (Pending, Approved, or Declined).",
+    "The target module (Banner, Photo Album, or Designation) must be accessible.",
+    "A Teacher can view visibility only for the standards assigned to them.",
+    "A Class Teacher can view visibility only for the division/batches they are assigned to."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Approval Request Page",
+      "description": "Navigate to the Approval Request page to view request statuses."
+    },
+    {
+      "step": 2,
+      "title": "View Request Status",
+      "description": "Locate the request and view its current status (Pending, Approved, or Declined)."
+    },
+    {
+      "step": 3,
+      "title": "Verify Approved Content Visibility",
+      "description": "For Approved requests, verify that the content (Banner, Photo Album, or Designation) is now visible to all relevant users."
+    },
+    {
+      "step": 4,
+      "title": "Check Specific Module Locations",
+      "description": "Navigate to the specific module (Banners, Photo Gallery, or Designations) to confirm the content is displayed."
+    },
+    {
+      "step": 5,
+      "title": "Review Declined Request Impact",
+      "description": "Confirm that declined requests do not publish content and the live system remains unchanged."
+    }
+  ],
+  "validation": [
+    "The request must exist.",
+    "The user must have permission to view approval request information.",
+    "Visibility depends on the request status (Approved content is visible; Declined content is not published).",
+    "Only approved or Active content is displayed according to the module's visibility rules.",
+    "Inactive content is hidden regardless of approval status.",
+    "Content visibility is synchronized across all supported modules."
+  ],
+  "warnings": [
+    "Approved content becomes visible to all users associated with the school.",
+    "Declined requests do not affect the live system and are not visible to end users.",
+    "Pending requests are not visible to end users until approved.",
+    "Inactive content (status set to Inactive) is hidden even if approved.",
+    "Visibility depends on the module's configuration and the user's permissions.",
+    "Verify content status and visibility settings before reporting issues."
+  ],
+  "notes": [
+    "Approved Banners appear on portal screens at the top of the page.",
+    "Approved Photo Albums appear in the Photo Gallery module with all photos.",
+    "Approved Designations appear in staff and student profiles and assignment screens.",
+    "Declined requests do not publish any content to the live system.",
+    "Pending requests are only visible to administrators on the Approval Request page.",
+    "Content visibility may vary based on user roles and module permissions.",
+    "Approved Designations are visible in Teacher, Student, Institute Admin, and Parent profiles.",
+    "Inactive banners, albums, or designations are hidden from end users.",
+    "Administrators can view all content regardless of status or visibility settings."
+  ],
+  "faq": [
+    {
+      "question": "Where can I see approved content?",
+      "answer": "Approved Banners appear on portal screens, Photo Albums appear in the Photo Gallery, and Designations appear in user profiles and assignment sections."
+    },
+    {
+      "question": "Who can see approved content?",
+      "answer": "Approved content is visible to all users associated with the school, depending on the specific module's visibility settings."
+    },
+    {
+      "question": "Can users see pending requests?",
+      "answer": "No. Pending requests are only visible to administrators on the Approval Request page."
+    },
+    {
+      "question": "What happens to declined requests?",
+      "answer": "Declined requests do not publish any content. They remain as records but do not affect the live system."
+    },
+    {
+      "question": "Will inactive content be visible?",
+      "answer": "No. Inactive content (status set to Inactive) is hidden from all users regardless of approval status."
+    },
+    {
+      "question": "Can I see all approval requests?",
+      "answer": "Administrators can view all requests. Staff members can only view their own requests."
+    },
+    {
+      "question": "How long does it take for approved content to become visible?",
+      "answer": "Approved content becomes visible immediately after the approval process completes."
+    },
+    {
+      "question": "Why can't I see an approved Banner?",
+      "answer": "Verify that the Banner is active, approval was successful, and you have permission to view Banners."
+    },
+    {
+      "question": "Where are approved Designations visible?",
+      "answer": "Approved Designations are visible in user profiles, staff assignments, student records, and selection dropdowns."
+    },
+    {
+      "question": "Can Parents and Students see approved content?",
+      "answer": "Yes. Approved content is visible to Parents and Students based on the module's visibility rules."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Approved content is not visible.",
+      "solution": "Verify that the content status is Active, approval was successful, and refresh the application."
+    },
+    {
+      "issue": "Declined request still appears as pending.",
+      "solution": "Refresh the Approval Request page. If the issue persists, check system logs for processing errors."
+    },
+    {
+      "issue": "Content is missing from the expected module.",
+      "solution": "Check if the content was approved. Navigate to the specific module and verify visibility settings."
+    },
+    {
+      "issue": "Users cannot see approved content.",
+      "solution": "Verify user permissions for the specific module and check visibility settings."
+    },
+    {
+      "issue": "Approved Designations are not appearing in dropdowns.",
+      "solution": "Ensure the Designation is set to Active and refresh the page. Clear browser cache if needed."
+    },
+    {
+      "issue": "Approved Photo Album has missing photos.",
+      "solution": "Verify that all photos were properly uploaded and approved. Check individual photo statuses."
+    }
+  ],
+  "related_actions": [
+    "Approve Request",
+    "Edit & Approve Request",
+    "Decline Request",
+    "View Module Information",
+    "Approval Request Change Impact Analysis"
+  ]
+}

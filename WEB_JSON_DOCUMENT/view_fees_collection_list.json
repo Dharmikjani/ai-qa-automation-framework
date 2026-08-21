@@ -1,0 +1,151 @@
+{
+    "application": "WEB_APP",
+    "code": "fees_collection.view_list",
+    "module": "Fees Collection",
+    "feature": "Fees Collection List",
+    "action": "View Fees Collection List",
+    "summary": "View and search the student fee collection list, including paid, remaining, and carry forwarded amounts.",
+    "purpose": "Enables administrators and staff to track overall school collections and allows parents and students to review their own outstanding ledger details.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must be logged into the portal.",
+        "For Parents and Students, they must have a linked student profile."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Access Fee Collection Screen",
+            "description": "Navigate to the Fees Collection module from the portal navigation menu."
+        },
+        {
+            "step": 2,
+            "title": "Select View Mode",
+            "description": "Switch between Graph View (displaying collection summary charts) and Table View (displaying student fee listings)."
+        },
+        {
+            "step": 3,
+            "title": "Apply Search and Filters",
+            "description": "Filter the student list by Standard and Division, or search by student name. Note that Division filter is enabled only after Standard is selected."
+        },
+        {
+            "step": 4,
+            "title": "Verify Student Records",
+            "description": "Review the details shown: Name, Roll Number, GR Number, Total Fees, Paid Fees, Remaining Amount, and Credit Amount."
+        }
+    ],
+    "validation": [
+        "Division dropdown is disabled until a Standard filter is selected."
+    ],
+    "warnings": [
+        "If changes are made to the Fees Collection module, verify dependent modules: User Management (Student Profile), Fees Configuration, Offers & Discounts, and Accounting / Ledger Invoices."
+    ],
+    "notes": [
+        "If the student's status is Carry Forward, the Remaining Amount column will display 'Carry Forwarded'.",
+        "Skeleton placeholders are displayed while loading the student list, transactions, and invoice details.",
+        "If no students match the criteria, an empty illustration with a descriptive message is shown."
+    ],
+    "faq": [
+        {
+            "question": "Can School master Admin view the Fees Collection List?",
+            "answer": "Yes, School master Admin can view the Fees Collection List."
+        },
+        {
+            "question": "Can Teacher view the Fees Collection List?",
+            "answer": "No, Teacher cannot view the Fees Collection List."
+        },
+        {
+            "question": "Can Class Teacher view the Fees Collection List?",
+            "answer": "No, Class Teacher cannot view the Fees Collection List."
+        },
+        {
+            "question": "Can Authorized Staff view the Fees Collection List?",
+            "answer": "Yes, Authorized Staff can view the Fees Collection List."
+        },
+        {
+            "question": "Can Students view the Fees Collection List?",
+            "answer": "No, Students can view their own fees collection details."
+        },
+        {
+            "question": "Can Parents view the Fees Collection List?",
+            "answer": "No, Parents can view their associated child's fees collection details."
+        },
+        {
+            "question": "What views are available on the listing page?",
+            "answer": "Users can switch between Graph View (collection summary charts) and Table View (student fee collection list)."
+        },
+        {
+            "question": "Can Parents or Students perform financial transactions?",
+            "answer": "No, Parents and Students have read-only access and cannot collect payments, clear cheques, or apply discounts."
+        },
+        {
+            "question": "What happens if a student status is Carry Forward?",
+            "answer": "The Remaining Amount column will display 'Carry Forwarded' instead of a numeric remaining balance."
+        },
+        {
+            "question": "Can I search for students by roll number?",
+            "answer": "The search function allows searching students primarily by their Name, which filters the list dynamically."
+        },
+        {
+            "question": "Why is the Division filter disabled?",
+            "answer": "The Division dropdown is disabled until you select a Standard filter first."
+        },
+        {
+            "question": "What does the 'Reset' action clear?",
+            "answer": "Reset clears the active search query, selected Standard filter, and selected Division filter."
+        },
+        {
+            "question": "What happens if no students match my filters?",
+            "answer": "The system displays an empty illustration along with an appropriate message."
+        },
+        {
+            "question": "Can I export reports from this page?",
+            "answer": "Yes, authorized users can click the Download Report option to export fee collection lists."
+        },
+        {
+            "question": "What details are displayed for each student on the list?",
+            "answer": "The list displays Student Name, Standard, Stream, Batch, Profile Image, Roll Number, GR Number, Total Fees, Paid Fees, Remaining Amount, and Credit Amount."
+        },
+        {
+            "question": "What changes must be verified in User Management if Fees Collection is modified?",
+            "answer": "Verify Standard, Division, GR Number, Roll Number, and Parent details in the Student Profile."
+        },
+        {
+            "question": "What changes must be verified in Fees Configuration if Fees Collection is modified?",
+            "answer": "Verify configured Payment Methods, Late Fee calculations, and Deposit Bank Accounts."
+        },
+        {
+            "question": "What changes must be verified in Offers & Discounts if Fees Collection is modified?",
+            "answer": "Verify all applied Offers, Discounts, and fee calculations."
+        },
+        {
+            "question": "What changes must be verified in Accounting/Ledger Invoices if Fees Collection is modified?",
+            "answer": "Verify payment entries, ledger updates, and invoice generation."
+        },
+        {
+            "question": "Is the search value preserved when switching views?",
+            "answer": "Yes, the search query and selected filters are preserved when switching between Graph View and Table View."
+        },
+        {
+            "question": "What is shown while the student list is loading?",
+            "answer": "Skeleton loaders and placeholders are displayed while the student list, transactions, and invoice details are loading."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The listing page shows no students and no search box.",
+            "solution": "Check your portal connection and ensure that you have standard viewing permissions assigned to your role."
+        },
+        {
+            "issue": "Remaining balance is showing 'Carry Forwarded' but the student needs to pay.",
+            "solution": "This status is set because the student's status is configured as Carry Forward in User Management. Check the student's status settings."
+        }
+    ],
+    "related_actions": [
+        "Generate Fee Collection",
+        "Collect Payments",
+        "View Payment Terms"
+    ]
+}

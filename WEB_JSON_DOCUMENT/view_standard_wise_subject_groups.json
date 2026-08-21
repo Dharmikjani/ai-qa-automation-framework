@@ -1,0 +1,114 @@
+{
+    "application": "WEB_APP",
+    "code": "subject.group.view_standard_wise",
+    "module": "Manage Subject Groups",
+    "feature": "Dashboard & Viewing",
+    "action": "View Standard-wise Subject Groups",
+    "summary": "View all optional subject groups created under a specific academic Standard.",
+    "purpose": "To inspect how optional subjects are bundled and what selection rules (maximum selectable) apply for a particular grade.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "Active Standards must exist."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Expand a Standard",
+            "description": "Click on an active Standard in the dashboard."
+        },
+        {
+            "step": 2,
+            "title": "View Subject Groups",
+            "description": "Review the optional subject groups created under this selected Standard."
+        }
+    ],
+    "validation": [
+        "Only one Standard can be expanded at a time to maintain a clean view."
+    ],
+    "warnings": [
+        "If no subject groups exist for the standard, this section will be empty."
+    ],
+    "notes": [
+        "Subject groups displayed here dictate the choices students have during subject allocation."
+    ],
+    "faq": [
+        {
+            "question": "How do I see groups for Grade 10?",
+            "answer": "Locate Grade 10 on the dashboard and click to expand it."
+        },
+        {
+            "question": "Why can I only expand one standard at a time?",
+            "answer": "To prevent the screen from becoming cluttered with too much information."
+        },
+        {
+            "question": "What information is shown for a group?",
+            "answer": "Group Name, Assigned Subjects, and the Maximum Selectable Subjects rule."
+        },
+        {
+            "question": "Are ungrouped subjects shown in this view?",
+            "answer": "Yes, they are displayed under the Primary Subjects section for the expanded standard."
+        },
+        {
+            "question": "Can I see who created the group?",
+            "answer": "Typically no, this view only displays the current configuration, not the audit trail."
+        },
+        {
+            "question": "What happens if a standard has no groups?",
+            "answer": "The Subject Groups section will simply be empty."
+        },
+        {
+            "question": "Do I need to click save after just viewing the groups?",
+            "answer": "No, viewing the groups is a read-only action."
+        },
+        {
+            "question": "Who initially configures the standards?",
+            "answer": "System administrators in the core academic settings."
+        },
+        {
+            "question": "Can I delete a group from this view?",
+            "answer": "Yes, using the delete action button next to the specific group."
+        },
+        {
+            "question": "Does this view show the maximum selectable subjects rule?",
+            "answer": "Yes, it clearly displays the selection constraint for students."
+        },
+        {
+            "question": "I am a Student. Can I view standard-wise subject groups?",
+            "answer": "No, Students do not have access to view standard-wise subject groups."
+        },
+        {
+            "question": "I am a Parent. Can I view standard-wise subject groups?",
+            "answer": "No, Parents do not have access to view standard-wise subject groups."
+        },
+        {
+            "question": "I am a Teacher. Can I view standard-wise subject groups?",
+            "answer": "Yes, Teachers have access to view standard-wise subject groups."
+        },
+        {
+            "question": "I am a Class teacher. Can I view standard-wise subject groups?",
+            "answer": "Yes, Class teachers have access to view standard-wise subject groups."
+        },
+        {
+            "question": "I am a School master Admin. Can I view standard-wise subject groups?",
+            "answer": "Yes, School master Admins have access to view standard-wise subject groups."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view standard-wise subject groups?",
+            "answer": "Yes, Authorized Admin Staffs have access to view standard-wise subject groups."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "I expanded a standard but see no groups.",
+            "solution": "This means no optional subject groups have been created for this standard yet."
+        }
+    ],
+    "related_actions": [
+        "Create Optional Subject Group"
+    ]
+}

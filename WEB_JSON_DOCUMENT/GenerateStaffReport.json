@@ -1,0 +1,138 @@
+{
+  "application": "WEB_APP",
+  "code": "staff_report.generate",
+  "module": "Staff Report",
+  "feature": "Staff Report",
+  "action": "Generate Staff Report",
+  "summary": "Generate a comprehensive staff report by applying one or more filters such as User Type, Academic Hierarchy, Gender, Social Category, Religion, Staff Status, and Designation.",
+  "purpose": "Allows authorized users to generate customized staff reports for teaching and administrative staff, making it easier to analyze, review, and manage staff information based on selected criteria.",
+  "who_can_use": ["School master Admin", "Authorized Staff"],
+  "pre_conditions": [
+    "The user must have permission to view staff reports.",
+    "Staff records must exist in the system.",
+    "The required report filters should be available.",
+    "If Teacher is selected as the User Type, the relevant academic hierarchy should exist.",
+    "The user must have access to the selected academic hierarchy, if applicable."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Staff Report",
+      "description": "Navigate to the Reports section and open the Staff Report page."
+    },
+    {
+      "step": 2,
+      "title": "Select User Type",
+      "description": "Choose either Teacher or Admin Staff as the User Type."
+    },
+    {
+      "step": 3,
+      "title": "Apply Report Filters",
+      "description": "Select the required filters such as Section, Stream, Standard, Division, Gender, Social Category, Religion, Staff Status, and Designation based on the selected User Type."
+    },
+    {
+      "step": 4,
+      "title": "Generate Report",
+      "description": "Click the Generate Report button to retrieve the staff records matching the selected criteria."
+    },
+    {
+      "step": 5,
+      "title": "Review Report",
+      "description": "Review the generated staff report displayed in the report table."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access staff reports.",
+    "User Type selection is mandatory.",
+    "Only applicable filters should be displayed based on the selected User Type.",
+    "Teacher reports support academic hierarchy filters.",
+    "Admin Staff reports do not display academic hierarchy filters.",
+    "The generated report displays only records matching the selected filters."
+  ],
+  "warnings": [
+    "Selecting multiple filters may reduce the number of displayed records.",
+    "Academic hierarchy filters are available only when Teacher is selected.",
+    "Verify the selected filters before generating the report.",
+    "The generated report displays only the available staff records matching the selected criteria."
+  ],
+  "notes": [
+    "The Staff Report supports both teaching and administrative staff.",
+    "Reports are generated dynamically based on the selected filters.",
+    "Generated reports can be sorted, paginated, and exported.",
+    "The displayed report always reflects the currently applied filters."
+  ],
+  "faq": [
+    {
+      "question": "What is Generate Staff Report?",
+      "answer": "It allows users to generate a staff report using one or more report filters."
+    },
+    {
+      "question": "Who can generate the Staff Report?",
+      "answer": "Users with the required permission, such as School Master Admins and Authorized Staff, can generate staff reports."
+    },
+    {
+      "question": "Can I generate reports for Teachers only?",
+      "answer": "Yes. Select Teacher as the User Type before generating the report."
+    },
+    {
+      "question": "Can I generate reports for Admin Staff only?",
+      "answer": "Yes. Select Admin Staff as the User Type."
+    },
+    {
+      "question": "Is selecting User Type mandatory?",
+      "answer": "Yes. The report is generated based on the selected User Type."
+    },
+    {
+      "question": "Can I apply multiple filters together?",
+      "answer": "Yes. Multiple filters can be applied simultaneously."
+    },
+    {
+      "question": "Why are Section, Stream, Standard, and Division filters hidden?",
+      "answer": "These filters are available only when Teacher is selected as the User Type."
+    },
+    {
+      "question": "What happens after clicking Generate Report?",
+      "answer": "The system displays all staff records matching the selected filters."
+    },
+    {
+      "question": "Can I change the filters after generating the report?",
+      "answer": "Yes. Update the filters and generate the report again."
+    },
+    {
+      "question": "Can I export the generated report?",
+      "answer": "Yes. Users with the required permission can export the generated report as a PDF."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No records are displayed.",
+      "solution": "Verify the selected filters and ensure matching staff records exist."
+    },
+    {
+      "issue": "Academic hierarchy filters are not visible.",
+      "solution": "Select Teacher as the User Type to display academic hierarchy filters."
+    },
+    {
+      "issue": "Generate Report button does not return data.",
+      "solution": "Verify that staff records exist for the selected filter combination."
+    },
+    {
+      "issue": "Access denied while generating the report.",
+      "solution": "Verify that your account has permission to access Staff Reports."
+    },
+    {
+      "issue": "Incorrect staff records are displayed.",
+      "solution": "Review the applied filters and regenerate the report."
+    }
+  ],
+  "related_actions": [
+    "View Staff Report",
+    "Filter Staff Report",
+    "Reset Staff Report Filters",
+    "Sort Staff Report",
+    "Export Staff Report",
+    "View User Type Information",
+    "View Staff Status Information",
+    "View Staff Report Details"
+  ]
+}

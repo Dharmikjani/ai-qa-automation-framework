@@ -1,0 +1,173 @@
+{
+  "application": "WEB_APP",
+  "code": "division.slot_information.view",
+  "module": "Manage Division",
+  "feature": "Shift & Slot Information",
+  "action": "View Slot Information",
+  "summary": "View the available Slots for the selected Shift Type while creating or managing divisions.",
+  "purpose": "Allows authorized users to understand how Slots are displayed based on the selected Shift Type and select the appropriate Slot during division creation or editing.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to access the Manage Division module.",
+    "School Working Days & Time must be configured.",
+    "An active Shift Type must be selected.",
+    "Slots must be configured for the selected Shift Type."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Manage Division",
+      "description": "Navigate to the Academic section and open the Manage Division module."
+    },
+    {
+      "step": 2,
+      "title": "Select Shift Type",
+      "description": "Choose the required Shift Type from the Shift Type dropdown."
+    },
+    {
+      "step": 3,
+      "title": "View Available Slots",
+      "description": "Review the Slot dropdown automatically populated with the Slots available for the selected Shift Type."
+    },
+    {
+      "step": 4,
+      "title": "Select Slot",
+      "description": "Choose the required Slot for division creation or editing."
+    }
+  ],
+  "validation": [
+    "Shift Type must be selected before Slots are displayed.",
+    "Only Slots belonging to the selected Shift Type are displayed.",
+    "Only active Slots can be selected.",
+    "Slot selection is mandatory during division creation."
+  ],
+  "warnings": [
+    "Changing the Shift Type refreshes the available Slot list.",
+    "Slots from other Shift Types are not displayed.",
+    "Verify the selected Slot before creating or updating a division."
+  ],
+  "notes": [
+    "The Slot list is populated automatically after selecting a Shift Type.",
+    "Only Slots configured for the selected Shift Type are displayed.",
+    "For example, Morning Shift may display Slot 1, Slot 2, and Slot 3, while Noon Shift displays its own configured Slots.",
+    "Slots are managed through the School Working Days & Time configuration."
+  ],
+  "faq": [
+    {
+      "question": "What is Slot Information?",
+      "answer": "It provides information about the available Slots for the selected Shift Type."
+    },
+    {
+      "question": "When are Slots displayed?",
+      "answer": "Slots are displayed after selecting a Shift Type."
+    },
+    {
+      "question": "Where do the Slots come from?",
+      "answer": "Slots are loaded from the School Working Days & Time configuration for the selected Shift Type."
+    },
+    {
+      "question": "Why can't I see any Slots?",
+      "answer": "Verify that a Shift Type has been selected and that Slots are configured for it."
+    },
+    {
+      "question": "Can I select a Slot from another Shift Type?",
+      "answer": "No. Only Slots belonging to the selected Shift Type are displayed."
+    },
+    {
+      "question": "Is Slot selection mandatory?",
+      "answer": "Yes. A Slot must be selected before creating a division."
+    },
+    {
+      "question": "What happens if I change the Shift Type?",
+      "answer": "The Slot list is refreshed automatically to display only the Slots available for the newly selected Shift Type."
+    },
+    {
+      "question": "Can new Slots be created from this module?",
+      "answer": "No. Slots are managed through the School Working Days & Time configuration."
+    },
+    {
+      "question": "Are inactive Slots displayed?",
+      "answer": "No. Only active Slots configured for the selected Shift Type are available."
+    },
+    {
+      "question": "Can I change the Slot while editing a division?",
+      "answer": "Yes. Authorized users can select another available Slot for the selected Shift Type."
+    },
+    {
+      "question": "Can School Master Admin view Slot Information?",
+      "answer": "Yes. School Master Admin can view Slot Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view Slot Information?",
+      "answer": "Yes. Authorized Admin Staff can view Slot Information if they have the required permission."
+    },
+    {
+      "question": "Can Teacher view Slot Information?",
+      "answer": "No. Teachers cannot view Slot Information."
+    },
+    {
+      "question": "Can Class Teacher view Slot Information?",
+      "answer": "No. Class Teachers cannot view Slot Information."
+    },
+    {
+      "question": "Can Student view Slot Information?",
+      "answer": "No. Students cannot view Slot Information."
+    },
+    {
+      "question": "Can Parent view Slot Information?",
+      "answer": "No. Parents cannot view Slot Information."
+    },
+    {
+      "question": "Can I view available Slots without selecting a Shift Type?",
+      "answer": "No. A Shift Type must be selected before available Slots are displayed."
+    },
+    {
+      "question": "Can I select a Slot from another Shift Type?",
+      "answer": "No. Only Slots belonging to the selected Shift Type are available for selection."
+    },
+    {
+      "question": "Can I change the Slot while editing a Division?",
+      "answer": "Yes. Authorized users can select another available Slot for the selected Shift Type."
+    },
+    {
+      "question": "Can I create new Slots from the Manage Division module?",
+      "answer": "No. Slots are managed through the School Working Days & Time configuration."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Slot dropdown is empty.",
+      "solution": "Verify that a Shift Type is selected and that Slots are configured for it."
+    },
+    {
+      "issue": "Required Slot is not displayed.",
+      "solution": "Ensure the Slot belongs to the selected Shift Type and is active."
+    },
+    {
+      "issue": "Slots change after selecting another Shift Type.",
+      "solution": "This is expected behavior because Slots are loaded dynamically based on the selected Shift Type."
+    },
+    {
+      "issue": "Unable to select a Slot.",
+      "solution": "Refresh the page and verify that your account has permission to access the Manage Division module."
+    },
+    {
+      "issue": "Unable to view Slot information.",
+      "solution": "Contact the system administrator to verify that Slots are configured correctly."
+    }
+  ],
+  "related_actions": [
+    "Create Division",
+    "Edit Division",
+    "View Division Details",
+    "Delete Division",
+    "Search Divisions",
+    "View Manage Division Dashboard",
+    "View Shift Type Information",
+    "Configure Standard-wise Divisions",
+    "View Division Count Behavior",
+    "View Division Naming Rules",
+    "View Division Validation Rules",
+    "View Shift Management"
+  ]
+}

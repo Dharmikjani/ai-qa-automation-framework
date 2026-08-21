@@ -1,0 +1,125 @@
+{
+  "application": "WEB_APP",
+  "code": "reports.pending_till_today.view",
+  "module": "Reports",
+  "feature": "Pending Till Today Report",
+  "action": "View Pending Till Today Report",
+  "summary": "View students with outstanding fee amounts, including yearly fees, due amounts, and previous year pending dues.",
+  "purpose": "Allows authorized users to monitor pending fee collections by viewing outstanding dues, applying filters, sorting records, and identifying students with unpaid fees.",
+  "who_can_use": ["School master Admin", "Authorized Staff", "Fee Collector"],
+  "pre_conditions": [
+    "The user must have permission to view reports.",
+    "Pending fee records must be available in the system.",
+    "The academic year must be active."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Reports Module",
+      "description": "Navigate to the Reports module from the main menu."
+    },
+    {
+      "step": 2,
+      "title": "Open Pending Till Today Report",
+      "description": "Select the Pending Till Today Report option."
+    },
+    {
+      "step": 3,
+      "title": "Apply Filters",
+      "description": "Optionally select Standard, Division, and Fee Name to filter the report."
+    },
+    {
+      "step": 4,
+      "title": "Generate Report",
+      "description": "Click the Generate Report button to display the pending fee records."
+    },
+    {
+      "step": 5,
+      "title": "Review Pending Fee Details",
+      "description": "View the report containing Student Name, Standard, GR Number, Yearly Fees, Due Amount, Previous Year Due Amount, Fee Type, and Fee Name."
+    },
+    {
+      "step": 6,
+      "title": "Sort Records",
+      "description": "Sort the report by Student Name for easier analysis."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access reports.",
+    "Pending fee records must be available.",
+    "Selected filters must contain valid values.",
+    "The selected Standard and Division must exist."
+  ],
+  "warnings": [
+    "The report displays only students with outstanding fee amounts.",
+    "Applying incorrect filters may exclude expected records.",
+    "The displayed information reflects the latest available pending fee data."
+  ],
+  "notes": [
+    "The report displays both current year and previous year outstanding dues.",
+    "Multiple filters can be applied simultaneously.",
+    "The displayed report can be exported as a PDF if the user has export permission."
+  ],
+  "faq": [
+    {
+      "question": "What is the Pending Till Today Report?",
+      "answer": "It displays students who have outstanding fee amounts."
+    },
+    {
+      "question": "Who can view the Pending Till Today Report?",
+      "answer": "School Master Admins, Authorized Staff, and Fee Collectors with the required permissions."
+    },
+    {
+      "question": "Can I filter the report by Standard and Division?",
+      "answer": "Yes. The report supports filtering by Standard and Division."
+    },
+    {
+      "question": "Can I filter by Fee Name?",
+      "answer": "Yes. The report can be filtered using Fee Name."
+    },
+    {
+      "question": "Which information is displayed in the report?",
+      "answer": "The report displays Student Name, Standard, GR Number, Yearly Fees, Due Amount, Previous Year Due Amount, Fee Type, and Fee Name."
+    },
+    {
+      "question": "Can I sort the report?",
+      "answer": "Yes. Records can be sorted by Student Name."
+    },
+    {
+      "question": "Can I export the report?",
+      "answer": "Yes. Users with the required permission can export the report as a PDF."
+    },
+    {
+      "question": "Does the report include previous year dues?",
+      "answer": "Yes. Previous Year Due Amount is displayed for each applicable student."
+    },
+    {
+      "question": "Does viewing the report update any fee records?",
+      "answer": "No. Viewing the report is a read-only operation."
+    },
+    {
+      "question": "Why are some students not displayed?",
+      "answer": "Only students with pending fee amounts matching the selected filters are displayed."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No records are displayed.",
+      "solution": "Verify the selected filters and ensure pending fee records exist."
+    },
+    {
+      "issue": "Unable to access the report.",
+      "solution": "Confirm that your account has permission to view reports."
+    },
+    {
+      "issue": "Expected students are missing.",
+      "solution": "Review the selected filters and regenerate the report."
+    }
+  ],
+  "related_actions": [
+    "View Fee Collection Report",
+    "Generate Report",
+    "Reset Report Filters",
+    "Export Report"
+  ]
+}

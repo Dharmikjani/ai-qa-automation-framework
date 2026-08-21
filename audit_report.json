@@ -1,0 +1,13 @@
+{
+    "total_files": 487,
+    "valid_files": 486,
+    "files_with_issues": 1,
+    "issues": [
+        {
+            "file": "Search_Certificate_Records.json",
+            "errors": [
+                "Invalid JSON Syntax: Expecting value: line 1 column 1 (char 0)"
+            ]
+        }
+    ]
+}

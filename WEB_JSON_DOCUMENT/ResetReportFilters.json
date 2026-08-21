@@ -1,0 +1,119 @@
+{
+  "application": "WEB_APP",
+  "code": "reports.filters.reset",
+  "module": "Reports",
+  "feature": "Report Filters",
+  "action": "Reset Report Filters",
+  "summary": "Clear all selected report filters and restore the default filter values.",
+  "purpose": "Allows authorized users to quickly remove all applied filters and return the report filter section to its default state before generating a new report.",
+  "who_can_use": ["School master Admin", "Authorized Staff", "Fee Collector"],
+  "pre_conditions": [
+    "The user must have permission to view reports.",
+    "The Reports module must be accessible.",
+    "The report screen must be open."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Reports Module",
+      "description": "Navigate to the Reports module."
+    },
+    {
+      "step": 2,
+      "title": "Open Report",
+      "description": "Open either the Fee Collection Report or Pending Till Today Report."
+    },
+    {
+      "step": 3,
+      "title": "Apply Filters",
+      "description": "Select one or more report filters such as Date Range, Payment Method, Standard, Division, or Fee Name."
+    },
+    {
+      "step": 4,
+      "title": "Click Reset",
+      "description": "Click the Reset button available in the report filter section."
+    },
+    {
+      "step": 5,
+      "title": "Verify Filters",
+      "description": "Ensure that all selected filters have been cleared and reset to their default values."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access reports.",
+    "The Reports screen must be open before resetting filters.",
+    "All selected filters are cleared after clicking Reset."
+  ],
+  "warnings": [
+    "Resetting filters removes all selected filter values.",
+    "Unsaved filter selections cannot be recovered after resetting.",
+    "The displayed report may change after generating a report with cleared filters."
+  ],
+  "notes": [
+    "Reset only clears filter values and does not modify any report data.",
+    "Users can apply new filters immediately after resetting.",
+    "Reset is available for all supported report types."
+  ],
+  "faq": [
+    {
+      "question": "What does Reset Report Filters do?",
+      "answer": "It clears all selected report filters and restores the default filter values."
+    },
+    {
+      "question": "Who can reset report filters?",
+      "answer": "School Master Admins, Authorized Staff, and Fee Collectors with the required permissions."
+    },
+    {
+      "question": "Does resetting filters delete report data?",
+      "answer": "No. It only clears the selected filter values."
+    },
+    {
+      "question": "Can I apply new filters after resetting?",
+      "answer": "Yes. New filters can be selected immediately after resetting."
+    },
+    {
+      "question": "Does Reset automatically generate the report?",
+      "answer": "No. You must click Generate Report after resetting if you want to view the report."
+    },
+    {
+      "question": "Which filters are cleared?",
+      "answer": "All selected filters including Date Range, Payment Method, Standard, Division, and Fee Name where applicable."
+    },
+    {
+      "question": "Can I undo the Reset action?",
+      "answer": "No. Once filters are reset, previous selections must be entered again."
+    },
+    {
+      "question": "Does Reset affect exported reports?",
+      "answer": "No. Previously exported reports remain unchanged."
+    },
+    {
+      "question": "Can I reset filters without generating a report?",
+      "answer": "Yes. Reset can be used at any time while viewing the report screen."
+    },
+    {
+      "question": "Does Reset modify fee records?",
+      "answer": "No. Reset is a read-only operation that only clears filter selections."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "The Reset button is not visible.",
+      "solution": "Verify that the report screen is open and your account has permission to access reports."
+    },
+    {
+      "issue": "Filters were not cleared.",
+      "solution": "Click the Reset button again and verify that all filter fields return to their default values."
+    },
+    {
+      "issue": "Report results did not change after resetting.",
+      "solution": "Click Generate Report after resetting the filters to refresh the displayed data."
+    }
+  ],
+  "related_actions": [
+    "View Fee Collection Report",
+    "View Pending Till Today Report",
+    "Generate Report",
+    "Export Report"
+  ]
+}

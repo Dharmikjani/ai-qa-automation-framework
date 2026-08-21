@@ -1,0 +1,118 @@
+{
+    "application": "WEB_APP",
+    "code": "academic_calendar.holiday.edit",
+    "module": "Academic Calendar",
+    "feature": "Holiday Management",
+    "action": "Edit Holiday",
+    "summary": "Modify details of an existing holiday, subject to permission and creation source rules.",
+    "purpose": "Allows administrators to update holiday titles, types, dates, and division mappings to keep the school calendar accurate.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit holidays.",
+        "The holiday must exist in the system.",
+        "A Teacher can edit holidays only for the standards assigned to them.",
+        "A Class Teacher can edit holidays only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Check Holiday Creation Source",
+            "description": "Determine if the holiday was created from Sidebar → Academic Calendar or Academics → Academic Calendar."
+        },
+        {
+            "step": 2,
+            "title": "Navigate to the Correct Interface",
+            "description": "If created from Sidebar, navigate to Sidebar → Academic Calendar. If created from Academics, navigate to Academics → Academic Calendar."
+        },
+        {
+            "step": 3,
+            "title": "Open Edit Dialog",
+            "description": "Locate the holiday on the calendar, click on it, and click the Edit button."
+        },
+        {
+            "step": 4,
+            "title": "Modify Values and Save",
+            "description": "Update details (Title, Type, Dates, Divisions) and save the changes."
+        }
+    ],
+    "validation": [
+        "Edit source validation: The interface used to edit must match the creation source.",
+        "Holiday Title is required.",
+        "Holiday Type is required.",
+        "Start Date and End Date are required.",
+        "End Date must be greater than or equal to Start Date."
+    ],
+    "warnings": [
+        "If you attempt to edit a Sidebar-created holiday from the Academics module, the system will prevent the action even if you have permission.",
+        "Modifying holiday dates updates schedules for all affected users immediately."
+    ],
+    "notes": [
+        "If the edit button is missing or disabled, verify that you are accessing the holiday from its correct source location."
+    ],
+    "faq": [
+        {
+            "question": "Why can't I edit a holiday from Academics → Academic Calendar?",
+            "answer": "If the holiday was created via Sidebar → Academic Calendar, it can only be edited from the Sidebar. The same restriction applies in reverse."
+        },
+        {
+            "question": "Who can edit academic calendar holidays?",
+            "answer": "Users with required holiday management permissions (School Master Admin, Teachers, etc.)."
+        },
+        {
+            "question": "Can I change the holiday type during editing?",
+            "answer": "Yes, you can select any active Holiday Type from the dropdown."
+        },
+        {
+            "question": "What happens if I change the holiday dates?",
+            "answer": "The holiday is moved to the new dates on all calendar displays."
+        },
+        {
+            "question": "Can I edit holidays created by other users?",
+            "answer": "Yes, if you have admin privileges or permissions for those standards/divisions."
+        },
+        {
+            "question": "Why is the edit form blocked?",
+            "answer": "Verify your access path: ensure you are using the correct creation source location (Sidebar vs Academics)."
+        },
+        {
+            "question": "Does updating a holiday change the planner?",
+            "answer": "Yes, planner calendars reflect changes in real-time."
+        },
+        {
+            "question": "Can I rename a holiday?",
+            "answer": "Yes, you can edit the Holiday Title field."
+        },
+        {
+            "question": "Is timezone validation checked during editing?",
+            "answer": "Yes, date validations are re-checked upon saving."
+        },
+        {
+            "question": "Where does the Holiday Type list come from?",
+            "answer": "It is loaded from Type Management → Holiday Type."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Edit button is hidden in Academics → Academic Calendar.",
+            "solution": "The holiday was likely created from Sidebar → Academic Calendar. Try navigating to Sidebar → Academic Calendar to edit it."
+        },
+        {
+            "issue": "Edit button is hidden in Sidebar → Academic Calendar.",
+            "solution": "The holiday was likely created from Academics → Academic Calendar. Navigate to Academics → Academic Calendar to edit it."
+        },
+        {
+            "issue": "Unable to save edits.",
+            "solution": "Verify that all modified fields meet validation criteria and that dates are correct."
+        }
+    ],
+    "related_actions": [
+        "Add Holiday",
+        "Delete Holiday",
+        "View Academic Calendar"
+    ]
+}

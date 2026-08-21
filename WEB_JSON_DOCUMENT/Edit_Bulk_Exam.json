@@ -1,0 +1,144 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.bulk.edit",
+    "module": "Exam Management",
+    "feature": "Bulk Exam Management",
+    "action": "Edit Bulk Exam",
+    "summary": "Modify the details of an existing bulk examination created for multiple standards.",
+    "purpose": "Allows authorized users to update bulk exam information when changes are required, ensuring that all selected standards have the latest exam details.",
+    "who_can_use": [
+        "School Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit bulk exams.",
+        "The bulk exam must already exist.",
+        "The exam must be available for editing according to the system rules.",
+        "The required standards and exam records must exist.",
+        "A Teacher can edit bulk exams only for the standards assigned to them.",
+        "A Class teacher can edit bulk exams only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Bulk Exam Management",
+            "description": "Navigate to the Exam Management module and open the Bulk Exam Management screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Bulk Exam",
+            "description": "Find the bulk exam you want to modify from the list of available exams."
+        },
+        {
+            "step": 3,
+            "title": "Click Edit",
+            "description": "Click the Edit icon or button corresponding to the selected bulk exam."
+        },
+        {
+            "step": 4,
+            "title": "Update Exam Details",
+            "description": "Modify the required exam information such as exam title, exam type, dates, or other editable fields."
+        },
+        {
+            "step": 5,
+            "title": "Review the Changes",
+            "description": "Verify that all updated information is accurate before saving."
+        },
+        {
+            "step": 6,
+            "title": "Save Changes",
+            "description": "Click the Update or Save button to apply the changes to the bulk exam."
+        }
+    ],
+    "validation": [
+        "The bulk exam must exist before it can be edited.",
+        "Required fields must not be left empty.",
+        "The user must have permission to edit bulk exams.",
+        "Updated information must satisfy all mandatory validation rules."
+    ],
+    "warnings": [
+        "Changes made to a bulk exam may affect all associated standards.",
+        "Review all updated details carefully before saving.",
+        "Incorrect modifications may impact exam scheduling and related activities.",
+        "Ensure the updated information is communicated to all affected users if necessary."
+    ],
+    "notes": [
+        "Editing a bulk exam updates the shared exam information for the associated standards.",
+        "Only editable fields can be modified based on the system configuration.",
+        "Related activities such as timetable scheduling and result management are managed separately.",
+        "User permissions determine whether the Edit option is available."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Bulk Exam?",
+            "answer": "Edit Bulk Exam allows authorized users to modify the details of an existing bulk examination."
+        },
+        {
+            "question": "Who can edit a bulk exam?",
+            "answer": "Only users with the required exam management permissions can edit a bulk exam."
+        },
+        {
+            "question": "Can I change the exam title after creating a bulk exam?",
+            "answer": "Yes, if the exam is eligible for editing and the field is editable."
+        },
+        {
+            "question": "Can I update the exam dates?",
+            "answer": "Yes. Exam dates can be updated if editing is permitted by the system."
+        },
+        {
+            "question": "Will the changes apply to all selected standards?",
+            "answer": "Yes. Changes made to a bulk exam affect all standards associated with that bulk exam."
+        },
+        {
+            "question": "Can I edit a bulk exam multiple times?",
+            "answer": "Yes. A bulk exam can be edited multiple times until restricted by system rules."
+        },
+        {
+            "question": "What happens if I save incorrect information?",
+            "answer": "The incorrect information will be applied to the associated bulk exam. Review all changes carefully before saving."
+        },
+        {
+            "question": "Can I edit the bulk exam if I do not have permission?",
+            "answer": "No. Only users with the appropriate permissions can modify bulk exams."
+        },
+        {
+            "question": "Does editing a bulk exam automatically update the timetable?",
+            "answer": "No. Timetable scheduling is managed separately unless the system specifically synchronizes those changes."
+        },
+        {
+            "question": "What should I do after updating a bulk exam?",
+            "answer": "Verify the updated information and continue with related activities such as timetable scheduling, subject management, or result processing if required."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Edit button is not visible.",
+            "solution": "Verify that you have permission to edit bulk exams and that the exam is eligible for editing."
+        },
+        {
+            "issue": "Unable to save the updated bulk exam.",
+            "solution": "Ensure all mandatory fields are completed and all validation rules are satisfied."
+        },
+        {
+            "issue": "The required bulk exam cannot be found.",
+            "solution": "Verify that the exam exists and use the available search or filter options to locate it."
+        },
+        {
+            "issue": "The updated information is not visible after saving.",
+            "solution": "Refresh the page or reopen the bulk exam to verify that the changes were successfully saved."
+        },
+        {
+            "issue": "Some fields cannot be edited.",
+            "solution": "Certain fields may become read-only based on the exam status or system configuration."
+        }
+    ],
+    "related_actions": [
+        "Create Bulk Exam",
+        "View Bulk Exam",
+        "Delete Bulk Exam",
+        "Schedule Exam Timetable",
+        "Add Subjects to Exam"
+    ]
+}

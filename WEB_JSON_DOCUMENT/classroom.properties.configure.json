@@ -1,0 +1,130 @@
+{
+    "application": "WEB_APP",
+    "code": "classroom.properties.configure",
+    "module": "Classroom",
+    "feature": "Custom Room Properties",
+    "action": "Configure Room Properties",
+    "summary": "Configure classroom properties including room number, room name, student capacity, room type, and status.",
+    "purpose": "Allows administrators to define properties for each room to ensure correct class Conduct allocations and seating capacities.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage classrooms."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Classroom Configuration",
+            "description": "Navigate to the Classroom module and open the classroom creation or edit form."
+        },
+        {
+            "step": 2,
+            "title": "Define Room Number",
+            "description": "Input the specific number identifier for the room."
+        },
+        {
+            "step": 3,
+            "title": "Set Room Name",
+            "description": "Enter a custom name for the classroom, or leave blank to assign the default Room [Room Number] name."
+        },
+        {
+            "step": 4,
+            "title": "Set Student Capacity",
+            "description": "Enter the student capacity limit for the classroom."
+        },
+        {
+            "step": 5,
+            "title": "Choose Room Type",
+            "description": "Select an active room type from the dropdown list."
+        },
+        {
+            "step": 6,
+            "title": "Configure Status",
+            "description": "Set the room status to Active or Inactive using the toggle."
+        },
+        {
+            "step": 7,
+            "title": "Save Room Properties",
+            "description": "Click the Save or Submit button to finalize the properties."
+        }
+    ],
+    "validation": [
+        "Room Number is required.",
+        "Room Type is required.",
+        "Student Capacity must be a positive integer.",
+        "Only active room types are available for selection."
+    ],
+    "warnings": [
+        "Setting a classroom status to Inactive renders it unavailable for timetables and exam allocations.",
+        "Ensure student capacity matches classroom size limits."
+    ],
+    "notes": [
+        "If no room name is provided, the system automatically assigns: Room [Room Number].",
+        "Classroom Type dropdown fetches active options from the Type Management module."
+    ],
+    "faq": [
+        {
+            "question": "What properties can I configure for a classroom?",
+            "answer": "You can configure Room Number, Room Name, Student Capacity, Room Type, and Status."
+        },
+        {
+            "question": "What happens if I don't enter a Room Name?",
+            "answer": "The system automatically assigns the default name: Room [Room Number]."
+        },
+        {
+            "question": "Who can configure room properties?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "How does setting a room to Inactive affect the system?",
+            "answer": "Inactive rooms are hidden or disabled in timetable generation and exam seating configurations."
+        },
+        {
+            "question": "Can I edit room properties after saving?",
+            "answer": "Yes, room properties can be edited at any time using the Edit action."
+        },
+        {
+            "question": "What is the purpose of Student Capacity?",
+            "answer": "It restricts allocations to ensure classes and exams do not exceed room size limits."
+        },
+        {
+            "question": "Where does Room Type come from?",
+            "answer": "Room Types are fetched from the Type Management module."
+        },
+        {
+            "question": "Can I use an inactive Room Type?",
+            "answer": "No, only Active room types appear in the Room Type selection dropdown."
+        },
+        {
+            "question": "Is Room Number editable?",
+            "answer": "Yes, administrators can modify classroom numbers if required."
+        },
+        {
+            "question": "Does updating room properties affect ongoing schedules?",
+            "answer": "It can impact future allocations. See the Change Impact Analysis details."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The room name defaults incorrectly.",
+            "solution": "Verify that you did not input any space in the name field, or enter a custom name manually."
+        },
+        {
+            "issue": "Dropdown for Room Type is empty.",
+            "solution": "Ensure that active room types are created and configured in Type Management."
+        },
+        {
+            "issue": "Save fails due to capacity validation.",
+            "solution": "Ensure the capacity value is a valid positive integer."
+        }
+    ],
+    "related_actions": [
+        "Create Offline Exam",
+        "Edit Floor & Classrooms",
+        "View Floor & Classroom List"
+    ]
+}

@@ -1,0 +1,265 @@
+{
+    "application": "WEB_APP",
+    "code": "archives.archive_filters",
+    "module": "Archives",
+    "feature": "Archive Filters",
+    "action": "Archive Filters",
+    "summary": "Provides filtering options to search and view archived student records based on academic and user structure.",
+    "purpose": "Allows administrators to quickly find required archive records using institute-specific academic filters.",
+    "who_can_use": [
+        "Institute Admin Users",
+        "School Admin Users",
+        "Users with View Archives Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have View Archives Permission.",
+        "Academic year must be selected.",
+        "Archive data configuration must be available."
+    ],
+    "access_rules": [
+        {
+            "condition": "View Archives Permission Available",
+            "result": "User can apply archive filters."
+        },
+        {
+            "condition": "View Archives Permission Not Available",
+            "result": "Archive filtering access is restricted."
+        }
+    ],
+    "filter_overview": {
+        "description": "Filters help users locate archived student records based on academic structure.",
+        "supported_filter_types": [
+            "User Type",
+            "Board",
+            "Medium",
+            "Standard",
+            "Batch / Division"
+        ]
+    },
+    "available_filters": [
+        {
+            "filter": "User Type",
+            "description": "Filters archive records according to user category.",
+            "available_values": [
+                "Student",
+                "Teacher"
+            ],
+            "default_usage": "Student"
+        },
+        {
+            "filter": "Board",
+            "description": "Filters students according to selected education board.",
+            "dependency": [
+                "Selected Institute",
+                "Selected Academic Year"
+            ]
+        },
+        {
+            "filter": "Medium",
+            "description": "Filters students according to language medium.",
+            "dependency": [
+                "Selected Board",
+                "Selected Academic Year"
+            ]
+        },
+        {
+            "filter": "Standard",
+            "description": "Filters students according to class/grade.",
+            "dependency": [
+                "Selected Board",
+                "Selected Medium"
+            ]
+        },
+        {
+            "filter": "Batch / Division",
+            "description": "Filters students according to assigned batch or division.",
+            "dependency": [
+                "Selected Standard"
+            ]
+        }
+    ],
+    "filter_flow": [
+        {
+            "step": 1,
+            "title": "Select Academic Year",
+            "description": "User selects required academic year."
+        },
+        {
+            "step": 2,
+            "title": "Select User Type",
+            "description": "User selects Student or Teacher."
+        },
+        {
+            "step": 3,
+            "title": "Apply Academic Filters",
+            "description": "User selects board, medium, standard, and batch/division."
+        },
+        {
+            "step": 4,
+            "title": "Fetch Archive Records",
+            "description": "System loads matching archive records."
+        },
+        {
+            "step": 5,
+            "title": "Display Filtered Data",
+            "description": "System displays filtered archive students."
+        }
+    ],
+    "filter_dependency_flow": {
+        "description": "Academic filters are loaded according to previous selections.",
+        "hierarchy": [
+            "Institute",
+            "Academic Year",
+            "Board",
+            "Medium",
+            "Standard",
+            "Batch / Division"
+        ]
+    },
+    "filter_behavior": [
+        {
+            "condition": "Academic Year Changed",
+            "result": [
+                "Board list refreshes.",
+                "Medium list refreshes.",
+                "Standard list refreshes.",
+                "Batch list refreshes."
+            ]
+        },
+        {
+            "condition": "Board Changed",
+            "result": [
+                "Medium options update.",
+                "Dependent filters refresh."
+            ]
+        },
+        {
+            "condition": "Standard Changed",
+            "result": [
+                "Batch/Division options update."
+            ]
+        }
+    ],
+    "filter_validation": [
+        "Only available academic structure values should be displayed.",
+        "Dependent filters should load correctly.",
+        "Invalid combinations should not return incorrect records.",
+        "Filters should work according to selected institute and academic year.",
+        "Archive records should match applied filters."
+    ],
+    "loading_behavior": [
+        {
+            "condition": "Filter Data Loading",
+            "result": [
+                "Display loading indicator.",
+                "Prevent invalid filter selection."
+            ]
+        }
+    ],
+    "empty_state_behavior": [
+        {
+            "condition": "No Records Found",
+            "result": [
+                "Display empty state message.",
+                "Inform user that no archive students match selected filters."
+            ]
+        }
+    ],
+    "integration": [
+        {
+            "module": "Academic Year Management",
+            "purpose": "Provides academic year based filtering."
+        },
+        {
+            "module": "Student Management",
+            "purpose": "Provides student archive records."
+        },
+        {
+            "module": "Clone To Next Year",
+            "purpose": "Uses academic mapping information."
+        }
+    ],
+    "warnings": [
+        "Incorrect filter selection may show unexpected records.",
+        "Changing parent filters can reset dependent selections.",
+        "Large archive data may require optimized loading."
+    ],
+    "notes": [
+        "Archive filters mainly support student record management.",
+        "Filters depend on selected institute and academic year.",
+        "Academic structure filters follow hierarchical dependency.",
+        "Only matching archive records are displayed.",
+        "Permission validation applies to all filter operations."
+    ],
+    "faq": [
+        {
+            "question": "What are Archive Filters?",
+            "answer": "They help users find archived records using academic and user-based filters."
+        },
+        {
+            "question": "Which filters are available in Archives?",
+            "answer": "User Type, Board, Medium, Standard, and Batch/Division filters are available."
+        },
+        {
+            "question": "Why does Standard filter depend on Medium?",
+            "answer": "Academic structure is loaded hierarchically based on previous selections."
+        },
+        {
+            "question": "Can teachers be filtered in Archives?",
+            "answer": "Yes, User Type supports Student and Teacher filtering."
+        },
+        {
+            "question": "Why are no filter options displayed?",
+            "answer": "Verify academic year, institute configuration, and archive availability."
+        },
+        {
+            "question": "Do filters change archive data?",
+            "answer": "No, filters only control displayed records."
+        },
+        {
+            "question": "Why are dependent filters refreshed?",
+            "answer": "Because academic structure depends on previous selections."
+        },
+        {
+            "question": "Can unauthorized users apply filters?",
+            "answer": "No, archive access is permission controlled."
+        },
+        {
+            "question": "Why are students not found after filtering?",
+            "answer": "Verify selected academic structure and archive record availability."
+        },
+        {
+            "question": "Are filters institute-wise?",
+            "answer": "Yes, archive filters are based on selected institute configuration."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Filter dropdown is empty.",
+            "solution": "Verify academic structure configuration."
+        },
+        {
+            "issue": "Incorrect records displayed after filtering.",
+            "solution": "Verify academic year and filter dependency mapping."
+        },
+        {
+            "issue": "Filters are not refreshing.",
+            "solution": "Check dependent filter loading logic."
+        },
+        {
+            "issue": "User cannot access filters.",
+            "solution": "Verify View Archives Permission."
+        },
+        {
+            "issue": "No students found after applying filters.",
+            "solution": "Verify archive data availability."
+        }
+    ],
+    "related_actions": [
+        "View Archive Student List",
+        "Academic Year Selection",
+        "Move Archive Student",
+        "Archives Change Impact Analysis"
+    ]
+}

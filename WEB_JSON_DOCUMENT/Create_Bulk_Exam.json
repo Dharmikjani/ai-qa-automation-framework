@@ -1,0 +1,134 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.bulk.create",
+    "module": "Exam Management",
+    "feature": "Bulk Exam Management",
+    "action": "Create Bulk Exam",
+    "summary": "Create a single examination for multiple standards simultaneously to reduce repetitive exam creation tasks.",
+    "purpose": "Allows authorized users to create one exam and assign it to multiple standards in a single operation, ensuring consistent exam details across all selected standards.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to create exams.",
+        "The academic year must be active.",
+        "The required standards must already exist in the system.",
+        "The exam details must be available before creation.",
+        "A Teacher can create an exam only for the standards assigned to them.",
+        "A Class Teacher can create bulk exams only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Bulk Exam Management",
+            "description": "Navigate to the Exam Management module and open the Bulk Exam Management screen."
+        },
+        {
+            "step": 2,
+            "title": "Click Create",
+            "description": "Click the Create or Add Bulk Exam button to open the exam creation form."
+        },
+        {
+            "step": 3,
+            "title": "Enter Exam Details",
+            "description": "Provide the required exam information such as exam title, exam type, dates, and other applicable details."
+        },
+        {
+            "step": 4,
+            "title": "Select Standards",
+            "description": "Choose one or more standards for which the examination should be created."
+        },
+        {
+            "step": 5,
+            "title": "Review Information",
+            "description": "Verify that the entered exam details and selected standards are correct."
+        },
+        {
+            "step": 6,
+            "title": "Save Bulk Exam",
+            "description": "Click the Save or Submit button to create the examination for all selected standards."
+        }
+    ],
+    "validation": [
+        "Exam title is required.",
+        "At least one standard must be selected.",
+        "Required exam details must be completed before submission.",
+        "The user must have permission to create exams."
+    ],
+    "warnings": [
+        "The created exam will be available for every selected standard.",
+        "Incorrect exam details may affect all selected standards.",
+        "Review the selected standards carefully before saving."
+    ],
+    "notes": [
+        "Bulk Exam Creation helps reduce repetitive work when the same examination is conducted across multiple standards.",
+        "After creation, each exam can be managed individually if required.",
+        "Exam timetable, subjects, and results are managed separately after exam creation."
+    ],
+    "faq": [
+        {
+            "question": "What is Bulk Exam Creation?",
+            "answer": "Bulk Exam Creation allows a single examination to be created for multiple standards at the same time."
+        },
+        {
+            "question": "Why should I use Bulk Exam Creation?",
+            "answer": "It reduces repetitive work by creating the same examination for multiple standards in one operation."
+        },
+        {
+            "question": "Who can create a bulk exam?",
+            "answer": "Only users with the required exam management permissions, such as School Admins or Exam Administrators, can create bulk exams."
+        },
+        {
+            "question": "Can I select multiple standards?",
+            "answer": "Yes. You can select one or more standards while creating the bulk exam."
+        },
+        {
+            "question": "Is selecting at least one standard mandatory?",
+            "answer": "Yes. The bulk exam cannot be created without selecting at least one standard."
+        },
+        {
+            "question": "Can I edit the bulk exam after it is created?",
+            "answer": "Yes. Users with appropriate permissions can edit the bulk exam details after creation."
+        },
+        {
+            "question": "Can I delete a bulk exam?",
+            "answer": "Yes. Bulk exams can be deleted if they are no longer required and no system restrictions prevent deletion."
+        },
+        {
+            "question": "Does creating a bulk exam automatically create the exam timetable?",
+            "answer": "No. The exam timetable must be scheduled separately after the bulk exam is created."
+        },
+        {
+            "question": "Are subjects automatically added during bulk exam creation?",
+            "answer": "No. Subjects are managed separately through the Exam Timetable or Add Subject functionality."
+        },
+        {
+            "question": "What happens after the bulk exam is successfully created?",
+            "answer": "The examination becomes available for all selected standards, and users can proceed with timetable scheduling, subject management, result entry, and other exam-related activities."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save the bulk exam.",
+            "solution": "Verify that all required fields are completed and at least one standard is selected."
+        },
+        {
+            "issue": "Required standard is not available.",
+            "solution": "Ensure the standard exists and is active in the academic setup."
+        },
+        {
+            "issue": "Create button is not visible.",
+            "solution": "Verify that your user account has permission to create bulk exams."
+        }
+    ],
+    "related_actions": [
+        "View Bulk Exam",
+        "Edit Bulk Exam",
+        "Delete Bulk Exam",
+        "Schedule Exam Timetable",
+        "Add Subjects to Exam"
+    ]
+}

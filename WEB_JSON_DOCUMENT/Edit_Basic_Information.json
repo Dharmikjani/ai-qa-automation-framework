@@ -1,0 +1,167 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.basic_information.edit",
+  "module": "School Profile",
+  "feature": "Basic Information",
+  "action": "Edit Basic Information",
+  "summary": "Update the school's primary information including contact details, branding, address, working days, logo, cover image, and brochure.",
+  "purpose": "Allows authorized users to maintain accurate and up-to-date school information that is displayed throughout the School Profile and related modules.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to edit Basic Information.",
+    "The school profile must already exist.",
+    "Board of Education and Medium of Instruction must already be configured if applicable.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open School Profile",
+      "description": "Navigate to the School Profile module."
+    },
+    {
+      "step": 2,
+      "title": "Open Basic Information",
+      "description": "Select the Basic Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Edit",
+      "description": "Click the Edit option to modify the Basic Information."
+    },
+    {
+      "step": 4,
+      "title": "Update Information",
+      "description": "Modify the required fields such as School Name, Logo, Cover Image, Contact Details, Address, Working Days, and School Brochure."
+    },
+    {
+      "step": 5,
+      "title": "Review Changes",
+      "description": "Verify that all updated information is correct before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Click Save or Submit to update the Basic Information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit Basic Information.",
+    "Mandatory fields must be completed before saving.",
+    "Email Address should be in a valid format.",
+    "Mobile Number should be valid.",
+    "Uploaded files must meet the supported format requirements.",
+    "Board of Education and Medium of Instruction cannot be modified once configured."
+  ],
+  "warnings": [
+    "Changes become visible to users after the information is saved.",
+    "Verify all information before saving.",
+    "Board of Education and Medium of Instruction are read-only after configuration.",
+    "Uploading incorrect logo, cover image, or brochure may affect the School Profile."
+  ],
+  "notes": [
+    "Basic Information includes School Name, School Logo, Cover Image, Email Address, Mobile Number, Website, Complete Address, Working Days, and School Brochure.",
+    "Only authorized users can modify Basic Information.",
+    "Changes are reflected throughout the School Profile after saving.",
+    "Editing Basic Information does not affect academic configuration.",
+    "The latest saved information is displayed to all users with view permission."
+  ],
+  "faq": [
+    {
+      "question": "What is Edit Basic Information?",
+      "answer": "It allows authorized users to update the school's primary information displayed in the School Profile."
+    },
+    {
+      "question": "Who can edit Basic Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can edit Basic Information."
+    },
+    {
+      "question": "What information can be edited?",
+      "answer": "School Name, Logo, Cover Image, Contact Details, Address, Working Days, Website, and School Brochure can be updated."
+    },
+    {
+      "question": "Can I change the School Logo?",
+      "answer": "Yes. Authorized users can upload a new School Logo."
+    },
+    {
+      "question": "Can I update the Cover Image?",
+      "answer": "Yes. The Cover Image can be updated by authorized users."
+    },
+    {
+      "question": "Can I change the School Brochure?",
+      "answer": "Yes. The School Brochure can be replaced by uploading a new brochure."
+    },
+    {
+      "question": "Can I modify the school's contact information?",
+      "answer": "Yes. Contact details such as Email Address, Mobile Number, Website, and Address can be updated."
+    },
+    {
+      "question": "Can I edit Working Days?",
+      "answer": "Yes. Working Days can be updated if required."
+    },
+    {
+      "question": "Can I change the Board of Education?",
+      "answer": "No. Once configured, the Board of Education becomes read-only."
+    },
+    {
+      "question": "Can I change the Medium of Instruction?",
+      "answer": "No. Once configured, the Medium of Instruction becomes read-only."
+    },
+    {
+      "question": "Can School Master Admin edit Basic Information?",
+      "answer": "Yes. School Master Admin has full permission to edit Basic Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff edit Basic Information?",
+      "answer": "Yes. Authorized Admin Staff can edit Basic Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers edit Basic Information?",
+      "answer": "No. Teachers have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Students edit Basic Information?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents edit Basic Information?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "When do the changes become visible?",
+      "answer": "The updated information becomes visible after the changes are successfully saved."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save Basic Information.",
+      "solution": "Verify that all mandatory fields are completed and contain valid values."
+    },
+    {
+      "issue": "Board of Education cannot be edited.",
+      "solution": "This is expected because the Board of Education becomes read-only after configuration."
+    },
+    {
+      "issue": "Medium of Instruction cannot be edited.",
+      "solution": "This is expected because the Medium of Instruction becomes read-only after configuration."
+    },
+    {
+      "issue": "Logo or brochure upload failed.",
+      "solution": "Verify that the uploaded file meets the supported format and size requirements."
+    },
+    {
+      "issue": "Changes are not visible.",
+      "solution": "Refresh the School Profile page after successfully saving the updated information."
+    }
+  ],
+  "related_actions": [
+    "View School Profile",
+    "View Basic Information",
+    "Configure Board of Education",
+    "Configure Medium of Instruction",
+    "View Academic Information",
+    "Upload Gallery Images"
+  ]
+}

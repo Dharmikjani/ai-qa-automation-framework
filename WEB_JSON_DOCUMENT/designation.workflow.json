@@ -1,0 +1,191 @@
+{
+    "application": "WEB_APP",
+    "code": "designation.workflow",
+    "module": "Designation",
+    "feature": "Designation Management",
+    "action": "Designation Workflow",
+    "summary": "Manage the complete designation lifecycle from viewing existing designations to creating, updating, and deleting custom designations.",
+    "purpose": "Defines the standard process flow for managing designations within a school/institute.",
+    "who_can_use": [
+        "School Admin",
+        "Authorized Users"
+    ],
+    "pre_conditions": [
+        "Designation module must be available.",
+        "User must have required designation permissions.",
+        "School/institute data must be configured."
+    ],
+    "workflow_steps": [
+        {
+            "step": 1,
+            "title": "Open Designation Module",
+            "description": "User navigates to the Designation management section."
+        },
+        {
+            "step": 2,
+            "title": "Load Designation Data",
+            "description": "System loads available designations for the selected school/institute."
+        },
+        {
+            "step": 3,
+            "title": "Group Designations",
+            "description": "System organizes designations based on User Type and Designation Category."
+        },
+        {
+            "step": 4,
+            "title": "View Designation Details",
+            "description": "User expands required sections to view designation names."
+        },
+        {
+            "step": 5,
+            "title": "Add Custom Designation",
+            "description": "Users with Add Designations permission can create new custom designations."
+        },
+        {
+            "step": 6,
+            "title": "Edit Custom Designation",
+            "description": "Users with Update Designations permission can modify existing custom designations."
+        },
+        {
+            "step": 7,
+            "title": "Delete Custom Designation",
+            "description": "Users with Delete Designations permission can remove custom designations after confirmation."
+        },
+        {
+            "step": 8,
+            "title": "Update Designation List",
+            "description": "System refreshes and displays updated designation information."
+        }
+    ],
+    "designation_flow_rules": [
+        {
+            "condition": "View Designations Permission Available",
+            "result": "User can view designation list and details."
+        },
+        {
+            "condition": "Add Designations Permission Available",
+            "result": "User can create custom designations."
+        },
+        {
+            "condition": "Update Designations Permission Available",
+            "result": "User can edit custom designations."
+        },
+        {
+            "condition": "Delete Designations Permission Available",
+            "result": "User can delete custom designations."
+        },
+        {
+            "condition": "Master Designation",
+            "result": "Master designations remain protected from edit and delete actions."
+        }
+    ],
+    "designation_lifecycle": [
+        {
+            "stage": "View",
+            "description": "User views available designations grouped by user type and category."
+        },
+        {
+            "stage": "Create",
+            "description": "User creates a custom designation with required information."
+        },
+        {
+            "stage": "Update",
+            "description": "User modifies custom designation details."
+        },
+        {
+            "stage": "Delete",
+            "description": "User removes custom designation after confirmation."
+        }
+    ],
+    "validation": [
+        "Designation workflow should follow permission rules.",
+        "Users should only perform allowed actions.",
+        "Custom designations should be managed based on permissions.",
+        "Master designations should remain protected.",
+        "Updated designation information should reflect across the institute."
+    ],
+    "warnings": [
+        "Users without required permissions cannot perform restricted actions.",
+        "Master designations cannot be modified or deleted.",
+        "Incorrect designation changes may affect user type and category grouping."
+    ],
+    "notes": [
+        "Designation workflow manages the complete designation lifecycle.",
+        "User permissions control available actions.",
+        "Institute-wise designation separation must be maintained.",
+        "Master designations are controlled by the system.",
+        "Changes should be verified after each workflow action."
+    ],
+    "faq": [
+        {
+            "question": "What is Designation Workflow?",
+            "answer": "It defines the process of viewing, creating, updating, and deleting designations."
+        },
+        {
+            "question": "Who can manage designations?",
+            "answer": "Users with required designation permissions can manage designations."
+        },
+        {
+            "question": "Can a user add designations without Add Designations permission?",
+            "answer": "No, users without Add Designations permission cannot create designations."
+        },
+        {
+            "question": "Can a user edit designations without Update Designations permission?",
+            "answer": "No, users without Update Designations permission cannot modify custom designations."
+        },
+        {
+            "question": "Can a user delete designations without Delete Designations permission?",
+            "answer": "No, users without Delete Designations permission cannot remove custom designations."
+        },
+        {
+            "question": "Can workflow actions modify master designations?",
+            "answer": "No, master designations are protected from edit and delete actions."
+        },
+        {
+            "question": "Where are updated designations reflected?",
+            "answer": "Updated designations are reflected in the designation list across the institute."
+        },
+        {
+            "question": "Does workflow differ by institute?",
+            "answer": "Designation data is managed separately for each institute."
+        },
+        {
+            "question": "Why can't I perform a designation action?",
+            "answer": "Verify the required permission and designation type."
+        },
+        {
+            "question": "Who controls master designation changes?",
+            "answer": "Master designation changes are controlled by the system."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "User cannot open Designation module.",
+            "solution": "Verify module access and View Designations permission."
+        },
+        {
+            "issue": "Add action is unavailable.",
+            "solution": "Verify Add Designations permission."
+        },
+        {
+            "issue": "Edit action is unavailable.",
+            "solution": "Verify Update Designations permission."
+        },
+        {
+            "issue": "Delete action is unavailable.",
+            "solution": "Verify Delete Designations permission."
+        },
+        {
+            "issue": "Master designation can be modified.",
+            "solution": "Verify master designation protection rules."
+        }
+    ],
+    "related_actions": [
+        "View Designation List",
+        "Add Designation",
+        "Edit Designation",
+        "Delete Designation",
+        "Designation Permission Based Access",
+        "Designation Change Impact Analysis"
+    ]
+}

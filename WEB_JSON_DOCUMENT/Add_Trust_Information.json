@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.trust.add",
+  "module": "Complete School Information",
+  "feature": "Trust Information",
+  "action": "Add Trust Information",
+  "summary": "Add the trust information associated with the school, including its basic details, registration information, address, and contact details.",
+  "purpose": "Allows authorized users to create and maintain the trust information for the school so that it becomes available throughout the Complete School Information module.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to add Trust Information.",
+    "The school profile must already exist.",
+    "The required trust information must be available.",
+    "A School master Admin can manage the complete Trust Information.",
+    "An Authorized Admin Staff member can manage the Trust Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trust Information",
+      "description": "Select the Trust Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Add",
+      "description": "Click the Add Trust Information option."
+    },
+    {
+      "step": 4,
+      "title": "Enter Trust Information",
+      "description": "Provide the required trust details such as trust name, registration details, address, contact information, and other required information."
+    },
+    {
+      "step": 5,
+      "title": "Review Information",
+      "description": "Verify the entered trust information before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Trust Information",
+      "description": "Click Save or Submit to create the Trust Information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to add Trust Information.",
+    "Required trust information must be completed before saving.",
+    "The entered information must be valid.",
+    "Trust Information should be saved successfully."
+  ],
+  "warnings": [
+    "Verify all trust information before saving.",
+    "Incorrect trust information may affect school records.",
+    "Only authorized users can add Trust Information.",
+    "The information becomes available throughout the application after it is saved."
+  ],
+  "notes": [
+    "Trust Information stores the details of the trust associated with the school.",
+    "The latest saved Trust Information is displayed throughout the application.",
+    "Only authorized users can add Trust Information.",
+    "Trust Information contributes to the school's profile completion progress.",
+    "The information can be updated later by authorized users."
+  ],
+  "faq": [
+    {
+      "question": "What is Add Trust Information?",
+      "answer": "It allows authorized users to create the trust information associated with the school."
+    },
+    {
+      "question": "Who can add Trust Information?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can add Trust Information."
+    },
+    {
+      "question": "What information can be added?",
+      "answer": "Users can add trust name, registration details, address, contact information, and other required trust details."
+    },
+    {
+      "question": "Is Trust Information mandatory?",
+      "answer": "Trust Information should be completed if it is applicable to the school."
+    },
+    {
+      "question": "Can I review the information before saving?",
+      "answer": "Yes. Users should review the entered trust information before saving."
+    },
+    {
+      "question": "Can I edit the Trust Information later?",
+      "answer": "Yes. Authorized users can update the Trust Information after it has been created."
+    },
+    {
+      "question": "Does adding Trust Information affect Profile Completion?",
+      "answer": "Yes. Completing Trust Information may improve the school's profile completion progress."
+    },
+    {
+      "question": "When does the information become available?",
+      "answer": "The Trust Information becomes available after it is successfully saved."
+    },
+    {
+      "question": "Can I cancel before saving?",
+      "answer": "Yes. Users can cancel the operation before saving the information."
+    },
+    {
+      "question": "Does adding Trust Information affect other school information?",
+      "answer": "The Trust Information becomes part of the Complete School Information module."
+    },
+    {
+      "question": "Can School Master Admin add Trust Information?",
+      "answer": "Yes. School Master Admin has full permission to add Trust Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff add Trust Information?",
+      "answer": "Yes. Authorized Admin Staff can add Trust Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers add Trust Information?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students add Trust Information?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents add Trust Information?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after Trust Information is added?",
+      "answer": "The information becomes available throughout the Complete School Information module and contributes to the school's profile."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save Trust Information.",
+      "solution": "Verify that all required fields have been completed with valid information."
+    },
+    {
+      "issue": "Add option is not available.",
+      "solution": "Verify that your account has permission to add Trust Information."
+    },
+    {
+      "issue": "The newly added Trust Information is not displayed.",
+      "solution": "Refresh the page after successfully saving the Trust Information."
+    },
+    {
+      "issue": "Access denied while adding Trust Information.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some information cannot be saved.",
+      "solution": "Ensure that all mandatory fields contain valid information before submitting."
+    }
+  ],
+  "related_actions": [
+    "View Trust Information",
+    "Edit Trust Information",
+    "View Complete School Information",
+    "View Profile Completion Progress",
+    "View School Information",
+    "View Trustee Information"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.set_default",
+    "module": "Bank Account",
+    "feature": "Bank Account Management",
+    "action": "Set Default Bank Account",
+    "summary": "Designate a specific active bank account as the default account.",
+    "purpose": "Ensures that the default account is automatically used in the Link Account Module for fee type mapping and payment settlement processing.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage bank accounts.",
+        "The selected bank account must be active."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "View Bank Account List",
+            "description": "Navigate to the Bank Account List."
+        },
+        {
+            "step": 2,
+            "title": "Select Account",
+            "description": "Identify the active bank account to be set as default."
+        },
+        {
+            "step": 3,
+            "title": "Set as Default",
+            "description": "Initiate the action to set it as the default bank account."
+        }
+    ],
+    "validation": [
+        "Only one account can be set as the default account at a time.",
+        "The account must be active to be selected as default."
+    ],
+    "warnings": [
+        "Changing the default account will route future settlements and automated fee mappings to the newly selected account."
+    ],
+    "notes": [
+        "Default Account and Default Settlement Account indicators are visible within the centralized list."
+    ],
+    "faq": [
+        {
+            "question": "What is a default bank account?",
+            "answer": "It is the primary account used automatically for fee mapping and payment settlements."
+        },
+        {
+            "question": "Can I have more than one default account?",
+            "answer": "No, only one account can be set as the default at any given time."
+        },
+        {
+            "question": "Who can set the default account?",
+            "answer": "School master Admin and Authorized Staff."
+        },
+        {
+            "question": "Can I set an inactive account as default?",
+            "answer": "No, only active bank accounts can be set as the default."
+        },
+        {
+            "question": "How do I know which account is the default?",
+            "answer": "An indicator is displayed next to the default account in the Bank Account List."
+        },
+        {
+            "question": "What happens to the previous default account?",
+            "answer": "It loses its default status but remains active and available for other configurations."
+        },
+        {
+            "question": "Does changing the default account affect past transactions?",
+            "answer": "No, it only affects future fee mappings and settlements."
+        },
+        {
+            "question": "Where is the default account automatically used?",
+            "answer": "It is automatically used in the Link Account Module."
+        },
+        {
+            "question": "Can I delete the default account?",
+            "answer": "You should set a new default account before attempting to delete the current one."
+        },
+        {
+            "question": "Is setting a default account mandatory?",
+            "answer": "It is highly recommended for smooth automated payment processing."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Cannot set the account as default.",
+            "solution": "Ensure the account is active. Inactive accounts cannot be made default."
+        },
+        {
+            "issue": "Link Account module is not using the new default.",
+            "solution": "Refresh the Link Account module. Changes should reflect automatically."
+        }
+    ],
+    "related_actions": [
+        "View Bank Account List",
+        "Activate Bank Account"
+    ]
+}

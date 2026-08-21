@@ -1,0 +1,167 @@
+{
+  "application": "WEB_APP",
+  "code": "school.profile.academic_information.standards.select",
+  "module": "School Profile",
+  "feature": "Academic Information",
+  "action": "Select Standards",
+  "summary": "Select the Standards that should be associated with the school based on the configured Board of Education and Medium of Instruction.",
+  "purpose": "Allows authorized users to define the Standards offered by the school by selecting them from the active academic hierarchy configured in the Entity Master Module.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The School Profile module must be available.",
+    "The user must have permission to edit Academic Information.",
+    "The school's Basic Information must be saved successfully.",
+    "The Board of Education and Medium of Instruction must already be configured.",
+    "Active Standards must exist in the Entity Master Module for the configured Board and Medium.",
+    "A School master Admin can manage the school profile for the school.",
+    "An Authorized Admin Staff member can manage the school profile according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Academic Information",
+      "description": "Navigate to the School Profile module and open the Academic Information section."
+    },
+    {
+      "step": 2,
+      "title": "Edit Academic Information",
+      "description": "Click Edit to modify the academic configuration."
+    },
+    {
+      "step": 3,
+      "title": "View Available Standards",
+      "description": "Review the Standards available for the configured Board of Education and Medium of Instruction."
+    },
+    {
+      "step": 4,
+      "title": "Select Standards",
+      "description": "Select one or more Standards that should be available for the school."
+    },
+    {
+      "step": 5,
+      "title": "Review Selection",
+      "description": "Verify the selected Standards before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Changes",
+      "description": "Save the Academic Information to apply the selected Standards."
+    }
+  ],
+  "validation": [
+    "The user must have permission to edit Academic Information.",
+    "The Board of Education and Medium of Instruction must already be configured.",
+    "At least one Standard must be selected.",
+    "Only active Standards mapped to the configured Board and Medium can be selected.",
+    "Selected Standards must be available in the Entity Master Module."
+  ],
+  "warnings": [
+    "Only Standards available for the configured Board of Education and Medium of Instruction are displayed.",
+    "Removing a previously selected Standard may affect academic configuration.",
+    "Review the selected Standards carefully before saving.",
+    "Changes become effective only after the Academic Information is saved."
+  ],
+  "notes": [
+    "Standards are selected from the active academic hierarchy configured in the Entity Master Module.",
+    "Only active Standards are available for selection.",
+    "Selected Standards determine the available Subject mapping.",
+    "Board of Education and Medium of Instruction cannot be modified during this process.",
+    "Only authorized users can update the selected Standards."
+  ],
+  "faq": [
+    {
+      "question": "What is Select Standards?",
+      "answer": "It allows authorized users to select the Standards that will be offered by the school."
+    },
+    {
+      "question": "Who can select Standards?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can select Standards."
+    },
+    {
+      "question": "Where do the available Standards come from?",
+      "answer": "The available Standards are retrieved from the active academic hierarchy configured in the Entity Master Module."
+    },
+    {
+      "question": "Can I select multiple Standards?",
+      "answer": "Yes. One or more Standards can be selected."
+    },
+    {
+      "question": "Is selecting a Standard mandatory?",
+      "answer": "Yes. At least one Standard must be selected before saving Academic Information."
+    },
+    {
+      "question": "Can I remove previously selected Standards?",
+      "answer": "Yes. Authorized users can update the selected Standards before saving."
+    },
+    {
+      "question": "Why are some Standards unavailable?",
+      "answer": "Only active Standards mapped to the configured Board of Education and Medium of Instruction are displayed."
+    },
+    {
+      "question": "Do selected Standards determine available Subjects?",
+      "answer": "Yes. Subjects are displayed according to the selected Standards."
+    },
+    {
+      "question": "When do the selected Standards become effective?",
+      "answer": "The selected Standards become effective after the Academic Information is successfully saved."
+    },
+    {
+      "question": "Does selecting Standards modify the Board of Education?",
+      "answer": "No. The configured Board of Education remains unchanged."
+    },
+    {
+      "question": "Can School Master Admin select Standards?",
+      "answer": "Yes. School Master Admin has full permission to select Standards."
+    },
+    {
+      "question": "Can Authorized Admin Staff select Standards?",
+      "answer": "Yes. Authorized Admin Staff can select Standards according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers select Standards?",
+      "answer": "No. Teachers have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Students select Standards?",
+      "answer": "No. Students have view-only access to the School Profile."
+    },
+    {
+      "question": "Can Parents select Standards?",
+      "answer": "No. Parents have view-only access to the School Profile."
+    },
+    {
+      "question": "What happens after selecting Standards?",
+      "answer": "The selected Standards become available for Subject selection and form part of the school's academic structure after saving."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No Standards are displayed.",
+      "solution": "Verify that the Board of Education and Medium of Instruction are configured and that active Standards exist in the Entity Master Module."
+    },
+    {
+      "issue": "Unable to save the selected Standards.",
+      "solution": "Ensure that at least one Standard has been selected."
+    },
+    {
+      "issue": "Some Standards are missing.",
+      "solution": "Only active Standards mapped to the configured Board and Medium are displayed."
+    },
+    {
+      "issue": "Access denied while selecting Standards.",
+      "solution": "Verify that your account has permission to edit Academic Information."
+    },
+    {
+      "issue": "Changes are not reflected.",
+      "solution": "Refresh the School Profile after successfully saving the Academic Information."
+    }
+  ],
+  "related_actions": [
+    "Edit Academic Information",
+    "Add Subject to Standard",
+    "Select Subjects",
+    "View Academic Information",
+    "Configure Board of Education",
+    "Configure Medium of Instruction"
+  ]
+}

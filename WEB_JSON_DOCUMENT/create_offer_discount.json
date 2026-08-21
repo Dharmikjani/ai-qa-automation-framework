@@ -1,0 +1,166 @@
+{
+    "application": "WEB_APP",
+    "code": "offer_discount.create",
+    "module": "Offer & Discount Management",
+    "feature": "Create Offer & Discount",
+    "action": "Create New Offer / Discount",
+    "summary": "Create a new offer or discount by defining its category, eligibility criteria, value, duration, applicability, and assigners.",
+    "purpose": "Enables administrators and authorized staff to establish new schemes, exemptions, or concessions for student fee relief.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have the CREATE_NEW_OFFER permission.",
+        "Fee configurations and standard definitions must exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Select Offer Category",
+            "description": "Choose Schemes, Exemptions, or Concessions from the Category dropdown. Additional form fields will unlock only after category selection."
+        },
+        {
+            "step": 2,
+            "title": "Fill Basic Information",
+            "description": "Enter the Title and Description of the offer."
+        },
+        {
+            "step": 3,
+            "title": "Configure Discount details",
+            "description": "Select the Offer Type (e.g. Percentage), enter the Discount Value, Maximum Discount Limit, and Minimum Fee Requirement."
+        },
+        {
+            "step": 4,
+            "title": "Define Validity and Rules",
+            "description": "Select Start Date and End Date using calendar pickers. Toggle the 'Need Approval' checkbox if administrative validation is required."
+        },
+        {
+            "step": 5,
+            "title": "Set Applicability and Assigners",
+            "description": "Set applicability rules (Standard Wise and Fee Type Wise) and specify which administrative roles are authorized to manually assign this offer using 'Who can Assign'."
+        },
+        {
+            "step": 6,
+            "title": "Submit Form",
+            "description": "Click Submit. On success, the offer is created and becomes active in the system."
+        }
+    ],
+    "validation": [
+        "Offer Category selection is required first before other inputs.",
+        "Title is required.",
+        "Discount Value must be a positive number.",
+        "End Date must be greater than or equal to Start Date.",
+        "At least one standard or fee type must be selected for applicability rules."
+    ],
+    "warnings": [
+        "Check all validation configurations before saving, as this directly affects the pricing calculation in the fees module."
+    ],
+    "notes": [
+        "Offer Type is currently pre-selected as Percentage by default.",
+        "Creating an offer will automatically enable it based on its validity dates."
+    ],
+    "change_impact_analysis": {
+        "fees_collection": "If changes are made to the Offers & Discount module, verify the Fees Collection module on the school side to ensure the correct offers and discounts are processed during student fee payment."
+    },
+    "faq": [
+        {
+            "question": "Can School master Admin create new offers?",
+            "answer": "Yes, School master Admin can create new offers."
+        },
+        {
+            "question": "Can Teacher create new offers?",
+            "answer": "No, Teacher cannot create new offers."
+        },
+        {
+            "question": "Can Class Teacher create new offers?",
+            "answer": "No, Class Teacher cannot create new offers."
+        },
+        {
+            "question": "Can Authorized Staff create new offers?",
+            "answer": "Yes, Authorized Staff with the CREATE_NEW_OFFER permission can create new offers."
+        },
+        {
+            "question": "Can Students create new offers?",
+            "answer": "No, Students cannot create new offers."
+        },
+        {
+            "question": "Can Parents create new offers?",
+            "answer": "No, Parents cannot create new offers."
+        },
+        {
+            "question": "Why are the input fields not shown when I open the create form?",
+            "answer": "You must select an Offer Category (Schemes, Exemptions, or Concessions) first. Additional fields unlock only after category selection."
+        },
+        {
+            "question": "What offer categories are available in the system?",
+            "answer": "The available categories are Schemes, Exemptions, and Concessions."
+        },
+        {
+            "question": "What is the pre-selected format for Offer Type?",
+            "answer": "The Offer Type is pre-selected as 'Percentage'."
+        },
+        {
+            "question": "What does the 'Need Approval' checkbox do?",
+            "answer": "When enabled, any application of this discount to a student will require manual administrative approval before being applied to the fees."
+        },
+        {
+            "question": "Can I restrict an offer to specific standards?",
+            "answer": "Yes, you can configure Standard Wise rules using the multi-select dropdown in the 'Offer Applicable To' section."
+        },
+        {
+            "question": "Can I apply an offer to specific fee types?",
+            "answer": "Yes, you can configure Fee Type Wise rules using the multi-select dropdown."
+        },
+        {
+            "question": "What is the 'User Limit' input?",
+            "answer": "It is a numeric limit that defines the maximum number of times this offer can be claimed overall by students."
+        },
+        {
+            "question": "What does 'Who can Assign' control?",
+            "answer": "It restricts which administrative staff roles (e.g., Admin Staff, Master Admin) can manually assign this benefit to a student."
+        },
+        {
+            "question": "What is the 'Minimum Fee Requirement'?",
+            "answer": "It defines the minimum fee amount a student must be charged in order to qualify for the offer/discount."
+        },
+        {
+            "question": "What is the 'Maximum Discount Limit'?",
+            "answer": "It sets a cap on the maximum discount amount a student can receive, even if the percentage value calculates to a higher amount."
+        },
+        {
+            "question": "Can I set an offer to start in the future?",
+            "answer": "Yes, you can choose a future Start Date. The offer will remain inactive until that date is reached."
+        },
+        {
+            "question": "Is description mandatory?",
+            "answer": "No, the description is optional but recommended to explain the eligibility rules."
+        },
+        {
+            "question": "What happens if I don't set a User Limit?",
+            "answer": "The offer can be claimed an unlimited number of times within its active dates."
+        },
+        {
+            "question": "Will a student automatically get the discount upon creation?",
+            "answer": "If it matches their Standard and Fee Type and does not need approval, it can be applied automatically or assigned manually by the designated assigner roles."
+        },
+        {
+            "question": "What should I test in Fees Collection after creating an offer?",
+            "answer": "Ensure that the discount is correctly calculated and applied to the designated student's fees."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Fields remain disabled after selecting a category.",
+            "solution": "Ensure that the category selection is fully completed and registered by the form state. Try toggling the selection again."
+        },
+        {
+            "issue": "Save fails with an applicability error.",
+            "solution": "Ensure that you have selected at least one Standard or one Fee Type for the applicability rules."
+        }
+    ],
+    "related_actions": [
+        "View Offer & Discount List",
+        "Edit Offer / Discount"
+    ]
+}

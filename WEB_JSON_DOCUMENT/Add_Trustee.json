@@ -1,0 +1,166 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.trustee.add",
+  "module": "Complete School Information",
+  "feature": "Trustee Information",
+  "action": "Add Trustee",
+  "summary": "Add a trustee associated with the school's trust or governing body.",
+  "purpose": "Allows authorized users to create trustee records by entering the trustee's profile, designation, contact information, and other required details for the school.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to add Trustee Information.",
+    "The school profile must already exist.",
+    "Trust Information should already be available.",
+    "The required trustee information must be available.",
+    "A School master Admin can manage the complete Trustee Information.",
+    "An Authorized Admin Staff member can manage the Trustee Information according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Trustee Information",
+      "description": "Select the Trustee Information section."
+    },
+    {
+      "step": 3,
+      "title": "Click Add Trustee",
+      "description": "Click the Add Trustee option."
+    },
+    {
+      "step": 4,
+      "title": "Enter Trustee Details",
+      "description": "Provide the required trustee information such as name, designation, contact information, address, and other required details."
+    },
+    {
+      "step": 5,
+      "title": "Review Information",
+      "description": "Verify the entered trustee information before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Trustee",
+      "description": "Click Save or Submit to create the trustee record."
+    }
+  ],
+  "validation": [
+    "The user must have permission to add Trustee Information.",
+    "Required trustee information must be completed before saving.",
+    "The entered information must be valid.",
+    "The trustee record should be saved successfully."
+  ],
+  "warnings": [
+    "Verify all trustee information before saving.",
+    "Incorrect trustee information may affect school records.",
+    "Only authorized users can add trustee records.",
+    "The trustee becomes available throughout the application after it is saved."
+  ],
+  "notes": [
+    "Trustee Information stores the details of trustees associated with the school's trust.",
+    "Multiple trustees can be added if required.",
+    "The latest saved trustee information is displayed throughout the application.",
+    "Only authorized users can add trustee records.",
+    "Trustee Information contributes to the school's complete profile."
+  ],
+  "faq": [
+    {
+      "question": "What is Add Trustee?",
+      "answer": "It allows authorized users to create a trustee record for the school."
+    },
+    {
+      "question": "Who can add a trustee?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can add trustees."
+    },
+    {
+      "question": "What information can be added for a trustee?",
+      "answer": "Users can add the trustee's name, designation, contact information, address, and other required details."
+    },
+    {
+      "question": "Can multiple trustees be added?",
+      "answer": "Yes. Multiple trustee records can be added if required."
+    },
+    {
+      "question": "Can I review the trustee information before saving?",
+      "answer": "Yes. Users should review the entered information before saving."
+    },
+    {
+      "question": "Can I edit the trustee later?",
+      "answer": "Yes. Authorized users can edit trustee information after it has been created."
+    },
+    {
+      "question": "Does adding a trustee affect Profile Completion?",
+      "answer": "Yes. Completing trustee information may improve the school's profile completion progress."
+    },
+    {
+      "question": "When does the trustee become available?",
+      "answer": "The trustee information becomes available after it is successfully saved."
+    },
+    {
+      "question": "Can I cancel before saving?",
+      "answer": "Yes. Users can cancel the operation before saving the trustee information."
+    },
+    {
+      "question": "Does adding a trustee affect other school information?",
+      "answer": "The trustee information becomes part of the Complete School Information module."
+    },
+    {
+      "question": "Can School Master Admin add trustees?",
+      "answer": "Yes. School Master Admin has full permission to add trustees."
+    },
+    {
+      "question": "Can Authorized Admin Staff add trustees?",
+      "answer": "Yes. Authorized Admin Staff can add trustees according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers add trustees?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students add trustees?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents add trustees?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after a trustee is added?",
+      "answer": "The trustee information becomes available throughout the Complete School Information module and can be viewed by users with the appropriate permissions."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save the trustee information.",
+      "solution": "Verify that all required fields have been completed with valid information."
+    },
+    {
+      "issue": "Add Trustee option is not available.",
+      "solution": "Verify that your account has permission to add Trustee Information."
+    },
+    {
+      "issue": "The newly added trustee is not displayed.",
+      "solution": "Refresh the page after successfully saving the trustee information."
+    },
+    {
+      "issue": "Access denied while adding a trustee.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some trustee information cannot be saved.",
+      "solution": "Ensure that all mandatory fields contain valid information before submitting."
+    }
+  ],
+  "related_actions": [
+    "View Trustee Information",
+    "Edit Trustee Information",
+    "View Trust Information",
+    "View Complete School Information",
+    "View Profile Completion Progress",
+    "Add Trust Information"
+  ]
+}

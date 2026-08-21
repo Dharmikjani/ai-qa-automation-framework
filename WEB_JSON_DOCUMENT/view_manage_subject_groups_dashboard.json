@@ -1,0 +1,120 @@
+{
+    "application": "WEB_APP",
+    "code": "subject.group.view_dashboard",
+    "module": "Manage Subject Groups",
+    "feature": "Dashboard & Viewing",
+    "action": "View Manage Subject Groups Dashboard",
+    "summary": "Access a centralized dashboard displaying all academic standards, their assigned primary subjects, and optional subject groups.",
+    "purpose": "Provides administrators with a high-level overview of how subjects are grouped and organized across different standards.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff",
+        "Teacher",
+        "Class Teacher"
+    ],
+    "pre_conditions": [
+        "User must have permissions to view subject configurations."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Navigate to Manage Subject Groups",
+            "description": "Open the Manage Subject Groups module from the menu."
+        },
+        {
+            "step": 2,
+            "title": "Review Dashboard",
+            "description": "View the list of all active academic Standards."
+        },
+        {
+            "step": 3,
+            "title": "Expand Standard",
+            "description": "Click on a specific Standard to view its Primary Subjects and Subject Groups."
+        }
+    ],
+    "validation": [
+        "Dashboard only displays active Standards configured for the institute."
+    ],
+    "warnings": [
+        "This view is read-only until you select specific actions like Create, Edit, or Delete."
+    ],
+    "notes": [
+        "This centralized dashboard simplifies the management of complex academic structures."
+    ],
+    "faq": [
+        {
+            "question": "What does the Manage Subject Groups dashboard show?",
+            "answer": "It shows all active Standards, and allows you to expand them to see Primary Subjects and Subject Groups."
+        },
+        {
+            "question": "Can I see all standards at once?",
+            "answer": "You can see the list of standards, but usually only one standard can be expanded at a time to view its details."
+        },
+        {
+            "question": "Who can access this dashboard?",
+            "answer": "School master Admin, Authorized Staff, Teachers, and Class Teachers."
+        },
+        {
+            "question": "Are inactive standards shown here?",
+            "answer": "No, the dashboard only displays active Standards configured for the institute."
+        },
+        {
+            "question": "Can I edit directly from the dashboard view?",
+            "answer": "You must select a specific subject group and click the edit action to make changes."
+        },
+        {
+            "question": "What are Primary Subjects?",
+            "answer": "Primary Subjects are core subjects that have not yet been assigned to any optional subject group."
+        },
+        {
+            "question": "Does the dashboard show how many subjects are assigned to a group?",
+            "answer": "Yes, expanding a Standard will display the assigned subjects for each group."
+        },
+        {
+            "question": "Why is the dashboard completely empty?",
+            "answer": "This happens if no active standards have been configured in the system yet."
+        },
+        {
+            "question": "Can I create a new group directly from this dashboard?",
+            "answer": "Yes, once you expand a Standard, you have the option to create a new subject group under it."
+        },
+        {
+            "question": "Does this dashboard affect student portals?",
+            "answer": "Indirectly. The configurations made here dictate what subjects students can be assigned to."
+        },
+        {
+            "question": "I am a Student. Can I view manage subject groups dashboard?",
+            "answer": "No, Students do not have access to view manage subject groups dashboard."
+        },
+        {
+            "question": "I am a Parent. Can I view manage subject groups dashboard?",
+            "answer": "No, Parents do not have access to view manage subject groups dashboard."
+        },
+        {
+            "question": "I am a Teacher. Can I view manage subject groups dashboard?",
+            "answer": "Yes, Teachers have access to view manage subject groups dashboard."
+        },
+        {
+            "question": "I am a Class teacher. Can I view manage subject groups dashboard?",
+            "answer": "Yes, Class teachers have access to view manage subject groups dashboard."
+        },
+        {
+            "question": "I am a School master Admin. Can I view manage subject groups dashboard?",
+            "answer": "Yes, School master Admins have access to view manage subject groups dashboard."
+        },
+        {
+            "question": "I am a Authorized Admin Staff. Can I view manage subject groups dashboard?",
+            "answer": "Yes, Authorized Admin Staffs have access to view manage subject groups dashboard."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "My standard is not listed.",
+            "solution": "Ensure the Standard is created and marked as active in the system configurations."
+        }
+    ],
+    "related_actions": [
+        "View Standard-wise Subject Groups",
+        "View Ungrouped Primary Subjects"
+    ]
+}

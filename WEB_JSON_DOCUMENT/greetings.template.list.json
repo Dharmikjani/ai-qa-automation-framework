@@ -1,0 +1,125 @@
+{
+    "application": "WEB_APP",
+    "code": "greetings.template.list",
+    "module": "Greetings Management",
+    "feature": "Greeting Template Management",
+    "action": "View Greeting Templates List",
+    "summary": "View all greeting templates created for a selected greeting category.",
+    "purpose": "Provides authorized school users with an overview of created templates, display layouts, and default statuses to manage greeting settings.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to view greeting templates."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Greetings Module",
+            "description": "Navigate to the Greetings Management module."
+        },
+        {
+            "step": 2,
+            "title": "Select Greeting Category",
+            "description": "Select the desired category (Birthday, Anniversary, Festival, or Highest Marks) to load the corresponding templates."
+        },
+        {
+            "step": 3,
+            "title": "Review Template Details",
+            "description": "Examine the listed templates, viewing the Greeting Image, Title, Message, and Default Template Status."
+        }
+    ],
+    "validation": [
+        "The user must have view permission to access the templates list."
+    ],
+    "warnings": [
+        "Viewing is read-only. Edit or delete actions must be triggered from their respective buttons."
+    ],
+    "notes": [
+        "The list helps identify which template is currently marked as default for each occasion."
+    ],
+    "faq": [
+        {
+            "question": "What is the Greeting Templates List?",
+            "answer": "It is a screen that displays all created templates grouped by category."
+        },
+        {
+            "question": "Who can view the templates list?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff."
+        },
+        {
+            "question": "Can Students or Parents view this list?",
+            "answer": "No. Students and Parents do not have access to the Greetings Management module."
+        },
+        {
+            "question": "What details are shown in the list?",
+            "answer": "Greeting Image, Greeting Title, Greeting Message, and Default Template Status."
+        },
+        {
+            "question": "How do I filter templates?",
+            "answer": "You can filter by selecting different greeting categories available in the system."
+        },
+        {
+            "question": "Can I see which template is default?",
+            "answer": "Yes. The list highlights the template marked as default with a 'Default' label or indicator."
+        },
+        {
+            "question": "Does the list display image previews?",
+            "answer": "Yes. The greeting image uploaded during creation is displayed on the list."
+        },
+        {
+            "question": "Why is the template list empty?",
+            "answer": "No templates have been created for the selected category yet."
+        },
+        {
+            "question": "How do I search for a template?",
+            "answer": "Use standard category filters to locate templates for specific occasions."
+        },
+        {
+            "question": "Can I change the default template from the list?",
+            "answer": "Yes, clicking the default option on a template card updates the selection."
+        },
+        {
+            "question": "Does the list show dynamic keyword replacements?",
+            "answer": "No. The list displays templates with the raw keywords (e.g. @studentname), which are replaced only when shown to the end user."
+        },
+        {
+            "question": "How do I add a new template to this list?",
+            "answer": "Click the Create Template button to add a new template to the list."
+        },
+        {
+            "question": "Are deleted templates visible?",
+            "answer": "No. Deleted templates are immediately removed and do not appear in the list."
+        },
+        {
+            "question": "Can I copy a template from this list?",
+            "answer": "Depending on features, you may have to create a new template manually if duplicate options are not provided."
+        },
+        {
+            "question": "Does the list auto-refresh?",
+            "answer": "Yes, edits and additions reflect on the list immediately after saving."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Templates list is not loading.",
+            "solution": "Verify that your network connection is active and refresh the browser tab."
+        },
+        {
+            "issue": "Access denied error is displayed.",
+            "solution": "Ensure that your account has the correct permissions to view the Greetings module."
+        },
+        {
+            "issue": "Incorrect category templates are showing.",
+            "solution": "Verify that you selected the correct category dropdown option."
+        }
+    ],
+    "related_actions": [
+        "Create Greeting Template",
+        "Edit Greeting Template",
+        "Configure Default Template"
+    ]
+}

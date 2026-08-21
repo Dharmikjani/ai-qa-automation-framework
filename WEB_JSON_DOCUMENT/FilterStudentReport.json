@@ -1,0 +1,161 @@
+{
+  "application": "WEB_APP",
+  "code": "student_report.filter",
+  "module": "Student Report",
+  "feature": "Student Report",
+  "action": "Filter Student Report",
+  "summary": "Filter the Student Report using multiple criteria to display only the required student records.",
+  "purpose": "Allows authorized users to refine the Student Report by applying one or more filters such as Student Type, Academic Hierarchy, Gender, Social Category, Religion, and Admission Date, making it easier to locate and analyze specific student records.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The user must have permission to view Student Reports.",
+    "Student records must exist in the system.",
+    "The report filters must be available.",
+    "If Inquiry Students are selected, Admission Start Date and Admission End Date filters should be available.",
+    "The user must have access to the selected academic hierarchy, if applicable."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Student Report",
+      "description": "Navigate to the Reports section and open the Student Report page."
+    },
+    {
+      "step": 2,
+      "title": "Select Student Type",
+      "description": "Choose the required Student Type such as Onboarded, Imported, New Admission, Inquiry, RTE, or Archived Students."
+    },
+    {
+      "step": 3,
+      "title": "Apply Required Filters",
+      "description": "Select one or more filters such as Section, Stream, Standard, Division, Gender, Social Category, Religion, and Admission Start Date or Admission End Date when Inquiry Students are selected."
+    },
+    {
+      "step": 4,
+      "title": "Generate Filtered Report",
+      "description": "Click the Generate Report button to display student records matching the selected filter criteria."
+    },
+    {
+      "step": 5,
+      "title": "Review Filtered Results",
+      "description": "Verify that the displayed student records match the selected filters."
+    }
+  ],
+  "validation": [
+    "The user must have permission to access Student Reports.",
+    "Student Type must be selected.",
+    "Admission Start Date and Admission End Date filters are available only for Inquiry Students.",
+    "Only valid filter values can be selected.",
+    "The report displays only records matching the selected filters."
+  ],
+  "warnings": [
+    "Applying multiple filters may significantly reduce the number of displayed records.",
+    "Admission Date filters are available only when Inquiry Students are selected.",
+    "Verify the selected filters before generating the report.",
+    "Changing any filter requires regenerating the report."
+  ],
+  "notes": [
+    "Multiple filters can be applied simultaneously.",
+    "Filters help generate more specific student reports.",
+    "The generated report reflects the currently selected filter combination.",
+    "Filtered reports support sorting, pagination, and PDF export."
+  ],
+  "faq": [
+    {
+      "question": "What is Filter Student Report?",
+      "answer": "It allows users to generate student reports using one or more filtering criteria."
+    },
+    {
+      "question": "Which filters are available?",
+      "answer": "Student Type, Section, Stream, Standard, Division, Gender, Social Category, Religion, Admission Start Date, and Admission End Date."
+    },
+    {
+      "question": "Can I apply multiple filters together?",
+      "answer": "Yes. Multiple filters can be applied simultaneously."
+    },
+    {
+      "question": "Is Student Type mandatory?",
+      "answer": "Yes. The report is generated based on the selected Student Type."
+    },
+    {
+      "question": "Why are Admission Date filters hidden?",
+      "answer": "Admission Start Date and Admission End Date filters are available only when Inquiry Students are selected."
+    },
+    {
+      "question": "Can I filter Inquiry Students by admission date?",
+      "answer": "Yes. Inquiry Students can be filtered using Admission Start Date and Admission End Date."
+    },
+    {
+      "question": "Can I filter reports by Gender or Religion?",
+      "answer": "Yes. Both Gender and Religion are available report filters."
+    },
+    {
+      "question": "Can I filter by Section, Stream, Standard, and Division?",
+      "answer": "Yes. Academic hierarchy filters are available for applicable student records."
+    },
+    {
+      "question": "What happens after applying filters?",
+      "answer": "The system displays only student records matching the selected filter criteria."
+    },
+    {
+      "question": "Can I change filters after generating the report?",
+      "answer": "Yes. Modify the required filters and generate the report again."
+    },
+    {
+      "question": "Can School Master Admin filter the Student Report?",
+      "answer": "Yes. School Master Admin can filter the Student Report."
+    },
+    {
+      "question": "Can Authorized Admin Staff filter the Student Report?",
+      "answer": "Yes. Authorized Admin Staff can filter the Student Report if they have the required permission."
+    },
+    {
+      "question": "Can Teacher filter the Student Report?",
+      "answer": "No. Teachers cannot filter the Student Report."
+    },
+    {
+      "question": "Can Class Teacher filter the Student Report?",
+      "answer": "No. Class Teachers cannot filter the Student Report."
+    },
+    {
+      "question": "Can Student filter the Student Report?",
+      "answer": "No. Students cannot filter the Student Report."
+    },
+    {
+      "question": "Can Parent filter the Student Report?",
+      "answer": "No. Parents cannot filter the Student Report."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "No student records are displayed.",
+      "solution": "Verify that the selected filters match existing student records."
+    },
+    {
+      "issue": "Admission Date filters are missing.",
+      "solution": "Select Inquiry Students as the Student Type to display Admission Start Date and Admission End Date filters."
+    },
+    {
+      "issue": "The generated report contains unexpected records.",
+      "solution": "Review the selected filters and regenerate the report."
+    },
+    {
+      "issue": "Unable to apply report filters.",
+      "solution": "Verify that your account has permission to access Student Reports."
+    },
+    {
+      "issue": "Required filter values are unavailable.",
+      "solution": "Ensure the corresponding master data exists and is available."
+    }
+  ],
+  "related_actions": [
+    "Generate Student Report",
+    "View Student Report",
+    "Reset Student Report Filters",
+    "Sort Student Report",
+    "Export Student Report",
+    "View Student Type Information",
+    "View Inquiry Student Admission Filters",
+    "View Student Report Details"
+  ]
+}

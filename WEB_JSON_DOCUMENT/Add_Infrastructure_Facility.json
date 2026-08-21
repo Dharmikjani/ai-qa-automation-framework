@@ -1,0 +1,165 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.infrastructure.facility.add",
+  "module": "Complete School Information",
+  "feature": "Co-Infrastructure",
+  "action": "Add Infrastructure Facility",
+  "summary": "Add a new infrastructure facility to the school's Co-Infrastructure information.",
+  "purpose": "Allows authorized users to add infrastructure facilities such as laboratories, libraries, playgrounds, computer labs, transport, hostels, auditoriums, sports facilities, smart classrooms, and other shared resources maintained by the school.",
+  "who_can_use": ["School master Admin", "Authorized Admin Staff"],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to manage Co-Infrastructure.",
+    "The school profile must already exist.",
+    "Co-Infrastructure management must be enabled.",
+    "A School master Admin can manage Co-Infrastructure.",
+    "An Authorized Admin Staff member can manage Co-Infrastructure according to their assigned permissions."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open Co-Infrastructure",
+      "description": "Navigate to the Co-Infrastructure section."
+    },
+    {
+      "step": 3,
+      "title": "Click Add Infrastructure Facility",
+      "description": "Select the Add Infrastructure Facility option."
+    },
+    {
+      "step": 4,
+      "title": "Enter Facility Details",
+      "description": "Provide the required facility information such as facility name, category, description, capacity, availability, and other configured details."
+    },
+    {
+      "step": 5,
+      "title": "Review Information",
+      "description": "Verify the entered infrastructure facility details before saving."
+    },
+    {
+      "step": 6,
+      "title": "Save Facility",
+      "description": "Click Save or Submit to add the infrastructure facility."
+    }
+  ],
+  "validation": [
+    "The user must have permission to manage Co-Infrastructure.",
+    "Required facility information must be completed before saving.",
+    "The entered facility information must be valid.",
+    "The infrastructure facility should be saved successfully."
+  ],
+  "warnings": [
+    "Verify the infrastructure facility information before saving.",
+    "Incorrect facility information may affect school infrastructure records.",
+    "Only authorized users can add infrastructure facilities.",
+    "The facility becomes available throughout the application after it is successfully saved."
+  ],
+  "notes": [
+    "Multiple infrastructure facilities can be added for the same school.",
+    "Only authorized users can add infrastructure facilities.",
+    "The latest saved facility information is displayed throughout the application.",
+    "Adding infrastructure facilities contributes to the school's complete profile.",
+    "Infrastructure facilities can be updated or removed later by authorized users."
+  ],
+  "faq": [
+    {
+      "question": "What is Add Infrastructure Facility?",
+      "answer": "It allows authorized users to add a new infrastructure facility to the school's Co-Infrastructure information."
+    },
+    {
+      "question": "Who can add infrastructure facilities?",
+      "answer": "Only School Master Admins and Authorized Admin Staff with the required permissions can add infrastructure facilities."
+    },
+    {
+      "question": "What information can be added?",
+      "answer": "Users can add facility name, category, description, capacity, availability, and other configured infrastructure details."
+    },
+    {
+      "question": "Can I add multiple infrastructure facilities?",
+      "answer": "Yes. Multiple infrastructure facilities can be added for the school."
+    },
+    {
+      "question": "Can I review the information before saving?",
+      "answer": "Yes. Users should verify the entered facility information before saving."
+    },
+    {
+      "question": "Can I edit the facility later?",
+      "answer": "Yes. Authorized users can edit the infrastructure facility after it has been added."
+    },
+    {
+      "question": "Does adding a facility affect Profile Completion?",
+      "answer": "Yes. Adding infrastructure information may improve the school's profile completion progress."
+    },
+    {
+      "question": "When does the facility become available?",
+      "answer": "The facility becomes available immediately after it is successfully saved."
+    },
+    {
+      "question": "Can I cancel before saving?",
+      "answer": "Yes. Users can cancel the operation before saving."
+    },
+    {
+      "question": "Does adding a facility affect other school information?",
+      "answer": "The facility becomes part of the school's Co-Infrastructure information."
+    },
+    {
+      "question": "Can School Master Admin add infrastructure facilities?",
+      "answer": "Yes. School Master Admin has full permission to add infrastructure facilities."
+    },
+    {
+      "question": "Can Authorized Admin Staff add infrastructure facilities?",
+      "answer": "Yes. Authorized Admin Staff can add infrastructure facilities according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers add infrastructure facilities?",
+      "answer": "No. Teachers have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Students add infrastructure facilities?",
+      "answer": "No. Students have view-only access to Complete School Information."
+    },
+    {
+      "question": "Can Parents add infrastructure facilities?",
+      "answer": "No. Parents have view-only access to Complete School Information."
+    },
+    {
+      "question": "What happens after an infrastructure facility is added?",
+      "answer": "The new facility becomes part of the school's Co-Infrastructure information and is available throughout the application."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Unable to save the infrastructure facility.",
+      "solution": "Verify that all required fields have been completed with valid information."
+    },
+    {
+      "issue": "Add Infrastructure Facility option is not available.",
+      "solution": "Verify that your account has permission to manage Co-Infrastructure."
+    },
+    {
+      "issue": "The newly added facility is not displayed.",
+      "solution": "Refresh the page after successfully saving the facility."
+    },
+    {
+      "issue": "Access denied while adding an infrastructure facility.",
+      "solution": "Contact the School Master Admin to verify your assigned permissions."
+    },
+    {
+      "issue": "Some facility information cannot be saved.",
+      "solution": "Ensure that all mandatory fields contain valid information before submitting."
+    }
+  ],
+  "related_actions": [
+    "View Co-Infrastructure",
+    "Edit Infrastructure Facility",
+    "Delete Infrastructure Facility",
+    "View Building Information",
+    "View Complete School Information",
+    "View Profile Completion Progress"
+  ]
+}

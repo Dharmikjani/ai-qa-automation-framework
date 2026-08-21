@@ -1,0 +1,164 @@
+{
+  "application": "WEB_APP",
+  "code": "school.information.school.view",
+  "module": "Complete School Information",
+  "feature": "School Information",
+  "action": "View School Information",
+  "summary": "View the school's general information including its name, contact details, address, establishment information, and other configured profile details.",
+  "purpose": "Allows users to view the school's basic information from the Complete School Information module without making any modifications.",
+  "who_can_use": [
+    "School master Admin",
+    "Authorized Admin Staff",
+    "Teacher",
+    "Student",
+    "Parent"
+  ],
+  "pre_conditions": [
+    "The Complete School Information module must be available.",
+    "The user must have permission to view School Information.",
+    "The school profile must already exist.",
+    "School Information must be configured.",
+    "A School master Admin can view the complete School Information.",
+    "An Authorized Admin Staff member can view the School Information according to their assigned permissions.",
+    "Teachers can view the School Information.",
+    "Students can view the School Information.",
+    "Parents can view the School Information."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Complete School Information",
+      "description": "Navigate to the Complete School Information module."
+    },
+    {
+      "step": 2,
+      "title": "Open School Information",
+      "description": "Select the School Information section."
+    },
+    {
+      "step": 3,
+      "title": "View School Details",
+      "description": "Review the available school information such as school name, address, contact details, establishment information, and other configured details."
+    },
+    {
+      "step": 4,
+      "title": "Review Information",
+      "description": "Verify the displayed school information."
+    }
+  ],
+  "validation": [
+    "The user must have permission to view School Information.",
+    "The school profile must exist.",
+    "Only the latest saved School Information should be displayed.",
+    "Viewing School Information does not modify any records."
+  ],
+  "warnings": [
+    "School Information is displayed in read-only mode.",
+    "Only configured information is displayed.",
+    "Users cannot edit School Information from this screen.",
+    "Viewing School Information does not update any records."
+  ],
+  "notes": [
+    "School Information displays the school's configured profile details.",
+    "The displayed information reflects the latest saved configuration.",
+    "Only authorized users can edit School Information through the appropriate management screens.",
+    "Students and Parents have view-only access.",
+    "Viewing School Information is a read-only operation."
+  ],
+  "faq": [
+    {
+      "question": "What is School Information?",
+      "answer": "School Information displays the basic details configured for the school."
+    },
+    {
+      "question": "Who can view School Information?",
+      "answer": "School Master Admins, Authorized Admin Staff, Teachers, Students, and Parents can view School Information."
+    },
+    {
+      "question": "What details are available in School Information?",
+      "answer": "The section displays the school's configured profile details such as name, address, contact information, establishment details, and other available information."
+    },
+    {
+      "question": "Can I edit School Information from this page?",
+      "answer": "No. School Information is available in read-only mode."
+    },
+    {
+      "question": "Can I view the school's contact information?",
+      "answer": "Yes. Configured contact details are displayed in the School Information section."
+    },
+    {
+      "question": "Can I view the school's address?",
+      "answer": "Yes. The configured school address is displayed."
+    },
+    {
+      "question": "Why are some details missing?",
+      "answer": "Only information that has been configured is displayed."
+    },
+    {
+      "question": "Does School Information update automatically?",
+      "answer": "Yes. The displayed information reflects the latest saved configuration."
+    },
+    {
+      "question": "Does viewing School Information modify any records?",
+      "answer": "No. Viewing School Information is a read-only operation."
+    },
+    {
+      "question": "Can I print or download School Information?",
+      "answer": "The availability of print or download options depends on the system configuration."
+    },
+    {
+      "question": "Can School Master Admin view complete School Information?",
+      "answer": "Yes. School Master Admin can view the complete School Information."
+    },
+    {
+      "question": "Can Authorized Admin Staff view School Information?",
+      "answer": "Yes. Authorized Admin Staff can view School Information according to their assigned permissions."
+    },
+    {
+      "question": "Can Teachers view School Information?",
+      "answer": "Yes. Teachers have view access to School Information."
+    },
+    {
+      "question": "Can Students view School Information?",
+      "answer": "Yes. Students have view-only access to School Information."
+    },
+    {
+      "question": "Can Parents view School Information?",
+      "answer": "Yes. Parents have view-only access to School Information."
+    },
+    {
+      "question": "Where can I find the school's general profile details?",
+      "answer": "The school's general profile details are available in the School Information section of the Complete School Information module."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "School Information is not displayed.",
+      "solution": "Verify that the school profile exists and that you have permission to access the Complete School Information module."
+    },
+    {
+      "issue": "Some school details are missing.",
+      "solution": "Only configured School Information is displayed."
+    },
+    {
+      "issue": "Displayed information appears outdated.",
+      "solution": "Refresh the page to load the latest saved School Information."
+    },
+    {
+      "issue": "Unable to access School Information.",
+      "solution": "Verify that your account has permission to view Complete School Information."
+    },
+    {
+      "issue": "School Information is incomplete.",
+      "solution": "Complete the missing School Information through the appropriate management screens."
+    }
+  ],
+  "related_actions": [
+    "View Complete School Information",
+    "View Profile Completion Progress",
+    "View Trust Information",
+    "View Trustee Information",
+    "View Building Information",
+    "View Principal Details"
+  ]
+}

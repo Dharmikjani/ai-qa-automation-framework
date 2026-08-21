@@ -1,0 +1,104 @@
+{
+    "application": "WEB_APP",
+    "code": "bank.account.edit",
+    "module": "Bank Account",
+    "feature": "Bank Account Management",
+    "action": "Edit Bank Account",
+    "summary": "Edit and update existing bank account information.",
+    "purpose": "Allows administrators to update account details whenever banking information changes.",
+    "who_can_use": [
+        "School master Admin",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage bank accounts.",
+        "The bank account to be edited must already exist in the system."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "View Bank Account List",
+            "description": "Navigate to the Bank Account List to view all registered bank accounts."
+        },
+        {
+            "step": 2,
+            "title": "Select Account to Edit",
+            "description": "Choose the bank account that requires updates."
+        },
+        {
+            "step": 3,
+            "title": "Update Information",
+            "description": "Modify necessary fields such as Account Holder Name, Bank Name, Account Number, Address, or School Profile mapping."
+        },
+        {
+            "step": 4,
+            "title": "Save Changes",
+            "description": "Save the updated bank account details."
+        }
+    ],
+    "validation": [
+        "Updates must comply with mandatory field requirements."
+    ],
+    "warnings": [
+        "Modifying account details for an active default account may impact ongoing fee collections and payment processing."
+    ],
+    "notes": [
+        "It is recommended to verify the new details before saving to prevent settlement failures."
+    ],
+    "faq": [
+        {
+            "question": "Can I change the account number of an existing bank account?",
+            "answer": "Yes, you can edit the account number along with other details."
+        },
+        {
+            "question": "Who has permission to edit bank accounts?",
+            "answer": "School master Admin and Authorized Staff can edit bank accounts."
+        },
+        {
+            "question": "When should I edit a bank account?",
+            "answer": "Whenever the school's banking information changes, such as a new branch or IFSC code."
+        },
+        {
+            "question": "Does editing an account affect ongoing transactions?",
+            "answer": "It may impact future transactions processing if the details are incorrect. Ensure details are verified."
+        },
+        {
+            "question": "Where do I go to edit an account?",
+            "answer": "Access the centralized Bank Account List and select the account you wish to edit."
+        },
+        {
+            "question": "Can I change the 'Use School Profile' setting during an edit?",
+            "answer": "Yes, you can enable or disable the Use School Profile check while editing."
+        },
+        {
+            "question": "What happens to the old details after I edit them?",
+            "answer": "They are overwritten by the new information you save."
+        },
+        {
+            "question": "Will editing an inactive account make it active?",
+            "answer": "No, activating an account is a separate status management action."
+        },
+        {
+            "question": "Why can't I save my edits?",
+            "answer": "You may have left a mandatory field blank or entered invalid data."
+        },
+        {
+            "question": "Is there a limit to how many times an account can be edited?",
+            "answer": "No, you can update the details as frequently as necessary."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to save edited account details.",
+            "solution": "Ensure all mandatory fields are filled out correctly and that the pincode is valid."
+        },
+        {
+            "issue": "Cannot find the Edit option.",
+            "solution": "Check your permissions to ensure you have the rights to modify bank accounts."
+        }
+    ],
+    "related_actions": [
+        "View Bank Account List",
+        "View Bank Account Details"
+    ]
+}

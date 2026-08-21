@@ -1,0 +1,149 @@
+{
+    "application": "WEB_APP",
+    "code": "holiday.edit",
+    "module": "Holiday",
+    "feature": "Holiday Management",
+    "action": "Edit Holiday",
+    "summary": "Update the details of an existing holiday, including the holiday name, holiday type, and holiday dates.",
+    "purpose": "Allows authorized users to modify existing holiday information to ensure the holiday schedule remains accurate and up to date for all school users.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to edit holidays.",
+        "The holiday must already exist.",
+        "An active Holiday Type must exist in Type Management.",
+        "The holiday must be available for editing.",
+        "The updated holiday details must be valid.",
+        "A Teacher can edit holidays only for the standards assigned to them.",
+        "A Class Teacher can edit holidays only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Holiday Management",
+            "description": "Navigate to the Holiday module and open the Holiday Management screen."
+        },
+        {
+            "step": 2,
+            "title": "Locate the Holiday",
+            "description": "Find the holiday that needs to be updated."
+        },
+        {
+            "step": 3,
+            "title": "Click Edit",
+            "description": "Click the Edit icon corresponding to the selected holiday."
+        },
+        {
+            "step": 4,
+            "title": "Update Holiday Details",
+            "description": "Modify the Holiday Name, Holiday Type, Start Date, End Date, or other editable information."
+        },
+        {
+            "step": 5,
+            "title": "Review Updated Information",
+            "description": "Verify that all modified holiday details are correct before saving."
+        },
+        {
+            "step": 6,
+            "title": "Save Changes",
+            "description": "Click Update or Save to apply the changes to the holiday."
+        }
+    ],
+    "validation": [
+        "The holiday must exist.",
+        "Holiday Name is required.",
+        "Holiday Type is required.",
+        "Only active Holiday Types can be selected.",
+        "Start Date is required.",
+        "End Date is required.",
+        "The End Date should not be earlier than the Start Date.",
+        "The user must have permission to edit holidays."
+    ],
+    "warnings": [
+        "Updating a holiday immediately affects all users associated with the school.",
+        "Verify the updated holiday dates before saving.",
+        "Only active Holiday Types can be selected.",
+        "Incorrect holiday information may affect school schedules and calendars.",
+        "Review all changes carefully before submitting."
+    ],
+    "notes": [
+        "Holiday Types are loaded from Type Management → Holiday Type.",
+        "Only active Holiday Types are available for selection.",
+        "Updated holidays are reflected wherever holidays are displayed in the application.",
+        "Holiday modifications are visible to all associated school users.",
+        "Authorized users can edit holiday details whenever required."
+    ],
+    "faq": [
+        {
+            "question": "What is Edit Holiday?",
+            "answer": "Edit Holiday allows authorized users to update the details of an existing holiday."
+        },
+        {
+            "question": "Who can edit a holiday?",
+            "answer": "School Master Admins, Teachers, Class Teachers, and Authorized Staff with the required permissions can edit holidays."
+        },
+        {
+            "question": "What holiday information can be updated?",
+            "answer": "Users can update the Holiday Name, Holiday Type, Start Date, and End Date."
+        },
+        {
+            "question": "Can I change the Holiday Type?",
+            "answer": "Yes. You can select another active Holiday Type while editing the holiday."
+        },
+        {
+            "question": "Can I select an inactive Holiday Type?",
+            "answer": "No. Only active Holiday Types are available for selection."
+        },
+        {
+            "question": "Who can see the updated holiday?",
+            "answer": "The updated holiday is visible to all users associated with the school."
+        },
+        {
+            "question": "Will editing a holiday affect school calendars?",
+            "answer": "Yes. Updated holiday information is reflected wherever holidays are displayed."
+        },
+        {
+            "question": "Can I edit a holiday multiple times?",
+            "answer": "Yes. Authorized users can update the holiday whenever necessary."
+        },
+        {
+            "question": "What happens after saving the updated holiday?",
+            "answer": "The holiday information is updated and reflected across the application."
+        },
+        {
+            "question": "Why can't I edit a holiday?",
+            "answer": "Verify that the holiday exists, an active Holiday Type is available, and your account has the required permissions."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to update the holiday.",
+            "solution": "Verify that all mandatory fields are completed and the updated information is valid."
+        },
+        {
+            "issue": "Holiday Type is not available.",
+            "solution": "Ensure that the Holiday Type is active in Type Management."
+        },
+        {
+            "issue": "The Edit option is not visible.",
+            "solution": "Verify that your account has permission to edit holidays."
+        },
+        {
+            "issue": "The updated holiday is not reflected.",
+            "solution": "Refresh the application and verify that the changes were saved successfully."
+        },
+        {
+            "issue": "Access denied while editing a holiday.",
+            "solution": "Contact the system administrator to verify your user permissions."
+        }
+    ],
+    "related_actions": [
+        "Create Holiday",
+        "Delete Holiday",
+        "View Holiday Visibility"
+    ]
+}

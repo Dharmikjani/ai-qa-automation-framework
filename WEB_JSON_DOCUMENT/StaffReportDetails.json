@@ -1,0 +1,130 @@
+{
+  "application": "WEB_APP",
+  "code": "staff_report.details.view",
+  "module": "Staff Report",
+  "feature": "Staff Report Details",
+  "action": "View Staff Report Details",
+  "summary": "View the detailed information displayed for each staff member in the generated Staff Report.",
+  "purpose": "Allows authorized users to understand the information available in the Staff Report, enabling easy verification and review of staff details for administrative purposes.",
+  "who_can_use": ["School master Admin", "Authorized Staff"],
+  "pre_conditions": [
+    "The user must have permission to access Staff Reports.",
+    "The Staff Report must be generated.",
+    "Staff records must exist in the system.",
+    "The generated report must contain staff data."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Open Staff Report",
+      "description": "Navigate to the Reports section and open the Staff Report page."
+    },
+    {
+      "step": 2,
+      "title": "Generate Report",
+      "description": "Apply the required filters and click Generate Report."
+    },
+    {
+      "step": 3,
+      "title": "View Staff Records",
+      "description": "Review the generated report displayed in the report table."
+    },
+    {
+      "step": 4,
+      "title": "Review Staff Details",
+      "description": "Verify the information displayed for each staff member."
+    }
+  ],
+  "validation": [
+    "The report must be generated before staff details can be viewed.",
+    "Only authorized users can access staff details.",
+    "The displayed information should match the selected report filters.",
+    "Only available staff records are displayed."
+  ],
+  "warnings": [
+    "Staff reports contain confidential employee information.",
+    "Access should be limited to authorized users only.",
+    "Displayed information depends on the selected report filters.",
+    "Verify the generated report before using it for administrative purposes."
+  ],
+  "notes": [
+    "Each staff record displays comprehensive employee information.",
+    "The report includes both teaching and administrative staff based on the selected User Type.",
+    "The displayed information can be sorted, paginated, and exported.",
+    "Only staff records matching the selected filters are displayed."
+  ],
+  "faq": [
+    {
+      "question": "What is View Staff Report Details?",
+      "answer": "It allows users to view the detailed information displayed for each staff member in the generated report."
+    },
+    {
+      "question": "Who can view Staff Report Details?",
+      "answer": "Users with permission to access Staff Reports can view the report details."
+    },
+    {
+      "question": "What information is displayed in the report?",
+      "answer": "The report displays Staff Name, Designation, Gender, Qualifications, Status, Religion, Mobile Number, Email Address, Joining Date, and Aadhaar Number."
+    },
+    {
+      "question": "Does the report display Staff Name?",
+      "answer": "Yes. Staff Name is displayed for every staff record."
+    },
+    {
+      "question": "Can I view the staff designation?",
+      "answer": "Yes. Designation is displayed in the report."
+    },
+    {
+      "question": "Does the report display qualifications?",
+      "answer": "Yes. Staff Qualifications are included in the report."
+    },
+    {
+      "question": "Can I view staff contact information?",
+      "answer": "Yes. Mobile Number and Email Address are displayed."
+    },
+    {
+      "question": "Does the report display Joining Date?",
+      "answer": "Yes. Joining Date is included in the report."
+    },
+    {
+      "question": "Can I view Aadhaar Number?",
+      "answer": "Yes. Aadhaar Number is displayed as part of the staff report."
+    },
+    {
+      "question": "Can the displayed report details be exported?",
+      "answer": "Yes. The generated report, including all displayed staff details, can be exported as a PDF."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "Some staff details are missing.",
+      "solution": "Verify that the report was generated successfully and matching staff records exist."
+    },
+    {
+      "issue": "Incorrect staff information is displayed.",
+      "solution": "Review the selected report filters and generate the report again."
+    },
+    {
+      "issue": "Unable to view the report details.",
+      "solution": "Verify that your account has permission to access Staff Reports."
+    },
+    {
+      "issue": "No staff records are displayed.",
+      "solution": "Ensure staff records exist for the selected filter criteria."
+    },
+    {
+      "issue": "Unable to view confidential staff information.",
+      "solution": "Contact the system administrator to verify your report access permissions."
+    }
+  ],
+  "related_actions": [
+    "Generate Staff Report",
+    "View Staff Report",
+    "Filter Staff Report",
+    "Reset Staff Report Filters",
+    "Sort Staff Report",
+    "Export Staff Report",
+    "View User Type Information",
+    "View Staff Status Information"
+  ]
+}

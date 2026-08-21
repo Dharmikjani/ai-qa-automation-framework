@@ -1,0 +1,149 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.preparatory_leave.all_standards.create",
+    "module": "Exam Management",
+    "feature": "Preparatory Leave",
+    "action": "Add All Standards Preparatory Leave",
+    "summary": "Assign preparatory leave for all selected standards on a specific date from the Exam Timetable.",
+    "purpose": "Allows authorized users to assign the same preparatory leave date to all selected standards in a single action, eliminating the need to configure each standard individually.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to manage preparatory leave.",
+        "The examination timetable must already exist.",
+        "At least one standard must be associated with the examination.",
+        "A valid date must be available in the timetable.",
+        "The selected date should be eligible for assigning preparatory leave.",
+        "A Teacher can manage preparatory leave only for the standards assigned to them.",
+        "A class teacher can manage preparatory leave only for the division/batches they are assigned to."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Exam Timetable",
+            "description": "Navigate to the Exam Management module and open the Exam Timetable screen."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Choose the examination for which preparatory leave needs to be assigned."
+        },
+        {
+            "step": 3,
+            "title": "Select the Timetable Date",
+            "description": "Click on the desired date in the examination timetable where preparatory leave should be applied."
+        },
+        {
+            "step": 4,
+            "title": "Choose All Standards Preparatory Leave",
+            "description": "Select the option to assign preparatory leave for all standards."
+        },
+        {
+            "step": 5,
+            "title": "Review the Assignment",
+            "description": "Verify the selected examination, date, and affected standards before saving."
+        },
+        {
+            "step": 6,
+            "title": "Submit the Preparatory Leave",
+            "description": "Click Submit or Save to assign preparatory leave to all applicable standards."
+        }
+    ],
+    "validation": [
+        "The examination must exist.",
+        "A valid timetable date must be selected.",
+        "The user must have permission to manage preparatory leave.",
+        "The selected date must fall within the examination schedule.",
+        "At least one standard must be available for the selected examination."
+    ],
+    "warnings": [
+        "This action applies preparatory leave to all selected standards.",
+        "Verify the selected date carefully before saving.",
+        "Incorrect leave assignment may affect multiple standards simultaneously.",
+        "Any timetable changes should be communicated to students and staff.",
+        "Review the examination schedule before assigning preparatory leave."
+    ],
+    "notes": [
+        "Preparatory leave is assigned to all applicable standards in a single operation.",
+        "The assigned leave is displayed in the examination timetable.",
+        "This feature helps reduce repetitive manual work.",
+        "Preparatory leave can be updated later if permitted by the system.",
+        "The examination schedule itself is not modified by assigning preparatory leave."
+    ],
+    "faq": [
+        {
+            "question": "What is All Standards Preparatory Leave?",
+            "answer": "It is a feature that assigns the same preparatory leave date to all selected standards at once."
+        },
+        {
+            "question": "Who can assign preparatory leave to all standards?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can perform this action."
+        },
+        {
+            "question": "How do I assign preparatory leave to all standards?",
+            "answer": "Click the required date in the Exam Timetable, choose the All Standards Preparatory Leave option, and save the changes."
+        },
+        {
+            "question": "Will every standard receive the same preparatory leave date?",
+            "answer": "Yes. The selected date is assigned as preparatory leave for all applicable standards."
+        },
+        {
+            "question": "Can I assign preparatory leave to only one standard instead?",
+            "answer": "Yes. Use the Standard Preparatory Leave feature to assign leave for an individual standard."
+        },
+        {
+            "question": "Does assigning preparatory leave change the examination date?",
+            "answer": "No. It only marks the selected date as preparatory leave."
+        },
+        {
+            "question": "Can I edit the preparatory leave after saving?",
+            "answer": "Yes. Authorized users can modify the assigned preparatory leave if the system allows editing."
+        },
+        {
+            "question": "Will the preparatory leave appear in the timetable?",
+            "answer": "Yes. The assigned preparatory leave is displayed in the Exam Timetable."
+        },
+        {
+            "question": "What happens after preparatory leave is assigned?",
+            "answer": "The selected date becomes the preparatory leave for all applicable standards and is reflected in the examination timetable."
+        },
+        {
+            "question": "Can I remove the assigned preparatory leave later?",
+            "answer": "Yes. Users with the appropriate permissions can update or remove the assigned preparatory leave."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Unable to assign preparatory leave.",
+            "solution": "Verify that a valid timetable date has been selected and that all mandatory conditions are satisfied."
+        },
+        {
+            "issue": "The preparatory leave option is not available.",
+            "solution": "Ensure that you have permission to manage preparatory leave and that the selected examination is eligible."
+        },
+        {
+            "issue": "Preparatory leave is not displayed in the timetable.",
+            "solution": "Refresh the timetable or reopen the examination to verify that the changes have been saved."
+        },
+        {
+            "issue": "Not all standards received the preparatory leave.",
+            "solution": "Verify that the standards are associated with the selected examination and are active."
+        },
+        {
+            "issue": "Access denied while assigning preparatory leave.",
+            "solution": "Contact the system administrator to verify your user permissions."
+        }
+    ],
+    "related_actions": [
+        "View Exam Timetable",
+        "Schedule Subject Exam",
+        "Edit Scheduled Exam",
+        "Delete Scheduled Exam",
+        "Add Subject to Exam",
+        "Add Standard Preparatory Leave"
+    ]
+}

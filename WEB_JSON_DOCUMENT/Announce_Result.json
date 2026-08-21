@@ -1,0 +1,155 @@
+{
+    "application": "WEB_APP",
+    "code": "exam.result.announce",
+    "module": "Exam Management",
+    "feature": "Result Management",
+    "action": "Announce Result",
+    "summary": "Publish the examination results for a selected batch after marks have been entered for all subjects.",
+    "purpose": "Allows authorized users to officially announce examination results so that students can view their final marks, grades, and result status.",
+    "who_can_use": [
+        "School master Admin",
+        "Teacher",
+        "Class Teacher",
+        "Authorized Staff"
+    ],
+    "pre_conditions": [
+        "The user must have permission to announce examination results.",
+        "The examination must exist.",
+        "The examination must be completed.",
+        "All subject marks must be entered for the selected batch.",
+        "No pending result entries should remain.",
+        "The selected batch must be eligible for result announcement.",
+        "A Teacher can announce results only for the standards assigned to them.",
+        "A Class Teacher can announce results only for the division/batches assigned to them."
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Result Management",
+            "description": "Navigate to the Exam Management module and open the Result Management section."
+        },
+        {
+            "step": 2,
+            "title": "Select the Examination",
+            "description": "Choose the examination whose results need to be announced."
+        },
+        {
+            "step": 3,
+            "title": "Select the Batch",
+            "description": "Choose the batch for which the examination results will be published."
+        },
+        {
+            "step": 4,
+            "title": "Verify Result Completion",
+            "description": "Ensure that marks have been entered for every subject and there are no pending result entries."
+        },
+        {
+            "step": 5,
+            "title": "Click Announce Result",
+            "description": "Click the Announce Result button once it becomes enabled."
+        },
+        {
+            "step": 6,
+            "title": "Confirm Announcement",
+            "description": "Review the confirmation message and confirm the result announcement."
+        },
+        {
+            "step": 7,
+            "title": "Result Published",
+            "description": "The system publishes the examination results, making them available to the intended users."
+        }
+    ],
+    "validation": [
+        "The examination must be completed.",
+        "The selected batch must be valid.",
+        "All subject marks must be entered before announcing results.",
+        "No pending subject result entries should remain.",
+        "The Announce Result button is enabled only when all required conditions are satisfied.",
+        "Only authorized users can announce examination results."
+    ],
+    "warnings": [
+        "Verify all marks carefully before announcing results.",
+        "Once results are announced, students may immediately be able to view their marks.",
+        "Ensure there are no pending subject entries before publishing.",
+        "Incorrect marks may affect the final result and student records.",
+        "Review the result summary before confirming the announcement."
+    ],
+    "notes": [
+        "The Announce Result button remains disabled until all subject marks have been entered.",
+        "Results are announced batch-wise.",
+        "Result announcement is the final step after marks entry.",
+        "Students can access their results only after they have been announced, depending on system configuration.",
+        "Any corrections should ideally be completed before announcing the results."
+    ],
+    "faq": [
+        {
+            "question": "What is Announce Result?",
+            "answer": "Announce Result is the process of officially publishing examination results for a selected batch."
+        },
+        {
+            "question": "Who can announce examination results?",
+            "answer": "School Master Admins, Teachers, and Authorized Staff with the required permissions can announce examination results."
+        },
+        {
+            "question": "When does the Announce Result button become available?",
+            "answer": "The button becomes available only after marks have been entered for every subject in the selected batch."
+        },
+        {
+            "question": "Can I announce results if one subject is pending?",
+            "answer": "No. Results cannot be announced until marks for all subjects have been entered."
+        },
+        {
+            "question": "Do I need to select a batch before announcing results?",
+            "answer": "Yes. Results are announced separately for each batch."
+        },
+        {
+            "question": "Can students view their results immediately after announcement?",
+            "answer": "Yes. Once results are announced, students can view them according to the system configuration."
+        },
+        {
+            "question": "Can I announce results multiple times?",
+            "answer": "No. Once results are announced, they are considered published. Any further changes depend on the application's permissions and workflow."
+        },
+        {
+            "question": "What happens after results are announced?",
+            "answer": "The examination results become officially published, allowing eligible users to view them."
+        },
+        {
+            "question": "Why is the Announce Result button disabled?",
+            "answer": "The button remains disabled if subject marks are pending or other required conditions have not been met."
+        },
+        {
+            "question": "What should I verify before announcing results?",
+            "answer": "Ensure all subject marks are accurate, complete, and that there are no pending result entries."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "The Announce Result button is disabled.",
+            "solution": "Verify that marks have been entered for every subject and that no pending result entries remain."
+        },
+        {
+            "issue": "Unable to announce the examination results.",
+            "solution": "Ensure all validation requirements are satisfied and that you have permission to announce results."
+        },
+        {
+            "issue": "A subject is still marked as pending.",
+            "solution": "Complete the marks entry for the pending subject before attempting to announce the results."
+        },
+        {
+            "issue": "Students cannot view the announced results.",
+            "solution": "Verify that the results were successfully announced and that student result visibility is enabled."
+        },
+        {
+            "issue": "An access denied message appears.",
+            "solution": "Confirm that your account has permission to announce examination results."
+        }
+    ],
+    "related_actions": [
+        "Add Exam Results",
+        "View Exam Results",
+        "Generate Final Exam Marksheet",
+        "Update Principal Marks",
+        "Regenerate Marksheet"
+    ]
+}

@@ -1,0 +1,205 @@
+{
+    "application": "WEB_APP",
+    "code": "manage_user_roles.search_user",
+    "module": "Manage User Roles",
+    "feature": "User Role Management",
+    "action": "Search User",
+    "summary": "Allows administrators to quickly find users from the selected User Type list before assigning or updating roles and designations.",
+    "purpose": "Provides efficient user searching within the Manage User Roles module.",
+    "who_can_use": [
+        "Authorized School Admin Users",
+        "Users with User Role View Permission"
+    ],
+    "pre_conditions": [
+        "User must be logged in.",
+        "User must have User Role View Permission.",
+        "User Type must be selected.",
+        "User list must be loaded."
+    ],
+    "access_rules": [
+        {
+            "condition": "User Role View Permission Available",
+            "result": "User can search users."
+        },
+        {
+            "condition": "User Role View Permission Not Available",
+            "result": "Search access is restricted."
+        }
+    ],
+    "search_scope": {
+        "description": "Search is performed only within the selected User Type user list.",
+        "depends_on": [
+            "Selected Institute",
+            "Selected User Type",
+            "Available User Records"
+        ]
+    },
+    "search_fields": [
+        {
+            "field": "Name",
+            "description": "Search user by full name."
+        },
+        {
+            "field": "Email",
+            "description": "Search user by registered email address."
+        },
+        {
+            "field": "Mobile Number",
+            "description": "Search user by registered mobile number."
+        }
+    ],
+    "steps": [
+        {
+            "step": 1,
+            "title": "Open Manage User Roles",
+            "description": "Administrator opens the Manage User Roles module."
+        },
+        {
+            "step": 2,
+            "title": "Select User Type",
+            "description": "Administrator selects required user type."
+        },
+        {
+            "step": 3,
+            "title": "Load User List",
+            "description": "System loads users based on selected user type."
+        },
+        {
+            "step": 4,
+            "title": "Enter Search Keyword",
+            "description": "Administrator enters user search information."
+        },
+        {
+            "step": 5,
+            "title": "Filter User Records",
+            "description": "System filters matching users from the selected list."
+        },
+        {
+            "step": 6,
+            "title": "Display Search Results",
+            "description": "System displays matching user records."
+        }
+    ],
+    "search_behavior": [
+        {
+            "condition": "Matching User Found",
+            "result": "Matching user records are displayed."
+        },
+        {
+            "condition": "Multiple Users Found",
+            "result": "All matching records are displayed."
+        },
+        {
+            "condition": "No User Found",
+            "result": "System displays empty state message."
+        }
+    ],
+    "empty_state_handling": [
+        {
+            "condition": "No Matching Users",
+            "display": [
+                "Empty state message",
+                "Empty state icon",
+                "Relevant description"
+            ]
+        }
+    ],
+    "pagination_behavior": [
+        "Search results support pagination.",
+        "Records per page can be changed.",
+        "Navigation between result pages is available."
+    ],
+    "sorting_support": [
+        "Search results support available table sorting fields."
+    ],
+    "validation": [
+        "Search should work only for selected User Type.",
+        "Only authorized users can search user records.",
+        "Search results should belong to selected institute.",
+        "Displayed user information should match user records.",
+        "Search should not expose users from other institutes."
+    ],
+    "warnings": [
+        "Users without permission cannot search role information.",
+        "Search should not display unauthorized user records.",
+        "Search should not bypass institute-level restrictions.",
+        "Incorrect search filtering may show invalid records."
+    ],
+    "notes": [
+        "Search helps administrators quickly locate users before role or designation updates.",
+        "Search works within selected user type records.",
+        "User information displayed in results follows existing user permissions.",
+        "Search does not modify user data."
+    ],
+    "faq": [
+        {
+            "question": "What is Search User in Manage User Roles?",
+            "answer": "It allows administrators to quickly find users from the selected User Type list."
+        },
+        {
+            "question": "Who can search users?",
+            "answer": "Users with User Role View Permission can search users."
+        },
+        {
+            "question": "Can users search without selecting User Type?",
+            "answer": "No, users must select a User Type before searching."
+        },
+        {
+            "question": "Which fields can be used for searching?",
+            "answer": "Users can be searched using Name, Email, and Mobile Number."
+        },
+        {
+            "question": "Does search show users from all institutes?",
+            "answer": "No, search results are limited to the selected institute."
+        },
+        {
+            "question": "Can students search users in Manage User Roles?",
+            "answer": "No, access depends on assigned permissions."
+        },
+        {
+            "question": "What happens when no users match the search?",
+            "answer": "The system displays an empty state message."
+        },
+        {
+            "question": "Does searching change user role information?",
+            "answer": "No, search only filters user records."
+        },
+        {
+            "question": "Can administrators search parents?",
+            "answer": "Yes, if Parent User Type is selected and permission is available."
+        },
+        {
+            "question": "Why are search results not displayed?",
+            "answer": "Verify User Type selection, permissions, and available user records."
+        }
+    ],
+    "troubleshooting": [
+        {
+            "issue": "Search is not working.",
+            "solution": "Verify User Type selection and user list loading."
+        },
+        {
+            "issue": "Incorrect users are displayed.",
+            "solution": "Verify institute selection and user type filtering."
+        },
+        {
+            "issue": "No search results found.",
+            "solution": "Verify search keyword and available user records."
+        },
+        {
+            "issue": "Unauthorized user can search.",
+            "solution": "Review User Role View Permission."
+        },
+        {
+            "issue": "Search results do not match user data.",
+            "solution": "Verify user information records."
+        }
+    ],
+    "related_actions": [
+        "View User Role List",
+        "Pagination & Sorting",
+        "Change User Role",
+        "Assign Designation",
+        "Manage User Roles Change Impact Analysis"
+    ]
+}
