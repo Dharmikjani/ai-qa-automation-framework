@@ -1,7 +1,6 @@
 # AI QA Engineer - Learning Notes
 
 > [!NOTE]
-> Yeh notes AI QA ki field mein enter karne aur top companies (jaise E2M Solutions) ke interviews clear karne ke liye banaye gaye hain.
 
 ## 1. AI QA ke Important Tools
 
@@ -21,9 +20,9 @@
 
 ---
 
-## 2. E2M Solutions: Job Requirements & Focus Areas
+## 2. RAG :Requirements & Focus Areas
 
-E2M ek white-label agency hai jo RAG pipelines, AI CRMs, aur Agentic Workflows banati hai. Unhe ek QA se in cheezon ki ummeed hoti hai:
+Ek QA se in cheezon ki ummeed hoti hai:
 
 > [!IMPORTANT]
 > **Adversarial Testing (Red Teaming):** AI ko hack karne ki koshish karna (Jailbreaking, Prompt Injection) taki system ki security test ho sake.
@@ -57,15 +56,9 @@ Zyadatar AI testing tools Open-Source (free) ya Freemium model par chalte hain, 
 
 ## 4. AI QA Learning Roadmap (Kahan se shuru karein?)
 
-Agar aap E2M ya kisi top startup ke liye prepare kar rahe hain, toh is order mein padhai karein:
 
 1.  **Step 1 - Foundation (Neev):** Python basics aur GitHub seekhein.
 2.  **Step 2 - Traditional Automation:** Postman se API testing aur Playwright se UI testing seekhein.
 3.  **Step 3 - AI Concepts:** LLMs, Prompts, Tokens, aur RAG (Vector DBs) ki working ko deeply samjhein.
 4.  **Step 4 - AI Automation (The Money Skills):** DeepEval ya RAGAS use karke Python mein apne pehle test scripts likhein.
 5.  **Step 5 - AI Security (Red Teaming):** Prompt Injection aur Jailbreaking ki techniques ko study karein.
-
-
-## Phase 4: CI/CD Pipeline & Load Testing (Future Learning)
-- **CI/CD with GitHub Actions:** Running Ragas & Playwright tests automatically in the cloud on every developer push.
-- **Load Testing with Locust:** Stress-testing the chatbot API with 100+ concurrent fake users to measure response time and server stability.
