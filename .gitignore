@@ -1,6 +1,7 @@
 .env
 __pycache__/
-*.csv
+*evaluation_results.csv
 *.html
-*.csv
 *.log
+*_hindi.py
+*Hindi.md

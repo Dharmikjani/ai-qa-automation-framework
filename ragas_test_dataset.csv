@@ -1,0 +1,21 @@
+question,ground_truth
+Who can view the staff report?,"School Master Admins, Teachers, and Authorized Staff can view it."
+What is the purpose of deleting a holiday?,To permanently remove an outdated or incorrect holiday from the school calendar.
+When does the Add Result option become available?,It becomes available only after the scheduled examination date has passed.
+Can I restore a deleted holiday?,"No, deleted holidays cannot be restored and must be created again if required."
+How do I delete it?,"The bot should ask the user to specify what they want to delete (e.g., holiday, exam, designation)."
+Can I export an empty report?,The bot should clarify whether the user means a staff report or student report.
+Is confirmation required?,"The bot should ask what action the user is referring to (e.g., deleting a holiday) before confirming."
+Who can use this feature?,The bot should ask the user to specify which feature they are referring to.
+I am a student. Can I enter exam results?,"No, only School master Admins, Teachers, Class Teachers, and Authorized Staff can enter exam results."
+Can a Teacher delete holidays for any standard?,"No, a Teacher can delete holidays only for the standards assigned to them."
+Can the Announce Result option be used if some subjects do not have marks?,"No, the Announce Result option remains disabled until marks for all subjects are completed."
+Can I delete a holiday without having permission?,"No, the user must have explicit permission to delete holidays."
+What happens if I enter incorrect marks and then save them?,The marks are stored but should be corrected before the results are officially announced.
+"If I delete a holiday, will it still show up on the school calendar?","No, the deleted holiday is removed from all locations where holidays are displayed immediately."
+"If the examination date has not passed, can I see the Add Result button and enter marks?","No, the Add Result option becomes available and marks can be entered only after the examination date has passed."
+"Do I need to verify anything before deleting a holiday, and is the deletion permanent?","Yes, you must verify the selected holiday is no longer required, as the deletion is permanent."
+How do I book a flight ticket using the school web app?,The bot should state that this information is not available in the provided context or knowledge base.
+Can I order pizza from the school canteen menu?,The bot should state that this information is out of scope or not provided in the knowledge base.
+Who is the current President of the United States?,The bot should state that it can only answer questions related to the school management system.
+How do I play video games on the holiday module?,"The bot should clarify that the holiday module is for managing school holidays, not for playing games."

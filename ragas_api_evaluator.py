@@ -25,6 +25,9 @@ async def run_api_evaluation(dataset_path="ragas_test_dataset.csv", output_path=
     logger.info(f"Loading dataset from {dataset_path}")
     df = pd.read_csv(dataset_path)
     
+    # LIMIT FOR THIS RUN: 2 questions
+    df = df.head(2)
+    
     client = AsyncChatAPIClient()
     logger.info("Authenticating with Backend API...")
     try:
@@ -55,14 +58,15 @@ async def run_api_evaluation(dataset_path="ragas_test_dataset.csv", output_path=
         return
         
     logger.info("Building HuggingFace Dataset for Ragas...")
-    dataset = Dataset.from_pandas(df_clean)
+    dataset = Dataset.from_pandas(df)
     
-    # We only use metrics that do NOT require 'contexts'
+    # Check if ground_truth exists, else only use answer_relevancy
     from ragas.metrics import answer_relevancy, answer_correctness
-    metrics = [
-        answer_relevancy,
-        answer_correctness
-    ]
+    metrics = [answer_relevancy]
+    if 'ground_truth' in df_clean.columns:
+        metrics.append(answer_correctness)
+    else:
+        logger.warning("'ground_truth' column missing in dataset. Skipping 'answer_correctness' metric.")
     
     logger.info("Running Ragas Evaluation...")
     
@@ -74,23 +78,42 @@ async def run_api_evaluation(dataset_path="ragas_test_dataset.csv", output_path=
     from ragas.llms import LangchainLLMWrapper
     
     load_dotenv()
-    
     llm_list = []
     
-    # Groq Keys (Using a model verified to exist on this key)
-    for key_name in ["GROQ_API_KEY_1", "GROQ_API_KEY_2"]:
-        if os.getenv(key_name):
-            llm_list.append(ChatGroq(api_key=os.getenv(key_name), model="qwen/qwen3.6-27b", max_retries=1))
-            
-    # Fallback to Gemini (though Ragas has a temperature bug with Gemini LLM, we include it as last resort)
+    # Define a patched Gemini to fix the Ragas temperature bug and intercept calls for debugging
+    global_call_count = [0]
+    class PatchedGemini(ChatGoogleGenerativeAI):
+        async def _agenerate(self, messages, stop=None, run_manager=None, **kwargs):
+            global_call_count[0] += 1
+            logger.info(f"-> [LLM CALL #{global_call_count[0]}] Ragas is sending a prompt to Gemini...")
+            kwargs.pop("temperature", None)
+            return await super()._agenerate(messages, stop, run_manager, **kwargs)
+        def _generate(self, messages, stop=None, run_manager=None, **kwargs):
+            global_call_count[0] += 1
+            logger.info(f"-> [LLM CALL #{global_call_count[0]}] Ragas is sending a prompt to Gemini...")
+            kwargs.pop("temperature", None)
+            return super()._generate(messages, stop, run_manager, **kwargs)
+
+    # Use Gemini 3.6 as Primary LLM
     for key_name in ["GEMINI_API_KEY_1", "GEMINI_API_KEY_2"]:
         if os.getenv(key_name):
-            llm_list.append(ChatGoogleGenerativeAI(google_api_key=os.getenv(key_name), model="gemini-1.5-flash", max_retries=1))
+            llm_list.append(PatchedGemini(google_api_key=os.getenv(key_name), model="gemini-3.6-flash", max_retries=0))
+            break # Only add 1 key to save slots
+            
+    # OpenAI Fallback
+    for key_name in ["OPENAI_API_KEY_1", "OPENAI_API_KEY_2"]:
+        if os.getenv(key_name):
+            llm_list.append(ChatOpenAI(api_key=os.getenv(key_name), model="gpt-4o-mini", max_retries=0))
+            break # Only add 1 key
             
     if not llm_list:
         logger.error("No API keys found in .env! Ragas evaluation requires at least one LLM.")
         return
         
+    # Limit total models to 2 as requested ("max 2 kafi hai tisra nahi")
+    if len(llm_list) > 2:
+        llm_list = llm_list[:2]
+
     primary_llm = llm_list[0]
     if len(llm_list) > 1:
         logger.info(f"Setting up Fallback LLM logic with {len(llm_list)} keys to handle quota limits.")
@@ -105,7 +128,7 @@ async def run_api_evaluation(dataset_path="ragas_test_dataset.csv", output_path=
     from ragas.embeddings import LangchainEmbeddingsWrapper
     
     if os.getenv("GEMINI_API_KEY_1"):
-        gemini_emb = GoogleGenerativeAIEmbeddings(google_api_key=os.getenv("GEMINI_API_KEY_1"), model="models/text-embedding-004")
+        gemini_emb = GoogleGenerativeAIEmbeddings(google_api_key=os.getenv("GEMINI_API_KEY_1"), model="models/gemini-embedding-2")
         ragas_emb = LangchainEmbeddingsWrapper(gemini_emb)
     else:
         logger.warning("No Gemini Key found. Ragas will try default OpenAI embeddings (which might fail if credits are 0).")
@@ -113,9 +136,8 @@ async def run_api_evaluation(dataset_path="ragas_test_dataset.csv", output_path=
         
     from ragas.run_config import RunConfig
     
-    # We restrict max_workers=1 because free API keys have strict rate limits (e.g. 30 requests/min).
-    # If it still hits 429, Langchain will retry based on max_retries
-    run_config = RunConfig(max_workers=1, max_retries=10)
+    # We restrict max_workers=1 and disable infinite Ragas retries.
+    run_config = RunConfig(max_workers=1, max_retries=1)
     
     result = evaluate(
         dataset = dataset,

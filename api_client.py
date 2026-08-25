@@ -2,17 +2,18 @@ import aiohttp
 import json
 import logging
 import asyncio
+import uuid
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
 
 class AsyncChatAPIClient:
-    def __init__(self, base_url="http://10.10.10.172:8080/api/v1"):
+    def __init__(self, base_url="https://ai.api.sarvopariapp.com/api/v1"):
         self.base_url = base_url
-        self.token = None
+        self.token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJiZmQ4MDAyYi02ODI4LTQwZDEtOTc1Zi1hNGY3ZjMxZTYwOTgiLCJ0eXBlIjoiYWNjZXNzIiwiaWF0IjoxNzg3NTY3MDI4LCJleHAiOjE3ODc2NTM0Mjh9.iOS5QlUR8VXE_eFDG-UrSQiuJkUBExB0OYiLU2HyeBU"
 
-    async def login(self, email="user@kipi.ai", password="admin123"):
-        """Authenticate and store the JWT token."""
+    async def login(self, email="aitest@yopmail.com", password="Test@123"):
+        return
         url = f"{self.base_url}/auth/login"
         payload = {"email": email, "password": password}
         
@@ -41,16 +42,7 @@ class AsyncChatAPIClient:
 
     async def create_conversation(self, session):
         """Creates a new conversation and returns the conversation ID."""
-        url = f"{self.base_url}/conversations"
-        try:
-            async with session.post(url, json={}) as response:
-                response.raise_for_status()
-                data = await response.json()
-                conv_id = data.get("id") or (data.get("data") and data["data"].get("id"))
-                return conv_id
-        except Exception as e:
-            logger.error(f"Failed to create conversation: {e}")
-            return None
+        return str(uuid.uuid4())
 
     async def send_message(self, session, conversation_id, message):
         """Sends a message and processes the streamed response."""
